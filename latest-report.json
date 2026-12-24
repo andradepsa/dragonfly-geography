@@ -1,20 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "inselberg-aprons-and-sheetwash-in-the-namibian-erongo.json",
-      "reasons": [
-        "title too similar to published 'inselberg-granite-domes-and-seasonal-pans-in-the-matobo-hills' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'in', 'inselberg', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway",
+      "title": "Turlough Flooding Rhythms in the Limestone Lowlands of Galway",
+      "discipline": "Geography",
+      "bncc": "EM13CHS302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine turlough Flooding Rhythms in the Limestone Lowlands of Galway and to explain how seasonal lakes filling through swallow holes as groundwater rises, then draining underground in summer shapes life in the limestone lowlands of County Galway. The method is a structured review and analysis combining published evidence, field-oriented indicators such as water-table depth and canopy cover, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that water-level gauges, winter flood extents and the grazing calendars adjusted to each basin provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that drainage schemes and nutrient loading threatening habitats adapted to predictable inundation, while flood storage recognised as a farm and habitat service rather than a drainage failure offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on electrification, trampling and insurance by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "keywords": [
+        "physical geography",
+        "landscape process",
+        "environmental change",
+        "turlough",
+        "flooding"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: inselberg-aprons-and-sheetwash-in-the-namibian-erongo | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'inselberg-granite-domes-and-seasonal-pans-in-the-matobo-hills' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'in', 'inselberg', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "X1AJRgsYWZWd"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45010,
+  "batch_inbox_bytes": 45938,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-X1AJRgsYWZWd"
+  ]
 }
