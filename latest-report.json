@@ -1,35 +1,77 @@
 {
   "approved": [
     {
-      "slug": "quarry-restoration-and-calcareous-grassland-creation-in-the-mendips",
-      "title": "Quarry Restoration and Calcareous Grassland Creation in the Mendips",
+      "slug": "heritage-shophouse-conservation-and-rent-pressure-in-george-town",
+      "title": "Heritage Shophouse Conservation and Rent Pressure in George Town",
       "discipline": "Geography",
-      "bncc": "EM13CHS303",
+      "bncc": "EM13CHS401",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine quarry Restoration and Calcareous Grassland Creation in the Mendips and to explain how worked-out benches restored to species-rich grassland over decades shapes life in limestone quarries in the Mendips. The method is a structured review and analysis combining published evidence, field-oriented indicators such as incident count and canopy cover, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that vegetation quadrats, soil depth trials and grazing regimes provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that restoration bonds released before habitats establish, while outcome-based bond release tied to indicator species offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on acidity, distance and gap by linking process, evidence, scale and governance in a transferable framework for similar places. Attention to fragmentation, livelihood and permeability keeps the analysis grounded in everyday routines rather than abstract averages.",
+      "abstract": "The objective of this article is to examine heritage Shophouse Conservation and Rent Pressure in George Town and to explain how conservation controls raising property values and converting shophouses to boutique uses shapes life in the heritage core of George Town, Penang. The method is a structured review and analysis combining published evidence, field-oriented indicators such as erosion rate and surface temperature, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that tenancy turnover, repair costs and ground-floor use surveys provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that tourism revenue against displacement of the trades that made the streetscape, while tenancy protections and repair grants for sitting occupants offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on stabilisation, inclusion and commuting by linking process, evidence, scale and governance in a transferable framework for similar places.",
       "keywords": [
-        "environmental geography",
-        "resource governance",
-        "climate adaptation",
-        "quarry",
-        "restoration"
+        "urban geography",
+        "city governance",
+        "social equity",
+        "heritage",
+        "shophouse"
       ],
-      "code": "LgfSSg3FckUD"
+      "code": "e4leB4B8lC5x"
+    },
+    {
+      "slug": "suburban-retrofit-and-cul-de-sac-connectivity-in-canberra",
+      "title": "Suburban Retrofit and Cul-de-Sac Connectivity in Canberra",
+      "discipline": "Geography",
+      "bncc": "EM13CHS401",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine suburban Retrofit and Cul-de-Sac Connectivity in Canberra and to explain how car-dependent street layouts retrofitted with path links, local centres and bus priority shapes life in outer suburbs of Canberra. The method is a structured review and analysis combining published evidence, field-oriented indicators such as queue length and participation rate, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that walking route directness, centre vacancy and bus boardings by suburb provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that resident resistance to through-links against access gains for non-drivers, while small connectivity easements negotiated street by street offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on insurance, storage and privatisation by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "keywords": [
+        "urban geography",
+        "city governance",
+        "social equity",
+        "suburban",
+        "retrofit"
+      ],
+      "code": "oelfxdk5tc5L"
+    },
+    {
+      "slug": "wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes",
+      "title": "Wind-Excavated Hollows and Natterjack Pools Behind Formby Foredunes",
+      "discipline": "Geography",
+      "bncc": "EM13CHS302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine wind-Excavated Hollows and Natterjack Pools Behind Formby Foredunes and to explain how wind excavating hollows in foredunes and carrying sand inland across fixed dune grassland shapes life in the Sefton coast near Formby. The method is a structured review and analysis combining published evidence, field-oriented indicators such as vacancy rate and travel time, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that blowout depth surveys, sand fencing trials and natterjack toad pool locations provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that recreation pressure widening blowouts while managers once tried to stabilise every dune, while selective stabilisation that protects paths but permits natural sand movement elsewhere offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on ponding, lifecycle and gradient by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "keywords": [
+        "physical geography",
+        "landscape process",
+        "environmental change",
+        "excavated",
+        "hollows"
+      ],
+      "code": "MpdOXlrEKfQE"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44413,
+  "batch_inbox_bytes": 135082,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-LgfSSg3FckUD"
+    "Dragonfly-e4leB4B8lC5x",
+    "Dragonfly-oelfxdk5tc5L",
+    "Dragonfly-MpdOXlrEKfQE"
   ]
 }
