@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr",
-      "title": "Dune Slack Wetlands Between Parabolic Dunes at Merthyr Mawr",
+      "slug": "snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands",
+      "title": "Snowpatch Vegetation and Late Lying Snowbeds in the Scottish Highlands",
       "discipline": "Geography",
       "bncc": "EM13CHS302",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine dune Slack Wetlands Between Parabolic Dunes at Merthyr Mawr and to explain how hollows between migrating dunes intersecting the water table and hosting seasonal pools shapes life in the dune system at Merthyr Mawr in Wales. The method is a structured review and analysis combining published evidence, field-oriented indicators such as participation rate and catch per unit effort, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that water-table dipwells, slack vegetation zones and dune crest movement from repeat surveys provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that scrub encroachment and falling water tables drying slacks that support rare orchids, while managed sand mobility that lets new slacks form instead of fixing every dune offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on polarisation, protest and formalisation by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "abstract": "The objective of this article is to examine snowpatch Vegetation and Late Lying Snowbeds in the Scottish Highlands and to explain how snowbeds persisting into summer and sheltering specialised moss and herb communities shapes life in high corries of the Scottish Highlands. The method is a structured review and analysis combining published evidence, field-oriented indicators such as shade coverage and queue length, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that snowpatch extent from summer photography and soil moisture below melting edges provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that shorter snow lie under warming shifting competition toward grasses, while long-term snowpatch monitoring as a climate sentinel network offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on subsidy, shrinkage and stratification by linking process, evidence, scale and governance in a transferable framework for similar places.",
       "keywords": [
         "physical geography",
         "landscape process",
         "environmental change",
-        "slack",
-        "wetlands"
+        "snowpatch",
+        "vegetation"
       ],
-      "code": "z9bJzG8NZjVb"
+      "code": "77rx7MhvLjN6"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44974,
+  "batch_inbox_bytes": 44752,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-z9bJzG8NZjVb"
+    "Dragonfly-77rx7MhvLjN6"
   ]
 }
