@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway",
-      "title": "Turlough Flooding Rhythms in the Limestone Lowlands of Galway",
+      "slug": "groundwater-sapping-alcoves-in-the-colorado-plateau",
+      "title": "Groundwater Sapping Alcoves in the Colorado Plateau",
       "discipline": "Geography",
       "bncc": "EM13CHS302",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine turlough Flooding Rhythms in the Limestone Lowlands of Galway and to explain how seasonal lakes filling through swallow holes as groundwater rises, then draining underground in summer shapes life in the limestone lowlands of County Galway. The method is a structured review and analysis combining published evidence, field-oriented indicators such as water-table depth and canopy cover, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that water-level gauges, winter flood extents and the grazing calendars adjusted to each basin provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that drainage schemes and nutrient loading threatening habitats adapted to predictable inundation, while flood storage recognised as a farm and habitat service rather than a drainage failure offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on electrification, trampling and insurance by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "abstract": "The objective of this article is to examine groundwater Sapping Alcoves in the Colorado Plateau and to explain how springs undermining sandstone cliffs and retreating alcoves without surface streams shapes life in canyon heads of the Colorado Plateau. The method is a structured review and analysis combining published evidence, field-oriented indicators such as erosion rate and canopy cover, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that alcove geometry, spring discharge and fallen block inventories provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that trail erosion and water development altering spring flows that sustain hanging gardens, while spring protection zones and trail placement away from alcove lips offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on tenure, composting and frontier by linking process, evidence, scale and governance in a transferable framework for similar places.",
       "keywords": [
         "physical geography",
         "landscape process",
         "environmental change",
-        "turlough",
-        "flooding"
+        "groundwater",
+        "sapping"
       ],
-      "code": "X1AJRgsYWZWd"
+      "code": "jpcno5tyy0st"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45938,
+  "batch_inbox_bytes": 44956,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-X1AJRgsYWZWd"
+    "Dragonfly-jpcno5tyy0st"
   ]
 }
