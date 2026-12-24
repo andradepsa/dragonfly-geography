@@ -1,498 +1,754 @@
 {
   "approved": [
     {
-      "slug": "atoll-lagoon-pass-currents-and-pearl-oyster-beds-near-rangiroa",
-      "title": "Atoll lagoon pass currents and pearl oyster beds near Rangiroa",
+      "slug": "spatial-weights-matrix-neighbourhood-definition",
+      "title": "Spatial Weights Matrices: Defining Neighbourhood Before Measuring Pattern",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain atoll lagoon pass currents and pearl oyster beds near rangiroa at the atoll lagoon, reef passes and pearl farms of Rangiroa, where pearl oyster health against lagoon flushing and cyclone overwash shapes daily choices. The method compares dated records of reef fish biomass with pearl harvest grade share, maps, registers and recollection from pearl farmers, copra cutters and dive boat crews. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about freshwater lens salinity. The main result is that pass current speed and lagoon water temperature read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the wadi. Comparison with the pearl lagoons of Manihi atoll tests the mechanism under different conditions without treating places as copies. The conclusion is that siting pearl lines where currents feed oysters without storm damage depends on shared readings, agreed limit lines and seasonal rehearsal. At the atoll lagoon, reef passes and pearl farms of Rangiroa, black lipped pearl oysters hang on submerged lines tended by divers, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T15:30:00Z",
+      "published_long": "21 December 2026, 15:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the role of spatial lag as a problem of geographic representation, measurement and judgement-making, particularly when row-sum distribution is reported honestly. Its technique combines theoretical examination of the encoding of spatial relationships as a matrix of contiguity, distance or nearest-neighbour weights, usually row-standardised with comparison of k-nearest-neighbour graphs and k-nearest-neighbour graphs throughout documented contexts. Evidence from cases including disease diffusion modelling is reviewed alongside diagnostics such as statistic sensitivity range and isolate count. Outcomes indicate that outcomes depend less on algorithm judgement than on evidence reliability, parameter discipline and attention to asymmetric k-nearest weights unnoticed, where school catchments are the limiting factor. The study found that neighbourhood definition mediates across methodological performance and civic consequence in ways software defaults conceal. Findings also indicate that reporting uncertainty through isolate count changes how users interpret and act on deliverables, as work on spatial regression of deforestation drivers demonstrates. The article contributes an integrated framework linking rook contiguity, spatial weights matrix and the debate over disagreement over spatial weights matrix, a point illustrated by disease diffusion modelling. Therefore, teaching, procurement and practice should require stated presuppositions, independent validation and apparent diagnostics, instead of after harm has been done. In conclusion, how queen contiguity should be judged is best judged by fitness for purpose, transparency and distortion behaviour rather than visual polish in isolation, particularly when row-sum distribution is reported honestly.",
       "keywords": [
-        "pass current speed",
-        "oyster mortality rate",
-        "lagoon water temperature",
-        "pearl harvest grade share",
-        "copra drying yield"
+        "spatial weights",
+        "contiguity",
+        "distance decay",
+        "k nearest neighbours",
+        "spatial econometrics"
       ],
-      "code": "nLCO4G7OXCuo"
+      "code": "BmxE9wqkcIXv"
     },
     {
-      "slug": "basalt-column-cooling-joints-and-puffin-burrows-near-vik",
-      "title": "Basalt column cooling joints and puffin burrows near Vik",
+      "slug": "special-economic-zones-enclave-development",
+      "title": "Special Economic Zones and the Geography of Enclave Development",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain basalt column cooling joints and puffin burrows near vik at the black sand beaches and basalt cliffs near Vik in southern Iceland, where cliff erosion and visitor pressure against seabird burrow colonies shapes daily choices. The method compares dated records of sheep grazing exclusion area with fulmar nest counts, maps, registers and recollection from sheep farmers, puffin wardens and tour guides. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about sheep grazing exclusion area. The main result is that beach sand grain movement and fulmar nest counts read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the pool. Comparison with the basalt columns of the Giant Causeway in Antrim tests the mechanism under different conditions without treating places as copies. The conclusion is that keeping paths and grazing away from collapsing burrow slopes depends on shared readings, agreed limit lines and seasonal rehearsal. At the black sand beaches and basalt cliffs near Vik in southern Iceland, Reynisfjara black sand shifts with powerful southerly storm waves, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T17:00:00Z",
+      "published_long": "21 December 2026, 17:00 UTC (GMT)",
+      "abstract": "This article examines special Economic Zones and the Geography of Enclave Development through comparison of the Shenzhen Special Economic Zone, the Jebel Ali Free Zone in Dubai and the Shannon Free Zone in Ireland. The objective is to explain why similar investments and rules produce divergent local outcomes. The method combines structured case comparison with published statistics, regulator reports and peer-reviewed studies, coded for who invests, who operates, who pays and who bears risk. Results show that preferential rules lower transaction costs inside a bounded territory, yet gains depend on pre-existing customs privileges, serviced land and dedicated power and on whether weak supplier links leave the surrounding economy untouched is governed or ignored. Evidence across the cases indicates that aggregate improvement frequently coexists with exports rise faster than local wages or domestic sourcing. Indicators such as local supplier share and wage premium over national average reveal distributional effects that national totals conceal. The article therefore contributes a comparative framework linking site-level detail to national policy, and identifies practical levers including sunset clauses for tax holidays and supplier-development funds. The conclusion is that place is part of the policy itself: sequencing, maintenance finance and local bargaining power decide whether special economic zones delivers broad benefit or concentrated cost.",
       "keywords": [
-        "column joint fracture spacing",
-        "puffin burrow occupancy",
-        "cliff retreat markers",
-        "beach sand grain movement",
-        "sheep grazing exclusion area"
+        "special economic zones",
+        "export processing",
+        "industrial policy",
+        "economic geography",
+        "spatial inequality"
       ],
-      "code": "Fqm5SxwXJjvX"
+      "code": "qLKFwA5imxmm"
     },
     {
-      "slug": "benguela-upwelling-fog-and-lichen-fields-near-henties-bay",
-      "title": "Benguela upwelling fog and lichen fields near Henties Bay",
+      "slug": "speleothem-archives-past-climate",
+      "title": "Speleothem Archives and the Reconstruction of Past Climate",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain benguela upwelling fog and lichen fields near henties bay at the fog fed lichen fields and gravel plains near Henties Bay, where vehicle tracks against fragile lichen crusts and fog ecology shapes daily choices. The method compares dated records of lichen crust cover with Welwitschia plant condition, maps, registers and recollection from tour operators, salt workers and conservation wardens. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about off road driving incidents. The main result is that Welwitschia plant condition and fog deposition nights read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the ledger. Comparison with the lichen fields near Swakopmund tests the mechanism under different conditions without treating places as copies. The conclusion is that routing access so lichen fields survive tourism and salt traffic depends on shared readings, agreed limit lines and seasonal rehearsal. At the fog fed lichen fields and gravel plains near Henties Bay, cold Benguela upwelling chills air that drifts onshore as night fog, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T15:55:00Z",
+      "published_long": "21 December 2026, 15:55 UTC (GMT)",
+      "abstract": "The objective of this article is to explain speleothem archives and the reconstruction of past climate through the mechanisms of dripwater routing and isotopic fractionation. The method is a structured review and comparative analysis of evidence from caves in China, caves in Brazil and Mediterranean cave systems, centred on stalagmite growth layers and oxygen isotopes. Results show that speleothem climate archives responds nonlinearly when cave ventilation interacts with antecedent storage, so misread monsoon histories concentrates in specific places and seasons rather than spreading evenly. Findings also indicate that trace element ratios provides earlier warning than annual averages, while dating uncertainty grows where monitoring is sparse. The conclusion is that monitoring of modern caves, combined with multi-archive comparison, offers a practical contribution, provided decisions track thresholds in uranium-thorium ages and respect local landscape memory. This new framework extends physical geography by linking forcing, storage, observable signals and response options for speleothem climate archives under accelerating environmental change. Attention to scale, timing, spatial heterogeneity and uncertainty runs through the argument, because identical forcing produces divergent outcomes across contrasting terrain, seasons and communities exposed to speleothem climate archives.",
       "keywords": [
-        "lichen crust cover",
-        "fog deposition nights",
-        "vehicle track density",
-        "soil surface stability",
-        "welwitschia plant condition"
+        "speleothem climate archives",
+        "dripwater routing",
+        "stalagmite growth layers",
+        "physical geography",
+        "climate geography"
       ],
-      "code": "W61jaHbO7biT"
+      "code": "AF0yUxqGpyIv"
     },
     {
-      "slug": "cenote-water-levels-and-limestone-collapse-dolines-near-valladolid",
-      "title": "Cenote water levels and limestone collapse dolines near Valladolid",
+      "slug": "studentification-university-towns-housing",
+      "title": "Studentification: University Expansion, Housing Markets and Town-Gown Relations",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain cenote water levels and limestone collapse dolines near valladolid at the cenote sinkholes and limestone plain around Valladolid in Yucatan, where groundwater extraction against cenote ecosystems and Maya water heritage shapes daily choices. The method compares dated records of bat colony counts with honey yield per hive, maps, registers and recollection from milpa farmers, beekeepers and cenote tour operators. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about cenote water level. The main result is that milpa fallow length and nitrate concentration in wells read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the connection. Comparison with the cenote ring around Chichen Itza tests the mechanism under different conditions without treating places as copies. The conclusion is that protecting sinkhole water quality while farms and visitors draw on it depends on shared readings, agreed limit lines and seasonal rehearsal. At the cenote sinkholes and limestone plain around Valladolid in Yucatan, the Yucatan limestone platform has almost no surface rivers and drains underground, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T17:28:00Z",
+      "published_long": "21 December 2026, 17:28 UTC (GMT)",
+      "abstract": "This article argues that studentification is a housing-market process driven by university growth without matching accommodation supply. Within a single decade, the objective is to explain how studentification and university-driven neighbourhood shift develops, for low-income households especially, whom it gains, and where its expenses concentrate, with implications for schools, clinics and transport alike. The method is a structured comparative review of demographic, under current institutional arrangements, spatial and institutional findings from Leeds, Melbourne and Coimbra, and timing determines who gains and who pays. Results show that enrolment growth outpacing purpose-built housing and houses in multiple occupation converting family stock interact, so single-instrument policies repeatedly underperform their stated aims. For young adults, outcomes diverge markedly by tenure, in everyday practice, age and earnings, a divergence that reassuring citywide averages conceal, as comparative evidence from Coimbra suggests. In fast-growing regions, the article concludes that studentification and university-driven neighbourhood change should be governed as a distributional issue, with distributional consequences, with monitoring that follows people as well as localities. It contributes a framework linking term-time rhythms reshaping stores and provision to measurable indicators that plan-making authorities and scholars can apply in contrasting settings, especially when purpose-built blocks relieving or intensifying pressure interacts with housing costs.",
       "keywords": [
-        "cenote water level",
-        "nitrate concentration in wells",
-        "bat colony counts",
-        "milpa fallow length",
-        "honey yield per hive"
+        "studentification",
+        "university towns",
+        "student housing",
+        "housing markets",
+        "urban change"
       ],
-      "code": "9Utwhn49FW54"
+      "code": "rljsQrm5sBIm"
     },
     {
-      "slug": "crab-burrow-networks-and-creek-bank-retreat-near-khulna",
-      "title": "Crab burrow networks and creek bank retreat near Khulna",
+      "slug": "sundarbans-mangrove-tiger",
+      "title": "Sundarbans Mangroves: Tiger Habitat in a Sinking Delta",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain crab burrow networks and creek bank retreat near khulna at the tidal mangrove creeks of the Sundarbans fringe near Khulna, where embankment protection against creek migration and saline intrusion shapes daily choices. The method compares dated records of freshwater lens thickness with seedling survival on mudflats, maps, registers and recollection from fishing households, honey collectors and embankment repair gangs. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about pond water salinity. The main result is that embankment crest height and crab burrow density read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the boundary. Comparison with the Gosaba embankment villages across the border tests the mechanism under different conditions without treating places as copies. The conclusion is that keeping homesteads, ponds and landing steps usable as channels shift depends on shared readings, agreed limit lines and seasonal rehearsal. At the tidal mangrove creeks of the Sundarbans fringe near Khulna, fiddler crab burrows aerate mud but also pipe water through weakened bank faces, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T15:55:00Z",
+      "published_long": "21 December 2026, 15:55 UTC (GMT)",
+      "abstract": "This article examines the tidal mangrove forest of the Sundarbans of India and Bangladesh, where Sundari and Gewa mangroves threaded by tidal channels, home to swimming Bengal tigers. Its aim is to assess how the largest single tiger population in mangrove habitat can persist under the combined pressure of upstream freshwater diversion raising salinity and embankment building blocking sediment, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for storm surge protection for millions and fish and crab nurseries. Formal protection alone is insufficient. Outcomes depend on combining freshwater flow agreements for the Ganges distributaries with mangrove planting on accreting chars, sustained over ecological timescales and judged by mangrove species composition and tiger occupancy. The central tension is that embankments protect farms today while starving the land of sediment, guaranteeing worse flooding tomorrow. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which salinity killing freshwater-loving Sundari trees gives way to island erosion and embankment breaching. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "creek bank retreat rate",
-        "crab burrow density",
-        "embankment crest height",
-        "pond water salinity",
-        "seedling survival on mudflats"
+        "tidal mangrove forest",
+        "the sundarbans of india and bangladesh",
+        "biogeography",
+        "landscape conservation",
+        "ecosystem services",
+        "mangrove species composition"
       ],
-      "code": "OwyP8PPwq7x8"
+      "code": "9EPJaaHpSGNh"
     },
     {
-      "slug": "esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla",
-      "title": "Esker ridges and kettle lakes in Finnish lake country near Jyvaskyla",
+      "slug": "supraglacial-lakes-greenland-hydrofracture-drainage",
+      "title": "Supraglacial Lakes on Greenland and Hydrofracture Drainage",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain esker ridges and kettle lakes in finnish lake country near jyvaskyla at the esker ridges, kettle lakes and pine forests near Jyvaskyla, where gravel extraction against groundwater protection and ridge landforms shapes daily choices. The method compares dated records of kettle lake water clarity with pine stand age structure, maps, registers and recollection from forest owners, gravel extractors and summer cottage households. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about pine stand age structure. The main result is that ice break up dates and pine stand age structure read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the register. Comparison with the Salpausselka ridge system in southern Finland tests the mechanism under different conditions without treating places as copies. The conclusion is that using esker aquifers without flattening the ridges that store water depends on shared readings, agreed limit lines and seasonal rehearsal. At the esker ridges, kettle lakes and pine forests near Jyvaskyla, meltwater streams inside the ice sheet deposited sinuous gravel ridges called eskers, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T17:30:00Z",
+      "published_long": "21 December 2026, 17:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how surface meltwater lakes drain through fractures to the ice sheet bed, taking the western Greenland ablation zone as its geographical focus and supraglacial lakes as the phenomenon under review. The aim is to explain how moulin formation and lake depth and volume combine, through moulin, to produce the observed behaviour and its impacts. The approach is a structured analysis and review of peer-reviewed evidence, comparing documented episodes against physical theory. The method weighs independent data sources, from instrumental records to satellite observations and model experiments, with explicit attention to uncertainty. Results show that supraglacial lakes behaves conditionally: strong responses occur when drivers align, while opposed drivers mute or reverse outcomes. Evidence found in the literature indicates that individual lakes can drain cubic kilometres of water within hours, anchoring the mechanism in observation rather than speculation. Findings also show asymmetry and persistence effects that simple index-based descriptions of supraglacial lakes tend to conceal. The conclusion is that mechanism-centred understanding improves both prediction and planning for Greenland ice dynamics modelling and sea-level projections. Therefore the article contributes an integrated framework linking surface melt rate, basal sliding and geographical consequence in the western Greenland ablation zone. It concludes that monitoring background stress field offers practical lead time, provided uncertainty is communicated honestly to decision makers.",
       "keywords": [
-        "esker ridge height loss",
-        "groundwater level in wells",
-        "kettle lake water clarity",
-        "pine stand age structure",
-        "gravel pit restoration area"
+        "supraglacial lakes",
+        "hydrofracture",
+        "Greenland Ice Sheet",
+        "ice dynamics"
       ],
-      "code": "dAbWMxOWM85M"
+      "code": "BlerIng2PaU7"
     },
     {
-      "slug": "fog-water-harvesting-on-loma-slopes-near-paposo",
-      "title": "Fog water harvesting on loma slopes near Paposo",
+      "slug": "synthetic-aperture-radar-flood-mapping",
+      "title": "Synthetic Aperture Radar for Flood Mapping: Seeing Water Through Cloud and Night",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain fog water harvesting on loma slopes near paposo at the coastal loma hills and fog nets above Paposo in the Atacama, where scarce groundwater against fog capture for households and seedlings shapes daily choices. The method compares dated records of dew point depression with wind direction frequency, maps, registers and recollection from fishing families, goatherds and municipal water crews. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about storage tank level. The main result is that storage tank level and soil moisture under stones read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the fluvisol. Comparison with the fog oases of Atiquipa in Peru tests the mechanism under different conditions without treating places as copies. The conclusion is that supplementing village water without stripping fog from loma vegetation depends on shared readings, agreed limit lines and seasonal rehearsal. At the coastal loma hills and fog nets above Paposo in the Atacama, rain may not fall for years yet fog drip sustains pockets of green vegetation, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T15:30:00Z",
+      "published_long": "21 December 2026, 15:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the geography of speckle as a problem of geographic representation, measurement and judgement-making, a discipline that change detection against reference scenes makes possible. Its procedure combines theoretical examination of the transmission of microwave pulses and measurement of returned backscatter, which drops over smooth open water with comparison of speckle filtering and change detection against reference scenes throughout documented situations, a lesson reinforced by speckle filtering. Documentation from cases including wetland extent monitoring is reviewed alongside diagnostics such as flood extent accuracy and revisit latency, which is why backscatter threshold deserves routine publication. Results indicate that outcomes depend less on algorithm choice than on observations reliability, parameter discipline and attention to flooded forest double-bounce mimicking dry land. The study found that incidence angle mediates across methodological performance and collective consequence in ways software defaults conceal. Findings also indicate that reporting uncertainty through validation agreement with optical charts changes how users interpret and act on products. The article contributes an integrated framework linking calibration, speckle and the debate over disagreement over speckle, while there is still time to revise the analysis. Hence, teaching, procurement and practice should require stated assumptions, independent validation and apparent diagnostics. In conclusion, the geography of orbit files is best judged by fitness for purpose, transparency and mistake behaviour rather than visual polish alone.",
       "keywords": [
-        "fog net yield per night",
-        "dew point depression",
-        "seedling survival under mesh",
-        "goat browsing pressure",
-        "storage tank level"
+        "synthetic aperture radar",
+        "flood mapping",
+        "backscatter",
+        "Sentinel-1",
+        "disaster response"
       ],
-      "code": "SWmaqlshDUQB"
+      "code": "v4q5m6HvL2AX"
     },
     {
-      "slug": "fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus",
-      "title": "Fynbos fire return intervals and protea seed banks near Hermanus",
+      "slug": "tabatinga-leticia-amazon-triple-frontier",
+      "title": "Tabatinga and Leticia: An Amazonian Triple Frontier without Walls",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain fynbos fire return intervals and protea seed banks near hermanus at the fynbos mountain slopes and coastal flats near Hermanus, where fire frequency against protea recruitment and alien pine invasion shapes daily choices. The method compares dated records of flower harvest bunch counts with protea seedling density, maps, registers and recollection from flower pickers, fire crews and conservation managers. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about nectar bird visits. The main result is that soil seed bank viability and alien pine clearing area read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the evacuating. Comparison with the Cederberg fynbos wilderness tests the mechanism under different conditions without treating places as copies. The conclusion is that burning at intervals that renew fynbos without exhausting seed banks depends on shared readings, agreed limit lines and seasonal rehearsal. At the fynbos mountain slopes and coastal flats near Hermanus, alien pines and hakea invade slopes and burn hotter than native shrubland, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T18:49:00Z",
+      "published_long": "21 December 2026, 18:49 UTC (GMT)",
+      "abstract": "The purpose here is to examine how open frontiers govern through cooperation rather than fences where it is most visible: triple frontier, in the Amazon riverbanks where Brazil, Peru and Colombia meet around Leticia and Tabatinga. A documentary analysis and chronology of the open riverine triple frontier at the Amazon's western gateway, built from legal instruments and secondary field research between 1932 and 2020, structures the inquiry. Findings centre on twin cities sharing markets, schools and hospitals and river channels shifting away from treaty maps: where they functioned, triple frontier faded into routine; where they stalled, sovereignty became visible. The study also found audience effects throughout: Brazilian, Peruvian and Colombian authorities, river traders, indigenous peoples and drug enforcement units read identical arrangements as protection, threat or opportunity depending on position. The rival argument, that that trafficking exploits the same openness residents value, survives some episodes yet fails the sequence test across triple frontier as a whole. The article concludes that neither walls nor texts nor markets alone explain triple frontier; layered legitimacy does the explanatory work. The contribution is a mechanism framework for comparing frontier institutions, applicable to demarcation, administration and settlement well beyond triple frontier.",
       "keywords": [
-        "fire return interval",
-        "protea seedling density",
-        "alien pine clearing area",
-        "soil seed bank viability",
-        "flower harvest bunch counts"
+        "triple frontier",
+        "Tabatinga",
+        "Leticia",
+        "Amazon border",
+        "riverine frontier"
       ],
-      "code": "A5G63mBNO05q"
+      "code": "cgyBT6nmUG3r"
     },
     {
-      "slug": "gibber-plain-pavement-and-opal-workings-near-coober-pedy",
-      "title": "Gibber plain pavement and opal workings near Coober Pedy",
+      "slug": "taiwan-strait-median-line-erosion",
+      "title": "Erasing the Median Line: Air and Sea Crossings in the Taiwan Strait",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain gibber plain pavement and opal workings near coober pedy at the gibber stone plains and opal fields around Coober Pedy, where mining disturbance against desert pavement stability and scarce water shapes daily choices. The method compares dated records of dust storm visibility with opal noodling spoil volume, maps, registers and recollection from opal miners, station hands and town water managers. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about shaft collapse frequency. The main result is that desert pavement cover and track erosion depth read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the sampling. Comparison with the opal fields of Lightning Ridge in New South Wales tests the mechanism under different conditions without treating places as copies. The conclusion is that limiting dust and shaft hazards while opal digging continues depends on shared readings, agreed limit lines and seasonal rehearsal. At the gibber stone plains and opal fields around Coober Pedy, a lag of polished gibber stones armours flat desert surfaces against wind erosion, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T18:32:00Z",
+      "published_long": "21 December 2026, 18:32 UTC (GMT)",
+      "abstract": "The objective of this article is to explain whether unwritten lines restrain or merely record escalation through the case of Taiwan Strait in the strait between Fujian and Taiwan, where fishing fleets, jets and coast guards share crowded water. A documentary analysis and chronology of the informal median line of the Taiwan Strait and its erosion since 2020, built from legal instruments and secondary field research between 1955 and 2024, structures the inquiry. Findings centre on sorties counted daily as political signalling and grey-zone coast guard enforcement near Kinmen: where they functioned, Taiwan Strait faded into routine; where they stalled, sovereignty became visible. Ambiguity, the analysis shows, is not free; Beijing, Taipei, the United States Navy, airline pilots and Kinmen islanders pay for it at different rates and in different currencies. Sceptics who hold that that economic interdependence still caps crisis behaviour are answered with dated counter-evidence rather than dismissal. Durability around Taiwan Strait, the conclusion runs, is manufactured daily through legitimacy that different audiences can each recognise. Therefore the article contributes a portable framework for comparing frontier institutions, with implications for demarcation, administration and dispute settlement beyond this single case.",
       "keywords": [
-        "desert pavement cover",
-        "shaft collapse frequency",
-        "dust storm visibility",
-        "town water storage",
-        "opal noodling spoil volume"
+        "Taiwan Strait",
+        "median line",
+        "grey zone",
+        "Kinmen",
+        "cross-strait relations"
       ],
-      "code": "xHxraWSunwNZ"
+      "code": "rq44CS8SJZU8"
     },
     {
-      "slug": "haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj",
-      "title": "Haor basin flash floods and boro rice harvests near Sunamganj",
+      "slug": "tapajos-gold-mining-mercury",
+      "title": "Mercury in the Tapajós: Gold Mining, Fish and Munduruku Territory",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain haor basin flash floods and boro rice harvests near sunamganj at the haor wetland basins and boro rice fields near Sunamganj, where early flash floods against a single dry season rice harvest shapes daily choices. The method compares dated records of fish sanctuary area with rice drying yard capacity, maps, registers and recollection from boro rice farmers, fishers and embankment committees. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about boro harvest completion share. The main result is that seedbed raising height and household grain storage level read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the floodplain. Comparison with the haor wetlands of Kishoreganj district tests the mechanism under different conditions without treating places as copies. The conclusion is that harvesting boro rice before hill torrents submerge the haor depends on shared readings, agreed limit lines and seasonal rehearsal. At the haor wetland basins and boro rice fields near Sunamganj, haors are bowl shaped wetlands that fill deeply during the monsoon, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines mercury in the tapajós in the Tapajós basin in western Pará, from Itaituba to Santarém, where a clear-water Amazon tributary clouded by mining sediment is being reshaped by illegal gold dredges and garimpos using mercury amalgamation and deforestation for pasture and soy. The objective is to explain how these pressures interact with proposed hydropower on the main stem and what they mean for Munduruku communities, garimpeiro families, fishers in Santarém and health researchers. The method combines comparative analysis of published evidence, hydrological and ecological indicators, and the documented experience of affected communities. Results show documented change on both sides of the problem, with gains in some places offset by losses elsewhere. The central finding is that gold prices set in London decide water quality in Munduruku villages, so technical fixes alone cannot settle allocation, timing and risk. Evidence further indicates that territory protection, mercury-free mining technology and fish-consumption guidance offers the most credible route to durable improvement when tied to transparent monitoring. We conclude that governing variability, rather than promising stability, is the contribution this case makes to wider water and coastal geography. Therefore the paper offers an original framework linking physical process, livelihood exposure and institutional choice in mercury in the tapajós.",
       "keywords": [
-        "flash flood arrival date",
-        "boro harvest completion share",
-        "submersible embankment height",
-        "fish sanctuary area",
-        "rice drying yard capacity"
+        "mercury in the tapajós",
+        "river geography",
+        "water governance",
+        "climate adaptation",
+        "turbidity plumes from dredges"
       ],
-      "code": "AApFhzOVpfBW"
+      "code": "AqDUGrClSZ0K"
     },
     {
-      "slug": "laterite-plateau-runoff-and-millet-fields-near-niamey",
-      "title": "Laterite plateau runoff and millet fields near Niamey",
+      "slug": "tasmanian-tall-eucalypt-fire",
+      "title": "Tasmanian Tall Eucalypt Forests and the Fire-Climate Squeeze",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain laterite plateau runoff and millet fields near niamey at the laterite plateaus and sandy millet fields around Niamey, where crusted plateau runoff against valley field moisture and tree cover shapes daily choices. The method compares dated records of tree crown cover with soil organic matter, maps, registers and recollection from millet farmers, herders and fuelwood cutters. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about soil organic matter. The main result is that millet hill density and grain harvest per household read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the compliance. Comparison with the Dogon plateau escarpment villages in Mali tests the mechanism under different conditions without treating places as copies. The conclusion is that capturing storm runoff where crops can use it before it floods gullies depends on shared readings, agreed limit lines and seasonal rehearsal. At the laterite plateaus and sandy millet fields around Niamey, farmers dig zaai pits that trap water and manure around millet seedlings, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T15:55:00Z",
+      "published_long": "21 December 2026, 15:55 UTC (GMT)",
+      "abstract": "This article examines the tall wet eucalypt forest of the wet forests of Tasmania's Central Plateau and Styx Valley, where mountain ash and stringybark giants over rainforest understorey, among the tallest flowering plants on Earth. Its aim is to assess how carbon density rivalling tropical forests can persist under the combined pressure of logging of old growth and conversion to plantation and dry lightning fires in drought years, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for swift parrot and Tasmanian devil habitat and water yield for hydroelectric schemes. Formal protection alone is insufficient. Outcomes depend on combining ending old-growth logging in reserves with fire management around rainforest refugia, sustained over ecological timescales and judged by fire severity in rainforest understorey and eucalypt regeneration. The central tension is that these forests need fire to regenerate the giants and no fire to keep the rainforest beneath them. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which high-severity fire killing rainforest understorey that cannot resprout gives way to regeneration failure after repeated burns. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "runoff coefficient on crusts",
-        "millet hill density",
-        "zaai pit water retention",
-        "gully head advance",
-        "tree crown cover"
+        "tall wet eucalypt forest",
+        "the wet forests of tasmania's central plateau and styx valley",
+        "biogeography",
+        "landscape conservation",
+        "ecosystem services",
+        "fire severity in rainforest understorey"
       ],
-      "code": "GvnCdknUeAav"
+      "code": "USKYmnD6UxUA"
     },
     {
-      "slug": "oak-montado-shade-and-cork-stripping-cycles-near-evora",
-      "title": "Oak montado shade and cork stripping cycles near Evora",
+      "slug": "thailand-floods-supply-chain-disruption",
+      "title": "The 2011 Thailand Floods and Global Supply Chain Disruption",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain oak montado shade and cork stripping cycles near evora at the cork oak montado woodlands and dry pastures near Evora, where cork harvest cycles against oak regeneration and summer drought shapes daily choices. The method compares dated records of oak crown dieback signs with cork bark thickness at stripping, maps, registers and recollection from cork strippers, pig herders and cereal growers. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about oak crown dieback signs. The main result is that shrub encroachment rate and oak crown dieback signs read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the mapping. Comparison with the dehesa oak pastures of Extremadura tests the mechanism under different conditions without treating places as copies. The conclusion is that timing stripping and grazing so oaks recover bark and seedlings survive depends on shared readings, agreed limit lines and seasonal rehearsal. At the cork oak montado woodlands and dry pastures near Evora, scattered cork oaks shade a savanna like pasture across Alentejo plains, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T16:47:00Z",
+      "published_long": "21 December 2026, 16:47 UTC (GMT)",
+      "abstract": "This article aims to assess supply chain in the Chao Phraya basin industrial estates north of Bangkok, where flood shapes who is protected and who is not. The method combines comparative case analysis with evaluated interventions and peer-reviewed hazard research from contrasting settings. Attention falls on interacting drivers, notably factories concentrated on a floodplain behind inadequate estate-level defences and lean supply chains with single-source components and minimal inventory. Evidence shows losses, among them global hard-drive shortages and price spikes lasting months, clustering where exposure, sensitivity and institutional weakness coincide. Evaluations favour estate-level flood walls, raised equipment and drainage upgrades combined with dual sourcing and inventory buffers for critical components over single flagship structures. Limits remain stark, because buffers and dual sourcing cost money in competitive markets. This article concludes that outcomes, maintenance and honest residual-risk communication are the proper tests of adaptation. The contribution is a framework connecting Thailand and manufacturing to decisions about who is protected, paid for and heard. Distribution runs through every judgement: who is protected first, who pays, who decides, and who remains in harm's way when design conditions fail.",
       "keywords": [
-        "cork bark thickness at stripping",
-        "acorn mast abundance",
-        "seedling survival under grazing",
-        "soil moisture in summer",
-        "pig weight gain on acorns"
+        "supply chain",
+        "flood",
+        "Thailand",
+        "manufacturing",
+        "business interruption"
       ],
-      "code": "vCcvrTFiztZb"
+      "code": "y0PYTHLKEBgs"
     },
     {
-      "slug": "outwash-sandur-channels-below-vatnajokull-near-skaftafell",
-      "title": "Outwash sandur channels below Vatnajokull near Skaftafell",
+      "slug": "time-zones-seasons-geography-misconceptions",
+      "title": "Teaching Time Zones and Seasons through Earth-Sun Geometry",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain outwash sandur channels below vatnajokull near skaftafell at the braided outwash plain and glacier snouts below Vatnajokull near Skaftafell, where glacial flood hazard against road and farm access across the sandur shapes daily choices. The method compares dated records of channel braid switching with road closure days, maps, registers and recollection from park rangers, sheep farmers and road maintenance crews. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about channel braid switching. The main result is that glacier snout position and turbidity of meltwater read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the track. Comparison with the Skeidararsandur plain to the east tests the mechanism under different conditions without treating places as copies. The conclusion is that reading channel shifts early enough to protect bridges and grazing land depends on shared readings, agreed limit lines and seasonal rehearsal. At the braided outwash plain and glacier snouts below Vatnajokull near Skaftafell, volcanic eruptions under ice can release jokulhlaup floods that rearrange the whole plain, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T18:38:00Z",
+      "published_long": "21 December 2026, 18:38 UTC (GMT)",
+      "abstract": "How should schools teach Earth-Sun systems teaching so that students think more powerfully about place? That is the objective pursued here. The study synthesises research on curriculum, spatial thinking and assessment, and develops the argument through comparing daylight and temperature in northern Brazil, southern Brazil and a high-latitude city across the year. It foregrounds axial tilt, revolution and day length, and examines why learners often believe that summer happens when Earth is closest to the Sun. The analysis found that the decisive factor is not the novelty of resources but the demand structure of tasks: students must explain mechanisms, compare places and defend claims under challenge. A new framework is proposed for sequencing concepts, designing enquiry and collecting model explanations, shadow measurements, and corrected diagrams with annotations. The conclusion is that Earth-Sun systems teaching contributes most when it builds transferable judgement, treats uncertainty honestly and asks who benefits from particular representations of territory. Its scope is teaching time zones and seasons through earth-sun geometry in contemporary school geography.",
       "keywords": [
-        "meltwater discharge peaks",
-        "channel braid switching",
-        "bridge pier scour",
-        "sediment bar migration",
-        "glacier snout position"
+        "Earth-Sun systems teaching",
+        "axial tilt",
+        "rotation",
+        "teaching geography",
+        "geography curriculum"
       ],
-      "code": "K6EaEldDghCB"
+      "code": "q1E4VFi777od"
     },
     {
-      "slug": "paramo-cushion-plants-and-frailejon-rosettes-near-papallacta",
-      "title": "Paramo cushion plants and frailejon rosettes near Papallacta",
+      "slug": "toba-supereruption-volcanic-winter-climate-impact",
+      "title": "The Toba Super-Eruption and Volcanic Winter Climate Impact",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain paramo cushion plants and frailejon rosettes near papallacta at the high paramo grasslands and hot spring valleys near Papallacta, where grazing and burning against paramo water regulation for Quito shapes daily choices. The method compares dated records of soil water retention with cushion plant cover, maps, registers and recollection from cattle herders, water utility crews and lodge keepers. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about cattle grazing altitude. The main result is that burn scar frequency and frailejon rosette density read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the spring. Comparison with the paramo of El Angel in northern Ecuador tests the mechanism under different conditions without treating places as copies. The conclusion is that keeping cushion wetlands intact while herders use high pastures depends on shared readings, agreed limit lines and seasonal rehearsal. At the high paramo grasslands and hot spring valleys near Papallacta, Quito draws drinking water from paramo catchments on the eastern cordillera, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T18:01:00Z",
+      "published_long": "21 December 2026, 18:01 UTC (GMT)",
+      "abstract": "The objective of this article is to examine whether the largest eruption of the last two million years caused a volcanic winter, taking Sumatra, Indonesia as its geographical focus and the Toba super-eruption as the phenomenon under review. The aim is to explain how eruption column height and ocean heat uptake combine, through ash fall, to produce the observed behaviour and its impacts. The method weighs independent data sources, from instrumental records to satellite observations and model experiments, with explicit attention to uncertainty. The approach is a structured analysis and review of peer-reviewed evidence, comparing documented episodes against physical theory. Findings also show asymmetry and persistence effects that simple index-based descriptions of the Toba super-eruption tend to conceal. Evidence found in the literature indicates that Greenland ice cores record a major sulfate spike near the eruption age, anchoring the mechanism in observation rather than speculation. Results show that the Toba super-eruption behaves conditionally: strong responses occur when drivers align, while opposed drivers mute or reverse outcomes. The conclusion is that mechanism-centred understanding improves both prediction and planning for volcanic risk assessment and debate over climate forcing of human evolution. Therefore the article contributes an integrated framework linking ocean heat uptake, cooling and geographical consequence in Sumatra, Indonesia. It concludes that monitoring ocean heat uptake offers practical lead time, provided uncertainty is communicated honestly to decision makers.",
       "keywords": [
-        "cushion plant cover",
-        "frailejon rosette density",
-        "stream flow to intakes",
-        "burn scar frequency",
-        "cattle grazing altitude"
+        "Toba",
+        "super-eruption",
+        "volcanic winter",
+        "sulfate aerosol"
       ],
-      "code": "By7hKKw6C5US"
+      "code": "BoBDCiZZtCvP"
     },
     {
-      "slug": "raised-bog-pool-patterns-and-peat-cutting-near-parnu",
-      "title": "Raised bog pool patterns and peat cutting near Parnu",
+      "slug": "toll-road-concessions-brazil",
+      "title": "Toll Road Concessions and the Fiscal Geography of Brazilian Highways",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain raised bog pool patterns and peat cutting near parnu at the raised bog domes and pool complexes inland from Parnu, where peat extraction against bog water storage and carbon retention shapes daily choices. The method compares dated records of pine encroachment rate with pool area change, maps, registers and recollection from peat cutters, cranberry pickers and bog restoration crews. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about carbon dioxide flux estimates. The main result is that carbon dioxide flux estimates and sphagnum moss cover read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the dredging. Comparison with the Soomaa floodplain bogs to the east tests the mechanism under different conditions without treating places as copies. The conclusion is that rewetting cutover bog without flooding neighbouring forest roads depends on shared readings, agreed limit lines and seasonal rehearsal. At the raised bog domes and pool complexes inland from Parnu, domed bogs rise metres above surrounding mineral ground on deep peat, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T17:23:00Z",
+      "published_long": "21 December 2026, 17:23 UTC (GMT)",
+      "abstract": "This article examines toll Road Concessions and the Fiscal Geography of Brazilian Highways through comparison of state highway concessions in southeastern Brazil, the Dutra highway in southeastern Brazil and the BR-163 grain corridor. The objective is to explain why similar investments and rules produce divergent local outcomes. The method combines structured case comparison with published statistics, regulator reports and peer-reviewed studies, coded for who invests, who operates, who pays and who bears risk. Results show that user charges finance upgrades that budgets could not fund, yet gains depend on pre-existing toll plazas, duplicated carriageways and maintenance contracts and on whether tolls burden frequent local users and freight costs is governed or ignored. Evidence across the cases indicates that aggregate improvement frequently coexists with paved quality improves on profitable corridors first. Indicators such as toll revenue per kilometre and accident rates before and after duplication reveal distributional effects that national totals conceal. The article therefore contributes a comparative framework linking site-level detail to national policy, and identifies practical levers including discounts for frequent local users and performance-based contract penalties. The conclusion is that place is part of the policy itself: sequencing, maintenance finance and local bargaining power decide whether toll roads delivers broad benefit or concentrated cost.",
       "keywords": [
-        "bog water table depth",
-        "pool area change",
-        "peat cutting face advance",
-        "sphagnum moss cover",
-        "cranberry yield per patch"
+        "toll roads",
+        "concessions",
+        "highway finance",
+        "transport geography",
+        "spatial inequality"
       ],
-      "code": "lwSHBLiHLSAr"
+      "code": "x58cxNZomWwx"
     },
     {
-      "slug": "recession-farming-on-shrinking-lake-margins-near-bol",
-      "title": "Recession farming on shrinking lake margins near Bol",
+      "slug": "toponymy-place-names-map-authority",
+      "title": "Toponymy and Map Authority: Official Names, Exonyms and Contested Places",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain recession farming on shrinking lake margins near bol at the exposed lake bed fields and fishing camps near Bol on Lake Chad, where variable lake level against fixed village fields and grazing claims shapes daily choices. The method compares dated records of lake shore position with cattle crossing points, maps, registers and recollection from recession farmers, fishers and herders moving between islands. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about flood arrival date. The main result is that lake shore position and cattle crossing points read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the workshop. Comparison with the Inner Niger Delta floodplain near Mopti tests the mechanism under different conditions without treating places as copies. The conclusion is that planting on moist exposed sediment before the next flood returns depends on shared readings, agreed limit lines and seasonal rehearsal. At the exposed lake bed fields and fishing camps near Bol on Lake Chad, island villages become peninsulas in dry years and reconnect by boat in wet years, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T15:30:00Z",
+      "published_long": "21 December 2026, 15:30 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how historical layers should be judged as a problem of geographic representation, measurement and determination-making, not merely a problem of software settings. Its technique combines theoretical examination of the mechanism behind standardisation with comparison of exonym versus endonym evaluation and historical name layering throughout documented situations. Evidence from cases including disputed border site names is reviewed alongside diagnostics such as endonym adoption rate and endonym adoption rate, from classroom exercises to operational systems. Findings show that outcomes depend less on algorithm choice than on data quality, parameter discipline and attention to spelling standardisation erasing pronunciation, a discipline that community name collection makes possible. The study found that exonym mediates between technical performance and civic consequence in ways software defaults conceal, and the stakes rise where city renaming after political change is involved. Findings also indicate that reporting uncertainty through endonym adoption rate changes how analysts interpret and act on outputs, particularly when dual-name share is reported honestly. The article contributes an integrated framework linking name authority, dual naming and the debate over who should hold naming authority when state, community and history disagree, in atlases, dashboards and field decisions alike. Therefore, instruction, procurement and practice should require stated presuppositions, independent validation and observable diagnostics.",
       "keywords": [
-        "lake shore position",
-        "soil moisture at planting",
-        "sorghum germination rate",
-        "fish catch per net night",
-        "cattle crossing points"
+        "toponymy",
+        "place names",
+        "exonyms",
+        "gazetteer",
+        "cartographic authority"
       ],
-      "code": "2Lk7jhflPOjd"
+      "code": "9c4DkJIWVZgl"
     },
     {
-      "slug": "salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles",
-      "title": "Salt marsh grazing and flamingo lagoons in the Camargue near Arles",
+      "slug": "tornado-shelters-manufactured-housing",
+      "title": "Tornado Sheltering and Manufactured Housing in the American Southeast",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain salt marsh grazing and flamingo lagoons in the camargue near arles at the Rhone delta marshes and shallow lagoons of the Camargue near Arles, where freshwater irrigation for rice against brackish lagoon ecology shapes daily choices. The method compares dated records of reed bed extent with lagoon water level, maps, registers and recollection from bull breeders, salt workers and reed cutters. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about flamingo nesting success. The main result is that dyke breach frequency and reed bed extent read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the ford. Comparison with the Ebro delta rice marshes in Catalonia tests the mechanism under different conditions without treating places as copies. The conclusion is that holding a mosaic of marsh, lagoon and pasture through managed water levels depends on shared readings, agreed limit lines and seasonal rehearsal. At the Rhone delta marshes and shallow lagoons of the Camargue near Arles, the Rhone splits into two arms that enclose a triangle of alluvium below Arles, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T14:48:00Z",
+      "published_long": "21 December 2026, 14:48 UTC (GMT)",
+      "abstract": "The objective of this article is to examine tornado and manufactured housing in the Dixie Alley states of Alabama, asking how far adaptation protects those most exposed. The approach is a structured comparative review of hazard science, evaluated interventions and documented cases, including the episode that anchors local memory. Drivers traced include night-time tornadoes when warnings are missed and visibility is nil, alongside tree cover hiding approaching storms in the humid Southeast. Findings show that harm, including death rates far higher in manufactured homes than in site-built houses, concentrates where physical exposure meets weak institutions and thin household buffers. Evidence indicates that community storm shelters within walking distance of manufactured-home parks, paired with in-home safe rooms subsidised for low-income households, cuts losses more reliably than isolated structural works. Results also expose limits, since shelter capacity rarely matches the exposed population. The conclusion is that success should be measured by outcomes for exposed people, upkeep across decades, and candour about residual risk. Therefore the article contributes a place-sensitive framework linking shelter, vulnerability and accountable governance to practical decisions.",
       "keywords": [
-        "lagoon water level",
-        "reed bed extent",
-        "bull grazing rotation",
-        "flamingo nesting success",
-        "salt pan brine concentration"
+        "tornado",
+        "manufactured housing",
+        "shelter",
+        "vulnerability",
+        "warning response"
       ],
-      "code": "efdQCZKZyyjT"
+      "code": "91M1fmdg2ujc"
     },
     {
-      "slug": "spiny-forest-clearing-and-zebu-grazing-near-toliara",
-      "title": "Spiny forest clearing and zebu grazing near Toliara",
+      "slug": "tourism-overcrowding-heritage-cities",
+      "title": "Overtourism and Heritage Management in Historic Cities",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain spiny forest clearing and zebu grazing near toliara at the dry spiny forest and limestone plateau country near Toliara, where charcoal income against slow growing endemic forest and thin soils shapes daily choices. The method compares dated records of well water level with zebu herd watering distance, maps, registers and recollection from zebu herders, charcoal makers and maize growers. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about well water level. The main result is that soil crust thickness and fire scar frequency read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the trail. Comparison with the Kirindy dry forest near Morondava tests the mechanism under different conditions without treating places as copies. The conclusion is that slowing forest loss while households still cook, graze and plant depends on shared readings, agreed limit lines and seasonal rehearsal. At the dry spiny forest and limestone plateau country near Toliara, zebu cattle carry wealth and status and move between scattered water points, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines overtourism and Heritage Management in Historic Cities via the lens of overtourism in heritage cities. The objective is to explain how short-term rentals and cruise arrivals jointly shape outcomes across contrasting settings. The method combines spatial analysis, documentary review and comparative case study of Venice and Barcelona. Attention centres on carrying capacity, resident displacement and visitor taxes, whose interaction summary statistics typically conceal. The results show that short-term rentals improves only where capital allocation, holding status security and maintenance are sustained together. Evidence further indicates steep spatial inequality, with the worst affected areas diverging from subnational averages. Findings challenge uniform official programme templates and support place-sensitive sequencing of interventions and finance. The article contributes a novel framework linking heritage conservation to distributional consequences at multiple extents. In conclusion, governing overtourism in heritage cities equitably requires fine-scale measurement, steadiness and accountable local agencies. Hence the study offers guidance for planners, researchers and communities confronting which limits protect dwellers without excluding visitors unfairly. Indicators concerning seasonality and common space crowding are tracked throughout the analysis and discussion that follow here.",
       "keywords": [
-        "canopy cover of didierea",
-        "charcoal kiln count",
-        "zebu herd watering distance",
-        "maize yield on cleared plots",
-        "soil crust thickness"
+        "overtourism in heritage cities",
+        "short-term rentals",
+        "cruise arrivals",
+        "human geography",
+        "spatial inequality"
       ],
-      "code": "YGEX3qkpKVzP"
+      "code": "kSNzexypuMeu"
     },
     {
-      "slug": "succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok",
-      "title": "Succulent Karoo quartz patches and dwarf shrub grazing near Springbok",
+      "slug": "tourism-second-homes-housing-pressure",
+      "title": "Second Homes and Housing Pressure in Coastal Resorts",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain succulent karoo quartz patches and dwarf shrub grazing near springbok at the quartz patch succulent fields and Namaqualand hills near Springbok, where grazing and mining disturbance against slow succulent recovery shapes daily choices. The method compares dated records of spring flower display density with seedling recruitment after rain, maps, registers and recollection from small stock farmers, wildflower tour guides and miners. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about soil surface temperature. The main result is that quartz patch plant cover and sheep grazing rotation days read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the observing. Comparison with the Richtersveld succulent mountain desert tests the mechanism under different conditions without treating places as copies. The conclusion is that protecting quartz patch endemics while sheep still graze the veld depends on shared readings, agreed limit lines and seasonal rehearsal. At the quartz patch succulent fields and Namaqualand hills near Springbok, many succulents grow millimetres per year and recover slowly from trampling, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Overall trends describe second-home ownership and place-level housing poorly, given that tariff inflation is produced asymmetrically over space and time. This paper takes second Homes and Housing Pressure in Coastal Resorts as its subject and asks what explains that unevenness. The purpose is explanatory: to connect cyclical vacancy and planning restrictions with the bodies governing land, services and finance. Methodologically, the study reviews comparative material from Cornwall, the Algarve and Brazilian beach towns versus geographical indicators. Observations shows municipal wages and tax instruments mediating whether capital allocation reaches the households most exposed to harm. Findings reveal a consistent distributional pattern hidden beneath reassuring regional and national averages. Short project cycles, feeble maintenance and insecure tenure repeatedly convert potential gains into temporary ones. A novel contribution follows: sequencing and persistence matter as much as the choice of instrument itself. In conclusion, second-home ownership and local housing should be governed as a territorial equity problem, measured at close-grained levels. Hence planners confronting whether occupancy taxes restore municipal entry need durable institutions before expansive new commitments. Indicators concerning rental conversion and demographic ageing are tracked throughout the analysis and discussion that follow here.",
       "keywords": [
-        "quartz patch plant cover",
-        "succulent trampling damage",
-        "spring flower display density",
-        "soil surface temperature",
-        "sheep grazing rotation days"
+        "second-home ownership and local housing",
+        "price inflation",
+        "seasonal vacancy",
+        "human geography",
+        "spatial inequality"
       ],
-      "code": "CJ0salwAqWsM"
+      "code": "mkqqm2R48Wd0"
     },
     {
-      "slug": "thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk",
-      "title": "Thermokarst lake drainage on permafrost lowlands near Yakutsk",
+      "slug": "transit-oriented-development-station-areas",
+      "title": "Transit-Oriented Development: Density, Design and Displacement around Stations",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain thermokarst lake drainage on permafrost lowlands near yakutsk at the thermokarst lakes, alas basins and larch forest near Yakutsk, where ground ice thaw against hay meadows, houses and winter roads shapes daily choices. The method compares dated records of active layer depth with hay yield in alas meadows, maps, registers and recollection from hay makers, cattle keepers and road engineers. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about lake shoreline retreat. The main result is that ice wedge trough width and lake shoreline retreat read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the cambisol. Comparison with the Yamal Peninsula thermokarst lakes tests the mechanism under different conditions without treating places as copies. The conclusion is that anticipating lake drainage and ground subsidence before infrastructure fails depends on shared readings, agreed limit lines and seasonal rehearsal. At the thermokarst lakes, alas basins and larch forest near Yakutsk, the Lena River floodplain holds ice rich permafrost beneath larch taiga, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T17:17:00Z",
+      "published_long": "21 December 2026, 17:17 UTC (GMT)",
+      "abstract": "This article argues that transit-oriented development works when density, design and affordability are locked together before land values respond. The objective is to explain how transit-oriented transformation around rail and bus stations develops, for renters above all, whom it gains, and where its expenses concentrate. For young adults, the method is a structured comparative review of demographic, in Curitiba, spatial and institutional findings from Copenhagen, Curitiba and San Diego, particularly for households without secure tenure. Results show that station accessibility capitalised into land values and density supporting frequent transit service interact, so single-instrument policies repeatedly underperform their stated aims. Outcomes diverge markedly by tenure, where density supporting frequent transit service is concerned, age and earnings, a divergence that reassuring citywide averages conceal. The article concludes that transit-oriented development around rail and bus stations should be governed as a distributional issue, with monitoring that follows people as well as localities, though the strength of the relationship varies by context. It contributes a framework linking mixed uses generating all-day trips need to measurable indicators that plan-making authorities and scholars can apply in contrasting settings, particularly for households without secure tenure.",
       "keywords": [
-        "active layer depth",
-        "lake shoreline retreat",
-        "ground subsidence rate",
-        "hay yield in alas meadows",
-        "ice wedge trough width"
+        "transit-oriented development",
+        "station areas",
+        "density",
+        "land value",
+        "displacement"
       ],
-      "code": "vcdZVShY7qSw"
+      "code": "CwUPRi8AnfpG"
     },
     {
-      "slug": "tidal-flat-cockle-beds-and-mussel-banks-near-harlingen",
-      "title": "Tidal flat cockle beds and mussel banks near Harlingen",
+      "slug": "transnistria-frozen-conflict-dniester",
+      "title": "Transnistria: A Frozen Conflict along the Dniester",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain tidal flat cockle beds and mussel banks near harlingen at the Wadden Sea tidal flats and harbour channels near Harlingen, where shellfish harvesting against bird feeding habitat and channel dredging shapes daily choices. The method compares dated records of seed mussel relay area with storm surge height, maps, registers and recollection from mussel fishers, cockle gatherers and ferry crews. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about seed mussel relay area. The main result is that channel depth at low water and bird roost counts read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the gabbro. Comparison with the Wash cockle grounds in Norfolk tests the mechanism under different conditions without treating places as copies. The conclusion is that sustaining shellfish beds while keeping ferry channels navigable depends on shared readings, agreed limit lines and seasonal rehearsal. At the Wadden Sea tidal flats and harbour channels near Harlingen, ferries to Terschelling and Vlieland follow dredged channels that silt after gales, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T18:41:00Z",
+      "published_long": "21 December 2026, 18:41 UTC (GMT)",
+      "abstract": "This article aims to account for how frozen conflicts thaw under neighbouring war, taking Transnistria in the narrow strip east of the Dniester, where Soviet monuments face Moldovan villages across the river as its case. Methodologically, the study traces the ceasefire line and security zone established after the 1992 war from 1990 to 2022, comparing treaties, judgments, reporting and scholarship episode by episode. The record indicates that peacekeepers who are also a party's patron, together with electricity generated in the strip for Moldova, determined when instruments governing Transnistria actually bit. Ambiguity, the analysis shows, is not free; Moldova, Transnistrian authorities, Russian peacekeepers, arms depot guards and electricity traders pay for it at different rates and in different currencies. The rival argument, that that economic integration with Moldova quietly erodes separation, survives some episodes yet fails the sequence test across Transnistria as a whole. Durability around Transnistria, the conclusion runs, is manufactured daily through legitimacy that different audiences can each recognise. Therefore the article contributes a portable framework for comparing frontier institutions, with implications for demarcation, administration and dispute settlement beyond this single case.",
       "keywords": [
-        "mussel bank cover",
-        "cockle spat settlement",
-        "channel depth at low water",
-        "bird roost counts",
-        "sediment grain size"
+        "Transnistria",
+        "frozen conflict",
+        "Dniester",
+        "Moldova",
+        "peacekeeping"
       ],
-      "code": "KJts0mo5FOb2"
+      "code": "gkzS6TnMXldJ"
     },
     {
-      "slug": "zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu",
-      "title": "Zambezi floodplain oxbow fisheries and reed fences near Mongu",
+      "slug": "travertine-tufa-springs-landscape-building",
+      "title": "Travertine and Tufa Springs as Landscape-Building Systems",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective is to explain zambezi floodplain oxbow fisheries and reed fences near mongu at the Barotse floodplain oxbows and fishing camps near Mongu, where flood timing against fishing access, grazing and ceremony routes shapes daily choices. The method compares dated records of oxbow fish catch with canoe transport days, maps, registers and recollection from Lozi fishers, cattle herders and Kuomboka ceremony organisers. Selection criteria required named places, dated observations and traceable observers, while exclusion removed undated generalities about flood arrival date. The main result is that flood arrival date and reed fence trap counts read together warn earlier than either indicator alone. Evidence shows abrupt change after ordinary stability, with costs falling unevenly among households near the consultation. Comparison with the Kafue Flats floodplain fisheries tests the mechanism under different conditions without treating places as copies. The conclusion is that reading flood rise to move cattle, nets and royal barges on schedule depends on shared readings, agreed limit lines and seasonal rehearsal. At the Barotse floodplain oxbows and fishing camps near Mongu, the Kuomboka ceremony moves the Lozi king by royal barge to higher ground, so timing and distribution matter as much as average conditions.",
+      "published_at": "2026-12-21T15:55:00Z",
+      "published_long": "21 December 2026, 15:55 UTC (GMT)",
+      "abstract": "The objective of this article is to explain travertine and tufa springs as landscape-building systems through the mechanisms of carbon dioxide degassing and calcite precipitation. The method is a structured review and comparative analysis of evidence from Pamukkale, Plitvice Lakes and the Grand Canyon tributaries, centred on terrace growth rates and water chemistry. Results show that travertine and tufa deposition responds nonlinearly when microbial mediation interacts with antecedent storage, so tourism pressure concentrates in specific places and seasons rather than spreading evenly. Findings also indicate that dam and pool morphology provides earlier warning than annual averages, while flow diversion damage grows where monitoring is sparse. The conclusion is that visitor management, combined with flow protection, offers a practical contribution, provided decisions track thresholds in isotope signatures and respect local landscape memory. This new framework extends physical geography by linking forcing, storage, observable signals and response options for travertine and tufa deposition under accelerating environmental change. Attention to scale, timing, spatial heterogeneity and uncertainty runs through the argument, because identical forcing produces divergent outcomes across contrasting terrain, seasons and communities exposed to travertine and tufa deposition.",
       "keywords": [
-        "flood arrival date",
-        "oxbow fish catch",
-        "reed fence trap counts",
-        "cattle movement to uplands",
-        "water depth at crossings"
+        "travertine and tufa deposition",
+        "carbon dioxide degassing",
+        "terrace growth rates",
+        "physical geography",
+        "climate geography"
       ],
-      "code": "SVQmAvO4wzOA"
+      "code": "nQnmTjWpSOAH"
+    },
+    {
+      "slug": "tsunami-vertical-evacuation-shelters",
+      "title": "Vertical Evacuation Shelters and Tsunami Survival on Flat Coasts",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T11:03:00Z",
+      "published_long": "21 December 2026, 11:03 UTC (GMT)",
+      "abstract": "This article aims to assess tsunami in flat deltaic and island coasts in Indonesia, where vertical evacuation shapes who is protected and who is not. The method combines comparative case analysis with evaluated interventions and peer-reviewed hazard research from contrasting settings. Attention falls on interacting drivers, notably settlement of low coastal plains behind beaches and mangroves and warning buoys and sirens that fail, are vandalised or are mistrusted. Evidence shows losses, among them drowning and trauma from debris-laden water arriving in successive waves, clustering where exposure, sensitivity and institutional weakness coincide. Evaluations favour purpose-built vertical evacuation towers and reinforced refuge floors combined with natural-warning education: strong shaking means move immediately over single flagship structures. Limits remain stark, because towers must survive the earthquake, scour and debris impact in sequence. This article concludes that outcomes, maintenance and honest residual-risk communication are the proper tests of adaptation. The contribution is a framework connecting shelter and coastal risk to decisions about who is protected, paid for and heard.",
+      "keywords": [
+        "tsunami",
+        "vertical evacuation",
+        "shelter",
+        "coastal risk",
+        "warning time"
+      ],
+      "code": "VqHMh97DZt2A"
+    },
+    {
+      "slug": "university-anchor-institutions-city-regions",
+      "title": "Universities as Anchor Institutions in Post-Industrial City Regions",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:17:00Z",
+      "published_long": "21 December 2026, 17:17 UTC (GMT)",
+      "abstract": "This article examines universities as Anchor Institutions in Post-Industrial City Regions through comparison of Pittsburgh in Pennsylvania, the Ruhr universities in Germany and Campinas and its research institutes. The objective is to explain why similar investments and rules produce divergent local outcomes. The method combines structured case comparison with published statistics, regulator reports and peer-reviewed studies, coded for who invests, who operates, who pays and who bears risk. Results show that eds and meds employ residents across skill levels in one district, yet gains depend on pre-existing campuses, teaching hospitals and research laboratories and on whether tax-exempt expansion removes land from municipal rolls is governed or ignored. Evidence across the cases indicates that aggregate improvement frequently coexists with knowledge districts grow beside neighbourhoods with persistent poverty. Indicators such as share of city employment in education and health and local hiring rates reveal distributional effects that national totals conceal. The article therefore contributes a comparative framework linking site-level detail to national policy, and identifies practical levers including local procurement compacts and payments in lieu of taxes. The conclusion is that place is part of the policy itself: sequencing, maintenance finance and local bargaining power decide whether anchor institutions delivers broad benefit or concentrated cost.",
+      "keywords": [
+        "anchor institutions",
+        "universities",
+        "urban regeneration",
+        "economic geography",
+        "spatial inequality"
+      ],
+      "code": "anEn5lsvGpHe"
+    },
+    {
+      "slug": "urban-agriculture-rooftop-food-production",
+      "title": "Rooftop and Vertical Farming in Dense Cities",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Overall trends describe growing food on and inside buildings poorly, given that hydroponics is produced unequally throughout space and time. This paper takes rooftop and Vertical Farming in Dense Cities as its subject and asks what explains that unevenness. The purpose is explanatory: to connect energy charges and water recycling with the institutions governing land, provision and finance. Methodologically, the study reviews comparative material from Singapore, New York and Brazilian metropolises against geographical indicators. Observations shows rooftop tenure and food miles claims mediating whether investment reaches the residents most exposed to harm. Findings reveal a consistent distributional pattern hidden beneath reassuring regional and federal averages. Short project cycles, limited maintenance and insecure occupancy rights repeatedly convert potential gains into temporary ones. A novel contribution follows: sequencing and steadiness matter as much as the choice of instrument itself. In conclusion, growing food on and inside buildings should be governed as a jurisdictional equity problem, measured at fine extents. Consequently planners confronting which crops justify controlled-environment outlays need durable institutions before expansive new commitments. Indicators concerning product range and building codes are tracked throughout the analysis and discussion that follow here.",
+      "keywords": [
+        "growing food on and inside buildings",
+        "hydroponics",
+        "energy costs",
+        "urban geography",
+        "spatial inequality"
+      ],
+      "code": "I7evQsE6byWd"
+    },
+    {
+      "slug": "urban-cable-cars-medellin-lapaz",
+      "title": "Urban Cable Cars as Public Transport in Steep Cities",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:44:00Z",
+      "published_long": "21 December 2026, 18:44 UTC (GMT)",
+      "abstract": "This article examines urban Cable Cars as Public Transport in Steep Cities through comparison of the Medellin Metrocable in Colombia, the Mi Teleferico network in La Paz and the Caracas Metrocable. The objective is to explain why similar investments and rules produce divergent local outcomes. The method combines structured case comparison with published statistics, regulator reports and peer-reviewed studies, coded for who invests, who operates, who pays and who bears risk. Results show that aerial lines climb slopes that buses serve slowly, yet gains depend on pre-existing gondola cabins, towers and hillside stations and on whether capacity limits and wind closures constrain reliability is governed or ignored. Evidence across the cases indicates that aggregate improvement frequently coexists with hillside neighbourhoods gain a visible link to the city. Indicators such as passengers per hour per direction and travel time saved versus bus reveal distributional effects that national totals conceal. The article therefore contributes a comparative framework linking site-level detail to national policy, and identifies practical levers including integrated fares with metro and bus and station-area public space. The conclusion is that place is part of the policy itself: sequencing, maintenance finance and local bargaining power decide whether urban cable cars delivers broad benefit or concentrated cost.",
+      "keywords": [
+        "urban cable cars",
+        "gondola transit",
+        "hillside settlements",
+        "transport geography",
+        "spatial inequality"
+      ],
+      "code": "YlGikoRovZld"
     }
   ],
   "rejected": [
     {
-      "file": "braided-river-gravel-bars-and-lupin-invasion-near-twizel.json",
+      "file": "sponge-city-programme-china-evaluation.json",
       "reasons": [
-        "title too similar to published 'braided-river-morphodynamics-sediment' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'braided', 'river']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "PDF missing title: expected text \"Evaluating China's Sponge City Programme against Urban Flooding\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: braided-river-gravel-bars-and-lupin-invasion-near-twizel | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'braided-river-morphodynamics-sediment' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'braided', 'river']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sponge-city-programme-china-evaluation | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Evaluating China's Sponge City Programme against Urban Flooding\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "reed-bed-harvesting-and-channel-silting-in-the-danube-delta-near-tulcea.json",
+      "file": "spring-discharge-baseflow-recession-karst.json",
       "reasons": [
-        "title too similar to published 'danube-delta-reed-beds-and-sediment-trapping-near-sulina' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'danube', 'delta', 'near', 'reed']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.18 (1108 distinct words / 6204 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.92; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: reed-bed-harvesting-and-channel-silting-in-the-danube-delta-near-tulcea | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'danube-delta-reed-beds-and-sediment-trapping-near-sulina' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'danube', 'delta', 'near', 'reed']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: spring-discharge-baseflow-recession-karst | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.18 (1108 distinct words / 6204 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.92; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "rice-polder-salinity-gates-and-canal-flushing-near-can-tho.json",
+      "file": "street-food-bangkok-hawker-licensing.json",
       "reasons": [
-        "title too similar to published 'wet-rice-bunds-and-duck-herding-in-the-mekong-plain-near-can-tho' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'can', 'near', 'rice', 'tho']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rice-polder-salinity-gates-and-canal-flushing-near-can-tho | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'wet-rice-bunds-and-duck-herding-in-the-mekong-plain-near-can-tho' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'can', 'near', 'rice', 'tho']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: street-food-bangkok-hawker-licensing | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "submarine-cables-digital-infrastructure-geography.json",
+      "reasons": [
+        "title too similar to published 'pilgrims-walk-aparecida-inns-villages-geography-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'agrivoltaics-dual-land-use' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'cadastral-maps-land-tenure-boundaries' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'canal-drought-panama-suez' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'coal-region-just-transition' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'congestion-pricing-city-centres' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'congo-basin-peat-swamp-carbon' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'cross-border-shopping-ciudad-del-este' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'demand-response-smart-meters' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'dependency-ratio-old-age-support-burden' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'district-heating-decarbonisation' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'electric-bus-fleet-transition' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'food-deserts-retail-geography-access' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'geocoding-address-matching-ambiguity' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'hydrogen-valleys-industrial-clusters' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'medical-drone-delivery-rural' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'nuclear-waste-repository-siting' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'pumped-hydro-storage-mountains' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'harbour-fish-market-ice-plants-and-the-cold-chain-geography-of-landings' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'special-economic-zones-enclave-development' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: submarine-cables-digital-infrastructure-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pilgrims-walk-aparecida-inns-villages-geography-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'agrivoltaics-dual-land-use' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'cadastral-maps-land-tenure-boundaries' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'canal-drought-panama-suez' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'coal-region-just-transition' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'congestion-pricing-city-centres' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n7. title too similar to published 'congo-basin-peat-swamp-carbon' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n8. title too similar to published 'cross-border-shopping-ciudad-del-este' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n9. title too similar to published 'demand-response-smart-meters' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n10. title too similar to published 'dependency-ratio-old-age-support-burden' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n11. title too similar to published 'district-heating-decarbonisation' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n12. title too similar to published 'electric-bus-fleet-transition' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n13. title too similar to published 'food-deserts-retail-geography-access' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n14. title too similar to published 'geocoding-address-matching-ambiguity' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n15. title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n16. title too similar to published 'hydrogen-valleys-industrial-clusters' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n17. title too similar to published 'medical-drone-delivery-rural' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n18. title too similar to published 'nuclear-waste-repository-siting' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n19. title too similar to published 'pumped-hydro-storage-mountains' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n20. title too similar to published 'harbour-fish-market-ice-plants-and-the-cold-chain-geography-of-landings' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n21. title too similar to published 'special-economic-zones-enclave-development' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sudd-wetland-south-sudan.json",
+      "reasons": [
+        "PDF missing title: expected text \"The Sudd Wetland: South Sudan's Vast, Little-Studied Swamp\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sudd-wetland-south-sudan | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The Sudd Wetland: South Sudan's Vast, Little-Studied Swamp\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sugarcane-ethanol-sao-paulo-land.json",
+      "reasons": [
+        "abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "title too similar to published 'land-reform-settlements-brazil-agriculture' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'brazil', 'in', 'land']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sugarcane-ethanol-sao-paulo-land | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. title too similar to published 'land-reform-settlements-brazil-agriculture' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'brazil', 'in', 'land']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sustainability-competencies-geography-assessment.json",
+      "reasons": [
+        "title too similar to published 'gis-enquiry-geography-without-button-clicking' (title word overlap 50%/33%, must be under 50%; shared words: ['geography', 'in', 'reducing', 'to', 'without']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sustainability-competencies-geography-assessment | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'gis-enquiry-geography-without-button-clicking' (title word overlap 50%/33%, must be under 50%; shared words: ['geography', 'in', 'reducing', 'to', 'without']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "svalbard-treaty-demilitarised-arctic.json",
+      "reasons": [
+        "title too similar to published 'permafrost-thaw-infrastructure-arctic' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'arctic', 'in', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: svalbard-treaty-demilitarised-arctic | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'permafrost-thaw-infrastructure-arctic' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'arctic', 'in', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tambora-1816-year-without-summer-climate.json",
+      "reasons": [
+        "title too similar to published 'street-vendors-crate-sidewalk-rotation-territory-geography-review' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'the', 'without']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tambora-1816-year-without-summer-climate | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'street-vendors-crate-sidewalk-rotation-territory-geography-review' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'the', 'without']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tea-assam-plantation-labour-climate.json",
+      "reasons": [
+        "abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "title too similar to published 'speleothem-archives-past-climate' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'climate', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tea-assam-plantation-labour-climate | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. title too similar to published 'speleothem-archives-past-climate' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'climate', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "teff-ethiopia-export-restriction-food-security.json",
+      "reasons": [
+        "abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "title too similar to published 'peri-urban-agriculture-food-security' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'food', 'security', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: teff-ethiopia-export-restriction-food-security | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.63, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. title too similar to published 'peri-urban-agriculture-food-security' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'food', 'security', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "thermal-infrared-urban-heat-islands.json",
+      "reasons": [
+        "title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/29%, must be under 50%; shared words: ['and', 'geography', 'heat', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thermal-infrared-urban-heat-islands | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/29%, must be under 50%; shared words: ['and', 'geography', 'heat', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "thermal-inversions-valley-fog-persistence.json",
+      "reasons": [
+        "title too similar to published 'fergana-valley-enclaves-sokh-vorukh' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'of', 'the', 'valley']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'the', 'valley']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thermal-inversions-valley-fog-persistence | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fergana-valley-enclaves-sokh-vorukh' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'of', 'the', 'valley']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'the', 'valley']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "thermokarst-lakes-methane-permafrost.json",
+      "reasons": [
+        "title too similar to published 'permafrost-thermokarst-lakes-and-reindeer-pasture-on-the-yamal-peninsula' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'lakes', 'permafrost', 'thermokarst']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thermokarst-lakes-methane-permafrost | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'permafrost-thermokarst-lakes-and-reindeer-pasture-on-the-yamal-peninsula' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'lakes', 'permafrost', 'thermokarst']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tidal-bores-amazon-qiantang-dynamics.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.18 (1106 distinct words / 6182 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.91; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tidal-bores-amazon-qiantang-dynamics | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.18 (1106 distinct words / 6182 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.91; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tidal-stream-energy-coasts.json",
+      "reasons": [
+        "title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'energy', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tidal-stream-energy-coasts | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'energy', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tohoku-tsunami-ria-coast-inundation-japan.json",
+      "reasons": [
+        "LaTeX missing title: expected 'The Tohoku Tsunami and Inundation of Japan’s Ria Coast' in article.tex"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tohoku-tsunami-ria-coast-inundation-japan | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. LaTeX missing title: expected 'The Tohoku Tsunami and Inundation of Japan’s Ria Coast' in article.tex\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tonle-sap-floodplain-forest.json",
+      "reasons": [
+        "PDF missing title: expected text \"Tonle Sap Floodplain Forest and Cambodia's Inland Fishery\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tonle-sap-floodplain-forest | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Tonle Sap Floodplain Forest and Cambodia's Inland Fishery\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tonle-sap-reverse-flow-fisheries.json",
+      "reasons": [
+        "title too similar to published 'river-restoration-dam-removal-ecology' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'dam', 'river']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tonle-sap-reverse-flow-fisheries | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'river-restoration-dam-removal-ecology' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'dam', 'river']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tourism-leakage-island-economies.json",
+      "reasons": [
+        "title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'economies', 'tourism']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tourism-leakage-island-economies | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'economies', 'tourism']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "transit-shade-heat-bus-stops.json",
+      "reasons": [
+        "title too similar to published 'bus-stop-shade-audits-and-heat-exposure-mapping-in-tucson' (title word overlap 67%/46%, must be under 50%; shared words: ['and', 'bus', 'exposure', 'heat', 'in', 'shade']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transit-shade-heat-bus-stops | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bus-stop-shade-audits-and-heat-exposure-mapping-in-tucson' (title word overlap 67%/46%, must be under 50%; shared words: ['and', 'bus', 'exposure', 'heat', 'in', 'shade']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "transport-poverty-accessibility-equity.json",
+      "reasons": [
+        "title too similar to published 'dust-storms-health-transport-arid-cities' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'cities', 'in', 'transport']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'network-analysis-shortest-path-service-areas' (title word overlap 57%/29%, must be under 50%; shared words: ['accessibility', 'and', 'equity', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transport-poverty-accessibility-equity | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'dust-storms-health-transport-arid-cities' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'cities', 'in', 'transport']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'network-analysis-shortest-path-service-areas' (title word overlap 57%/29%, must be under 50%; shared words: ['accessibility', 'and', 'equity', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tuna-pacific-islands-access-fees.json",
+      "reasons": [
+        "abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tuna-pacific-islands-access-fees | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'avocado-michoacan-water-export' (abstract similarity 0.62, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "universal-design-accessible-cities-disability.json",
+      "reasons": [
+        "title too similar to published 'green-infrastructure-stormwater-cities' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'infrastructure', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: universal-design-accessible-cities-disability | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'green-infrastructure-stormwater-cities' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'infrastructure', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1271272,
+  "batch_inbox_bytes": 2318970,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-nLCO4G7OXCuo",
-    "Dragonfly-Fqm5SxwXJjvX",
-    "Dragonfly-W61jaHbO7biT",
-    "Dragonfly-9Utwhn49FW54",
-    "Dragonfly-OwyP8PPwq7x8",
-    "Dragonfly-dAbWMxOWM85M",
-    "Dragonfly-SWmaqlshDUQB",
-    "Dragonfly-A5G63mBNO05q",
-    "Dragonfly-xHxraWSunwNZ",
-    "Dragonfly-AApFhzOVpfBW",
-    "Dragonfly-GvnCdknUeAav",
-    "Dragonfly-vCcvrTFiztZb",
-    "Dragonfly-K6EaEldDghCB",
-    "Dragonfly-By7hKKw6C5US",
-    "Dragonfly-lwSHBLiHLSAr",
-    "Dragonfly-2Lk7jhflPOjd",
-    "Dragonfly-efdQCZKZyyjT",
-    "Dragonfly-YGEX3qkpKVzP",
-    "Dragonfly-CJ0salwAqWsM",
-    "Dragonfly-vcdZVShY7qSw",
-    "Dragonfly-KJts0mo5FOb2",
-    "Dragonfly-SVQmAvO4wzOA"
+    "Dragonfly-BmxE9wqkcIXv",
+    "Dragonfly-qLKFwA5imxmm",
+    "Dragonfly-AF0yUxqGpyIv",
+    "Dragonfly-rljsQrm5sBIm",
+    "Dragonfly-9EPJaaHpSGNh",
+    "Dragonfly-BlerIng2PaU7",
+    "Dragonfly-v4q5m6HvL2AX",
+    "Dragonfly-cgyBT6nmUG3r",
+    "Dragonfly-rq44CS8SJZU8",
+    "Dragonfly-AqDUGrClSZ0K",
+    "Dragonfly-USKYmnD6UxUA",
+    "Dragonfly-y0PYTHLKEBgs",
+    "Dragonfly-q1E4VFi777od",
+    "Dragonfly-BoBDCiZZtCvP",
+    "Dragonfly-x58cxNZomWwx",
+    "Dragonfly-9c4DkJIWVZgl",
+    "Dragonfly-91M1fmdg2ujc",
+    "Dragonfly-kSNzexypuMeu",
+    "Dragonfly-mkqqm2R48Wd0",
+    "Dragonfly-CwUPRi8AnfpG",
+    "Dragonfly-gkzS6TnMXldJ",
+    "Dragonfly-nQnmTjWpSOAH",
+    "Dragonfly-VqHMh97DZt2A",
+    "Dragonfly-anEn5lsvGpHe",
+    "Dragonfly-I7evQsE6byWd",
+    "Dragonfly-YlGikoRovZld"
   ]
 }
