@@ -1,29 +1,58 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "geography-cartography-migration-reading-circles-evidence-and-practice-11.json",
-      "reasons": [
-        "title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'migration', 'practice']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      "slug": "cairo-nile-delta-urban-expansion",
+      "title": "Cairo and the Nile Delta Fringe: Urban Expansion over Farmland",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the desert-edge river megacity of Greater Cairo where the Nile valley meets the delta in Egypt, where informal red-brick districts spreading over irrigated fields beside desert new towns. Its aim is to assess how food production on delta soils can persist under the combined pressure of loss of fertile delta farmland to housing and water demand and pollution in drains, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for affordable informal housing and Nile navigation and fisheries. Formal protection alone is insufficient. Outcomes depend on combining serviced densification instead of farmland sprawl with protecting prime agricultural land, sustained over ecological timescales and judged by farmland converted per year and occupancy of new desert housing. The central tension is that building in the desert was meant to save farmland, yet people build where jobs and kin already are. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which food import dependence as farmland shrinks gives way to groundwater pollution. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "desert-edge river megacity",
+        "greater cairo where the nile valley meets the delta in egypt",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "farmland converted per year"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-cartography-migration-reading-circles-evidence-and-practice-11 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'migration', 'practice']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "k298fSttZxEw"
     },
     {
-      "file": "geography-remote-migration-public-lectures-evidence-and-practice-12.json",
-      "reasons": [
-        "title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'migration', 'practice']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      "slug": "cape-town-water-crisis-geography",
+      "title": "Cape Town Water Scarcity and the Geography of a Drought Crisis",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the Mediterranean-climate city dependent on surface reservoirs of Cape Town and its mountain catchments in South Africa, where Table Mountain catchments, dams and townships with very unequal household storage. Its aim is to assess how drinking water security can persist under the combined pressure of multi-year drought and warming and population growth and high per-capita use in wealthy suburbs, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for fynbos catchment ecosystems and tourism and agriculture in the region. Formal protection alone is insufficient. Outcomes depend on combining demand management and pressure reduction with alien clearing in catchments, sustained over ecological timescales and judged by dam storage, per-capita use by district and catchment yield. The central tension is that a citywide average hid a geography in which some households could buy their way out of drought. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which Day Zero style rationing gives way to groundwater over-abstraction. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "Mediterranean-climate city dependent on surface reservoirs",
+        "cape town and its mountain catchments in south africa",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "dam storage, per-capita use by district"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-remote-migration-public-lectures-evidence-and-practice-12 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'migration', 'practice']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "MSulbF6hZdZw"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95381,
+  "batch_inbox_bytes": 85310,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-k298fSttZxEw",
+    "Dragonfly-MSulbF6hZdZw"
+  ]
 }
