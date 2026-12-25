@@ -1,106 +1,50 @@
 {
   "approved": [
     {
-      "slug": "lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods",
-      "title": "Lake Chad Shrinkage, Pastoral Mobility and Fishing Livelihoods",
+      "slug": "lake-baikal-warming-endemic-species-shoreline-development",
+      "title": "Lake Baikal Warming Endemic Species and Shoreline Development",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:19:00Z",
-      "published_long": "24 December 2026, 21:19 UTC (GMT)",
-      "abstract": "Lake Chad has shrunk dramatically since the 1960s, yet its shallow, shifting waters still support farmers, fishers and herders who move with its seasons. The objective of this review is to explain how shrinkage reshapes pastoral mobility and fishing livelihoods and how management should respond. The method synthesises hydrology, livelihood research and regional governance studies, comparing rainfall decline, irrigation withdrawals and cross-border movement. The result shows that livelihoods suffer less from smaller area alone than from blocked mobility, because herders and fishers historically followed receding water. The conclusion is that policy should protect movement corridors, share water data across borders and avoid fixed schemes on shifting shores. This novel framework contributes a mobility-first route from lake restoration rhetoric to living with a variable lake. Attention to rainfall decline, irrigation withdrawals and lake level variability helps local farmers avoid blocking herder movement while pursuing protected mobility corridors and stable fishing incomes across lakeshore villages and comparable settings, where lake area mapping provide visible evidence of progress over time.",
+      "published_at": "2026-12-24T21:23:00Z",
+      "published_long": "24 December 2026, 21:23 UTC (GMT)",
+      "abstract": "Lake Baikal holds a fifth of the world's unfrozen fresh water and hundreds of endemic species, yet warming water, algal growth and shoreline tourism development press its unique ecology. The objective of this review is to explain how warming and shoreline development affect Baikal's endemic species and how protection should respond. The method synthesises limnology, biogeography and tourism research, comparing ice duration, nerpa seal habitat, omul fisheries and settlement growth. The result shows that endemic species evolved in cold stable water face combined stress from temperature, nutrients and disturbance. The conclusion is that protection should limit shoreline building, treat wastewater and monitor endemic indicators. This novel framework contributes an endemic-indicator route from scenic tourism to Baikal ecosystem survival. Attention to ice duration decline, surface water warming and endemic amphipods helps local farmers avoid building without wastewater treatment while pursuing protected endemic species and treated shoreline wastewater across Baikal shoreline settlements and comparable settings, where water temperature records provide visible evidence of progress over time.",
       "keywords": [
-        "Lake Chad",
-        "shrinkage",
-        "pastoral mobility",
-        "fishing livelihoods",
-        "Sahel"
+        "Lake Baikal",
+        "warming",
+        "endemic species",
+        "shoreline development",
+        "Siberia"
       ],
-      "code": "OdmzXhvYLhyi"
-    },
-    {
-      "slug": "sahel-farmer-managed-natural-regeneration-dryland-restoration",
-      "title": "Sahel Farmer Managed Natural Regeneration and Dryland Restoration",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:19:00Z",
-      "published_long": "24 December 2026, 21:19 UTC (GMT)",
-      "abstract": "Across the Sahel, farmers who protect tree stumps and prune regrowing shoots have re-greened farmland that outside planting projects often failed to restore. The objective of this review is to explain how farmer managed natural regeneration restores drylands and how policy should respond. The method synthesises agroforestry research, remote sensing and livelihood studies, comparing tree density change, soil fertility and tenure rules. The result shows that regeneration spreads where farmers hold secure rights to trees, because protection pays through fodder, fuelwood and millet yields. The conclusion is that programmes should reform tree tenure, support farmer networks and measure survival rather than seedlings planted. This novel framework contributes a rights-first route from planting campaigns to farmer-led dryland recovery. Attention to tree tenure rights, stump protection and pruning practices helps local farmers avoid planting without tenure reform while pursuing higher tree density and improved millet yields across millet fields and comparable settings, where tree density mapping provide visible evidence of progress over time.",
-      "keywords": [
-        "Sahel",
-        "farmer managed regeneration",
-        "drylands",
-        "agroforestry",
-        "restoration"
-      ],
-      "code": "bgV4tpnO7iYC"
-    },
-    {
-      "slug": "volga-river-flow-regulation-sturgeon-decline-caspian-inflow",
-      "title": "Volga River Flow Regulation, Sturgeon Decline and Caspian Inflow",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:14:06Z",
-      "published_long": "24 December 2026, 21:14 UTC (GMT)",
-      "abstract": "The Volga carries most of the water entering the Caspian Sea, yet its cascade of dams has flattened the spring flood that sturgeon once rode to spawning grounds. The objective of this review is to explain how flow regulation links sturgeon decline and Caspian inflow and how management should respond. The method synthesises hydrology, fisheries science and basin governance research, comparing dam operation, spawning habitat access and illegal catch. The result shows that hatcheries cannot compensate for lost flood cues, because regulated releases mistime migration while blocked reaches shrink natural reproduction. The conclusion is that dam schedules should restore spring pulses, protect remaining spawning reaches and coordinate releases with Caspian level needs. This novel framework contributes a pulse-first route from reservoir operation to recovering river and sea fisheries. Attention to dam cascade, spring flood pulse and spawning migration helps local farmers avoid flattening spring floods while pursuing restored spring pulses and natural sturgeon reproduction across reservoir shorelines and comparable settings, where spring discharge records provide visible evidence of progress over time.",
-      "keywords": [
-        "Volga River",
-        "flow regulation",
-        "sturgeon",
-        "Caspian Sea",
-        "dams"
-      ],
-      "code": "xjaEFo0EYto8"
-    },
-    {
-      "slug": "yangtze-sediment-trapping-dams-delta-erosion-china",
-      "title": "Yangtze Sediment Trapping by Dams and Delta Erosion in China",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:19:00Z",
-      "published_long": "24 December 2026, 21:19 UTC (GMT)",
-      "abstract": "The Yangtze once delivered hundreds of millions of tonnes of sediment to its delta each year, but a cascade of dams now traps much of that load upstream. The objective of this review is to explain how sediment trapping drives delta erosion and how basin management should respond. The method synthesises geomorphology, dam engineering and coastal research, comparing reservoir trapping, channel incision and shoreline change. The result shows that erosion concentrates where sediment starvation meets subsidence and sea-level rise, threatening farmland, wetlands and port infrastructure unevenly. The conclusion is that dam operation should include sediment flushing, delta monitoring and compensation for eroding coasts. This novel framework contributes a sediment-continuity route from hydropower planning to delta defence. Attention to reservoir trapping, sediment load decline and channel incision helps local farmers avoid trapping sediment without flushing while pursuing slowed shoreline erosion and protected coastal wetlands across delta farmland and comparable settings, where sediment load records provide visible evidence of progress over time.",
-      "keywords": [
-        "Yangtze River",
-        "sediment trapping",
-        "dams",
-        "delta erosion",
-        "China"
-      ],
-      "code": "MEadsbzIjJWL"
+      "code": "yFQ2oX7PyjuI"
     }
   ],
   "rejected": [
     {
-      "file": "mississippi-delta-land-loss-sediment-diversions-louisiana.json",
+      "file": "borneo-peat-fires-haze-carbon-release-indonesia.json",
       "reasons": [
-        "title too similar to published 'mississippi-delta-sediment-diversions' (title word overlap 67%/50%, must be under 50%; shared words: ['delta', 'diversions', 'land', 'loss', 'mississippi', 'sediment']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'peat-fire-haze-indonesia-transboundary' (title word overlap 56%/38%, must be under 50%; shared words: ['and', 'fires', 'haze', 'indonesia', 'peat']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mississippi-delta-land-loss-sediment-diversions-louisiana | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'mississippi-delta-sediment-diversions' (title word overlap 67%/50%, must be under 50%; shared words: ['delta', 'diversions', 'land', 'loss', 'mississippi', 'sediment']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: borneo-peat-fires-haze-carbon-release-indonesia | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'peat-fire-haze-indonesia-transboundary' (title word overlap 56%/38%, must be under 50%; shared words: ['and', 'fires', 'haze', 'indonesia', 'peat']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "zambezi-dam-regulation-floodplain-farming-fisheries.json",
+      "reasons": [
+        "title too similar to published 'zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'fisheries', 'floodplain', 'zambezi']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: zambezi-dam-regulation-floodplain-farming-fisheries | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'fisheries', 'floodplain', 'zambezi']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 267899,
+  "batch_inbox_bytes": 159587,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OdmzXhvYLhyi",
-    "Dragonfly-bgV4tpnO7iYC",
-    "Dragonfly-xjaEFo0EYto8",
-    "Dragonfly-MEadsbzIjJWL"
+    "Dragonfly-yFQ2oX7PyjuI"
   ]
 }
