@@ -1,57 +1,35 @@
 {
   "approved": [
     {
-      "slug": "cattle-market-pens-truck-queues-town-centre-land",
-      "title": "Cattle market pens truck queues and the shrinking land of a market town centre",
+      "slug": "charcoal-sacks-weighed-roadside-depot-city-barbecue-shops",
+      "title": "Charcoal sacks weighed at a roadside depot before city barbecue shops",
       "discipline": "Geography",
-      "bncc": "EM13CHS206",
+      "bncc": "EM13CHS302",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:43:00Z",
-      "published_long": "25 December 2026, 20:43 UTC (GMT)",
-      "abstract": "The objective of this review is to examine cattle market pens, truck queues and the shrinking land of a market town centre, where animals, vehicles and property values compete for the same ground. The method reviews geographical work on place, rural urban relations and animal geographies, then builds a declared composite market town with an auction ring, pens, loading bays, cafes and surrounding streets. Results show that relocation to the town edge solves traffic and smell while weakening price discovery, casual credit, gossip and the weekly rhythm that tied farms to shops. The analysis also shows that pens are social infrastructure, not empty land awaiting housing, because they organise trust between farmers, dealers, vets and hauliers. In conclusion, the cattle market contributes a novel lens on town centre change, where shrinking land reveals which rural connections a town still wishes to keep. Housing need, animal welfare, traffic, smell, public prices and weekly footfall are weighed together rather than allowing land value alone to decide the future of the market and its hinterland.",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine charcoal sacks weighed at a roadside depot before they reach city barbecue shops. The method reviews political ecology, forest livelihood research and commodity chain analysis, then applies a declared protocol to a composite charcoal route. The result is that scales, sack sizes and credit relations together decide who profits from forest carbon burned for urban leisure. Evidence shows that a few kilograms lost at the depot scale can erase a producer margin earned over weeks in the kiln. The conclusion is that charcoal policy should start at the scale, where value and suspicion concentrate. Therefore buyers should publish weights, prices and wood sources for every sack. This contribution offers a new framework for reading a depot scale as a geography of fairness. Smoke rises in the city, but the bargain is struck beside the road. Reading charcoal sacks weighed at a roadside depot before city barbecue shops closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
       "keywords": [
-        "cattle market",
-        "market town",
-        "truck queues",
-        "land use change",
-        "rural urban relations",
-        "animal geographies"
+        "charcoal sacks",
+        "roadside depot",
+        "barbecue shops",
+        "productive chain",
+        "forest livelihoods"
       ],
-      "code": "JtJ2x70ISGiI"
-    },
-    {
-      "slug": "salt-pans-shrinking-lagoon-paths-herders-still-walk",
-      "title": "Salt pans left by a shrinking lagoon and paths herders still walk",
-      "discipline": "Geography",
-      "bncc": "EM13CHS206",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:08:00Z",
-      "published_long": "25 December 2026, 21:08 UTC (GMT)",
-      "abstract": "The objective of this review is to examine salt pans left by a shrinking lagoon and the paths herders still walk across the exposed bed. The method reviews landscape geography, political ecology and dryland livelihood research, then applies a declared protocol to a composite lagoon basin. The result is that pans, paths and grazing rules together form a readable archive of water retreat and adaptation. Evidence shows that herders use salt crust, old shorelines and well positions to time movement, protect animals and negotiate access. The conclusion is that shrinking water should be mapped with the people who walk its former bed. Therefore planners should record paths and seasonal rules before fencing, mining or irrigation schemes redraw the basin. This contribution offers a new framework for reading dry lake beds as lived landscapes. Walking at dawn and dusk, when herds actually cross, changes what a survey records and what a fair plan must protect.",
-      "keywords": [
-        "salt pans",
-        "shrinking lagoon",
-        "herder paths",
-        "dryland",
-        "landscape memory"
-      ],
-      "code": "kiBBmVNtaKpy"
+      "code": "5dZVMhh5kx21"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90198,
+  "batch_inbox_bytes": 52445,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-JtJ2x70ISGiI",
-    "Dragonfly-kiBBmVNtaKpy"
+    "Dragonfly-5dZVMhh5kx21"
   ]
 }
