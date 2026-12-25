@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "mountain-pass-fog-strands-potato-trucks-village-square",
-      "title": "Mountain pass fog strands potato trucks in a village square",
+      "slug": "well-diggers-read-ant-trails-choosing-dryland-drilling-spot",
+      "title": "Well diggers read ant trails before choosing a dryland drilling spot",
       "discipline": "Geography",
-      "bncc": "EM13CHS201",
+      "bncc": "EM13CHS206",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:41:00Z",
-      "published_long": "25 December 2026, 21:41 UTC (GMT)",
-      "abstract": "The objective of this review is to examine mountain pass fog stranding potato trucks in a village square. The method reviews circulation, friction of distance and mountain livelihoods, then applies a declared protocol to a composite case built from published evidence. The result is that the fog bank distributes spoiled potatoes unevenly, while the truck driver responds with situated competence that official summaries miss. Evidence shows that a tarpaulin over sacks at the village square makes power, timing and cost visible in ordinary practice. Findings also show that wait until visibility lifts is a patterned decision, not mere improvisation, and that reform must start with the altitude gradient. The conclusion is that mountain pass, fog, potato trucks should be studied together, because infrastructure failure operates through material detail, negotiated rules and unequal exposure to a missed market price. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
+      "published_at": "2026-12-25T21:43:00Z",
+      "published_long": "25 December 2026, 21:43 UTC (GMT)",
+      "abstract": "The objective of this review is to examine well diggers reading ant trails before choosing a dryland drilling spot. The method reviews local ecological knowledge, groundwater governance and infrastructure politics, then applies a declared protocol to a composite case built from published evidence. The result is that the ant trail pattern distributes a dry borehole unevenly, while the well digger responds with situated competence that official summaries miss. Evidence shows that a dowsing rod at the dryland field edge makes power, timing and cost visible in ordinary practice. Findings also show that drill beside the mound line is a patterned decision, not mere improvisation, and that reform must start with the soil moisture gradient. The conclusion is that well diggers, ant trails, groundwater should be studied together, because water justice operates through material detail, negotiated rules and unequal exposure to salty water. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
       "keywords": [
-        "mountain pass",
-        "fog",
-        "potato trucks",
-        "circulation",
-        "village square"
+        "well diggers",
+        "ant trails",
+        "groundwater",
+        "dryland",
+        "local knowledge"
       ],
-      "code": "LNvZLN5rKwsm"
-    },
-    {
-      "slug": "pavement-vendors-follow-bus-stop-shade-across-noon-street",
-      "title": "Pavement vendors follow bus stop shade across a noon street",
-      "discipline": "Geography",
-      "bncc": "EM13CHS205",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:40:00Z",
-      "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine pavement vendors following bus stop shade across a noon street. The method reviews territoriality, the right to the city and informal urbanism, then applies a declared protocol to a composite case built from published evidence. The result is that the moving shadow distributes heat exhaustion unevenly, while the drinks seller responds with situated competence that official summaries miss. Evidence shows that a striped umbrella at the bus shelter edge makes power, timing and cost visible in ordinary practice. Findings also show that move two metres west is a patterned decision, not mere improvisation, and that reform must start with the midday heat. The conclusion is that pavement vendors, bus stop shade, territoriality should be studied together, because thermal comfort operates through material detail, negotiated rules and unequal exposure to a confiscated crate. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
-      "keywords": [
-        "pavement vendors",
-        "bus stop shade",
-        "territoriality",
-        "urban heat",
-        "informal work"
-      ],
-      "code": "QoaJt22dAFKa"
+      "code": "Bs8MidPU4mVP"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97838,
+  "batch_inbox_bytes": 49405,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-LNvZLN5rKwsm",
-    "Dragonfly-QoaJt22dAFKa"
+    "Dragonfly-Bs8MidPU4mVP"
   ]
 }
