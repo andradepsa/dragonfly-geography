@@ -1,95 +1,107 @@
 {
   "approved": [
     {
-      "slug": "bogota-sabana-urban-wetlands",
-      "title": "Bogotá Sabana Wetlands and Urban Expansion on a High Andean Plain",
+      "slug": "a-frame-level-marking-contour-lines-hillside-planting-review",
+      "title": "Marking true contour lines with an A frame level before hillside planting",
       "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13CHS206",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the high Andean plain capital with remnant wetlands of Bogotá and its sabana wetlands in Colombia, where transmilenio corridors, wetland parks and housing estates pressing on former lakebeds. Its aim is to assess how flood regulation and bird habitat in urban wetlands can persist under the combined pressure of wetland filling for housing and roads and flooding where drainage was severed, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for affordable housing and regional food production on the sabana. Formal protection alone is insufficient. Outcomes depend on combining wetland restoration as flood infrastructure with compact transit-oriented growth, sustained over ecological timescales and judged by wetland area and connectivity, flood incidents and commute times. The central tension is that the wetlands are treated as vacant land although they drain the city. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which wetland fragmentation and water quality decline gives way to flood risk transferred to new estates. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-25T16:42:00Z",
+      "published_long": "25 December 2026, 16:42 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how a simple A frame level can mark true contour lines on a hillside before planting, so that crop rows hold water and soil instead of guiding runoff downhill. The method is a structured review of soil erosion, land husbandry and conservation agriculture research, combined with a worked field procedure using two poles, a crossbar, a string and a plumb weight. The findings show that small height errors matter, because a line that drifts downhill concentrates flow, while a calibrated frame, checked by reversal and marked with stakes every few metres, keeps rows close to level. Evidence from global erosion studies indicates that keeping soil covered and slowing runoff protects yields, water quality and downstream settlements. The conclusion is that the A frame is not a rustic substitute for surveying but a precise enough, teachable instrument for contour planting when calibration, spacing and safe outlets are respected. Therefore the article contributes a low cost field protocol linking measurement, planting geometry and maintenance duties across seasons.",
       "keywords": [
-        "high Andean plain capital with remnant wetlands",
-        "bogotá and its sabana wetlands in colombia",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "wetland area"
+        "contour planting",
+        "A frame level",
+        "soil erosion",
+        "hillside",
+        "runoff",
+        "land husbandry"
       ],
-      "code": "vHTeE3reDulW"
+      "code": "uGFdKJORUyXV"
     },
     {
-      "slug": "bordeaux-garonne-estuary-urban",
-      "title": "Bordeaux Garonne Estuary, Wine Landscapes and Flood Risk",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the estuary wine capital with tidal river of Bordeaux on the Garonne River and Gironde estuary in France, where wine chateaux, tidal bore and regenerated quays along a muddy estuary. Its aim is to assess how wine economy and heritage can persist under the combined pressure of tidal flooding and sea-level rise and vineyard water stress and pesticide runoff, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for estuary wetlands and migratory fish and tram-led compact growth. Formal protection alone is insufficient. Outcomes depend on combining wetland and floodplain restoration with vineyard agroecology, sustained over ecological timescales and judged by flood incidents, estuary oxygen levels and vineyard area. The central tension is that the estuary that made the wine trade now tests the city with its tides. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which flood risk to low districts and vineyards gives way to estuary turbidity and oxygen stress. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
-      "keywords": [
-        "estuary wine capital with tidal river",
-        "bordeaux on the garonne river and gironde estuary in france",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "flood incidents, estuary oxygen levels"
-      ],
-      "code": "HwKr0GTVJ1yG"
-    },
-    {
-      "slug": "river-basin-governance-transboundary-water-conflict-cooperation",
-      "title": "Governing transboundary rivers: cooperation, power and conflict over shared water",
+      "slug": "dryland-salinisation-irrigation-groundwater-central-asia",
+      "title": "Dryland Salinisation, Irrigation and Groundwater Decline in Central Asia",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T20:53:26Z",
-      "published_long": "24 December 2026, 20:53 UTC (GMT)",
-      "abstract": "Rivers crossing borders create shared dependence and political tension over dams, irrigation, floods and ecosystems. The objective of this review is to explain how transboundary river governance produces cooperation or conflict among riparian states and communities. The method compares treaty research, hydro-politics, international water law and basin case studies across Africa, Asia, Europe and the Americas. The result is that cooperation grows where data sharing, joint institutions, benefit sharing and dispute procedures reduce uncertainty, even under power asymmetry. Conflict risk rises with unilateral dam building, drought, secret data and exclusion of local users. The conclusion is that durable governance must join equitable allocation, ecosystem flows, transparent monitoring and adaptive treaties. This contribution offers a novel framework linking power, institutions, data transparency, benefit sharing and climate variability in transboundary river basins. It also shows why technical cooperation fails when legitimacy, livelihoods and historical grievances are treated as secondary. Basin histories, flow records and local livelihood evidence are essential alongside treaties, diplomacy and hydrological modelling.",
+      "published_at": "2026-12-24T21:02:10Z",
+      "published_long": "24 December 2026, 21:02 UTC (GMT)",
+      "abstract": "Irrigation in dry Central Asian basins raises yields while salts accumulate in soils and aquifers. The objective of this review is to explain dryland salinisation linked to irrigation and groundwater decline in Central Asia. The method synthesises soil salinity mapping, irrigation studies and groundwater records, comparing canal leakage, drainage failure and pumping trends. The result shows that salinisation intensifies where excess irrigation water evaporates from shallow water tables, drainage is neglected and groundwater pumping concentrates salts, reducing cotton and wheat yields across the region. Leaching without drainage merely moves the problem. The conclusion is that salt management must join efficient irrigation, functioning drainage and groundwater governance at basin scale. This novel framework contributes an integrated route linking dryland salinisation, irrigation practice and groundwater protection in Central Asia. Attention to soil salt accumulation, shallow water tables and canal leakage losses helps irrigation farmers avoid leaching without drainage while pursuing lower root-zone salinity and recovered crop yields across Fergana Valley fields and comparable settings, where soil electrical conductivity surveys provide visible evidence of progress over time.",
       "keywords": [
-        "transboundary rivers",
-        "water governance",
-        "hydro-politics",
-        "river basin cooperation",
-        "water conflict"
+        "salinisation",
+        "irrigation",
+        "groundwater",
+        "Central Asia",
+        "drylands"
       ],
-      "code": "SGUx1KHouqnr"
+      "code": "9aQf2AWdrOqK"
+    },
+    {
+      "slug": "glacial-lake-outburst-flood-risk-himalayan-communities",
+      "title": "Glacial Lake Outburst Flood Risk for Himalayan Mountain Communities",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:02:10Z",
+      "published_long": "24 December 2026, 21:02 UTC (GMT)",
+      "abstract": "Meltwater lakes dammed by moraine or ice can drain catastrophically into Himalayan valleys. The objective of this review is to explain glacial lake outburst flood risk for Himalayan mountain communities. The method synthesises remote sensing inventories, hazard modelling and exposure studies, comparing lake growth, dam stability and downstream settlement patterns. The result shows that risk concentrates where large, growing lakes sit above dense valley populations, hydropower plants and single-road access, while early warning and lake lowering reduce losses where maintenance continues. Hazard alone predicts damage poorly without exposure and vulnerability. The conclusion is that risk reduction should combine lake monitoring, land-use planning and community warning systems. This novel framework contributes an integrated route from glacial lake hazard assessment to protection of Himalayan communities. Attention to moraine dam stability, lake volume growth and ice avalanche triggers helps mountain villagers avoid dam failure without warning while pursuing earlier flood warning and safer settlement planning across Khumbu valley in Nepal and comparable settings, where satellite lake area change provide visible evidence of progress over time.",
+      "keywords": [
+        "glacial lake outburst floods",
+        "Himalayas",
+        "flood risk",
+        "mountain communities",
+        "hazard assessment"
+      ],
+      "code": "17Etp4VtJh9i"
     }
   ],
   "rejected": [
     {
-      "file": "permafrost-thaw-infrastructure-risk-arctic-settlements.json",
+      "file": "alpine-treeline-shift-climate-grazing-european-alps.json",
       "reasons": [
-        "title too similar to published 'permafrost-thaw-infrastructure-arctic' (title word overlap 75%/46%, must be under 50%; shared words: ['and', 'arctic', 'in', 'infrastructure', 'permafrost', 'thaw']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'alpine-treeline-advance' (title word overlap 89%/62%, must be under 50%; shared words: ['alpine', 'alps', 'european', 'in', 'the', 'treeline', 'under', 'warming']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: permafrost-thaw-infrastructure-risk-arctic-settlements | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'permafrost-thaw-infrastructure-arctic' (title word overlap 75%/46%, must be under 50%; shared words: ['and', 'arctic', 'in', 'infrastructure', 'permafrost', 'thaw']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: alpine-treeline-shift-climate-grazing-european-alps | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'alpine-treeline-advance' (title word overlap 89%/62%, must be under 50%; shared words: ['alpine', 'alps', 'european', 'in', 'the', 'treeline', 'under', 'warming']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "urban-sprawl-farmland-loss-food-security-periurban-africa.json",
+      "file": "coral-reef-marine-heatwaves-fisheries-pacific-islands.json",
       "reasons": [
-        "title too similar to published 'ecommerce-warehouses-logistics-sprawl' (title word overlap 55%/32%, must be under 50%; shared words: ['and', 'at', 'edge', 'sprawl', 'the', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'peri-urban-agriculture-food-security' (title word overlap 71%/31%, must be under 50%; shared words: ['and', 'food', 'peri', 'security', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'fisheries-collapse-marine-spatial-planning' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'fisheries', 'marine']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: urban-sprawl-farmland-loss-food-security-periurban-africa | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'ecommerce-warehouses-logistics-sprawl' (title word overlap 55%/32%, must be under 50%; shared words: ['and', 'at', 'edge', 'sprawl', 'the', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'peri-urban-agriculture-food-security' (title word overlap 71%/31%, must be under 50%; shared words: ['and', 'food', 'peri', 'security', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coral-reef-marine-heatwaves-fisheries-pacific-islands | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fisheries-collapse-marine-spatial-planning' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'fisheries', 'marine']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "peatland-rewetting-carbon-emissions-biodiversity-northern-europe.json",
+      "reasons": [
+        "title too similar to published 'peatland-carbon-northern-wetlands' (title word overlap 67%/36%, must be under 50%; shared words: ['carbon', 'in', 'northern', 'peatland']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: peatland-rewetting-carbon-emissions-biodiversity-northern-europe | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'peatland-carbon-northern-wetlands' (title word overlap 67%/36%, must be under 50%; shared words: ['carbon', 'in', 'northern', 'peatland']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "wildfire-smoke-health-exposure-inequality-western-north-america.json",
+      "reasons": [
+        "title too similar to published 'noise-pollution-urban-health-mapping' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'health', 'inequality']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wildfire-smoke-health-exposure-inequality-western-north-america | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'noise-pollution-urban-health-mapping' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'health', 'inequality']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 243636,
+  "batch_inbox_bytes": 369143,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-vHTeE3reDulW",
-    "Dragonfly-HwKr0GTVJ1yG",
-    "Dragonfly-SGUx1KHouqnr"
+    "Dragonfly-uGFdKJORUyXV",
+    "Dragonfly-9aQf2AWdrOqK",
+    "Dragonfly-17Etp4VtJh9i"
   ]
 }
