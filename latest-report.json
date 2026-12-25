@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "goat-herders-rotate-grazing-after-rain-pools-caatinga",
-      "title": "Goat herders rotate grazing after rain pools form in the caatinga",
+      "slug": "mountain-pass-fog-strands-potato-trucks-village-square",
+      "title": "Mountain pass fog strands potato trucks in a village square",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
+      "bncc": "EM13CHS201",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:42:00Z",
-      "published_long": "25 December 2026, 21:42 UTC (GMT)",
-      "abstract": "The objective of this review is to examine goat herders rotating grazing after rain pools form in the caatinga. The method reviews political ecology, dryland adaptation and common pool resources, then applies a declared protocol to a composite case built from published evidence. The result is that the first rain pulse distributes overgrazed scrub unevenly, while the goat herder responds with situated competence that official summaries miss. Evidence shows that a clay water jar at the rain pool margin makes power, timing and cost visible in ordinary practice. Findings also show that move the herd uphill is a patterned decision, not mere improvisation, and that reform must start with the browse regrowth rate. The conclusion is that goat herders, caatinga, rain pools should be studied together, because livelihood diversification operates through material detail, negotiated rules and unequal exposure to a pool drying early. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
+      "published_at": "2026-12-25T21:41:00Z",
+      "published_long": "25 December 2026, 21:41 UTC (GMT)",
+      "abstract": "The objective of this review is to examine mountain pass fog stranding potato trucks in a village square. The method reviews circulation, friction of distance and mountain livelihoods, then applies a declared protocol to a composite case built from published evidence. The result is that the fog bank distributes spoiled potatoes unevenly, while the truck driver responds with situated competence that official summaries miss. Evidence shows that a tarpaulin over sacks at the village square makes power, timing and cost visible in ordinary practice. Findings also show that wait until visibility lifts is a patterned decision, not mere improvisation, and that reform must start with the altitude gradient. The conclusion is that mountain pass, fog, potato trucks should be studied together, because infrastructure failure operates through material detail, negotiated rules and unequal exposure to a missed market price. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
       "keywords": [
-        "goat herders",
-        "caatinga",
-        "rain pools",
-        "rotational grazing",
-        "dryland livelihoods"
+        "mountain pass",
+        "fog",
+        "potato trucks",
+        "circulation",
+        "village square"
       ],
-      "code": "xZbspcixOkAg"
+      "code": "LNvZLN5rKwsm"
+    },
+    {
+      "slug": "pavement-vendors-follow-bus-stop-shade-across-noon-street",
+      "title": "Pavement vendors follow bus stop shade across a noon street",
+      "discipline": "Geography",
+      "bncc": "EM13CHS205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine pavement vendors following bus stop shade across a noon street. The method reviews territoriality, the right to the city and informal urbanism, then applies a declared protocol to a composite case built from published evidence. The result is that the moving shadow distributes heat exhaustion unevenly, while the drinks seller responds with situated competence that official summaries miss. Evidence shows that a striped umbrella at the bus shelter edge makes power, timing and cost visible in ordinary practice. Findings also show that move two metres west is a patterned decision, not mere improvisation, and that reform must start with the midday heat. The conclusion is that pavement vendors, bus stop shade, territoriality should be studied together, because thermal comfort operates through material detail, negotiated rules and unequal exposure to a confiscated crate. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
+      "keywords": [
+        "pavement vendors",
+        "bus stop shade",
+        "territoriality",
+        "urban heat",
+        "informal work"
+      ],
+      "code": "QoaJt22dAFKa"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49398,
+  "batch_inbox_bytes": 97838,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xZbspcixOkAg"
+    "Dragonfly-LNvZLN5rKwsm",
+    "Dragonfly-QoaJt22dAFKa"
   ]
 }
