@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "deposit-bottles-returned-small-shops-reverse-route-glass",
-      "title": "Deposit bottles returned to small shops and the reverse route of glass",
+      "slug": "straightened-bus-route-maps-walking-distance-hide-between-stops",
+      "title": "Straightened bus route maps and the walking distance they hide between stops",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
+      "bncc": "EM13CHS106",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine deposit bottles returned to small shops and the reverse route of glass through a city. The method is a structured analysis of productive chains, waste geography and circular economy research, organised around deposits, shop counters, collection crates, washing plants and refill lines. The result is that a small refund can move glass against the usual flow of consumption when return is convenient and trusted. The findings show that small shops act as neighbourhood infrastructure, bearing space and labour costs that policy must recognise. The conclusion is that reverse logistics succeeds at the counter before it succeeds in a plant. This contribution follows an empty bottle as a geographical object that links household habit, retail work and industrial reuse, and it argues that handling fees, standard bottles and frequent collection are environmental policy, not retail detail in neighbourhoods where walking return matters most.",
+      "abstract": "The objective of this review is to examine straightened bus route maps and the walking distance they hide between stops. The method is a structured analysis of cartographic design, transport geography and accessibility research, organised around schematic lines, stop spacing, street geometry and the journeys people make on foot. The result is that straightening a route improves network legibility while quietly distorting how far a passenger must walk, climb or cross. The findings show that equal looking gaps between stops can conceal hills, barriers, unsafe crossings and long detours. The conclusion is that bus maps should pair schematic clarity with honest walking information. This contribution reads the space between stops as part of the transport system, not as blank paper around a line in a real city, and it asks designers to confess distortion where walking cost decides whether a journey is possible for older, disabled and newcomer passengers in real streets.",
       "keywords": [
-        "deposit bottles",
-        "reverse logistics",
-        "glass reuse",
-        "small shops",
-        "circular economy"
+        "bus map",
+        "schematic route",
+        "walking distance",
+        "cartography",
+        "accessibility"
       ],
-      "code": "V2H3UvVWTXFR"
-    },
-    {
-      "slug": "fence-gates-watering-rotas-community-garden-vacant-municipal-land",
-      "title": "Fence gates and watering rotas in a community garden on vacant municipal land",
-      "discipline": "Geography",
-      "bncc": "EM13CHS205",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine fence gates and watering rotas in a community garden on vacant municipal land. The method is a structured analysis of territoriality, urban agriculture and commons research, organised around access rules, water sharing, plot allocation and relations with the city. The result is that a garden becomes a territory through repeated care as much as through a fence. The findings show that gates protect seedlings while rotas produce obligation, trust and conflict over fairness. The conclusion is that vacant land is never empty once neighbours organise water, time and harvest around it. This contribution reads a garden gate and a watering list as geographical institutions that decide who belongs, who works and who eats, and it insists that public land must return public benefit while protecting the care that makes a garden survive dry weeks and hot summers in a warming city with scarce water.",
-      "keywords": [
-        "community garden",
-        "vacant land",
-        "watering rota",
-        "territory",
-        "municipal land"
-      ],
-      "code": "TN9wCYRrkfNi"
+      "code": "iaByzrDlE82y"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88753,
+  "batch_inbox_bytes": 43131,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-V2H3UvVWTXFR",
-    "Dragonfly-TN9wCYRrkfNi"
+    "Dragonfly-iaByzrDlE82y"
   ]
 }
