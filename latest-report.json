@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "straightened-bus-route-maps-walking-distance-hide-between-stops",
-      "title": "Straightened bus route maps and the walking distance they hide between stops",
+      "slug": "school-catchment-line-through-apartment-block",
+      "title": "The school catchment line drawn through a single apartment block",
       "discipline": "Geography",
-      "bncc": "EM13CHS106",
+      "bncc": "EM13CHS205",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine straightened bus route maps and the walking distance they hide between stops. The method is a structured analysis of cartographic design, transport geography and accessibility research, organised around schematic lines, stop spacing, street geometry and the journeys people make on foot. The result is that straightening a route improves network legibility while quietly distorting how far a passenger must walk, climb or cross. The findings show that equal looking gaps between stops can conceal hills, barriers, unsafe crossings and long detours. The conclusion is that bus maps should pair schematic clarity with honest walking information. This contribution reads the space between stops as part of the transport system, not as blank paper around a line in a real city, and it asks designers to confess distortion where walking cost decides whether a journey is possible for older, disabled and newcomer passengers in real streets.",
+      "published_at": "2026-12-25T21:13:00Z",
+      "published_long": "25 December 2026, 21:13 UTC (GMT)",
+      "abstract": "The objective of this review is to examine the school catchment line drawn through a single apartment block, where neighbours sharing a stairwell receive different admissions letters. The method compares straight map lines, walking distance rules, sibling priority and zoned lotteries through declared admissions scenarios. Results show that every boundary creates a cliff edge, but lines through buildings concentrate the unfairness where families can see it daily. Evidence indicates that sibling rules and walking distance soften the cliff without removing scarcity. The conclusion is that catchment geography is rationing drawn as cartography, and should be defended as such. A novel contribution is a boundary audit that walks the line door by door instead of admiring the map. Therefore authorities should publish the line, the reasons and the appeal route together. The review links territoriality, housing markets and school planning, showing how one line converts metres into life chances. Sibling splits, walking minutes, appeals and rent premiums are reported for the same hundred families under every rule.",
       "keywords": [
-        "bus map",
-        "schematic route",
-        "walking distance",
-        "cartography",
-        "accessibility"
+        "catchment areas",
+        "school geography",
+        "boundaries",
+        "apartment block",
+        "territory"
       ],
-      "code": "iaByzrDlE82y"
+      "code": "6OJNPUFvHaIv"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43131,
+  "batch_inbox_bytes": 44563,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-iaByzrDlE82y"
+    "Dragonfly-6OJNPUFvHaIv"
   ]
 }
