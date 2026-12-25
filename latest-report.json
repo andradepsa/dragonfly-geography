@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "fence-line-moved-riverbank-collapse-two-cattle-farms",
-      "title": "A fence line moved after riverbank collapse between two cattle farms",
+      "slug": "students-commuting-boat-secondary-school-across-reservoir",
+      "title": "Students commuting by boat to a secondary school across a reservoir",
       "discipline": "Geography",
-      "bncc": "EM13CHS204",
+      "bncc": "EM13CHS201",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T21:40:00Z",
       "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a fence line moved after riverbank collapse between two cattle farms on a bending river. The method reviews border studies, fluvial geomorphology and rural property research, then applies a declared protocol to a composite farm boundary. The result is that erosion, grazing access and neighbourly trust together decide where a fence can stand when the river keeps moving. Evidence shows that a straight line on a title map becomes a negotiation once posts fall into the current. The conclusion is that moving rivers need moving boundary agreements, recorded before conflict hardens. Therefore surveyors should map erosion rates, riparian buffers and shared watering points with both farms present. This contribution offers a new framework for reading fences as temporary agreements with a river. The posts are new, but the argument they settle is older than either farm. Reading a fence line moved after riverbank collapse between two cattle farms closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "abstract": "The objective of this review is to examine students commuting by boat to a secondary school across a reservoir in all seasons. The method reviews mobilities research, transport exclusion and education geography, then applies a declared protocol to a composite reservoir crossing. The result is that landing stages, boat timetables and family routines together decide who reaches secondary school rested and on time. Evidence shows that a short crossing on the map can become a long journey when wind, low water or a missed boat intervenes. The conclusion is that school access should be measured from the home landing, not from the school gate. Therefore planners should protect safe boats, shaded waiting places and timetable slack for reservoir students. This contribution offers a new framework for reading a school commute as a water journey. The bell rings on land, but the school day begins at the landing. Reading students commuting by boat to a secondary school across a reservoir closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
       "keywords": [
-        "fence line",
-        "riverbank collapse",
-        "cattle farms",
-        "boundary dispute",
-        "fluvial change"
+        "boat commute",
+        "secondary school",
+        "reservoir",
+        "student mobility",
+        "access to education"
       ],
-      "code": "BuaOIRf0fpYU"
-    },
-    {
-      "slug": "night-bus-drivers-marking-flooded-underpasses-shared-phone-map",
-      "title": "Night bus drivers marking flooded underpasses on a shared phone map",
-      "discipline": "Geography",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:40:00Z",
-      "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine night bus drivers marking flooded underpasses on a shared phone map during heavy rain. The method reviews cartography, volunteered geographic information and urban mobility research, then applies a declared protocol to a composite night network. The result is that timestamped pins, driver comments and detour choices together form a living flood map that official charts rarely match. Evidence shows that drivers trust recent marks from colleagues more than static warnings, because water depth changes within one shift. The conclusion is that shared phone maps should be governed with drivers, not merely extracted from them. Therefore transport agencies should record underpass flooding at night, protect driver data and fund drainage where pins repeatedly cluster. This contribution offers a new framework for reading informal cartography as safety infrastructure. A pin dropped at midnight can reroute a bus, protect passengers and reveal a drainage failure before morning. Reading night bus drivers marking flooded underpasses on a shared phone map closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
-      "keywords": [
-        "flooded underpass",
-        "night bus",
-        "shared phone map",
-        "cartographic language",
-        "urban mobility"
-      ],
-      "code": "3loMaRS3P5mq"
+      "code": "P1kF7ZlLVHK5"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 102089,
+  "batch_inbox_bytes": 50622,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-BuaOIRf0fpYU",
-    "Dragonfly-3loMaRS3P5mq"
+    "Dragonfly-P1kF7ZlLVHK5"
   ]
 }
