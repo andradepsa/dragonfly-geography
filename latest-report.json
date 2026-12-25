@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "students-commuting-boat-secondary-school-across-reservoir",
-      "title": "Students commuting by boat to a secondary school across a reservoir",
+      "slug": "goat-herders-rotate-grazing-after-rain-pools-caatinga",
+      "title": "Goat herders rotate grazing after rain pools form in the caatinga",
       "discipline": "Geography",
-      "bncc": "EM13CHS201",
+      "bncc": "EM13CHS302",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:40:00Z",
-      "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine students commuting by boat to a secondary school across a reservoir in all seasons. The method reviews mobilities research, transport exclusion and education geography, then applies a declared protocol to a composite reservoir crossing. The result is that landing stages, boat timetables and family routines together decide who reaches secondary school rested and on time. Evidence shows that a short crossing on the map can become a long journey when wind, low water or a missed boat intervenes. The conclusion is that school access should be measured from the home landing, not from the school gate. Therefore planners should protect safe boats, shaded waiting places and timetable slack for reservoir students. This contribution offers a new framework for reading a school commute as a water journey. The bell rings on land, but the school day begins at the landing. Reading students commuting by boat to a secondary school across a reservoir closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "published_at": "2026-12-25T21:42:00Z",
+      "published_long": "25 December 2026, 21:42 UTC (GMT)",
+      "abstract": "The objective of this review is to examine goat herders rotating grazing after rain pools form in the caatinga. The method reviews political ecology, dryland adaptation and common pool resources, then applies a declared protocol to a composite case built from published evidence. The result is that the first rain pulse distributes overgrazed scrub unevenly, while the goat herder responds with situated competence that official summaries miss. Evidence shows that a clay water jar at the rain pool margin makes power, timing and cost visible in ordinary practice. Findings also show that move the herd uphill is a patterned decision, not mere improvisation, and that reform must start with the browse regrowth rate. The conclusion is that goat herders, caatinga, rain pools should be studied together, because livelihood diversification operates through material detail, negotiated rules and unequal exposure to a pool drying early. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
       "keywords": [
-        "boat commute",
-        "secondary school",
-        "reservoir",
-        "student mobility",
-        "access to education"
+        "goat herders",
+        "caatinga",
+        "rain pools",
+        "rotational grazing",
+        "dryland livelihoods"
       ],
-      "code": "P1kF7ZlLVHK5"
+      "code": "xZbspcixOkAg"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50622,
+  "batch_inbox_bytes": 49398,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-P1kF7ZlLVHK5"
+    "Dragonfly-xZbspcixOkAg"
   ]
 }
