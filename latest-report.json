@@ -1,35 +1,57 @@
 {
   "approved": [
     {
-      "slug": "school-catchment-line-through-apartment-block",
-      "title": "The school catchment line drawn through a single apartment block",
+      "slug": "cattle-market-pens-truck-queues-town-centre-land",
+      "title": "Cattle market pens truck queues and the shrinking land of a market town centre",
       "discipline": "Geography",
-      "bncc": "EM13CHS205",
+      "bncc": "EM13CHS206",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:13:00Z",
-      "published_long": "25 December 2026, 21:13 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the school catchment line drawn through a single apartment block, where neighbours sharing a stairwell receive different admissions letters. The method compares straight map lines, walking distance rules, sibling priority and zoned lotteries through declared admissions scenarios. Results show that every boundary creates a cliff edge, but lines through buildings concentrate the unfairness where families can see it daily. Evidence indicates that sibling rules and walking distance soften the cliff without removing scarcity. The conclusion is that catchment geography is rationing drawn as cartography, and should be defended as such. A novel contribution is a boundary audit that walks the line door by door instead of admiring the map. Therefore authorities should publish the line, the reasons and the appeal route together. The review links territoriality, housing markets and school planning, showing how one line converts metres into life chances. Sibling splits, walking minutes, appeals and rent premiums are reported for the same hundred families under every rule.",
+      "published_at": "2026-12-25T20:43:00Z",
+      "published_long": "25 December 2026, 20:43 UTC (GMT)",
+      "abstract": "The objective of this review is to examine cattle market pens, truck queues and the shrinking land of a market town centre, where animals, vehicles and property values compete for the same ground. The method reviews geographical work on place, rural urban relations and animal geographies, then builds a declared composite market town with an auction ring, pens, loading bays, cafes and surrounding streets. Results show that relocation to the town edge solves traffic and smell while weakening price discovery, casual credit, gossip and the weekly rhythm that tied farms to shops. The analysis also shows that pens are social infrastructure, not empty land awaiting housing, because they organise trust between farmers, dealers, vets and hauliers. In conclusion, the cattle market contributes a novel lens on town centre change, where shrinking land reveals which rural connections a town still wishes to keep. Housing need, animal welfare, traffic, smell, public prices and weekly footfall are weighed together rather than allowing land value alone to decide the future of the market and its hinterland.",
       "keywords": [
-        "catchment areas",
-        "school geography",
-        "boundaries",
-        "apartment block",
-        "territory"
+        "cattle market",
+        "market town",
+        "truck queues",
+        "land use change",
+        "rural urban relations",
+        "animal geographies"
       ],
-      "code": "6OJNPUFvHaIv"
+      "code": "JtJ2x70ISGiI"
+    },
+    {
+      "slug": "salt-pans-shrinking-lagoon-paths-herders-still-walk",
+      "title": "Salt pans left by a shrinking lagoon and paths herders still walk",
+      "discipline": "Geography",
+      "bncc": "EM13CHS206",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:08:00Z",
+      "published_long": "25 December 2026, 21:08 UTC (GMT)",
+      "abstract": "The objective of this review is to examine salt pans left by a shrinking lagoon and the paths herders still walk across the exposed bed. The method reviews landscape geography, political ecology and dryland livelihood research, then applies a declared protocol to a composite lagoon basin. The result is that pans, paths and grazing rules together form a readable archive of water retreat and adaptation. Evidence shows that herders use salt crust, old shorelines and well positions to time movement, protect animals and negotiate access. The conclusion is that shrinking water should be mapped with the people who walk its former bed. Therefore planners should record paths and seasonal rules before fencing, mining or irrigation schemes redraw the basin. This contribution offers a new framework for reading dry lake beds as lived landscapes. Walking at dawn and dusk, when herds actually cross, changes what a survey records and what a fair plan must protect.",
+      "keywords": [
+        "salt pans",
+        "shrinking lagoon",
+        "herder paths",
+        "dryland",
+        "landscape memory"
+      ],
+      "code": "kiBBmVNtaKpy"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44563,
+  "batch_inbox_bytes": 90198,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6OJNPUFvHaIv"
+    "Dragonfly-JtJ2x70ISGiI",
+    "Dragonfly-kiBBmVNtaKpy"
   ]
 }
