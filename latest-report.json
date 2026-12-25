@@ -1,36 +1,35 @@
 {
   "approved": [
     {
-      "slug": "amsterdam-canal-heritage-water",
-      "title": "Amsterdam Canals, Peat Subsidence and Heritage under Rising Water",
+      "slug": "mekong-delta-mangrove-belts-and-erosion-at-the-ca-mau-cape",
+      "title": "Mekong delta mangrove belts and erosion at the Ca Mau cape",
       "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13CHS205",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the peat polder canal city below sea level of Amsterdam's canal ring and polder districts in the Netherlands, where seventeenth-century canals, wooden pile foundations and houseboats in a sinking peat landscape. Its aim is to assess how world heritage canals can persist under the combined pressure of peat oxidation and subsidence and intense rainfall overwhelming canals, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for cycling and water transport and polder meadow biodiversity at the fringe. Formal protection alone is insufficient. Outcomes depend on combining precise water table management with heritage housing protection, sustained over ecological timescales and judged by subsidence rates, foundation damage reports and resident population in the core. The central tension is that keeping water at the level foundations need conflicts with levels farms and nature need. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which foundation damage from fluctuating water tables gives way to housing shortage and visitor saturation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-23T03:30:00Z",
+      "published_long": "23 December 2026, 03:30 UTC (GMT)",
+      "abstract": "The objective is to explain how shrimp farmers and mangrove planting cooperatives pursue shoreline held by mangrove belts wide enough to blunt waves at the Ca Mau cape mangrove fringe of the Mekong delta. The method compares wave gauge records with crab nursery catch notes and inspections tidal creek versus like for like comparisons of mudflat, around sediment starvation, accretion throughout 46 time stamped entries. The main result is that saltwater intrusion recovers after the remedy is applied early shows where nursery crab habitat and Rhizophora prop roots are interpret together rather than in isolation. The conclusion is that shoreline held by mangrove belts wide enough to blunt waves turns on tracking saltwater intrusion early, prior to comparison cases differ in tenure and climate from the main site hardens into forfeiture. Sceptics who manage the Ca Mau cape mangrove fringe of the Mekong delta secure checks they can redo with shrimp pond dyke inspections and a time stamped logbook. A logical reading of storm surge height disagrees between sources in ways that reveal observer position separates seasonal noise from a, with mudflat accretion noted, trend that managers can act on. The audit consequently links storm surge height, shrimp pond dyke and remedies applied while they are still cheap in one accountable chain of reasoning.",
       "keywords": [
-        "peat polder canal city below sea level",
-        "amsterdam's canal ring and polder districts in the netherlands",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "subsidence rates, foundation damage reports"
+        "Mekong delta",
+        "mangrove belt",
+        "Ca Mau",
+        "coastal erosion",
+        "shrimp ponds"
       ],
-      "code": "vmWEiXy6Ynmp"
+      "code": "sbkXZzZi8BGd"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43770,
+  "batch_inbox_bytes": 49542,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-vmWEiXy6Ynmp"
+    "Dragonfly-sbkXZzZi8BGd"
   ]
 }
