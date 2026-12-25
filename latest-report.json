@@ -1,44 +1,44 @@
 {
   "approved": [
     {
-      "slug": "mekong-delta-subsidence-sediment-starvation-sea-level",
-      "title": "Mekong Delta Subsidence, Sediment Starvation and Sea-Level Rise",
+      "slug": "bangkok-delta-flooding-subsidence",
+      "title": "Bangkok in the Chao Phraya Delta: Flooding a Subsiding Capital",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T12:00:00Z",
-      "published_long": "24 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Mekong Delta subsidence, sediment starvation and sea-level rise combine to threaten land, rice farming and coastal cities in Vietnam. The method compares delta geomorphology, groundwater modelling, sediment budgets and adaptation research across the Vietnamese Mekong Delta. The result shows that groundwater pumping and compaction sink land faster than the sea rises, while dams, sand mining and high dikes cut the sediment that once rebuilt elevation. Mean elevation near nought point eight metres leaves little margin for flooding, salinity or erosion. The conclusion argues that survival requires reduced groundwater extraction, restored sediment pathways, mangrove protection and a shift from defending every hectare to managing water and land together. Mekong Delta subsidence, sediment starvation and sea-level rise therefore demand regional and basin-scale action that protects elevation capital before compaction and erosion make recovery impossible for farms, cities, fisheries and vulnerable coastal ecosystems across the delta.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the delta capital of canals and floodwalls of Bangkok on the lower Chao Phraya River in Thailand, where khlongs, rice plains at the urban fringe and industrial estates behind dikes. Its aim is to assess how rice exports from the delta plain can persist under the combined pressure of monsoon river floods and storm surge and land subsidence from groundwater use, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for manufacturing and logistics and canal communities and fisheries. Formal protection alone is insufficient. Outcomes depend on combining floodway protection and retention areas with groundwater control and piped supply, sustained over ecological timescales and judged by flood extent-duration, subsidence and saltwater intrusion front. The central tension is that protecting the core can push floodwater onto the farms and factories that feed it. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which industrial estates flooded with national supply-chain effects gives way to poor districts flooded longer than protected cores. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "mekong delta",
-        "land subsidence",
-        "sediment starvation",
-        "sea-level rise",
-        "groundwater",
-        "delta adaptation"
+        "delta capital of canals and floodwalls",
+        "bangkok on the lower chao phraya river in thailand",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "flood extent-duration, subsidence"
       ],
-      "code": "WksgkPanxhmh"
+      "code": "ubYWQ5Tx85Ma"
     }
   ],
   "rejected": [
     {
-      "file": "andean-glacier-retreat-peru-dry-season-water-security.json",
+      "file": "athens-heat-island-urban.json",
       "reasons": [
-        "title too similar to published 'glacier-retreat-andean-water-supply' (title word overlap 70%/54%, must be under 50%; shared words: ['and', 'dry', 'glacier', 'in', 'retreat', 'season', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'geography', 'heat', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: andean-glacier-retreat-peru-dry-season-water-security | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'glacier-retreat-andean-water-supply' (title word overlap 70%/54%, must be under 50%; shared words: ['and', 'dry', 'glacier', 'in', 'retreat', 'season', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: athens-heat-island-urban | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'geography', 'heat', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91877,
+  "batch_inbox_bytes": 87038,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WksgkPanxhmh"
+    "Dragonfly-ubYWQ5Tx85Ma"
   ]
 }
