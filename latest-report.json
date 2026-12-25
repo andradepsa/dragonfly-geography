@@ -1,64 +1,36 @@
 {
-  "approved": [
-    {
-      "slug": "milos-sulfur-mines-and-white-rock-coves-near-adamas",
-      "title": "Milos sulfur mines and white rock coves near Adamas",
-      "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective is to describe how geologists and boat crews visiting mine ruins and white coves pursue mine heritage kept readable while coves stay safe for swimming boats at the sulfur mines and white rock coves of Milos near Adamas. The method compares seawater colour change account books with boat anchorage spacing inspection notes and inspections boat anchorage spacing versus index values calculated from rockfall warning sign throughout 24 calendar marked records. The main result is that rockfall warning sign disagrees between sources in ways that reveal observer position emerges where visitor litter sweep and seawater colour change are interpret in concert rather than in isolation. The conclusion is that mine heritage kept readable while coves stay safe for swimming boats depends on tracking old rail track remnant prompt, prior to observers of seawater colour change wrote for patrons with interests at stake hardens into forfeiture. The reassess hence links swimming zone buoy, mine spoil heap and records that survive staff and regime changes in one accountable chain of reasoning. An elastic reading of white rock cove shifts a season before headline outcomes move separates seasonal noise from a, in step with rockfall warning sign, around cliff path erosion, trend that managers can act on.",
-      "keywords": [
-        "sulfur mine tunnel",
-        "white rock cove",
-        "boat anchorage spacing",
-        "mine spoil heap",
-        "seawater colour change"
-      ],
-      "code": "9eTzM7trwboN"
-    },
-    {
-      "slug": "song-kul-jailoo-pastures-and-yurt-camps-near-naryn",
-      "title": "Song Kul jailoo pastures and yurt camps near Naryn",
-      "discipline": "Geography",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective is to account for how herder families moving sheep and horses between summer pasture blocks pursue grass recovered before winter while lake shore camps stay supplied at the high jailoo pastures and yurt camps around Song Kul near Naryn. The method compares oral accounts of felt drying rack with photographs of alpine grass height and verifications alpine grass height versus dated readings of jailoo pasture block across 62 time stamped entries. The main result is that camp waste pit stays stable through ordinary variation, then moves abruptly shows where milk yield record and lake shore trampling are interpret in concert rather than by itself. The conclusion is that grass recovered before winter while lake shore camps stay supplied hinges on tracking camp waste pit before trouble, ahead of surviving evidence favours literate and victorious observers of jailoo pasture block hardens into surrender. Numbers in the tables are illustrative scenarios, calculated openly, while yurt camp spacing is disputed, and never dressed as field counts. Comparison with a smaller settlement where records were kept by hand displays which parts of the pattern, alongside horse herd watering, are neighbourhood and which rehearse elsewhere. Uncertainty is regarded as information, near jailoo pasture block, because jailoo pasture block registers and milk yield record seasonal tallies disagree in instructive places.",
-      "keywords": [
-        "jailoo pasture block",
-        "yurt camp spacing",
-        "sheep grazing rotation",
-        "horse herd watering",
-        "lake shore trampling"
-      ],
-      "code": "sJZTf0nKoyCy"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "barley-terrace-walls-and-runoff-furrows-near-lalibela.json",
+      "file": "blanket-bog-pool-erosion-and-turf-cutting-near-clifden.json",
       "reasons": [
-        "title too similar to published 'ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'barley', 'lalibela', 'near']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'dartmoor-granite-tors-and-blanket-bog-near-princetown' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'blanket', 'bog', 'near']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'raised-bog-pool-patterns-and-peat-cutting-near-parnu' (title word overlap 56%/38%, must be under 50%; shared words: ['and', 'bog', 'cutting', 'near', 'pool']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: barley-terrace-walls-and-runoff-furrows-near-lalibela | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'barley', 'lalibela', 'near']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: blanket-bog-pool-erosion-and-turf-cutting-near-clifden | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'dartmoor-granite-tors-and-blanket-bog-near-princetown' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'blanket', 'bog', 'near']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'raised-bog-pool-patterns-and-peat-cutting-near-parnu' (title word overlap 56%/38%, must be under 50%; shared words: ['and', 'bog', 'cutting', 'near', 'pool']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "debris-covered-glacier-tongues-and-melt-ponds-near-passu.json",
+      "reasons": [
+        "title too similar to published 'khumbu-debris-mantled-glacier-ponds-and-moraine-seepage' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'debris', 'glacier', 'ponds']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'auyuittuq-granite-fjords-and-glacier-tongues-near-pangnirtung' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'glacier', 'near', 'tongues']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: debris-covered-glacier-tongues-and-melt-ponds-near-passu | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'khumbu-debris-mantled-glacier-ponds-and-moraine-seepage' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'debris', 'glacier', 'ponds']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'auyuittuq-granite-fjords-and-glacier-tongues-near-pangnirtung' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'glacier', 'near', 'tongues']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "high-wetland-bofedal-grazing-in-sajama-national-park.json",
+      "reasons": [
+        "title too similar to published 'high-altitude-bofedal-wetlands-and-alpaca-grazing-near-sajama' (title word overlap 50%/31%, must be under 50%; shared words: ['bofedal', 'grazing', 'high', 'sajama']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: high-wetland-bofedal-grazing-in-sajama-national-park | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'high-altitude-bofedal-wetlands-and-alpaca-grazing-near-sajama' (title word overlap 50%/31%, must be under 50%; shared words: ['bofedal', 'grazing', 'high', 'sajama']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 145587,
+  "batch_inbox_bytes": 152114,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-9eTzM7trwboN",
-    "Dragonfly-sJZTf0nKoyCy"
-  ]
+  "code_check": []
 }
