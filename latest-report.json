@@ -1,94 +1,44 @@
 {
   "approved": [
     {
-      "slug": "hay-barns-raised-stone-caps-mountain-meadows",
-      "title": "Hay barns raised on stone caps in mountain meadows",
+      "slug": "glasgow-clyde-postindustrial-waterfront",
+      "title": "Glasgow Clyde Waterfront and Post-Industrial River Regeneration",
       "discipline": "Geography",
-      "bncc": "EM13CHS204",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:40:00Z",
-      "published_long": "25 December 2026, 22:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine hay barns raised on stone caps in mountain meadows. The method reviews vernacular architecture, mountain farming and landscape history, then applies a declared protocol to a composite case built from published evidence. The result is that stone caps solve several problems at once: damp, rodents, snow load and uneven ground. Evidence shows that barn placement maps meadow ownership, mowing order and winter feeding routes. Findings also show that abandonment of barns signals changing labour, not simply changing taste. The conclusion is that hay barns, stone caps and mountain meadows should be studied together, because small farm buildings organise whole seasonal landscapes. This contribution offers a new framework for reading vernacular structures as working landscape infrastructure. The analysis also compares neighbouring cases, historical change and present pressures, showing how vernacular architecture interacts with labour, memory, authority and material constraint in everyday practice. Readers should therefore treat the scene as evidence about institutions, livelihoods and belonging, not as a picturesque survival from a vanished past.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the post-industrial river city of Glasgow on the River Clyde in Scotland, where former shipyard quays, new housing and museums along a recovering tidal river. Its aim is to assess how waterfront housing and culture can persist under the combined pressure of deindustrialisation and population loss and river flooding and contaminated land, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for river ecology recovery and shipbuilding heritage. Formal protection alone is insufficient. Outcomes depend on combining community-led regeneration with affordable housing with flood-resilient waterfront design, sustained over ecological timescales and judged by vacant land area, life expectancy gaps and flood incidents. The central tension is that a river can recover ecologically faster than the districts that depended on its industry. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which regeneration bypassing deprived neighbourhoods gives way to flood risk on low quays. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "hay barn",
-        "mountain meadow",
-        "vernacular architecture",
-        "seasonal farming",
-        "stone cap"
+        "post-industrial river city",
+        "glasgow on the river clyde in scotland",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "vacant land area, life expectancy gaps"
       ],
-      "code": "OYSWAlMz5Mes"
-    },
-    {
-      "slug": "pollarded-willows-mark-floodplain-ditch-boundaries",
-      "title": "Pollarded willows mark floodplain ditch boundaries",
-      "discipline": "Geography",
-      "bncc": "EM13CHS205",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:40:00Z",
-      "published_long": "25 December 2026, 22:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine pollarded willows marking floodplain ditch boundaries. The method reviews waterscape studies, tree tenure and floodplain management, then applies a declared protocol to a composite case built from published evidence. The result is that pollarded willows work simultaneously as boundary markers, fodder sources, bank stabilisers and habitat. Evidence shows that cutting cycles encode ownership and obligation along shared ditches. Findings also show that removing willows for drainage efficiency can increase bank erosion and boundary disputes. The conclusion is that pollarded willows, ditches and floodplains should be studied together, because living markers govern water landscapes differently from fences or posts. This contribution offers a new framework for reading trees as territorial infrastructure. The analysis also compares neighbouring cases, historical change and present pressures, showing how living boundaries interacts with labour, memory, authority and material constraint in everyday practice. Readers should therefore treat the scene as evidence about institutions, livelihoods and belonging, not as a picturesque survival from a vanished past.",
-      "keywords": [
-        "pollarded willow",
-        "floodplain",
-        "ditch boundary",
-        "waterscape",
-        "tree tenure"
-      ],
-      "code": "WfjmvHuOPElu"
-    },
-    {
-      "slug": "reindeer-corral-fences-move-lichen-pastures",
-      "title": "Reindeer corral fences move across lichen pastures",
-      "discipline": "Geography",
-      "bncc": "EM13CHS201",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:40:00Z",
-      "published_long": "25 December 2026, 22:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine reindeer corral fences moving across lichen pastures. The method reviews seasonal mobility, common-pool governance and northern livelihood studies, then applies a declared protocol to a composite case built from published evidence. The result is that movable fences protect slow-growing lichen by spreading trampling and grazing pressure in time. Evidence shows that corral placement balances herd handling, pasture recovery and relations between neighbouring herding groups. Findings also show that fixed infrastructure can damage the very pasture it was built to manage. The conclusion is that reindeer, corral fences and lichen pastures should be studied together, because mobility is a governance technology in northern landscapes. This contribution offers a new framework for reading fences as temporary, negotiated instruments rather than permanent boundaries. The analysis also compares neighbouring cases, historical change and present pressures, showing how seasonal mobility interacts with labour, memory, authority and material constraint in everyday practice. Readers should therefore treat the scene as evidence about institutions, livelihoods and belonging, not as a picturesque survival from a vanished past.",
-      "keywords": [
-        "reindeer herding",
-        "lichen pasture",
-        "seasonal mobility",
-        "corral fence",
-        "northern livelihoods"
-      ],
-      "code": "Fz9u7JLewQO7"
+      "code": "HcICmuZoaBcX"
     }
   ],
   "rejected": [
     {
-      "file": "geography-desertification-migration-tutoring-programmes-concepts-and-misconceptions-19.json",
+      "file": "hamburg-elbe-port-tidal.json",
       "reasons": [
-        "title too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (title word overlap 75%/60%, must be under 50%; shared words: ['and', 'concepts', 'in', 'migration', 'misconceptions', 'programmes']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'green-infrastructure-stormwater-cities' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'management', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-desertification-migration-tutoring-programmes-concepts-and-misconceptions-19 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (title word overlap 75%/60%, must be under 50%; shared words: ['and', 'concepts', 'in', 'migration', 'misconceptions', 'programmes']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-rivers-migration-secondary-schools-concepts-and-misconceptions-21.json",
-      "reasons": [
-        "title too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'migration', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-rivers-migration-secondary-schools-concepts-and-misconceptions-21 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'migration', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hamburg-elbe-port-tidal | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'green-infrastructure-stormwater-cities' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'management', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 237711,
+  "batch_inbox_bytes": 83950,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OYSWAlMz5Mes",
-    "Dragonfly-WfjmvHuOPElu",
-    "Dragonfly-Fz9u7JLewQO7"
+    "Dragonfly-HcICmuZoaBcX"
   ]
 }
