@@ -1,97 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "bus-stop-benches-turn-away-afternoon-sun-avenue",
-      "title": "Bus stop benches turn away from afternoon sun along one avenue",
-      "discipline": "Geography",
-      "bncc": "EM13CHS206",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:51:00Z",
-      "published_long": "25 December 2026, 22:51 UTC (GMT)",
-      "abstract": "The objective of this review is to examine bus stop benches that turn away from afternoon sun along one avenue and to ask how orientation distributes comfort among people who wait. The method reviews urban microclimate, street design and the geography of waiting, then applies a declared protocol to bench angles, shadow traces and passenger counts across hot afternoons. The result is that a rotated bench can cut radiant exposure sharply, yet stops facing traffic for safety often bake their users while shaded stops feel unsafe after dark. Evidence shows waiting time multiplies every degree of exposure, so infrequent buses convert design flaws into health risks. The conclusion is that bench orientation, shade planting and service frequency must be planned together rather than by separate departments. Therefore avenue audits should record shadow at waiting hours and publish exposure beside timetables. This contribution offers a new framework linking bench angle, sun path, waiting and dignity in one account. It is an original advance because it follows a turned bench until large questions of climatic justice become testable.",
-      "keywords": [
-        "bus stop benches",
-        "afternoon sun",
-        "urban microclimate",
-        "waiting time",
-        "street design"
-      ],
-      "code": "sUENpSRDRL5l"
-    },
-    {
-      "slug": "schoolchildren-count-mango-trees-walk-to-class",
-      "title": "Schoolchildren count mango trees along the walk to class",
-      "discipline": "Geography",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:50:00Z",
-      "published_long": "25 December 2026, 22:50 UTC (GMT)",
-      "abstract": "The objective of this review is to examine schoolchildren who count mango trees along the walk to class and to ask what counting does to a route children already know by taste, shade and season. The method reviews cartographic language, phenology and child geography, then applies a declared protocol to route tallies, flowering notes and harvest memories gathered across one school term. The result is that counting turns a familiar walk into a legible transect, yet the tally hides ownership, permission and the right to pick fruit that children negotiate daily. Evidence shows flowering order along the route predicts harvest disputes better than tree totals alone. The conclusion is that school mapping should record access and season beside location, so a mango tree is mapped as a relationship and not only a point. Therefore teachers should pair tallies with permission notes and return maps to the households whose trees were counted. This contribution offers a new framework linking count, canopy, season and permission in one account. It is an original advance because it follows a child tally until large questions of cartographic authority become testable.",
-      "keywords": [
-        "mango trees",
-        "school route",
-        "cartographic language",
-        "phenology",
-        "children mapping"
-      ],
-      "code": "CjviG6YjGrhI"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "geography-climate-borders-peer-mentoring-assessment-and-feedback-29.json",
-      "reasons": [
-        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-climate-borders-peer-mentoring-assessment-and-feedback-29 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-globalisation-migration-family-learning-assessment-and-feedback-27.json",
-      "reasons": [
-        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 71%/50%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in', 'migration']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-globalisation-migration-family-learning-assessment-and-feedback-27 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 71%/50%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in', 'migration']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-hydrography-borders-vocational-training-assessment-and-feedback-31.json",
-      "reasons": [
-        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-hydrography-borders-vocational-training-assessment-and-feedback-31 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-regionalisation-migration-science-fairs-assessment-and-feedback-28.json",
-      "reasons": [
-        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 71%/50%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in', 'migration']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-regionalisation-migration-science-fairs-assessment-and-feedback-28 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 71%/50%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in', 'migration']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-urbanisation-borders-examination-preparation-assessment-and-feedback-32.json",
-      "reasons": [
-        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-urbanisation-borders-examination-preparation-assessment-and-feedback-32 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 333876,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-sUENpSRDRL5l",
-    "Dragonfly-CjviG6YjGrhI"
-  ]
+  "code_check": []
 }
