@@ -1,123 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "caspian-sea-shrinkage-salinity-fisheries-coastal-settlements",
-      "title": "Caspian Sea Shrinkage, Salinity, Fisheries and Coastal Settlements",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:08:03Z",
-      "published_long": "24 December 2026, 21:08 UTC (GMT)",
-      "abstract": "The Caspian Sea, the world's largest inland water body, is shrinking as evaporation outpaces river inflow in a warming climate. The objective of this review is to explain how shrinkage, rising salinity and changing fisheries affect coastal settlements around the Caspian Sea. The method synthesises hydrology, marine ecology and regional studies, comparing Volga inflow variation, northern shallow shelf exposure and sturgeon fishery decline. The result shows that falling levels strand ports and wetlands in the shallow north, concentrate pollutants and salt, and compound overfishing and dam effects on migratory fish. Five littoral states share the consequences without a single management authority. The conclusion is that adaptation needs joint level monitoring, fishery restraint and coastal planning for continued decline. This novel framework contributes a basin-first route to Caspian coastal resilience. Attention to evaporation minus inflow balance, Volga river discharge and northern shelf exposure helps fishing communities avoid ports becoming unusable while pursuing coordinated level monitoring and recovering fish stocks across the shallow northern Caspian and comparable settings, where sea level gauge records provide visible evidence of progress over time.",
-      "keywords": [
-        "Caspian Sea",
-        "sea level decline",
-        "salinity",
-        "fisheries",
-        "coastal settlements"
-      ],
-      "code": "3qrzh6N99K10"
-    },
-    {
-      "slug": "danube-delta-wetland-sedimentation-fisheries-livelihoods-romania",
-      "title": "Danube Delta Wetland Sedimentation and Fisheries Livelihoods in Romania",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:14:06Z",
-      "published_long": "24 December 2026, 21:14 UTC (GMT)",
-      "abstract": "The Danube Delta is built by sediment, yet dams upstream and channels cut through its wetlands have changed where that sediment settles and where fish can breed. The objective of this review is to explain how sedimentation change affects fisheries livelihoods in the Romanian delta and how management should respond. The method synthesises geomorphology, fisheries research and rural livelihood studies, comparing channel engineering, lake isolation and reed-bed dynamics. The result shows that villages lose income less from total sediment decline than from its redistribution, because blocked connections starve nursery lakes while navigation channels deepen. The conclusion is that restoration should reopen priority connections, pay fishers for monitoring and sequence dredging around spawning seasons. This novel framework contributes a connectivity-first route from channel engineering to living delta livelihoods. Attention to sediment supply, channel connectivity and nursery lakes helps local farmers avoid blocking lake connections while pursuing stable fish catches and reconnected nursery lakes across delta villages and comparable settings, where catch per unit effort provide visible evidence of progress over time.",
-      "keywords": [
-        "Danube Delta",
-        "sedimentation",
-        "wetlands",
-        "fisheries livelihoods",
-        "Romania"
-      ],
-      "code": "0FyzVWLnuD58"
-    },
-    {
-      "slug": "ethiopian-highlands-soil-erosion-terraces-livelihoods",
-      "title": "Ethiopian Highlands Soil Erosion, Terraces and Rural Livelihoods",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:08:03Z",
-      "published_long": "24 December 2026, 21:08 UTC (GMT)",
-      "abstract": "The Ethiopian highlands feed tens of millions of people while losing soil from steep cultivated slopes. The objective of this review is to explain how soil erosion, terracing and rural livelihoods interact across the Ethiopian highlands. The method synthesises geomorphology, agronomy and development studies, comparing watershed programmes, indigenous stone terraces and community labour mobilisation. The result shows that terraces and bunds cut erosion and raise yields where maintenance, tenure security and fodder alternatives align, but structures decay quickly when households gain little or grazing pressure stays unmanaged. Erosion is simultaneously a physical process and a livelihood negotiation. The conclusion is that restoration should sequence slope treatment with livestock, fuel and income options, monitored at watershed scale. This novel framework contributes a livelihood-first route to durable soil conservation in the Ethiopian highlands. Attention to sheet and gully erosion, stone bund construction and soil bund maintenance helps smallholder farmers avoid structures decaying without maintenance while pursuing reduced soil loss and higher crop yields across steep cultivated slopes and comparable settings, where soil loss plot measurements provide visible evidence of progress over time.",
-      "keywords": [
-        "Ethiopian highlands",
-        "soil erosion",
-        "terraces",
-        "livelihoods",
-        "land restoration"
-      ],
-      "code": "VQGjOGrgbQyY"
-    },
-    {
-      "slug": "vertical-exaggeration-trail-profiles-slope-readers-see",
-      "title": "Vertical exaggeration in trail profiles and the slope readers think they see",
-      "discipline": "Geography",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:03:00Z",
-      "published_long": "25 December 2026, 17:03 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how vertical exaggeration in trail profiles shapes the slope readers think they see, and how that visual impression can mislead decisions about effort, safety and accessible viewpoint design. The method is a structured analysis of cartographic design, map communication and relief representation research, combined with worked slope calculations at several exaggeration factors. The evidence reviewed shows that stretching the vertical axis multiplies apparent gradient angles in a nonlinear way, so a gentle path can look like a staircase while a genuinely steep pitch can be hidden by a compressed profile. Readers who ignore axis scales judge steepness from the drawn line rather than from rise over distance, and that error grows when profiles are cropped, smoothed or compared across unlike scales. The conclusion is that every trail profile should state its exaggeration factor, print true gradient values for key segments and offer an unexaggerated inset, contributing a replicable reading skill for geography classes, trail managers and visitors planning a route.",
-      "keywords": [
-        "vertical exaggeration",
-        "trail profile",
-        "slope gradient",
-        "cartographic scale",
-        "accessible viewpoint",
-        "map reading"
-      ],
-      "code": "SgaUPN2tVUNU"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "amazon-rainfall-recycling-deforestation-tipping-risk.json",
-      "reasons": [
-        "title too similar to published 'amazon-dieback-tipping-point-rainfall-recycling' (title word overlap 75%/60%, must be under 50%; shared words: ['amazon', 'and', 'deforestation', 'rainfall', 'recycling', 'risk']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: amazon-rainfall-recycling-deforestation-tipping-risk | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'amazon-dieback-tipping-point-rainfall-recycling' (title word overlap 75%/60%, must be under 50%; shared words: ['amazon', 'and', 'deforestation', 'rainfall', 'recycling', 'risk']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "arctic-shipping-northeast-passage-ice-governance-risk.json",
-      "reasons": [
-        "title too similar to published 'arctic-shipping-routes-geopolitics-ice' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'arctic', 'ice', 'shipping']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: arctic-shipping-northeast-passage-ice-governance-risk | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'arctic-shipping-routes-geopolitics-ice' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'arctic', 'ice', 'shipping']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "loess-plateau-erosion-restoration-sediment-yellow-river.json",
-      "reasons": [
-        "title too similar to published 'braided-river-morphodynamics-sediment' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'river', 'sediment']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'river-restoration-dam-removal-ecology' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'restoration', 'river']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'loess-gully-erosion-and-check-dams-on-the-chinese-loess-plateau' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'erosion', 'loess', 'plateau', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: loess-plateau-erosion-restoration-sediment-yellow-river | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'braided-river-morphodynamics-sediment' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'river', 'sediment']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'river-restoration-dam-removal-ecology' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'restoration', 'river']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'loess-gully-erosion-and-check-dams-on-the-chinese-loess-plateau' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'erosion', 'loess', 'plateau', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 371036,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-3qrzh6N99K10",
-    "Dragonfly-0FyzVWLnuD58",
-    "Dragonfly-VQGjOGrgbQyY",
-    "Dragonfly-SgaUPN2tVUNU"
-  ]
+  "code_check": []
 }
