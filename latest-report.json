@@ -1,56 +1,58 @@
 {
   "approved": [
     {
-      "slug": "coffee-pulp-compost-returns-hillside-plots-harvest",
-      "title": "Coffee pulp compost returns to hillside plots after the harvest",
+      "slug": "helsinki-archipelago-urban-coast",
+      "title": "Helsinki Archipelago Coast and Growth of a Northern Capital",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:53:00Z",
-      "published_long": "25 December 2026, 22:53 UTC (GMT)",
-      "abstract": "The objective of this review is to examine coffee pulp compost that returns to hillside plots after the harvest and to ask what a residue reveals about a commodity chain. The method reviews political ecology, soil science and value chain research, then applies a declared protocol to pulp flows, compost pits and plot yields across one harvest cycle. The result is that returning pulp closes a nutrient loop and cuts fertiliser costs, yet labour for hauling compost uphill falls on households least able to spare it. Evidence shows plots receiving compost held moisture longer through dry weeks, while pulp dumped in streams exported fertility and pollution together. The conclusion is that buyers who claim sustainable coffee should finance compost labour and transport, not only certify beans. Therefore cooperatives should price residue return inside contracts. This contribution offers a new framework linking pulp, slope, labour and value in one account. It is an original advance because it follows a discarded husk until large questions of chain justice become testable.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the archipelago capital with former port districts of Helsinki among islands and bays on the Gulf of Finland, where island ferries, harbour basins and new districts on former cargo quays. Its aim is to assess how public access to islands and shore can persist under the combined pressure of sea-level rise combined with land uplift and housing demand and prices, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for compact transit-oriented districts and coastal bird habitat. Formal protection alone is insufficient. Outcomes depend on combining waterfront districts with affordable quotas and flood design with nutrient reduction in the gulf, sustained over ecological timescales and judged by shoreline public access, housing affordability and gulf nutrient levels. The central tension is that land uplift lifts the coast while sea-level rise and housing markets push the other way. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which waterfront housing unaffordability gives way to algal blooms limiting recreation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "coffee pulp",
-        "compost",
-        "hillside plots",
-        "nutrient cycle",
-        "commodity chain"
+        "archipelago capital with former port districts",
+        "helsinki among islands and bays on the gulf of finland",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "shoreline public access, housing affordability"
       ],
-      "code": "r96BxgxlEVpJ"
+      "code": "pjQQLmHlIqOY"
     },
     {
-      "slug": "ferry-queue-ropes-redraw-riverbank-border-dry-season",
-      "title": "Ferry queue ropes redraw a riverbank border every dry season",
+      "slug": "istanbul-seismic-urban-renewal",
+      "title": "Istanbul Seismic Risk and Urban Renewal across the Bosphorus",
       "discipline": "Geography",
-      "bncc": "EM13CHS204",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:52:00Z",
-      "published_long": "25 December 2026, 22:52 UTC (GMT)",
-      "abstract": "The objective of this review is to examine ferry queue ropes that redraw a riverbank border every dry season and to ask how a temporary line governs access when the river falls. The method reviews territoriality, border studies and riverine livelihoods, then applies a declared protocol to rope positions, queue orders and landing disputes across one dry season. The result is that ropes allocate far more than boarding order, since they sort traders, patients, students and officials into ranked claims on a shrinking bank. Evidence shows the rope line moves with water level, so the border is a seasonal practice rather than a fixed line on a map. The conclusion is that landing governance should recognise rope keepers, publish priority rules and protect emergency crossing. Therefore municipalities sharing a ferry should audit queue fairness as water falls. This contribution offers a new framework linking rope, queue, season and jurisdiction in one account. It is an original advance because it follows a movable rope until large questions of border making become testable.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the seismic strait metropolis near the North Anatolian Fault of Istanbul on both shores of the Bosphorus in Türkiye, where dense apartment districts, historic peninsula and bridges linking Europe and Asia. Its aim is to assess how heritage of two continents can persist under the combined pressure of a major Marmara earthquake scenario and vulnerable mid-rise concrete stock, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for port and strait trade and neighbourhood social networks. Formal protection alone is insufficient. Outcomes depend on combining risk-based retrofitting prioritised by vulnerability with tenant protection in renewal areas, sustained over ecological timescales and judged by buildings assessed, retrofits completed and displacement after renewal. The central tension is that making buildings safer can make neighbourhoods unaffordable for the people most at risk. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which building collapse concentrated in poor districts gives way to renewal as gentrification. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "ferry queue",
-        "riverbank border",
-        "dry season",
-        "territoriality",
-        "river crossing"
+        "seismic strait metropolis near the North Anatolian Fault",
+        "istanbul on both shores of the bosphorus in türkiye",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "buildings assessed, retrofits completed"
       ],
-      "code": "XZqhjpvcUb8d"
+      "code": "StTCrEplVHF1"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88689,
+  "batch_inbox_bytes": 85236,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-r96BxgxlEVpJ",
-    "Dragonfly-XZqhjpvcUb8d"
+    "Dragonfly-pjQQLmHlIqOY",
+    "Dragonfly-StTCrEplVHF1"
   ]
 }
