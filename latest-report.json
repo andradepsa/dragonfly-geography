@@ -1,12 +1,50 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "great-salt-lake-shrinkage-dust-exposure-migratory-bird-habitat",
+      "title": "Great Salt Lake Shrinkage, Dust Exposure and Migratory Bird Habitat",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:14:06Z",
+      "published_long": "24 December 2026, 21:14 UTC (GMT)",
+      "abstract": "Great Salt Lake has shrunk as tributary water is diverted to farms and cities, exposing lakebed that wind can lift into dust over nearby communities. The objective of this review is to explain how lake shrinkage links dust exposure and migratory bird habitat and how management should respond. The method synthesises hydrology, atmospheric science and ecology, comparing inflow diversion, salinity change and shoreline habitat loss. The result shows that the same falling level drives both hazards, because exposed playa feeds dust storms while shrinking wetlands remove feeding grounds for millions of migrating birds. The conclusion is that policy should set a minimum lake elevation, lease water back from agriculture and treat dust and habitat as one budget. This novel framework contributes an elevation-first route from water accounting to breathable air and living shorelines. Attention to tributary diversion, lake elevation and exposed playa helps local farmers avoid diverting inflows without limits while pursuing stable lake elevation and reduced dust exposure across lake shoreline wetlands and comparable settings, where lake elevation records provide visible evidence of progress over time.",
+      "keywords": [
+        "Great Salt Lake",
+        "dust exposure",
+        "migratory birds",
+        "water diversion",
+        "Utah"
+      ],
+      "code": "odYholiZFrUn"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "okavango-delta-flood-timing-wildlife-movement-tourism-economies.json",
+      "reasons": [
+        "title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'economies', 'tourism']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: okavango-delta-flood-timing-wildlife-movement-tourism-economies | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'economies', 'tourism']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "patagonian-steppe-overgrazing-wind-erosion-sheep-ranching-decline.json",
+      "reasons": [
+        "title too similar to published 'patagonian-steppe-wind-erosion' (title word overlap 71%/45%, must be under 50%; shared words: ['erosion', 'patagonian', 'sheep', 'steppe', 'wind']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: patagonian-steppe-overgrazing-wind-erosion-sheep-ranching-decline | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'patagonian-steppe-wind-erosion' (title word overlap 71%/45%, must be under 50%; shared words: ['erosion', 'patagonian', 'sheep', 'steppe', 'wind']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 161969,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-odYholiZFrUn"
+  ]
 }
