@@ -1,12 +1,95 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "bogota-sabana-urban-wetlands",
+      "title": "Bogotá Sabana Wetlands and Urban Expansion on a High Andean Plain",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the high Andean plain capital with remnant wetlands of Bogotá and its sabana wetlands in Colombia, where transmilenio corridors, wetland parks and housing estates pressing on former lakebeds. Its aim is to assess how flood regulation and bird habitat in urban wetlands can persist under the combined pressure of wetland filling for housing and roads and flooding where drainage was severed, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for affordable housing and regional food production on the sabana. Formal protection alone is insufficient. Outcomes depend on combining wetland restoration as flood infrastructure with compact transit-oriented growth, sustained over ecological timescales and judged by wetland area and connectivity, flood incidents and commute times. The central tension is that the wetlands are treated as vacant land although they drain the city. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which wetland fragmentation and water quality decline gives way to flood risk transferred to new estates. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "high Andean plain capital with remnant wetlands",
+        "bogotá and its sabana wetlands in colombia",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "wetland area"
+      ],
+      "code": "vHTeE3reDulW"
+    },
+    {
+      "slug": "bordeaux-garonne-estuary-urban",
+      "title": "Bordeaux Garonne Estuary, Wine Landscapes and Flood Risk",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the estuary wine capital with tidal river of Bordeaux on the Garonne River and Gironde estuary in France, where wine chateaux, tidal bore and regenerated quays along a muddy estuary. Its aim is to assess how wine economy and heritage can persist under the combined pressure of tidal flooding and sea-level rise and vineyard water stress and pesticide runoff, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for estuary wetlands and migratory fish and tram-led compact growth. Formal protection alone is insufficient. Outcomes depend on combining wetland and floodplain restoration with vineyard agroecology, sustained over ecological timescales and judged by flood incidents, estuary oxygen levels and vineyard area. The central tension is that the estuary that made the wine trade now tests the city with its tides. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which flood risk to low districts and vineyards gives way to estuary turbidity and oxygen stress. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "estuary wine capital with tidal river",
+        "bordeaux on the garonne river and gironde estuary in france",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "flood incidents, estuary oxygen levels"
+      ],
+      "code": "HwKr0GTVJ1yG"
+    },
+    {
+      "slug": "river-basin-governance-transboundary-water-conflict-cooperation",
+      "title": "Governing transboundary rivers: cooperation, power and conflict over shared water",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T20:53:26Z",
+      "published_long": "24 December 2026, 20:53 UTC (GMT)",
+      "abstract": "Rivers crossing borders create shared dependence and political tension over dams, irrigation, floods and ecosystems. The objective of this review is to explain how transboundary river governance produces cooperation or conflict among riparian states and communities. The method compares treaty research, hydro-politics, international water law and basin case studies across Africa, Asia, Europe and the Americas. The result is that cooperation grows where data sharing, joint institutions, benefit sharing and dispute procedures reduce uncertainty, even under power asymmetry. Conflict risk rises with unilateral dam building, drought, secret data and exclusion of local users. The conclusion is that durable governance must join equitable allocation, ecosystem flows, transparent monitoring and adaptive treaties. This contribution offers a novel framework linking power, institutions, data transparency, benefit sharing and climate variability in transboundary river basins. It also shows why technical cooperation fails when legitimacy, livelihoods and historical grievances are treated as secondary. Basin histories, flow records and local livelihood evidence are essential alongside treaties, diplomacy and hydrological modelling.",
+      "keywords": [
+        "transboundary rivers",
+        "water governance",
+        "hydro-politics",
+        "river basin cooperation",
+        "water conflict"
+      ],
+      "code": "SGUx1KHouqnr"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "permafrost-thaw-infrastructure-risk-arctic-settlements.json",
+      "reasons": [
+        "title too similar to published 'permafrost-thaw-infrastructure-arctic' (title word overlap 75%/46%, must be under 50%; shared words: ['and', 'arctic', 'in', 'infrastructure', 'permafrost', 'thaw']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: permafrost-thaw-infrastructure-risk-arctic-settlements | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'permafrost-thaw-infrastructure-arctic' (title word overlap 75%/46%, must be under 50%; shared words: ['and', 'arctic', 'in', 'infrastructure', 'permafrost', 'thaw']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "urban-sprawl-farmland-loss-food-security-periurban-africa.json",
+      "reasons": [
+        "title too similar to published 'ecommerce-warehouses-logistics-sprawl' (title word overlap 55%/32%, must be under 50%; shared words: ['and', 'at', 'edge', 'sprawl', 'the', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'peri-urban-agriculture-food-security' (title word overlap 71%/31%, must be under 50%; shared words: ['and', 'food', 'peri', 'security', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: urban-sprawl-farmland-loss-food-security-periurban-africa | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'ecommerce-warehouses-logistics-sprawl' (title word overlap 55%/32%, must be under 50%; shared words: ['and', 'at', 'edge', 'sprawl', 'the', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'peri-urban-agriculture-food-security' (title word overlap 71%/31%, must be under 50%; shared words: ['and', 'food', 'peri', 'security', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 243636,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-vHTeE3reDulW",
+    "Dragonfly-HwKr0GTVJ1yG",
+    "Dragonfly-SGUx1KHouqnr"
+  ]
 }
