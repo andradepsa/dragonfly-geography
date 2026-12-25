@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "charcoal-sacks-weighed-roadside-depot-city-barbecue-shops",
-      "title": "Charcoal sacks weighed at a roadside depot before city barbecue shops",
+      "slug": "fence-line-moved-riverbank-collapse-two-cattle-farms",
+      "title": "A fence line moved after riverbank collapse between two cattle farms",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
+      "bncc": "EM13CHS204",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T21:40:00Z",
       "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine charcoal sacks weighed at a roadside depot before they reach city barbecue shops. The method reviews political ecology, forest livelihood research and commodity chain analysis, then applies a declared protocol to a composite charcoal route. The result is that scales, sack sizes and credit relations together decide who profits from forest carbon burned for urban leisure. Evidence shows that a few kilograms lost at the depot scale can erase a producer margin earned over weeks in the kiln. The conclusion is that charcoal policy should start at the scale, where value and suspicion concentrate. Therefore buyers should publish weights, prices and wood sources for every sack. This contribution offers a new framework for reading a depot scale as a geography of fairness. Smoke rises in the city, but the bargain is struck beside the road. Reading charcoal sacks weighed at a roadside depot before city barbecue shops closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "abstract": "The objective of this review is to examine a fence line moved after riverbank collapse between two cattle farms on a bending river. The method reviews border studies, fluvial geomorphology and rural property research, then applies a declared protocol to a composite farm boundary. The result is that erosion, grazing access and neighbourly trust together decide where a fence can stand when the river keeps moving. Evidence shows that a straight line on a title map becomes a negotiation once posts fall into the current. The conclusion is that moving rivers need moving boundary agreements, recorded before conflict hardens. Therefore surveyors should map erosion rates, riparian buffers and shared watering points with both farms present. This contribution offers a new framework for reading fences as temporary agreements with a river. The posts are new, but the argument they settle is older than either farm. Reading a fence line moved after riverbank collapse between two cattle farms closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
       "keywords": [
-        "charcoal sacks",
-        "roadside depot",
-        "barbecue shops",
-        "productive chain",
-        "forest livelihoods"
+        "fence line",
+        "riverbank collapse",
+        "cattle farms",
+        "boundary dispute",
+        "fluvial change"
       ],
-      "code": "5dZVMhh5kx21"
+      "code": "BuaOIRf0fpYU"
+    },
+    {
+      "slug": "night-bus-drivers-marking-flooded-underpasses-shared-phone-map",
+      "title": "Night bus drivers marking flooded underpasses on a shared phone map",
+      "discipline": "Geography",
+      "bncc": "EM13CHS106",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine night bus drivers marking flooded underpasses on a shared phone map during heavy rain. The method reviews cartography, volunteered geographic information and urban mobility research, then applies a declared protocol to a composite night network. The result is that timestamped pins, driver comments and detour choices together form a living flood map that official charts rarely match. Evidence shows that drivers trust recent marks from colleagues more than static warnings, because water depth changes within one shift. The conclusion is that shared phone maps should be governed with drivers, not merely extracted from them. Therefore transport agencies should record underpass flooding at night, protect driver data and fund drainage where pins repeatedly cluster. This contribution offers a new framework for reading informal cartography as safety infrastructure. A pin dropped at midnight can reroute a bus, protect passengers and reveal a drainage failure before morning. Reading night bus drivers marking flooded underpasses on a shared phone map closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "keywords": [
+        "flooded underpass",
+        "night bus",
+        "shared phone map",
+        "cartographic language",
+        "urban mobility"
+      ],
+      "code": "3loMaRS3P5mq"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 52445,
+  "batch_inbox_bytes": 102089,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-5dZVMhh5kx21"
+    "Dragonfly-BuaOIRf0fpYU",
+    "Dragonfly-3loMaRS3P5mq"
   ]
 }
