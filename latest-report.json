@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "atlas-mountains-snowpack-water-security-morocco",
-      "title": "Atlas Mountains Snowpack and Water Security in Morocco",
+      "slug": "galapagos-invasive-species-island-ecosystems-tourism-ecuador",
+      "title": "Galapagos Invasive Species Island Ecosystems and Tourism in Ecuador",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
@@ -10,63 +10,34 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:33:00Z",
       "published_long": "24 December 2026, 21:33 UTC (GMT)",
-      "abstract": "Snow falling on Morocco Atlas Mountains melts into rivers feeding dams, irrigation plains and cities, yet warming winters and variable rainfall make snowpack an unreliable reservoir. The objective of this review is to explain how Atlas snowpack supports water security and how adaptation should respond. The method synthesises mountain hydrology, climate research and irrigation studies, comparing snow cover records, dam storage and groundwater pumping across basins. The result shows that earlier melt and longer dry seasons strain irrigation schedules designed for steadier flows, while groundwater buffers hide decline. The conclusion is that policy should monitor snowpack closely, modernise irrigation and govern groundwater pumping. This novel framework contributes a timing-first route from mountain snow to honest national water planning. Attention to seasonal snow accumulation, melt timing shifts and dam storage dependence helps local farmers avoid assuming historical melt timing while pursuing monitored snowpack change and modernised irrigation systems across high Atlas snowfields and comparable settings, where snow cover mapping provide visible evidence of progress over time.",
+      "abstract": "Goats, rats, blackberry and introduced ants reached the Galapagos with settlers and cargo, threatening tortoises, finches and plants that evolved without such pressures, while tourism funds protection and moves seeds between islands. The objective of this review is to explain how invasive species alter Galapagos island ecosystems and how tourism management should respond. The method synthesises island biogeography, invasion ecology and tourism research, comparing eradication campaigns, biosecurity inspection and visitor movement across inhabited and uninhabited islands. The result shows that eradication succeeds on smaller islands yet reinvasion through cargo and inter island travel erodes gains without permanent biosecurity. The conclusion is that policy should fund inspection, control inter island movement and direct tourism revenue to prevention. This novel framework contributes a prevention-first route from eradication victories to durable island protection. Attention to introduced goat grazing, rat predation on nests and invasive plant spread helps local farmers avoid celebrating eradication without prevention while pursuing prevented reinvasion pathways and recovering endemic populations across inhabited island ports and comparable settings, where invasive species inventories provide visible evidence of progress over time.",
       "keywords": [
-        "Atlas Mountains",
-        "snowpack",
-        "water security",
-        "Morocco",
-        "climate adaptation"
+        "Galapagos",
+        "invasive species",
+        "island ecosystems",
+        "tourism",
+        "Ecuador"
       ],
-      "code": "FkdGhgyD5YeL"
-    },
-    {
-      "slug": "carpathian-forest-logging-wolves-rural-livelihoods-romania",
-      "title": "Carpathian Forest Logging Wolves and Rural Livelihoods in Romania",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:33:00Z",
-      "published_long": "24 December 2026, 21:33 UTC (GMT)",
-      "abstract": "Romania Carpathian forests shelter wolves, bears and lynx in some of Europe largest remaining wild woodlands, yet logging roads, restitution disputes and rural poverty press both forest and predators. The objective of this review is to explain how logging, large carnivores and rural livelihoods interact in the Carpathians and how management should respond. The method synthesises forest geography, conservation research and rural studies, comparing protected areas, timber economies and livestock conflict across mountain counties. The result shows that road building fragments habitat faster than harvest volume alone, while compensation and guarding dogs reduce livestock losses. The conclusion is that policy should limit new forest roads, enforce harvest rules and support mountain farmers. This novel framework contributes a road-first route from timber conflict to living mountain forests. Attention to old growth forest stands, logging road fragmentation and wolf pack territories helps local farmers avoid building roads into core forest while pursuing connected forest habitat and enforced harvest rules across old growth forest cores and comparable settings, where forest cover mapping provide visible evidence of progress over time.",
-      "keywords": [
-        "Carpathians",
-        "forest logging",
-        "wolves",
-        "rural livelihoods",
-        "Romania"
-      ],
-      "code": "upXMQzL8aj1d"
+      "code": "JeJ7ABGtgkOL"
     }
   ],
   "rejected": [
     {
-      "file": "socotra-dragon-blood-trees-endemic-forests-island-conservation.json",
+      "file": "fynbos-fire-ecology-plant-diversity-cape-floristic-region.json",
       "reasons": [
-        "title too similar to published 'socotra-dragon-blood-trees-and-fog-capture-on-limestone-plateaus' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'blood', 'dragon', 'socotra', 'trees']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'cape-fynbos-fire-regimes' (title word overlap 55%/38%, must be under 50%; shared words: ['and', 'cape', 'fire', 'floristic', 'fynbos', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: socotra-dragon-blood-trees-endemic-forests-island-conservation | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'socotra-dragon-blood-trees-and-fog-capture-on-limestone-plateaus' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'blood', 'dragon', 'socotra', 'trees']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sundarbans-mangrove-cyclone-protection-tiger-habitat-delta.json",
-      "reasons": [
-        "title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'mangrove', 'protection']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'sundarbans-mangrove-tiger' (title word overlap 62%/38%, must be under 50%; shared words: ['delta', 'habitat', 'in', 'sundarbans', 'tiger']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sundarbans-mangrove-cyclone-protection-tiger-habitat-delta | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'mangrove', 'protection']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'sundarbans-mangrove-tiger' (title word overlap 62%/38%, must be under 50%; shared words: ['delta', 'habitat', 'in', 'sundarbans', 'tiger']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fynbos-fire-ecology-plant-diversity-cape-floristic-region | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cape-fynbos-fire-regimes' (title word overlap 55%/38%, must be under 50%; shared words: ['and', 'cape', 'fire', 'floristic', 'fynbos', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 215073,
+  "batch_inbox_bytes": 109204,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-FkdGhgyD5YeL",
-    "Dragonfly-upXMQzL8aj1d"
+    "Dragonfly-JeJ7ABGtgkOL"
   ]
 }
