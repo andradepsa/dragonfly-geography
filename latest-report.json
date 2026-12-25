@@ -1,20 +1,43 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "unregistered-seasonal-pickers-specialty-coffee-european-cafe",
+      "title": "Unregistered seasonal pickers behind specialty coffee served in a European cafe",
+      "discipline": "Geography",
+      "bncc": "EM13CHS302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how unregistered seasonal pickers stand behind specialty coffee served in a European cafe, and why certification struggles to see them. The method is a structured analysis of commodity chain research, labour geography and certification studies, organised around harvest seasonality, piece rates, subcontracting and the audit calendar that misses peak picking weeks. The result is that the cup price rewards altitude, variety and processing while the hands that strip ripe cherries remain outside contracts, inspections and storytelling. The findings show that audits scheduled outside harvest systematically undercount the workforce that specialty quality depends upon. The conclusion is that traceability which stops at the farm gate reproduces invisibility, and chain governance must follow the harvest calendar instead. This contribution treats the seasonal picker as the missing link between terroir talk in cafes and labour reality on steep harvest slopes during the busiest picking weeks of the year.",
+      "keywords": [
+        "specialty coffee",
+        "seasonal pickers",
+        "commodity chain",
+        "labour registration",
+        "certification"
+      ],
+      "code": "4JDRrC2pYxbg"
+    }
+  ],
   "rejected": [
     {
-      "file": "collective-kitchen-occupied-downtown-building-territory-sustains.json",
+      "file": "drums-street-closure-sacred-territory-candomble-terreiro-festival.json",
       "reasons": [
-        "title too similar to published 'abandoned-building-occupation-collective-kitchen-centre-geography-review' (title word overlap 50%/32%, must be under 50%; shared words: ['an', 'and', 'building', 'collective', 'kitchen', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'candomble-terreiro-sacred-territory-peripheral-neighbourhood-review' (title word overlap 67%/35%, must be under 50%; shared words: ['a', 'candomble', 'in', 'sacred', 'terreiro', 'territory']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: collective-kitchen-occupied-downtown-building-territory-sustains | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'abandoned-building-occupation-collective-kitchen-centre-geography-review' (title word overlap 50%/32%, must be under 50%; shared words: ['an', 'and', 'building', 'collective', 'kitchen', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: drums-street-closure-sacred-territory-candomble-terreiro-festival | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'candomble-terreiro-sacred-territory-peripheral-neighbourhood-review' (title word overlap 67%/35%, must be under 50%; shared words: ['a', 'candomble', 'in', 'sacred', 'terreiro', 'territory']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47246,
+  "batch_inbox_bytes": 94974,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-4JDRrC2pYxbg"
+  ]
 }
