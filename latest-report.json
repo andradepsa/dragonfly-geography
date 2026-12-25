@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "well-diggers-read-ant-trails-choosing-dryland-drilling-spot",
-      "title": "Well diggers read ant trails before choosing a dryland drilling spot",
+      "slug": "geography-population-migration-youth-programmes-concepts-and-misconceptions-14",
+      "title": "Population and Migration in Youth Programmes: Concepts And Misconceptions",
       "discipline": "Geography",
-      "bncc": "EM13CHS206",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:43:00Z",
-      "published_long": "25 December 2026, 21:43 UTC (GMT)",
-      "abstract": "The objective of this review is to examine well diggers reading ant trails before choosing a dryland drilling spot. The method reviews local ecological knowledge, groundwater governance and infrastructure politics, then applies a declared protocol to a composite case built from published evidence. The result is that the ant trail pattern distributes a dry borehole unevenly, while the well digger responds with situated competence that official summaries miss. Evidence shows that a dowsing rod at the dryland field edge makes power, timing and cost visible in ordinary practice. Findings also show that drill beside the mound line is a patterned decision, not mere improvisation, and that reform must start with the soil moisture gradient. The conclusion is that well diggers, ant trails, groundwater should be studied together, because water justice operates through material detail, negotiated rules and unequal exposure to salty water. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
+      "published_at": "2026-12-25T03:00:00Z",
+      "published_long": "25 December 2026, 03:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine population and migration in youth programmes through the lens of concepts and misconceptions. The method reviews established literature in territory and landscape, compares contrasting cases, and analyses how concepts, evidence and practice interact in youth programmes. The result shows that population and migration are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in youth programmes should plan population and migration together, sequence activities deliberately, assess understanding formatively, and revisit concepts and misconceptions when designing future work. The article contributes a structured synthesis involving digital, protected, listeners and fair, practical implications and questions for further study of railway, oral, directly and transparency in territory and landscape. Attention to population also supports equity and sustained participation in youth programmes.",
       "keywords": [
-        "well diggers",
-        "ant trails",
-        "groundwater",
-        "dryland",
-        "local knowledge"
+        "population",
+        "migration",
+        "concepts",
+        "geography"
       ],
-      "code": "Bs8MidPU4mVP"
+      "code": "i80oZDFpsFmJ"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "geography-sensing-migration-public-libraries-concepts-and-misconceptions-13.json",
+      "reasons": [
+        "title too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'migration', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-sensing-migration-public-libraries-concepts-and-misconceptions-13 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'migration', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-population-migration-youth-programmes-concepts-and-misconceptions-14' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49405,
+  "batch_inbox_bytes": 96537,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Bs8MidPU4mVP"
+    "Dragonfly-i80oZDFpsFmJ"
   ]
 }
