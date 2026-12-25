@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "addis-ababa-urban-expansion-highlands",
-      "title": "Addis Ababa Expansion across Highland Rivers and Eucalyptus Hills",
+      "slug": "amsterdam-canal-heritage-water",
+      "title": "Amsterdam Canals, Peat Subsidence and Heritage under Rising Water",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the high-altitude capital expanding over farmland and rivers of Addis Ababa on the Ethiopian highland plateau, where condominium blocks, eucalyptus plantations and peri-urban farms along seasonal rivers. Its aim is to assess how housing supply and capital functions can persist under the combined pressure of rapid population growth and land conversion and river pollution from industry and sewage, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for highland water catchments and peri-urban food production. Formal protection alone is insufficient. Outcomes depend on combining planned land readjustment with farmer compensation with river buffer protection and sewerage, sustained over ecological timescales and judged by farmland converted, river water quality and displaced households rehoused. The central tension is that the city needs land for housing on the same fields that feed and employ its fringe. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which farmer displacement without livelihood restoration gives way to flooding and pollution downstream. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the peat polder canal city below sea level of Amsterdam's canal ring and polder districts in the Netherlands, where seventeenth-century canals, wooden pile foundations and houseboats in a sinking peat landscape. Its aim is to assess how world heritage canals can persist under the combined pressure of peat oxidation and subsidence and intense rainfall overwhelming canals, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for cycling and water transport and polder meadow biodiversity at the fringe. Formal protection alone is insufficient. Outcomes depend on combining precise water table management with heritage housing protection, sustained over ecological timescales and judged by subsidence rates, foundation damage reports and resident population in the core. The central tension is that keeping water at the level foundations need conflicts with levels farms and nature need. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which foundation damage from fluctuating water tables gives way to housing shortage and visitor saturation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "high-altitude capital expanding over farmland and rivers",
-        "addis ababa on the ethiopian highland plateau",
+        "peat polder canal city below sea level",
+        "amsterdam's canal ring and polder districts in the netherlands",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "farmland converted, river water quality"
+        "subsidence rates, foundation damage reports"
       ],
-      "code": "AihVqByBEUQ9"
+      "code": "vmWEiXy6Ynmp"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43881,
+  "batch_inbox_bytes": 43770,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AihVqByBEUQ9"
+    "Dragonfly-vmWEiXy6Ynmp"
   ]
 }
