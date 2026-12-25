@@ -1,43 +1,99 @@
 {
   "approved": [
     {
-      "slug": "galapagos-invasive-species-island-ecosystems-tourism-ecuador",
-      "title": "Galapagos Invasive Species Island Ecosystems and Tourism in Ecuador",
+      "slug": "caucasus-mountain-pastures-transhumance-land-abandonment-georgia",
+      "title": "Caucasus Mountain Pastures Transhumance and Land Abandonment in Georgia",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:33:00Z",
-      "published_long": "24 December 2026, 21:33 UTC (GMT)",
-      "abstract": "Goats, rats, blackberry and introduced ants reached the Galapagos with settlers and cargo, threatening tortoises, finches and plants that evolved without such pressures, while tourism funds protection and moves seeds between islands. The objective of this review is to explain how invasive species alter Galapagos island ecosystems and how tourism management should respond. The method synthesises island biogeography, invasion ecology and tourism research, comparing eradication campaigns, biosecurity inspection and visitor movement across inhabited and uninhabited islands. The result shows that eradication succeeds on smaller islands yet reinvasion through cargo and inter island travel erodes gains without permanent biosecurity. The conclusion is that policy should fund inspection, control inter island movement and direct tourism revenue to prevention. This novel framework contributes a prevention-first route from eradication victories to durable island protection. Attention to introduced goat grazing, rat predation on nests and invasive plant spread helps local farmers avoid celebrating eradication without prevention while pursuing prevented reinvasion pathways and recovering endemic populations across inhabited island ports and comparable settings, where invasive species inventories provide visible evidence of progress over time.",
+      "published_at": "2026-12-24T21:30:00Z",
+      "published_long": "24 December 2026, 21:30 UTC (GMT)",
+      "abstract": "Georgian shepherds still move sheep between lowland winter grounds and high Caucasus summer pastures, yet village depopulation, road decay and shrinking flocks leave terraces and hay meadows abandoned. The objective of this review is to explain how transhumance and land abandonment interact in Caucasus mountain pastures and how policy should respond. The method synthesises mountain geography, pastoral research and rural studies, comparing seasonal migration routes, pasture tenure and tourism alternatives across highland municipalities. The result shows that abandonment follows loss of labour and market access more than pasture quality, while managed grazing maintains open meadow biodiversity. The conclusion is that policy should secure migration corridors, support shepherd cooperatives and reward meadow management. This novel framework contributes a corridor-first route from abandonment to living mountain pastoralism. Attention to seasonal sheep migration, high summer pasture tenure and lowland winter grazing helps local farmers avoid blocking migration corridors while pursuing secured migration corridors and supported shepherd cooperatives across high summer pasture camps and comparable settings, where flock size statistics provide visible evidence of progress over time.",
       "keywords": [
-        "Galapagos",
-        "invasive species",
-        "island ecosystems",
-        "tourism",
-        "Ecuador"
+        "Caucasus",
+        "mountain pastures",
+        "transhumance",
+        "land abandonment",
+        "Georgia"
       ],
-      "code": "JeJ7ABGtgkOL"
+      "code": "PNBAMihYoorK"
+    },
+    {
+      "slug": "tatra-mountains-avalanches-tourism-safety-forest-change-slovakia",
+      "title": "Tatra Mountains Avalanches Tourism Safety and Forest Change in Slovakia",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:30:00Z",
+      "published_long": "24 December 2026, 21:30 UTC (GMT)",
+      "abstract": "Skiers and hikers crowd Slovak Tatra valleys each winter beneath steep avalanche slopes, while windthrow and bark beetle outbreaks open forests that once anchored snow above settlements. The objective of this review is to explain how avalanches, tourism safety and forest change connect in the Tatra Mountains and how management should respond. The method synthesises mountain geography, hazard research and tourism studies, comparing avalanche forecasting, forest disturbance and visitor management across resort valleys. The result shows that forest loss raises avalanche release in some paths, yet forecasting and route discipline prevent most visitor deaths. The conclusion is that policy should fund forecasting, restore protective forest and enforce route closures. This novel framework contributes a forecast-first route from mountain hazard to safe winter tourism. Attention to avalanche release zones, protective forest anchoring and windthrow disturbance patches helps local farmers avoid opening routes without forecasts while pursuing funded avalanche forecasting and restored protective forest across ski resort valley floors and comparable settings, where avalanche occurrence records provide visible evidence of progress over time.",
+      "keywords": [
+        "Tatra Mountains",
+        "avalanches",
+        "tourism safety",
+        "forest change",
+        "Slovakia"
+      ],
+      "code": "zQ4on085i6Mn"
+    },
+    {
+      "slug": "zagros-oak-forests-drought-dust-rural-livelihoods-iran",
+      "title": "Zagros Oak Forests Drought Dust and Rural Livelihoods in Iran",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:30:00Z",
+      "published_long": "24 December 2026, 21:30 UTC (GMT)",
+      "abstract": "Oak woodlands across Iran Zagros Mountains shelter villages, grazing herds and headwater streams, yet prolonged drought, dust storms and charcoal cutting thin the canopy that holds mountain soils. The objective of this review is to explain how drought and dust affect Zagros oak forests and rural livelihoods and how management should respond. The method synthesises forest geography, dryland research and rural studies, comparing canopy decline, grazing pressure and restoration planting across western provinces. The result shows that drought stress interacts with grazing and cutting, so protection succeeds only where village fuel and fodder needs are met. The conclusion is that policy should support community forest guards, alternative fuel and assisted oak regeneration. This novel framework contributes a livelihood-first route from forest decline to resilient mountain woodlands. Attention to oak canopy decline patterns, prolonged drought stress and dust storm deposition helps local farmers avoid banning cutting without alternatives while pursuing protected oak canopy and supported community guarding across oak woodland village territories and comparable settings, where canopy cover mapping provide visible evidence of progress over time.",
+      "keywords": [
+        "Zagros",
+        "oak forests",
+        "drought",
+        "dust",
+        "Iran"
+      ],
+      "code": "JvJNr02jAIse"
     }
   ],
   "rejected": [
     {
-      "file": "fynbos-fire-ecology-plant-diversity-cape-floristic-region.json",
+      "file": "kilimanjaro-glacier-retreat-tourism-water-supply-tanzania.json",
       "reasons": [
-        "title too similar to published 'cape-fynbos-fire-regimes' (title word overlap 55%/38%, must be under 50%; shared words: ['and', 'cape', 'fire', 'floristic', 'fynbos', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'glacier-retreat-andean-water-supply' (title word overlap 67%/46%, must be under 50%; shared words: ['and', 'glacier', 'in', 'retreat', 'supply', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fynbos-fire-ecology-plant-diversity-cape-floristic-region | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cape-fynbos-fire-regimes' (title word overlap 55%/38%, must be under 50%; shared words: ['and', 'cape', 'fire', 'floristic', 'fynbos', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: kilimanjaro-glacier-retreat-tourism-water-supply-tanzania | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'glacier-retreat-andean-water-supply' (title word overlap 67%/46%, must be under 50%; shared words: ['and', 'glacier', 'in', 'retreat', 'supply', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mekong-delta-salinity-intrusion-rice-aquaculture-vietnam.json",
+      "reasons": [
+        "title too similar to published 'mekong-delta-salinity-rice-shrimp' (title word overlap 78%/54%, must be under 50%; shared words: ['and', 'delta', 'in', 'intrusion', 'mekong', 'rice', 'salinity']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mekong-delta-salinity-intrusion-rice-aquaculture-vietnam | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'mekong-delta-salinity-rice-shrimp' (title word overlap 78%/54%, must be under 50%; shared words: ['and', 'delta', 'in', 'intrusion', 'mekong', 'rice', 'salinity']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sundarbans-mangrove-storm-protection-livelihoods-bangladesh.json",
+      "reasons": [
+        "title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'mangrove', 'protection']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sundarbans-mangrove-storm-protection-livelihoods-bangladesh | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'mangrove', 'protection']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 109204,
+  "batch_inbox_bytes": 320560,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-JeJ7ABGtgkOL"
+    "Dragonfly-PNBAMihYoorK",
+    "Dragonfly-zQ4on085i6Mn",
+    "Dragonfly-JvJNr02jAIse"
   ]
 }
