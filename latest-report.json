@@ -1,58 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "helsinki-archipelago-urban-coast",
-      "title": "Helsinki Archipelago Coast and Growth of a Northern Capital",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the archipelago capital with former port districts of Helsinki among islands and bays on the Gulf of Finland, where island ferries, harbour basins and new districts on former cargo quays. Its aim is to assess how public access to islands and shore can persist under the combined pressure of sea-level rise combined with land uplift and housing demand and prices, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for compact transit-oriented districts and coastal bird habitat. Formal protection alone is insufficient. Outcomes depend on combining waterfront districts with affordable quotas and flood design with nutrient reduction in the gulf, sustained over ecological timescales and judged by shoreline public access, housing affordability and gulf nutrient levels. The central tension is that land uplift lifts the coast while sea-level rise and housing markets push the other way. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which waterfront housing unaffordability gives way to algal blooms limiting recreation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
-      "keywords": [
-        "archipelago capital with former port districts",
-        "helsinki among islands and bays on the gulf of finland",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "shoreline public access, housing affordability"
+      "file": "fishers-sketch-submerged-rocks-currents-missing-official-nautical-charts.json",
+      "reasons": [
+        "title too similar to published 'fishers-sketch-rocks-currents-nautical-chart-geography-review' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'currents', 'fishers', 'nautical', 'rocks']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "pjQQLmHlIqOY"
-    },
-    {
-      "slug": "istanbul-seismic-urban-renewal",
-      "title": "Istanbul Seismic Risk and Urban Renewal across the Bosphorus",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the seismic strait metropolis near the North Anatolian Fault of Istanbul on both shores of the Bosphorus in Türkiye, where dense apartment districts, historic peninsula and bridges linking Europe and Asia. Its aim is to assess how heritage of two continents can persist under the combined pressure of a major Marmara earthquake scenario and vulnerable mid-rise concrete stock, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for port and strait trade and neighbourhood social networks. Formal protection alone is insufficient. Outcomes depend on combining risk-based retrofitting prioritised by vulnerability with tenant protection in renewal areas, sustained over ecological timescales and judged by buildings assessed, retrofits completed and displacement after renewal. The central tension is that making buildings safer can make neighbourhoods unaffordable for the people most at risk. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which building collapse concentrated in poor districts gives way to renewal as gentrification. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
-      "keywords": [
-        "seismic strait metropolis near the North Anatolian Fault",
-        "istanbul on both shores of the bosphorus in türkiye",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "buildings assessed, retrofits completed"
-      ],
-      "code": "StTCrEplVHF1"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fishers-sketch-submerged-rocks-currents-missing-official-nautical-charts | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fishers-sketch-rocks-currents-nautical-chart-geography-review' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'currents', 'fishers', 'nautical', 'rocks']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85236,
+  "batch_inbox_bytes": 46511,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-pjQQLmHlIqOY",
-    "Dragonfly-StTCrEplVHF1"
-  ]
+  "code_check": []
 }
