@@ -1,44 +1,61 @@
 {
   "approved": [
     {
-      "slug": "bangkok-delta-flooding-subsidence",
-      "title": "Bangkok in the Chao Phraya Delta: Flooding a Subsiding Capital",
+      "slug": "lithium-brine-atacama-salt-flats-water-indigenous-territory",
+      "title": "Lithium Brine in Atacama Salt Flats: Water and Indigenous Territory",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the delta capital of canals and floodwalls of Bangkok on the lower Chao Phraya River in Thailand, where khlongs, rice plains at the urban fringe and industrial estates behind dikes. Its aim is to assess how rice exports from the delta plain can persist under the combined pressure of monsoon river floods and storm surge and land subsidence from groundwater use, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for manufacturing and logistics and canal communities and fisheries. Formal protection alone is insufficient. Outcomes depend on combining floodway protection and retention areas with groundwater control and piped supply, sustained over ecological timescales and judged by flood extent-duration, subsidence and saltwater intrusion front. The central tension is that protecting the core can push floodwater onto the farms and factories that feed it. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which industrial estates flooded with national supply-chain effects gives way to poor districts flooded longer than protected cores. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "published_long": "24 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how lithium brine extraction in Atacama salt flats affects water, wetlands and Indigenous territory in northern Chile and the wider lithium triangle. The method compares political ecology, hydrogeology, remote sensing and energy-transition research on the Salar de Atacama and neighbouring salares. The result shows that brine pumping and evaporation consume and redistribute scarce water in a hyper-arid basin, while legal categories separate brine from freshwater and weaken protection. Lickanantay communities face risks to lagoons, grazing, agriculture and cultural relations with water, even as lithium supports electric vehicles elsewhere. The conclusion argues that a just transition requires Indigenous consent, basin water limits, transparent monitoring and technologies that reduce evaporation. Lithium brine, Atacama salt flats, water and Indigenous territory therefore test whether decarbonisation can avoid colonial extractivism while respecting basin limits, lagoon ecosystems and the self-determination of peoples who have cared for these waters for generations.",
       "keywords": [
-        "delta capital of canals and floodwalls",
-        "bangkok on the lower chao phraya river in thailand",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "flood extent-duration, subsidence"
+        "lithium brine",
+        "salar de atacama",
+        "water justice",
+        "indigenous territory",
+        "salt flats",
+        "energy transition"
       ],
-      "code": "ubYWQ5Tx85Ma"
+      "code": "dKyhpamE7VS0"
     }
   ],
   "rejected": [
     {
-      "file": "athens-heat-island-urban.json",
+      "file": "barcelona-superblocks-urban-mobility.json",
       "reasons": [
-        "title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'geography', 'heat', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'shaded-sunny-side-street-tall-buildings-canyon-geography-review' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'street', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'edge-cities-polycentric-suburban-centres' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'space', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'informal-economy-street-vending-space' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'space', 'street']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'platform-delivery-riders-urban-space' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'space', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: athens-heat-island-urban | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geothermal-energy-rift-valleys' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'geography', 'heat', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: barcelona-superblocks-urban-mobility | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'shaded-sunny-side-street-tall-buildings-canyon-geography-review' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'street', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'edge-cities-polycentric-suburban-centres' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'of', 'space', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'informal-economy-street-vending-space' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'space', 'street']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'platform-delivery-riders-urban-space' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'space', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mangrove-restoration-carbon-coastal-protection-southeast-asia.json",
+      "reasons": [
+        "title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 67%/31%, must be under 50%; shared words: ['and', 'coastal', 'mangrove', 'protection']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mangrove-restoration-carbon-coastal-protection-southeast-asia | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coastal-tourism-mangrove-protection' (title word overlap 67%/31%, must be under 50%; shared words: ['and', 'coastal', 'mangrove', 'protection']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "pantanal-flood-pulse-connectivity-land-use-drought-fire.json",
+      "reasons": [
+        "title too similar to published 'pantanal-wetland-fire-drought-cycles' (title word overlap 67%/36%, must be under 50%; shared words: ['and', 'drought', 'fire', 'pantanal']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pantanal-flood-pulse-connectivity-land-use-drought-fire | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pantanal-wetland-fire-drought-cycles' (title word overlap 67%/36%, must be under 50%; shared words: ['and', 'drought', 'fire', 'pantanal']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 87038,
+  "batch_inbox_bytes": 189776,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ubYWQ5Tx85Ma"
+    "Dragonfly-dKyhpamE7VS0"
   ]
 }
