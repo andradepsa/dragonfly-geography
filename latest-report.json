@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "arabian-rub-al-khali-oasis-groundwater",
-      "title": "Rub al Khali Oases and Fossil Groundwater Frontiers",
+      "slug": "austral-patagonia-kelp-forest-coast",
+      "title": "Austral Patagonian Kelp Forests and a Cold-Water Coast",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,35 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:45:19Z",
       "published_long": "24 December 2026, 21:45 UTC (GMT)",
-      "abstract": "This article examines the hyper-arid sand sea with oasis margins of the Empty Quarter of Saudi Arabia, Oman and Yemen, where vast dune fields, sabkhas and palm oases over fossil aquifers. Its aim is to assess how oasis farming heritage can persist under the combined pressure of groundwater mining for agriculture and oil infrastructure, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for desert biodiversity and strategic water reserves. Formal protection alone is insufficient. Outcomes depend on combining groundwater budgeting with efficient irrigation, sustained over ecological timescales and judged by water table decline and oasis palm health. The central tension is that farming a desert with water from a wetter age. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which aquifer depletion beyond recharge gives way to salinisation of oasis soils. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the temperate fjord and kelp forest coast of the fjords of Chilean Patagonia, where kelp beds, mussel farms and rainforest shores under heavy rainfall. Its aim is to assess how kelp carbon and fish nursery can persist under the combined pressure of salmon farming expansion and warming and acidifying seas, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for artisanal fisheries and fjord biodiversity. Formal protection alone is insufficient. Outcomes depend on combining marine spatial planning with kelp restoration, sustained over ecological timescales and judged by kelp canopy area and bloom frequency. The central tension is that underwater forests guard a drowned mountain coast. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which kelp loss from grazing and heat gives way to farm waste and escapes. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "hyper-arid sand sea with oasis margins",
-        "the empty quarter of saudi arabia",
+        "temperate fjord and kelp forest coast",
+        "the fjords of chilean patagonia",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "water table decline"
+        "kelp canopy area"
       ],
-      "code": "WLDlTbZpLVGu"
+      "code": "aRGPfrYYHHrK"
     }
   ],
-  "rejected": [
-    {
-      "file": "aral-sea-desiccation-salt-dust.json",
-      "reasons": [
-        "title too similar to published 'aral-sea-irrigation-return-flows-dust' (title word overlap 62%/31%, must be under 50%; shared words: ['and', 'aral', 'dust', 'salt', 'sea']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aral-sea-desiccation-salt-dust | discipline: Geography | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'aral-sea-irrigation-return-flows-dust' (title word overlap 62%/31%, must be under 50%; shared words: ['and', 'aral', 'dust', 'salt', 'sea']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 82682,
+  "batch_inbox_bytes": 41378,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WLDlTbZpLVGu"
+    "Dragonfly-aRGPfrYYHHrK"
   ]
 }
