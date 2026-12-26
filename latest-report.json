@@ -1,8 +1,29 @@
 {
   "approved": [
     {
-      "slug": "atoll-freshwater-lens-thickness-island-width-recharge-pumping-geography",
-      "title": "Fresh water floating on the sea: atoll lens thickness, island width, recharge and pumping limits",
+      "slug": "agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography",
+      "title": "How far apart must the rows stand? Agrivoltaic spacing, ground cover ratio and the crop yield floor",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:43:00Z",
+      "published_long": "26 December 2026, 16:43 UTC (GMT)",
+      "abstract": "Objective: To estimate how agrivoltaic row spacing and crop shade sensitivity determine whether dual use of farmland remains genuine agriculture. Method: Spacings of five to thirteen metres were converted to ground cover ratios for a 2.4-metre panel row, relative crop yield was modelled for shade-tolerant, intermediate and sun-loving crops, and electricity yield and land equivalent ratio were calculated at each spacing. Result: Retaining eighty percent of open-field yield requires about 5.4 metres of spacing for a tolerant crop, 9.7 metres for an intermediate crop and 14.0 metres for a sun-loving crop, while land equivalent ratio alone favours the tightest layouts. Conclusion: Spacing standards must name the crop and the yield floor, and machinery access must be checked alongside light, before a project earns the agrivoltaic label. Machinery access, rotation choice, climate differences between dry and cloudy regions and the risk of token agriculture under dense layouts are examined alongside the spacing arithmetic, because light alone does not decide whether farming continues.",
+      "keywords": [
+        "agrivoltaics",
+        "row spacing",
+        "ground cover ratio",
+        "land equivalent ratio",
+        "crop yield",
+        "land-use planning"
+      ],
+      "code": "0bhwSDQXUn5K"
+    },
+    {
+      "slug": "estuarine-salt-wedge-intrusion-length-river-discharge-channel-deepening-geography",
+      "title": "The sea travelling upstream: estuarine salt-wedge intrusion length under changing river discharge and channel deepening",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
@@ -10,48 +31,42 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T16:31:00Z",
       "published_long": "26 December 2026, 16:31 UTC (GMT)",
-      "abstract": "Objective: To explain how thick the freshwater lens beneath an atoll island can be, and how island width, rainfall recharge, aquifer permeability and pumping control that thickness. Method: This review and transparent scenario analysis combines atoll hydrogeology with a reproducible Dupuit and Ghyben-Herzberg strip-island model, in which maximum lens thickness scales with island width and with the square root of recharge divided by hydraulic conductivity. Results: At recharge of 1 millimetre per day and conductivity of 25 metres per day, maximum thickness rises from about 2.9 metres on a 200-metre-wide island to 11.5 metres at 800 metres and 17.2 metres at 1,200 metres, while halving recharge in drought thins the lens by about 29 percent. Findings show that narrow islands hold fragile lenses in which modest pumping can draw salt water upward into wells. Conclusion: Lens thickness is a geographic survival variable for atoll communities. Protecting it requires managing island width and land cover, recharge areas, pumping rates and drought storage together, with lens monitoring treated as essential infrastructure rather than occasional research.",
+      "abstract": "Objective: To explain how far seawater intrudes into an estuary as a salt wedge, and how that intrusion length responds to river discharge and to navigation-channel deepening. Method: This review and transparent scenario analysis synthesises estuarine physics with a reproducible power-law model in which intrusion length scales with discharge to the power minus one third and with channel depth to the power three halves, referenced to 28 kilometres at 50 cubic metres per second and 10 metres depth. Results: Doubling discharge shortens intrusion by about one fifth, whereas deepening from 10 to 12 metres lengthens it by about one third, so modest dredging can outweigh a large flow increase. Findings show that drought, sea-level rise and channel works therefore combine multiplicatively rather than additively. Conclusion: Salt intrusion is a geographic threshold problem for drinking-water intakes, irrigation and ecosystems. Protecting freshwater uses requires managing discharge, depth and intake location together, with intrusion length monitored as a routine planning variable rather than discovered during drought emergencies.",
       "keywords": [
-        "atoll freshwater lens",
-        "Ghyben-Herzberg",
-        "island width",
-        "groundwater recharge",
-        "seawater intrusion"
+        "salt wedge",
+        "estuarine intrusion",
+        "river discharge",
+        "channel deepening",
+        "coastal geography"
       ],
-      "code": "HtXLBum3ZL28"
-    },
-    {
-      "slug": "riparian-buffer-width-groundwater-nitrate-removal-residence-time-geography",
-      "title": "Width is not treatment: riparian buffer width, groundwater residence time and nitrate removal",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:21:00Z",
-      "published_long": "26 December 2026, 16:21 UTC (GMT)",
-      "abstract": "Objective: To estimate how wide a riparian buffer must be for groundwater nitrate removal when residence time, rather than width alone, controls denitrification. Method: A transparent scenario model converted buffer width into groundwater travel time using hydraulic conductivity, gradient and porosity, then applied first-order nitrate decay across widths from 5 to 60 metres. Three sediment conductivities and a deep bypass flow path were compared. Result: In the central case, 90 percent removal required about 20 metres, while a coarse sediment required about 61 metres and a fine sediment only about 5 metres. A 20 percent bypass capped removal at 80 percent at any width. Conclusion: Therefore, riparian buffer width should be prescribed from measured groundwater velocity and flow-path depth, not from a universal distance. Width protects water quality only where nitrate-bearing groundwater actually spends enough time in carbon-rich, saturated riparian soil. The study therefore offers a new framework for variable-width design, source control and honest nitrate accounting in agricultural catchments facing different sediments, gradients, drainage systems and land constraints.",
-      "keywords": [
-        "riparian buffer",
-        "groundwater nitrate",
-        "residence time",
-        "denitrification",
-        "buffer width",
-        "flow path"
-      ],
-      "code": "HCeUCYDIjHjV"
+      "code": "HEdYZA2ZvUv2"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "debris-cover-thickness-glacier-melt-enhancement-suppression-ostrem-curve-geography.json",
+      "reasons": [
+        "theme already published or too similar to published 'debris-covered-glaciers-himalaya-melt-suppression' title 'Debris-Covered Glaciers of the Himalaya and Melt Suppression' (title word overlap 67%/25%, must be under 40%; shared words: ['debris', 'glaciers', 'melt', 'suppression']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: debris-cover-thickness-glacier-melt-enhancement-suppression-ostrem-curve-geography | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'debris-covered-glaciers-himalaya-melt-suppression' title 'Debris-Covered Glaciers of the Himalaya and Melt Suppression' (title word overlap 67%/25%, must be under 40%; shared words: ['debris', 'glaciers', 'melt', 'suppression']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "skate-park-bowl-queue-rotation-maintenance-rota-noise-hours-audit-geography.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref11' on page 7 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 192.\n\n[7]\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 198.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 200.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 200.\n\n[8]\nUnderfull \\hbox (b; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: skate-park-bowl-queue-rotation-maintenance-rota-noise-hours-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref11' on page 7 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 192.\n\n[7]\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 198.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 200.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 200.\n\n[8]\nUnderfull \\hbox (b; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 86768,
+  "batch_inbox_bytes": 172905,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HtXLBum3ZL28",
-    "Dragonfly-HCeUCYDIjHjV"
+    "Dragonfly-0bhwSDQXUn5K",
+    "Dragonfly-HEdYZA2ZvUv2"
   ]
 }
