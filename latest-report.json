@@ -1,12 +1,54 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "quarry-truck-drivers-queue-at-a-weighbridge-before-dawn-on-a-mountain-road",
+      "title": "Quarry truck drivers queue at a weighbridge before dawn on a mountain road",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T10:05:00Z",
+      "published_long": "26 December 2026, 10:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how quarry truck drivers queue at a weighbridge before dawn on a mountain road, and what that queue reveals about extractive landscapes. The method reviews transport and extractive geography research, then reads declared composite scenes from one working week, coding queue length, waiting time, load checks, weather and village impacts. The result shows that the weighbridge acts as a bottleneck where geology, construction demand, road safety and driver livelihoods are negotiated in darkness. Evidence indicates that small scheduling changes, safe waiting bays and honest load enforcement reduce village disturbance without slowing aggregate supply. The conclusion is that quarry logistics should be planned as mountain road infrastructure rather than treated as private truck movements. Therefore quarry operators, drivers, villages and road authorities should coordinate dawn queues, routes and weighbridge capacity together. Coordinating dispatch slots, waiting bays, load enforcement, school crossings and quiet hours protects drivers, villages, roads and aggregate supply through the whole working week.",
+      "keywords": [
+        "quarry trucks",
+        "weighbridge queue",
+        "mountain road",
+        "extractive logistics",
+        "dawn queue",
+        "road safety"
+      ],
+      "code": "hR7xO35zsYrb"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "geography-landscape-territory-independent-study-methods-and-evidence-68.json",
+      "reasons": [
+        "title too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (title word overlap 75%/60%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'study', 'territory']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-landscape-territory-independent-study-methods-and-evidence-68 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (title word overlap 75%/60%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'study', 'territory']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-migration-territory-teacher-training-methods-and-evidence-65.json",
+      "reasons": [
+        "title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'evidence', 'in', 'migration']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'territory']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-migration-territory-teacher-training-methods-and-evidence-65 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'evidence', 'in', 'migration']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'territory']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 142020,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-hR7xO35zsYrb"
+  ]
 }
