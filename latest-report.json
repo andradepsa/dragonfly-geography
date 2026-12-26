@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "bus-conductors-redraw-informal-route-maps-on-cardboard-when-roadworks-move-the-terminal",
-      "title": "Bus conductors redraw informal route maps on cardboard when roadworks move the terminal",
+      "slug": "fishing-families-paint-boat-names-and-mooring-numbers-on-a-tidal-creek-wall",
+      "title": "Fishing families paint boat names and mooring numbers on a tidal creek wall",
       "discipline": "Geography",
-      "bncc": "EM13CHS106",
+      "bncc": "EM13CHS205",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:05:00Z",
-      "published_long": "26 December 2026, 01:05 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how bus conductors redraw informal route maps on cardboard when roadworks move the terminal. The method reviews research on mobilities, critical cartography and paratransit, then applies a declared coding protocol to composite terminal scenes. The analysis compares cardboard maps, shouted destinations, painted boards and phone photographs across calm, crowded and disrupted mornings. Results show that conductors preserve three things passengers actually need: boarding point, fare stage and the landmark where one should alight. Evidence also shows that redrawn maps fail when arrows multiply, handwriting shrinks or old terminal names survive beside new ones. The strongest maps are dated, signed by a crew and corrected in a second colour after the first confused journey. Findings further indicate that cardboard succeeds because it can be carried, pointed at, argued over and replaced within one shift. The conclusion is that informal route maps are working infrastructure, not decoration, and cities should photograph and archive them during roadworks. Therefore transport planners should treat conductors as cartographers whose revisions record how a moving terminal remains legible to strangers.",
+      "published_at": "2026-12-26T01:07:00Z",
+      "published_long": "26 December 2026, 01:07 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how fishing families paint boat names and mooring numbers on a tidal creek wall. The method reviews research on territoriality, commons governance and small-scale fisheries, then applies a declared coding protocol to composite creek scenes. The analysis compares painted numbers, rope lines, stone markers and harbour registers across calm seasons, storms and disputes with newcomers. Results show that painted moorings allocate scarce sheltered water, signal inheritance and warn strangers where conflict will begin. Evidence also shows that numbers survive because they are repainted after storms, witnessed by neighbours and tied to repair obligations. The strongest claims combine a painted name, a maintained wall section and a family history of landing fish at that spot. Findings further indicate that formal harbour registration can protect these claims or erase them, depending on who is consulted first. The conclusion is that painted mooring numbers are territorial infrastructure, recording rights that charts and cadastres usually miss. Therefore coastal planners should photograph, map and negotiate painted moorings before dredging, marinas or sea walls rearrange the creek.",
       "keywords": [
-        "informal transport",
-        "route maps",
-        "cartographic literacy",
-        "urban mobility",
-        "paratransit"
+        "territoriality",
+        "small-scale fisheries",
+        "mooring rights",
+        "tidal creek",
+        "commons governance"
       ],
-      "code": "f2TM5LFNBdGZ"
+      "code": "ZyKUfw13rGvS"
+    },
+    {
+      "slug": "truck-drivers-sleep-in-hammocks-under-trailers-at-a-dry-port-waiting-for-customs-seals",
+      "title": "Truck drivers sleep in hammocks under trailers at a dry port waiting for customs seals",
+      "discipline": "Geography",
+      "bncc": "EM13CHS204",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:09:00Z",
+      "published_long": "26 December 2026, 01:09 UTC (GMT)",
+      "abstract": "The objective of this review is to examine truck drivers who sleep in hammocks under trailers at a dry port waiting for customs seals. The method reviews research on transport geography, dry ports and logistics labour, then applies a declared coding protocol to composite terminal scenes. The analysis compares waiting time, sleeping arrangements, seal queues and informal services across peak seasons, system failures and inspections. Results show that waiting is not empty time, because drivers guard cargo, chase documents, maintain vehicles and sustain a roadside economy. Evidence also shows that hammocks under trailers mark the gap between terminal design for containers and terminal life for people. The strongest terminals combine predictable seal queues, shaded rest space, water, toilets and information drivers can actually use. Findings further indicate that customs delay costs are transferred to drivers through unpaid waiting, heat, insecurity and missed return loads. The conclusion is that driver waiting is border infrastructure, and dry ports should be designed and audited around the people who wait. Therefore operators and customs agencies should publish queue times, provide rest facilities and count waiting hours as a performance cost.",
+      "keywords": [
+        "dry ports",
+        "truck drivers",
+        "customs clearance",
+        "logistics labour",
+        "border infrastructure"
+      ],
+      "code": "rlrP9b9kRO5y"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48531,
+  "batch_inbox_bytes": 98146,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-f2TM5LFNBdGZ"
+    "Dragonfly-ZyKUfw13rGvS",
+    "Dragonfly-rlrP9b9kRO5y"
   ]
 }
