@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "border-town-shopkeepers-accept-two-currencies-and-price-goods-by-the-morning-exchange-rate",
-      "title": "Border town shopkeepers accept two currencies and price goods by the morning exchange rate",
+      "slug": "goat-herders-negotiate-grazing-corridors-between-soybean-fields-and-a-new-highway-fence",
+      "title": "Goat herders negotiate grazing corridors between soybean fields and a new highway fence",
       "discipline": "Geography",
-      "bncc": "EM13CHS204",
+      "bncc": "EM13CHS206",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:05:00Z",
-      "published_long": "25 December 2026, 20:05 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how border town shopkeepers accept two currencies and price goods by the morning exchange rate, and what that practice reveals about fair trade across a currency border. The method reviews research on border studies, economic geography and everyday money, then applies a declared protocol to composite shops, posted rate boards and illustrative ranges in a twin town divided by one avenue. The result is that the morning rate works as a public promise when it is posted before opening, applied to change as well as prices, and explained to strangers. The conclusion is that border municipalities should protect transparent dual pricing instead of forcing single currency rules that push exchange into back rooms. This novel contribution compares pricing goods in two currencies across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: weaker-currency sales, morning repricing, till disputes. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
+      "published_at": "2026-12-25T20:07:00Z",
+      "published_long": "25 December 2026, 20:07 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how goat herders negotiate grazing corridors between soybean fields and a new highway fence, and what those negotiations reveal about pastoral mobility inside an agricultural frontier. The method reviews research on political ecology, agrarian geography and pastoralist mobility, then applies a declared protocol to composite herds, corridor agreements and illustrative ranges on a dry farming frontier. The result is that corridors survive when they are mapped with herders, timed to crop calendars and defended by compensation rules both sides can invoke. The conclusion is that frontier planning should treat grazing corridors as infrastructure, not as empty land awaiting a fence. This novel contribution compares negotiating grazing corridors across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: corridors kept open through the dry season, goats lost to traffic or crop disputes, agreements honoured without a police escort. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
       "keywords": [
-        "border towns",
-        "dual currency",
-        "exchange rates",
-        "economic geography",
-        "everyday trade"
+        "pastoralism",
+        "grazing corridors",
+        "soybean frontier",
+        "political ecology",
+        "mobility"
       ],
-      "code": "Ajfg0QRC0gsp"
+      "code": "Qd9PoAs57GIP"
+    },
+    {
+      "slug": "seasonal-coffee-pickers-follow-harvest-calendars-pinned-inside-rural-bus-stations",
+      "title": "Seasonal coffee pickers follow harvest calendars pinned inside rural bus stations",
+      "discipline": "Geography",
+      "bncc": "EM13CHS201",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:09:00Z",
+      "published_long": "25 December 2026, 20:09 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how seasonal coffee pickers follow harvest calendars pinned inside rural bus stations, and what those calendars reveal about migration with fair recruitment. The method reviews research on migration geography, agrarian labour and rural transport, then applies a declared protocol to composite pickers, bus station noticeboards and illustrative ranges in a coffee region of varied altitudes. The result is that public calendars reduce broker power when wages, dates and transport are posted together and updated by returning workers. The conclusion is that municipalities and growers should maintain harvest information as public infrastructure, so seasonal movement begins with knowledge rather than debt. This novel contribution compares following harvest calendars across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: pickers hired from posted calendars without a broker fee, days lost waiting between harvests, journeys completed to farms that honour posted wages. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
+      "keywords": [
+        "seasonal migration",
+        "coffee harvest",
+        "labour recruitment",
+        "rural transport",
+        "agrarian geography"
+      ],
+      "code": "L8LMG2J2Oxn2"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47893,
+  "batch_inbox_bytes": 98388,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Ajfg0QRC0gsp"
+    "Dragonfly-Qd9PoAs57GIP",
+    "Dragonfly-L8LMG2J2Oxn2"
   ]
 }
