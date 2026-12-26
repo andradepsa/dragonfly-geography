@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "zurich-lake-urban-waterfront",
-      "title": "Zurich Lake Waterfront, Housing Pressure and a Financial City by Water",
+      "slug": "altai-mountain-steppe-nomadism",
+      "title": "Altai Mountain Steppe and Nomadic Pastoral Geographies",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the lake-end financial city with protected waterfront of Zurich at the northern end of Lake Zurich in Switzerland, where lake promenades, bathing places and housing estates climbing wooded hills. Its aim is to assess how swimmable lake water can persist under the combined pressure of housing unaffordability and displacement and lake water quality under recreation pressure, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for compact transit city and hillside forest recreation. Formal protection alone is insufficient. Outcomes depend on combining affordable housing quotas and densification near stations with lake protection and wastewater treatment, sustained over ecological timescales and judged by rent levels, lake water quality and commuting distances. The central tension is that clean water and good transit make the city desirable enough to exclude its own workers. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which residents priced out to distant suburbs gives way to algal and micro-pollutant risks. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-24T21:45:19Z",
+      "published_long": "24 December 2026, 21:45 UTC (GMT)",
+      "abstract": "This article examines the mountain steppe pastoral landscape of the Altai Mountains of Mongolia, Russia and Kazakhstan, where larch forests, steppe valleys and eagle-hunting Kazakh communities. Its aim is to assess how nomadic pastoral culture can persist under the combined pressure of mining expansion and pasture fragmentation, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for snow leopard and argali habitat and river headwaters. Formal protection alone is insufficient. Outcomes depend on combining community pasture management with mining exclusion zones, sustained over ecological timescales and judged by livestock survival and pasture biomass. The central tension is that nomadism persists where fences would fail. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which winter livestock losses gives way to pasture degradation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "lake-end financial city with protected waterfront",
-        "zurich at the northern end of lake zurich in switzerland",
+        "mountain steppe pastoral landscape",
+        "the altai mountains of mongolia",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "rent levels, lake water quality"
+        "livestock survival"
       ],
-      "code": "Z1w8e9THKIC6"
+      "code": "3BF4aW3wb626"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42495,
+  "batch_inbox_bytes": 42503,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Z1w8e9THKIC6"
+    "Dragonfly-3BF4aW3wb626"
   ]
 }
