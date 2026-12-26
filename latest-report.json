@@ -1,56 +1,36 @@
 {
   "approved": [
     {
-      "slug": "rooftop-beekeepers-negotiate-hive-placement-above-market-hall",
-      "title": "Rooftop beekeepers negotiate hive placement above a market hall",
+      "slug": "nantes-loire-estuary-wetlands",
+      "title": "Nantes Loire Estuary Wetlands and the Remaking of an Atlantic Port",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:48:00Z",
-      "published_long": "25 December 2026, 22:48 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how rooftop beekeepers negotiate hive placement above a market hall. The method reviews research on pollinator decline, urban ecology and rooftop governance, then reads declared composite scenes across one beekeeping season. The result shows that hive placement does far more than find a sunny corner for boxes. Evidence shows that placement allocates forage, sting risk, roof access, honey income, public trust and responsibility for neighbouring wild pollinators. The conclusion is that a market hall roof becomes ecological infrastructure only through negotiated rules, not through good intentions alone. Therefore the article contributes a novel reading of hive negotiation as urban environmental governance in miniature. It concludes that when placement ignores forage limits, market crowds and roof maintenance, bees become a public relations symbol. When placement is negotiated well, the same hives teach a city how food, flowers and shared space depend on one another. The review also compares market hall roofs with school, office and community garden sites, showing why each roof distributes access, risk, forage and public attention differently across the flowering season and the quiet winter months.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the estuary city with island regeneration of Nantes on the Loire River near its Atlantic estuary in France, where former shipyard island, marshes and a river channel deepened for navigation. Its aim is to assess how estuary bird habitat can persist under the combined pressure of estuary silting and channel dredging and wetland loss to port and housing, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for cultural regeneration on the island and river navigation. Formal protection alone is insufficient. Outcomes depend on combining marsh restoration and flood storage with island development with affordable housing, sustained over ecological timescales and judged by marsh area, flood incidents and housing affordability on the island. The central tension is that regeneration on the island raises the question of who the renewed riverfront is for. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which marsh fragmentation gives way to flood risk behind dikes. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "rooftop beekeeping",
-        "urban pollinators",
-        "market hall",
-        "hive placement",
-        "urban ecology"
+        "estuary city with island regeneration",
+        "nantes on the loire river near its atlantic estuary in france",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "marsh area, flood incidents"
       ],
-      "code": "tJYiQyCFWdeJ"
-    },
-    {
-      "slug": "toll-tokens-sort-bridge-traffic-into-local-through-journeys",
-      "title": "Toll tokens sort bridge traffic into local and through journeys",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:34:00Z",
-      "published_long": "25 December 2026, 22:34 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how toll tokens sort bridge traffic into local and through journeys. The method reviews research on transport geography, mobility and distributive justice, then reads declared composite scenes at one river crossing. The result shows that tokens do far more than collect payment from drivers. Evidence shows that token price, colour, sale points and exemptions allocate time, belonging, freight cost and the right to cross without stopping. The conclusion is that a bridge toll is a geography of citizenship in miniature, not a neutral charge for concrete and steel. Therefore the article contributes a novel reading of toll tokens as instruments that classify journeys and travellers. It concludes that when token systems ignore local dependence, a bridge built to connect can divide the very communities on its banks. The review also compares tokens with cash tolls, electronic tags and free crossings, showing why each payment form distributes delay, privacy, exclusion and revenue differently between residents, freight operators, visitors and the authority that maintains the bridge.",
-      "keywords": [
-        "toll tokens",
-        "bridge traffic",
-        "transport geography",
-        "local journeys",
-        "access and equity"
-      ],
-      "code": "VaLOlcYXZwve"
+      "code": "Om4yH9DFLE9c"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93836,
+  "batch_inbox_bytes": 41952,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-tJYiQyCFWdeJ",
-    "Dragonfly-VaLOlcYXZwve"
+    "Dragonfly-Om4yH9DFLE9c"
   ]
 }
