@@ -1,21 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "chungara-high-andean-wetland-grazing.json",
-      "reasons": [
-        "title too similar to published 'high-altitude-bofedal-wetlands-and-alpaca-grazing-near-sajama' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'grazing', 'high', 'wetlands']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'bogota-sabana-urban-wetlands' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'andean', 'high', 'wetlands']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "cadastral-surveyors-chain-field-boundaries-between-terraced-olive-groves-at-noon",
+      "title": "Cadastral surveyors chain field boundaries between terraced olive groves at noon",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how cadastral surveyors chain field boundaries between terraced olive groves at noon. The method reviews research on cartography, property and digital land administration, then reads declared composite scenes from a hillside survey. The result shows that chaining a boundary is not neutral measurement before a map is drawn. Evidence shows that surveyors, farmers, neighbours, registrars and heirs negotiate ownership, access, memory and livelihood through chains, markers, coordinates and remembered terraces. The conclusion is that maps are made on hillsides as much as in offices. Therefore the article contributes a novel reading of the survey chain as a cartographic institution. It concludes that when policy trusts coordinates and ignores the noon encounter, it misses where property, conflict and landscape knowledge are actually organised. The review also compares chain survey, satellite positioning and participatory mapping, showing why each setting distributes accuracy, authority and recognition differently across farming communities.",
+      "keywords": [
+        "cadastral surveyors",
+        "field boundaries",
+        "terraced olive groves",
+        "cartographic language",
+        "land registry"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chungara-high-andean-wetland-grazing | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'high-altitude-bofedal-wetlands-and-alpaca-grazing-near-sajama' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'grazing', 'high', 'wetlands']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'bogota-sabana-urban-wetlands' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'andean', 'high', 'wetlands']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "XBbwXBUwIuQ8"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42116,
+  "batch_inbox_bytes": 51000,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-XBbwXBUwIuQ8"
+  ]
 }
