@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "lyon-rhone-saone-confluence",
-      "title": "Lyon Rhone-Saone Confluence and the Geography of a River Crossroads",
+      "slug": "marseille-mediterranean-port-urban",
+      "title": "Marseille Mediterranean Port and the Segregated Geography of a Gateway City",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the inland confluence metropolis of Lyon at the confluence of the Rhone and Saone rivers in France, where presqu'ile between two rivers, regenerated confluence district and floodplain parks. Its aim is to assess how transport crossroads of France can persist under the combined pressure of river flooding from both catchments and heat in dense districts, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for riverfront public space and floodplain biodiversity. Formal protection alone is insufficient. Outcomes depend on combining floodplain parks and resilient confluence design with greening and shade in dense districts, sustained over ecological timescales and judged by flood levels, summer temperatures by district and rent change. The central tension is that two rivers made the city rich and periodically remind it of the terms. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which flood coincidence from two rivers gives way to heat illness in top-floor flats. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the Mediterranean port city of northern districts and calanques of Marseille on the French Mediterranean coast, where Old Port, northern housing estates and limestone calanques at the city edge. Its aim is to assess how gateway trade with North Africa can persist under the combined pressure of port and cruise emissions and housing segregation and poverty in northern districts, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for calanque national park and multicultural urban culture. Formal protection alone is insufficient. Outcomes depend on combining shore power and cleaner port operations with investment and transit for northern districts, sustained over ecological timescales and judged by air pollutant levels by district, investment per capita and fire incidents. The central tension is that the port connects the city to the Mediterranean while its costs settle in the poorest districts. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which air pollution near port and motorways gives way to stigma and underinvestment in northern districts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "inland confluence metropolis",
-        "lyon at the confluence of the rhone and saone rivers in france",
+        "Mediterranean port city of northern districts and calanques",
+        "marseille on the french mediterranean coast",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "flood levels, summer temperatures by district"
+        "air pollutant levels by district, investment per capita"
       ],
-      "code": "MX5pBUSPSuou"
+      "code": "tdvziYzdeTDZ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 41955,
+  "batch_inbox_bytes": 43341,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-MX5pBUSPSuou"
+    "Dragonfly-tdvziYzdeTDZ"
   ]
 }
