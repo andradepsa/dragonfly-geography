@@ -1,0 +1,290 @@
+{
+  "title": "North-Side Towers, No Summer Noon Shade: A Bus-Stop Waiting Exposure Audit",
+  "slug": "north-side-towers-noon-shadow-bus-stop-waiting-exposure-audit-geography",
+  "discipline": "Geography",
+  "bncc": "EM13CHS206",
+  "journal": "Dragonfly Journal of Geography",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T16:30:00Z",
+  "article_type": "theoretical",
+  "abstract": "Both bus stops on an invented east-west street stand in full summer noon sun, although ten-storey towers line its northern side. The objective of this theoretical study is to audit noon shade, shadow position and human exposure on that street. The method computes solar noon altitude and shadow length at latitude 23.5 degrees south for both solstices and an equinox. It then counts waiting and walking person-minutes for declared passenger and pedestrian flows. Results show a summer shadow of about 0.03 metres, an equinox shadow of 13.0 metres and a winter shadow of 32.1 metres. Each bus stop accumulates 2,160 person-hours of waiting in direct sun per 90-day hot season. Halving tower height adds no summer noon exposure and restores most winter sun to the southern sidewalk. Awnings shade waiting passengers for about 0.83 currency units per shaded person-hour over ten years. Twenty street trees shade 2,025 walking person-hours per season along the southern sidewalk. The conclusion is that placed horizontal shade, not extra tower height, protects noon waiting exposure near the tropics. Shade promises should always state month, hour, latitude and street orientation.",
+  "keywords": [
+    "street canyon shade",
+    "noon shadow",
+    "bus-stop waiting",
+    "pedestrian exposure",
+    "urban geography",
+    "shade audit"
+  ],
+  "classification": [
+    "Geography",
+    "Urban Geography and Microclimate"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At noon in high summer, both bus stops on the invented street in this article stand in full sun. Ten-storey towers line its northern side. Low three-storey buildings line its southern side. A casual observer might expect the towers to shade somebody. At the summer solstice they shade almost nobody on the street. Six months later the same towers shade the whole street. The shaded side and the sunny side of one street therefore swap their meaning with the season. This article audits that reversal with simple, checkable geometry.\n\nThe street is a declared teaching construction, not a surveyed place. It runs east to west for 400 metres at latitude 23.5 degrees south. Buildings stand 18 metres apart across the street. Each sidewalk is 3 metres wide and the carriageway is 12 metres wide. The northern buildings rise 30 metres. The southern buildings rise 9 metres. One bus stop stands midway along each sidewalk. Every later number follows from these stated inputs or from stated counts of people.\n\nUrban form changes the energy balance of a street. Surfaces, walls and the air between them store and release heat unevenly [1]. Reviews of urban climate research likewise treat building geometry as a control on radiation and comfort, not as scenery [2]. A street canyon is thus a physical system with a daily and seasonal rhythm. Its two sidewalks can offer different thermal conditions at the same minute. Geography begins exactly there, in differentiation across a few metres of space.\n\nThe central question is deliberately narrow. How much noon shade do the northern towers actually deliver to people waiting and walking below? The question separates three things that planning talk often merges. The first is shadow length, a matter of solar altitude and building height. The second is shadow position, a matter of orientation, latitude and season. The third is human exposure, a matter of how many people wait, and for how long, where the shadow falls or fails to fall.\n\nWaiting deserves special attention because it is captive exposure. A walker can hurry, cross the street or choose a shaded detour. A bus passenger must stay near the stop for the correct direction of travel. Crossing to a shadier sidewalk means missing the bus. The stop therefore fixes a person in one microclimate for the whole waiting time. Counting shaded metres without counting waiting minutes would miss the human point of the audit.\n\nThe audit reaches a counterintuitive result. Doubling the northern buildings from 15 to 30 metres adds no summer noon shade at all. It mainly removes winter noon sun from the southern sidewalk. The cheapest effective summer shade in the model is not more height. It is a modest awning over each bus stop, followed by street trees along the sunny walking route. Height, orientation and season must be read together before anyone promises shade.\n\nThis is a theoretical article, and its limits are declared from the start. Only solar noon is calculated exactly. The noon hour is represented by the noon shadow, which is a stated simplification. Air temperature, humidity, wind and surface materials are discussed but not modelled numerically. No real street, passenger or building was observed. The value of the exercise is a transparent audit method that any city team can repeat with local measurements.\n\nSchool geography often introduces this street through two simple labels. One side is called the shaded side and the other the sunny side. The labels sound permanent, like north and south themselves. This article treats them instead as hypotheses to be tested each season. Testing them requires only latitude, declination, building height and street width. It also requires counting people, because an empty shaded sidewalk protects nobody. A crowded sunny stop, by contrast, concentrates harm in a small place.\n\nThe novel element here is the unit of account. Shadow diagrams usually report shaded area at a chosen hour. This audit reports shaded person-hours accumulated by waiting and walking people. That shift connects physical geography to everyday mobility in one number. It also makes unlike interventions comparable without pretending they are identical. An awning, a tree row and a taller tower can all be asked the same question. How many person-hours of direct sun does each one actually remove?\n\nReaders should keep the invented status of the street in view throughout. Its round numbers are chosen for transparency, not realism in detail. Real streets bend, narrow, open at junctions and carry signs and parked vehicles. Real passengers arrive in pulses after each bus, not as a smooth flow. None of that changes the solar geometry at the centre of the argument. It changes the counts, and the method shows exactly where local counts belong."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The urban heat island literature gives the first theoretical anchor. Built surfaces absorb solar radiation, store heat and release it slowly [1]. A canyon also restricts the view of the cold sky from street level. Longwave radiation then escapes less freely at night. Daytime comfort, however, depends strongly on direct sun reaching the body. Two sidewalks with similar air temperature can feel very different. One person stands in direct radiation and another stands in building shade.\n\nArnfield's review of two decades of urban climate research stresses this interaction of form and radiation [2]. Canyon aspect ratio, orientation and surface properties jointly shape the microclimate. No single ratio predicts comfort by itself. A deep canyon may shade its floor for much of a winter day. The same canyon may admit a near-vertical summer sun at noon. Seasonal geometry can therefore overturn a design intuition formed in one month.\n\nVegetation enters the theory as a second shading system. Shashua-Bar and Hoffman treated trees as a climatic component of street design, not as decoration [3]. Their work directs attention to canopy position relative to people and surfaces. A tree shades a small area, but it can shade exactly the waiting area. Building shade is large, yet it falls where geometry dictates. The audit compares these two logics: mass shade that moves with season, and placed shade that targets exposure.\n\nStreet canyon simulations add orientation and asymmetry to the picture. Ali-Toudert and Mayer examined how canyon proportions, galleries, overhanging facades and vegetation affect outdoor thermal comfort [4]. Overhangs matter in that literature because they intercept high sun. That finding is directly relevant near the tropics. When the noon sun is almost overhead, vertical walls cast almost no horizontal shadow. Horizontal devices, such as awnings and canopies, become the effective geometry.\n\nTropical studies make the same point from field evidence. Emmanuel, Rosenlund and Johansson asked whether urban shading is a design option for the tropics, using Colombo as their case [5]. Johansson's study of Fez linked urban geometry to outdoor thermal comfort in a hot, dry climate [6]. Both lines of work warn against importing temperate design rules without checking solar angles. A rule formed where noon sun stays low can fail where noon sun approaches the zenith.\n\nShadow patterns also interact with vegetation and building morphology in radiation models. Lindberg and Grimmond modelled how trees and buildings jointly shape shadow patterns and mean radiant temperature [7]. Mean radiant temperature captures the radiation load on a person from sun and surrounding surfaces. It explains why shade can transform comfort before air temperature changes much. The present audit uses person-minutes in direct sun as a simpler proxy. It does not claim to compute mean radiant temperature.\n\nLocal climate zone research supplies a further caution about scale. Middel and colleagues showed that urban form and design affect mid-afternoon microclimate within Phoenix local climate zones [8]. Neighbourhood averages can hide the conditions on one sidewalk. A district may register as moderately shaded while its bus stops are exposed. Conversely, a dense district may shade winter sidewalks that residents would rather use in sun. Audits should therefore report place, season and hour together.\n\nHealth geography connects exposure to vulnerability. Heaviside, Macintyre and Vardoulakis reviewed how the urban heat island affects health in a changing environment [9]. Older people, children, outdoor workers and people with chronic illness bear heat less safely. Bus passengers include many people without a private car alternative. Their waiting exposure is thus an equity issue as well as a comfort issue. Shade at a stop is small infrastructure with a distributional meaning.\n\nTree canopy research also shows scale dependence. Ziter and colleagues found that canopy cover and impervious surfaces interact to reduce daytime urban heat during summer [10]. Benefits depend on how much canopy exists and where it sits relative to paved surfaces. A single row of trees should not be credited with cooling a whole district. It can still remove direct sun from a defined walking line. Honest accounting keeps those two claims separate.\n\nUrban form comparisons complete the theoretical frame. Taleghani and colleagues compared outdoor thermal comfort across five urban forms in the Netherlands [11]. Form changes comfort through shade, wind and radiation together. The lesson for this audit is methodological humility. Shadow geometry is necessary, because direct sun is computable and decisive at noon. It is not sufficient, because bodies also exchange heat with air, ground and walls. Results are therefore stated as exposure removed, never as degrees of cooling promised.\n\nFour geographical principles organise the theory. Location fixes latitude, and latitude fixes the noon sun path. Differentiation separates the two sidewalks of one street. Connection links towers, shadows, stops and passengers into one system. Scale warns that a street result cannot be read as a district result. The audit that follows applies those principles to one invented but fully declared street.\n\nDifferentiation is the oldest geographical principle in this argument. Two places a few metres apart can differ in radiation, temperature and comfort. The difference is produced by arrangement, not by distance from the equator. Both sidewalks share one latitude and one weather system. Their contrast comes from walls, orientation and the moving sun. Microgeography of this kind is where regional climate becomes lived experience.\n\nConnection is the second principle, linking form to behaviour. A tower is connected to a passenger through a shadow that may or may not arrive. A bus route is connected to exposure through the fixed position of its stops. A tree is connected to a walker through canopy placed over a walking line. Planning that treats buildings, transport and planting as separate budgets misses these links. The audit follows the links instead of the budgets.\n\nScale is the third principle, and it disciplines every claim. A result for solar noon is not a result for the whole day. A result for one east-west street is not a result for a whole city. A result at 23.5 degrees south reverses in instructive ways at other latitudes. Keeping scale explicit prevents a correct local calculation from becoming a false general rule. The counterfactuals in this article exist to mark those boundaries."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared-model audit in four steps. First, solar noon altitude is computed for the summer solstice, an equinox and the winter solstice. Second, shadow length is derived from building height and that altitude. Third, the shadow is placed across the 18-metre street section. Fourth, waiting and walking person-minutes are counted inside and outside the shade. Each step uses only inputs stated in this article, so every result can be recomputed by hand.\n\nSolar declination is taken as minus 23.44 degrees at the December solstice. It is zero at an equinox and plus 23.44 degrees at the June solstice. Latitude is minus 23.5 degrees, using the southern-hemisphere sign convention. Noon solar altitude equals 90 degrees minus the absolute difference between latitude and declination. This standard relation assumes a level horizon and ignores atmospheric refraction. Refraction would change the results by far less than the rounding used here.\n\nShadow length on level ground equals building height divided by the tangent of solar altitude. The northern buildings are 30 metres high. Their noon shadow falls southward whenever the noon sun stands north of the street. That is the case at the equinox and in winter. At the December solstice the sun stands almost exactly overhead at this latitude. The shadow then shrinks to a few centimetres and its direction hardly matters.\n\nThe street section is read from the northern facade southward. The northern sidewalk occupies the first 3 metres. The carriageway occupies the next 12 metres, reaching 15 metres. The southern sidewalk occupies the final 3 metres, reaching 18 metres. A shadow of 13 metres therefore covers the northern sidewalk and most of the road. It still leaves the whole southern sidewalk in sun. Position, not length alone, decides who is shaded.\n\nPeople are counted in declared round numbers for the noon hour. Each bus stop serves 180 waiting passengers between 11:30 and 12:30. Mean waiting time is 8 minutes per passenger. Waiting exposure at one stop is therefore 180 times 8, or 1,440 person-minutes per day. The southern sidewalk also carries 900 walkers in that hour. Walking 400 metres at 4.8 kilometres per hour takes 5 minutes. Southern walking exposure is thus 900 times 5, or 4,500 person-minutes per day.\n\nThe noon shadow represents the whole noon hour. This is the model's largest simplification and it is declared openly. Shadows shorten before noon and lengthen after noon in winter and at the equinox. They also swing in direction during the morning and afternoon. A field audit should photograph the shadow tip at solar noon, not clock noon. Solar noon differs from clock noon through longitude within the time zone and the equation of time.\n\nInterventions are compared on one common measure. The measure is shaded person-hours per hot season and cost per shaded person-hour over ten years. A hot season is declared as 90 days with noon conditions like the summer case. An awning over one stop costs 18,000 currency units installed. A street tree costs 2,500 currency units planted. Maintenance, mortality, growth lag and energy effects are excluded and named as exclusions. The comparison is therefore conservative for trees, which also cool air and surfaces beyond noon.\n\nSensitivity checks vary the fragile inputs one at a time. Mean waiting time is tested at 5 and 12 minutes. Walking flow is tested at half and double the base value. Tree canopy diameter is tested at 4 and 8 metres against the base 6 metres. Building height is tested at 15 metres against the base 30 metres. Latitude is tested at the equator and at 35 degrees south. A conclusion that survives these changes earns more trust than a single base-case number.\n\nThe audit protocol follows fixed criteria so that another team can repeat it. Data inputs are recorded before any intervention is scored. Each input carries a source label: surveyed, counted, assumed or declared for teaching. Selection of the noon hour is justified by maximum solar altitude, not by convenience. Exclusion of morning and afternoon hours is recorded as a limitation, not hidden. Analysis then proceeds from geometry to exposure to cost, in that order.\n\nRounding rules are also fixed in advance. Solar altitudes are reported to two decimal places where the value matters. Shadow lengths are reported to one decimal place in metres. Person-hours are reported as whole numbers after exact multiplication. Costs per shaded person-hour are reported to two decimal places. Small differences from rounding never change which sidewalk is shaded. The equinox shadow would need to grow by 2 metres to reach the southern sidewalk.\n\nA worked check illustrates the procedure end to end. Winter declination is plus 23.44 degrees and latitude is minus 23.5 degrees. Their difference is 46.94 degrees, so noon altitude is 43.06 degrees. The tangent of 43.06 degrees is about 0.934. Dividing 30 metres by 0.934 gives a shadow of about 32.1 metres. Comparing 32.1 metres with the 18-metre street shows full shade. Every seasonal result in the article passes through the same four operations.\n\nCitation practice in the audit is deliberately modest. Literature supports mechanisms, such as radiation load and canopy effects [3][7]. Literature never supplies the invented street's counts or costs. Those numbers are declared model inputs, open to replacement by local data. This separation protects the argument from borrowed precision. A reader who distrusts an input can substitute a better one and recompute."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Summer noon is the audit's first surprise. Latitude minus 23.5 degrees and declination minus 23.44 degrees differ by only 0.06 degrees. Noon solar altitude is therefore 89.94 degrees, almost the zenith. A 30-metre tower casts a shadow of about 0.03 metres. The northern sidewalk, the carriageway and the southern sidewalk all receive direct sun. Both bus stops are exposed for the full noon hour. Tower height is nearly irrelevant to shade at this latitude, season and hour.\n\nEquinox noon restores the familiar picture of a shaded side. Declination is zero, so noon altitude is 66.5 degrees. The northern towers cast a shadow 13.0 metres long toward the south. That shadow covers the 3-metre northern sidewalk and 10 metres of carriageway. It stops about 2 metres before the southern sidewalk begins. Northern waiting passengers stand in shade. Southern waiting passengers stand in sun, 15 to 18 metres from the northern facade.\n\nWinter noon reverses the problem. Declination is plus 23.44 degrees and noon altitude falls to 43.06 degrees. The 30-metre shadow stretches 32.1 metres, far beyond the 18-metre street. Both sidewalks and the whole carriageway lie in shade. The shadow would climb about 13.2 metres up a facing wall, above the 9-metre southern buildings. Their whole street facade is shaded at noon. Winter sun, often welcome on a cool day, reaches nobody at street level.\n\nWaiting exposure converts those shadows into human terms. At the summer solstice each stop accumulates 1,440 exposed person-minutes in the noon hour. Together the two stops accumulate 2,880 exposed person-minutes per day. Over a declared 90-day hot season, one stop accumulates 129,600 person-minutes. That equals 2,160 person-hours of captive waiting in direct sun. Both stops together reach 4,320 person-hours per hot season. These are exposure hours, not illness predictions, and they should not be read as medical outcomes.\n\nWalking exposure is larger but less captive. Southern walkers accumulate 4,500 person-minutes in the noon hour. A walker can choose the northern sidewalk in equinox shade, although crossings and destinations may prevent it. In summer neither sidewalk offers building shade, so route choice cannot solve the problem. Pace can shorten exposure, but slower walkers are often those least able to hurry. The audit therefore treats waiting as the priority and walking as the second target.\n\nThe height counterfactual is decisive. Suppose the northern buildings were 15 metres instead of 30 metres. Their summer noon shadow would still be effectively zero. Their equinox shadow would be 6.5 metres, shading the northern sidewalk and part of the road. Their winter shadow would be 16.1 metres. It would cover the street up to 1.1 metres into the southern sidewalk, leaving a sunny strip about 1.9 metres wide. Halving the height thus restores most winter sun while adding no summer noon exposure.\n\nThis result does not argue against tall buildings in general. Height houses people, supports transit and can shade streets at other hours and orientations. It argues against one specific promise: that northern towers shade this east-west street at summer noon. At latitude 23.5 degrees south, that promise is geometrically false. Planning claims should name the month and hour they refer to. A shadow diagram drawn for June cannot sell shade for December.\n\nStreet widening performs no better as a winter remedy. The winter shadow is 32.1 metres long. Building-to-building width would have to exceed 32.1 metres before the shadow tip left the street at all. Widening from 18 to 24 metres would still leave both sidewalks shaded at winter noon. It would also lengthen pedestrian crossings and add hot paved surface. Setback rules aimed at winter sun must be sized from the shadow equation, not from habit.\n\nLatitude changes the verdict, which is why local geometry matters. At the equator, both solstices give a noon altitude of 66.56 degrees. A 30-metre building casts a 13.0-metre shadow, northward in one solstice and southward in the other. Equinox noon there is overhead and shadowless. At 35 degrees south, summer noon altitude is 78.44 degrees. The shadow is 6.1 metres and covers the northern sidewalk. Winter altitude there is 31.56 degrees and the shadow reaches 48.8 metres. Towers buy some summer noon shade at 35 degrees south, but none at 23.5 degrees south.\n\nOrientation changes the verdict as well. On a north-south street at this latitude, the winter and equinox noon sun stands to the north. Building shadows then fall mainly along the street axis, not across it. Eastern buildings shade the street in the morning and western buildings in the afternoon. Neither sidewalk keeps shade all day, but each receives shade for part of it. The east-west street concentrates its inequality at noon. Rotating the grid redistributes exposure through the day rather than abolishing it.\n\nAwnings attack the captive exposure directly. One awning of 12 by 2 metres over a stop shades the waiting line at near-vertical summer sun. It removes 1,440 exposed person-minutes per day at that stop. Over 90 hot days that is 2,160 shaded person-hours per season. Two awnings, one per stop, remove 4,320 person-hours per season. Their combined installed cost is 36,000 currency units. Over ten seasons, ignoring maintenance, that is about 0.83 currency units per shaded person-hour.\n\nSeasonal conflict from a fixed awning is small in this geometry. At winter noon the southern stop is already building-shaded, so the awning removes no winter sun there. At the equinox the southern stop is sunny and the awning would shade it. Whether that shade is welcome depends on temperature that day. A retractable awning removes the conflict at higher cost and maintenance. The audit's base case keeps the fixed awning and declares the equinox effect openly.\n\nStreet trees attack walking exposure along the southern sidewalk. Twenty trees at 20-metre spacing line the 400-metre block. Each mature canopy is declared as 6 metres in diameter. At near-vertical noon sun, canopy covers 6 of every 20 metres of walking line. That is 30 percent of the southern walking exposure. Trees thus shade 1,350 of the 4,500 daily person-minutes. Over 90 hot days they deliver 2,025 shaded person-hours per season.\n\nTree cost per shaded person-hour is higher on this narrow measure. Twenty trees at 2,500 units each cost 50,000 currency units. Over ten seasons, ignoring maintenance and mortality, that is about 2.47 units per shaded person-hour. The measure excludes air cooling, surface cooling, habitat, beauty and shade outside the noon hour. Canopy benefits documented at larger scales [10] are real but not credited here. Awnings win the waiting audit; trees win the broader street audit. Both statements can be true because the measures differ.\n\nCombined, the two interventions transform the southern side. The awning removes 1,440 waiting person-minutes per hot day. The trees remove 1,350 walking person-minutes per hot day. Together they remove 2,790 person-minutes, or 46.5 person-hours, daily. Over 90 hot days the southern side gains 4,185 shaded person-hours. Waiting and walking are distinct activities, so the two gains do not double-count. Northern waiting is handled by the second awning in the paired-stop calculation.\n\nSensitivity checks show which conclusions are fragile. If mean waiting time is 5 minutes, one awning shades 1,350 person-hours per season. Its ten-year cost rises to about 1.33 units per shaded person-hour. If waiting time is 12 minutes, the awning shades 3,240 person-hours. Cost falls to about 0.56 units per shaded person-hour. The awning remains cheap across the tested range because waiting is concentrated at one point. Concentrated exposure is exactly what placed shade exploits.\n\nWalking sensitivity is wider because flow is less certain. At half the base flow, 450 walkers, trees shade about 1,013 person-hours per season. Cost rises to about 4.94 units per shaded person-hour. At double flow, 1,800 walkers, trees shade 4,050 person-hours. Cost falls to about 1.23 units per shaded person-hour. Canopy size matters similarly. A 4-metre canopy shades 20 percent of the line and 1,350 person-hours per season. An 8-metre canopy shades 40 percent and 2,700 person-hours, still without overlap at 20-metre spacing.\n\nEquity reading completes the audit. Bus passengers cannot choose their sidewalk, because direction of travel chooses it for them. In equinox noon the southern-direction passenger waits in sun while the northern-direction passenger waits in shade. In summer both wait in sun despite the towers across the street. Heat-health reviews warn that such exposure falls hardest on vulnerable bodies [9]. Personal cooling and green-city strategies both belong in the response [12]. A stop awning is the smallest unit of that response, and the audit shows it is also the cheapest per protected hour.\n\nTransferring the method to a real street requires five local measurements. Surveyors need building heights, street width, orientation and latitude. Counters need waiting passengers and mean waiting time by hour. Photographs at solar noon should verify the predicted shadow tip in each season. Temperature and humidity records should identify which days count as hot days locally. Costs should include maintenance, tree survival and awning replacement. With those inputs, the same equations produce a local audit instead of a teaching model.\n\nThree limitations bound every claim made here. First, only noon geometry is exact, and the noon hour is an approximation. Morning and afternoon shadows may favour different sidewalks and different interventions. Second, person-minutes in sun are an exposure proxy, not a comfort index. Wind, humidity, clothing, acclimatisation and radiant exchange with hot walls all modify felt heat [7][11]. Third, all counts and costs are invented round numbers. They demonstrate method and orders of magnitude, not a budget for any real city.\n\nA morning and afternoon extension would enrich, not rescue, the tower claim. Before noon the sun stands in the eastern half of the sky. Shadows point westward and somewhat southward or northward by season. After noon the pattern mirrors toward the east. Northern towers may shade parts of the street in those hours, especially in winter. Summer mornings and afternoons, however, bring lower sun and longer shadows from every building. The noon failure remains decisive because noon combines highest sun with the declared waiting peak.\n\nSurface materials form a second extension that the audit excludes on purpose. Dark asphalt stores heat and re-radiates toward waiting passengers. Pale paving reflects shortwave radiation upward onto bodies and walls. Grass and soil under trees behave differently from sealed sidewalk. These effects modify felt heat even inside building shade. Including them would require material data that the invented street does not pretend to have. Excluding them keeps the exposure measure clean and reproducible.\n\nBehavioural adaptation is a third extension, and it cuts both ways. Passengers may wait in a nearby doorway and run when the bus appears. They may carry umbrellas, hats or water, shifting cost onto themselves. Some may abandon the bus for a car, worsening traffic and emissions. Adaptation therefore hides exposure in counts while raising private cost. An audit that observes empty sunny stops should ask where the passengers went. Absence from the stop is not absence of need.\n\nGovernance decides whether the cheap intervention happens at all. Awnings belong to transport budgets, trees to parks budgets and towers to private developers. The passenger's exposure falls between those three ledgers. Nobody owns the person-hour, so nobody is rewarded for protecting it. Naming the unit gives agencies a shared measure for joint funding. A transport agency can fund awnings while a parks agency funds trees. Both can report shaded person-hours in the same annual table."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is a rule for reading streets geographically. On this invented east-west street at 23.5 degrees south, northern towers give no summer noon shade. They shade the northern sidewalk at the equinox and the whole street in winter. The shaded side is therefore a seasonal fact, not a permanent property of the street. Any shade promise that omits month, hour, latitude and orientation is incomplete.\n\nExposure accounting turns that geometry into priorities. Each bus stop accumulates 2,160 person-hours of waiting in summer noon sun per hot season. An awning removes that exposure for roughly eighty-three hundredths of a currency unit per protected hour across a decade. Twenty southern trees shade 2,025 walking person-hours per season at about 2.47 units each on the narrow measure. Together, awning and trees remove 4,185 southern person-hours per hot season. Placed shade beats promised shade.\n\nThe broader contribution is methodological. Shadow length, shadow position and person-minutes form a three-step audit that fits on one page of arithmetic. It separates what height can do from what only horizontal shade can do near the tropics. It also protects winter sun by showing what extra height takes away. Cities can repeat the audit with surveyed heights and counted passengers before spending on either towers or trees.\n\nDifferentiation within one street is the geographical heart of the matter. Two passengers waiting 15 metres apart can inhabit different thermal worlds. One stands in building shade and the other in direct sun, and the season decides which is which. Designing for the average street misses both of them. Designing for the waiting person, at the stated hour, in the stated month, is the standard this audit recommends.\n\nFor teaching, the street offers a compact exercise in geographical reasoning. Students can compute three noon altitudes from one latitude and three declinations. They can draw three shadows across one street section. They can then count who waits in sun and who waits in shade. The exercise joins astronomy, geometry, urban form and equity without advanced software. It also teaches that a correct calculation can overturn a confident intuition.\n\nFor practice, the audit offers a screening test before capital spending. If a proposed tower is justified by shade, ask for its shadow at summer noon. If a stop is proposed without shelter, ask how many person-hours it exposes. If trees are proposed, ask which walking line their canopy will cover. Each question has a numerical answer that fits in a committee paper. Vague promises of a cooler street should not survive those questions.\n\nThe new framework proposed here is intentionally small. Geometry first, exposure second, cost third, and scale stated throughout. It extends shadow-diagram practice by attaching people and minutes to shaded metres. It also extends heat-health practice by locating exposure at a named stop and hour. Small frameworks travel well because local teams can supply local inputs. The invented street can be replaced by any real street in an afternoon of counting.\n\nLimitations remain exactly as declared in the discussion. Noon geometry is exact, the noon hour is approximated, and counts are invented. Morning, afternoon, materials and behaviour all await fuller treatment. None of those limits weakens the central seasonal finding. At this latitude the summer noon sun stands almost overhead. Towers cannot shade what the sun reaches vertically. Horizontal shade over waiting people can, and it costs less than the promise it replaces.\n\nOne final distinction deserves emphasis before the audit closes. Shade is a relationship among sun, object, place, season and person. Remove any one term and the word loses its meaning. A tower without a season, a stop without passengers and a tree without a walking line are all incomplete descriptions. Completing the description is the geographer's contribution to street design. It turns an adjective, shaded, into a measurable claim that citizens can verify at noon with a tape measure and a watch."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared invented street: model inputs.",
+      "source": "Declared model inputs in this article; no real street was observed.",
+      "rows": [
+        [
+          "Item",
+          "Model value"
+        ],
+        [
+          "Latitude and orientation",
+          "23.5 degrees south; east-west street, 400 m"
+        ],
+        [
+          "Street section",
+          "North sidewalk 3 m; carriageway 12 m; south sidewalk 3 m"
+        ],
+        [
+          "Building heights",
+          "North side 30 m; south side 9 m"
+        ],
+        [
+          "Bus waiting, noon hour",
+          "180 passengers per stop; mean wait 8 minutes"
+        ],
+        [
+          "Walking, south sidewalk",
+          "900 walkers in noon hour; 5 minutes each"
+        ],
+        [
+          "Hot season",
+          "90 days with summer-noon conditions"
+        ],
+        [
+          "Intervention costs",
+          "Awning 18,000 units per stop; tree 2,500 units each"
+        ]
+      ]
+    },
+    {
+      "caption": "Noon shadow and exposure by season under identical inputs.",
+      "source": "Computed in this article from the declared inputs; see equations.",
+      "rows": [
+        [
+          "Season",
+          "Noon altitude",
+          "30 m shadow",
+          "Who is shaded at noon"
+        ],
+        [
+          "Summer solstice",
+          "89.94 degrees",
+          "0.03 m",
+          "Neither sidewalk; both stops exposed"
+        ],
+        [
+          "Equinox",
+          "66.5 degrees",
+          "13.0 m",
+          "North sidewalk shaded; south sidewalk sunny"
+        ],
+        [
+          "Winter solstice",
+          "43.06 degrees",
+          "32.1 m",
+          "Whole 18 m street shaded"
+        ],
+        [
+          "Waiting exposure",
+          "180 x 8 min",
+          "1,440 person-min/day/stop",
+          "2,160 person-hours per stop per season"
+        ]
+      ]
+    },
+    {
+      "caption": "Interventions compared on shaded person-hours per hot season.",
+      "source": "Computed in this article from declared counts and costs; maintenance excluded.",
+      "rows": [
+        [
+          "Intervention",
+          "Shaded per season",
+          "Installed cost",
+          "Cost per shaded person-hour, 10 years"
+        ],
+        [
+          "Two stop awnings",
+          "4,320 person-hours",
+          "36,000 units",
+          "0.83 units"
+        ],
+        [
+          "Twenty south trees",
+          "2,025 person-hours",
+          "50,000 units",
+          "2.47 units"
+        ],
+        [
+          "South awning plus trees",
+          "4,185 person-hours",
+          "68,000 units",
+          "Waiting and walking gains combined"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Noon altitude = 90 - |latitude - declination|",
+    "Summer altitude: 90 - |-23.5 - (-23.44)| = 89.94 degrees",
+    "Equinox altitude: 90 - |-23.5 - 0| = 66.5 degrees",
+    "Winter altitude: 90 - |-23.5 - 23.44| = 43.06 degrees",
+    "Shadow length = building height / tan(noon altitude)",
+    "Summer shadow: 30 / tan(89.94 degrees) = 0.03 m",
+    "Equinox shadow: 30 / tan(66.5 degrees) = 13.0 m",
+    "Winter shadow: 30 / tan(43.06 degrees) = 32.1 m",
+    "Winter shadow at 15 m height: 15 / tan(43.06 degrees) = 16.1 m",
+    "Waiting exposure per stop: 180 x 8 = 1,440 person-minutes per day",
+    "Waiting per hot season: 1,440 x 90 / 60 = 2,160 person-hours per stop",
+    "Walking exposure: 900 x 5 = 4,500 person-minutes per day",
+    "Tree-shaded walking: 4,500 x 6/20 = 1,350 person-minutes per day",
+    "Tree shade per season: 1,350 x 90 / 60 = 2,025 person-hours",
+    "Awning cost rate: 36,000 / (4,320 x 10) = 0.83 units per shaded person-hour",
+    "Tree cost rate: 50,000 / (2,025 x 10) = 2.47 units per shaded person-hour"
+  ],
+  "references": [
+    {
+      "authors": "Oke, T. R.",
+      "year": 1982,
+      "title": "The energetic basis of the urban heat island",
+      "source": "Quarterly Journal of the Royal Meteorological Society",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Arnfield, A. J.",
+      "year": 2003,
+      "title": "Two decades of urban climate research: a review of turbulence, exchanges of energy and water, and the urban heat island",
+      "source": "International Journal of Climatology",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Shashua-Bar, L.; Hoffman, M. E.",
+      "year": 2000,
+      "title": "Vegetation as a climatic component in the design of an urban street: an empirical model for predicting the cooling effect of urban green areas with trees",
+      "source": "Energy and Buildings",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier / sciencedirect",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Ali-Toudert, F.; Mayer, H.",
+      "year": 2007,
+      "title": "Effects of asymmetry, galleries, overhanging facades and vegetation on thermal comfort in urban street canyons",
+      "source": "Solar Energy",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier / sciencedirect",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Emmanuel, R.; Rosenlund, H.; Johansson, E.",
+      "year": 2007,
+      "title": "Urban shading: a design option for the tropics? A study in Colombo, Sri Lanka",
+      "source": "International Journal of Climatology",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Johansson, E.",
+      "year": 2006,
+      "title": "Influence of urban geometry on outdoor thermal comfort in a hot dry climate: a study in Fez, Morocco",
+      "source": "Building and Environment",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier / sciencedirect",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Lindberg, F.; Grimmond, C. S. B.",
+      "year": 2011,
+      "title": "The influence of vegetation and building morphology on shadow patterns and mean radiant temperatures in urban areas: model development and evaluation",
+      "source": "Theoretical and Applied Climatology",
+      "url": "https://link.springer.com/",
+      "database": "springer nature",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Middel, A. et al.",
+      "year": 2014,
+      "title": "Impact of urban form and design on mid-afternoon microclimate in Phoenix Local Climate Zones",
+      "source": "Landscape and Urban Planning",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier / sciencedirect",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Heaviside, C.; Macintyre, H.; Vardoulakis, S.",
+      "year": 2017,
+      "title": "The urban heat island: implications for health in a changing environment",
+      "source": "Current Environmental Health Reports",
+      "url": "https://link.springer.com/",
+      "database": "springer nature",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Ziter, C. D. et al.",
+      "year": 2019,
+      "title": "Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer",
+      "source": "Proceedings of the National Academy of Sciences",
+      "url": "https://www.pnas.org/",
+      "database": "pnas",
+      "source_site": "https://www.pnas.org/"
+    },
+    {
+      "authors": "Taleghani, M. et al.",
+      "year": 2015,
+      "title": "Outdoor thermal comfort within five different urban forms in the Netherlands",
+      "source": "Building and Environment",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier / sciencedirect",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Jay, O. et al.",
+      "year": 2021,
+      "title": "Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities",
+      "source": "The Lancet",
+      "url": "https://www.thelancet.com/",
+      "database": "the lancet",
+      "source_site": "https://www.thelancet.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the street, buildings, bus stops, passengers, walkers and costs are invented teaching constructions declared as such in the text, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented street model and every calculation are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
