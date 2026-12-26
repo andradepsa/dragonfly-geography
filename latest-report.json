@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "valencia-turia-floodplain-urban",
-      "title": "Valencia Turia Floodplain, the Dried Riverbed Park and Mediterranean Floods",
+      "slug": "venice-lagoon-subsidence-tourism",
+      "title": "Venice Lagoon Subsidence, Flooding and the Geography of Mass Tourism",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the Mediterranean floodplain city with a riverbed park of Valencia on the Turia River floodplain in Spain, where the Turia gardens in the old channel, huerta farmland and a major container port. Its aim is to assess how huerta agriculture and food heritage can persist under the combined pressure of flash floods and DANA rainfall events and urban growth over huerta and floodplain, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for riverbed park recreation and port trade. Formal protection alone is insufficient. Outcomes depend on combining floodplain and huerta protection with drainage and early warning for flash floods, sustained over ecological timescales and judged by flood damage, huerta area remaining and beach width. The central tension is that diverting the river saved the centre and invited building where water still wants to go. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which catastrophic flooding of ground floors and garages gives way to loss of huerta to logistics and housing. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the tidal lagoon city on subsiding islands of the Venetian lagoon and historic centre in Italy, where canals, salt marshes and movable MOSE barriers facing acqua alta across stone pavements. Its aim is to assess how world heritage fabric can persist under the combined pressure of relative sea-level rise from subsidence and ocean warming and cruise and day-visitor pressure, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for lagoon fisheries and salt marsh carbon and resident everyday life. Formal protection alone is insufficient. Outcomes depend on combining MOSE operation with marsh restoration with visitor management and housing protection, sustained over ecological timescales and judged by flood frequency, marsh area and resident population change. The central tension is that saving the stones while losing the residents would preserve a stage set, not a city. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which more frequent flooding of ground floors gives way to marsh erosion and channel deepening. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "Mediterranean floodplain city with a riverbed park",
-        "valencia on the turia river floodplain in spain",
+        "tidal lagoon city on subsiding islands",
+        "the venetian lagoon and historic centre in italy",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "flood damage, huerta area remaining"
+        "flood frequency, marsh area"
       ],
-      "code": "SUCxayvhDlPT"
+      "code": "TawkiGknyCYq"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42930,
+  "batch_inbox_bytes": 42591,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-SUCxayvhDlPT"
+    "Dragonfly-TawkiGknyCYq"
   ]
 }
