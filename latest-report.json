@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography",
-      "title": "Water from a passing cloud: fog mesh area, orientation and household supply on an arid coastal ridge",
+      "slug": "mangrove-planting-elevation-tidal-inundation-survival-restoration-geography",
+      "title": "Planting at the height of the tide: mangrove elevation, inundation hours and seedling survival",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "research",
@@ -10,79 +10,86 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T13:34:09Z",
       "published_long": "26 December 2026, 13:34 UTC (GMT)",
-      "abstract": "Objective: To size fog mesh area and orientation together for household water supply on an arid coastal ridge, rather than copying a collector area from another site. Method: A transparent scenario model served 120 residents at 20 litres per person each day. It combined seasonal collection rates, mesh shade coefficient, orientation to the fog-bearing wind, availability losses and three days of storage. Results: Median-season supply reached 1,088, 1,904 and 2,720 litres per day for 400, 700 and 1,000 square metres of mesh. Only the largest array met the 2,400 litre daily demand in the median season. No tested array met full demand in the dry fog season. Turning the mesh 40 degrees away from the prevailing fog wind cut modelled yield by about one quarter. A 35 percent shade coefficient outperformed denser mesh because more fog-laden air passed through it. Conclusion: Fog mesh can anchor household supply on a suitable coastal ridge, but honest design needs seasonal rates, orientation discipline and storage. Therefore area alone is a weak promise, and a smaller array should be presented as a supplement, not as full supply.",
+      "abstract": "Objective: To test how mangrove planting elevation within the tidal frame controls inundation hours and seedling survival during restoration. Method: A transparent scenario model used a semidiurnal tide with 2.4 metres range. It converted ground elevation relative to mean sea level into daily inundation hours. It then applied species survival curves for pioneer, mid-shore and upper-shore mangroves across a 10 hectare planting site. Results: Ground at mean sea level flooded for 12.0 hours each day, while ground 0.6 metres higher flooded for 8.0 hours and ground 0.9 metres higher for 5.5 hours. Modelled first-year survival peaked near 0.45 metres above mean sea level for the mixed planting. Planting 0.6 metres too low cut surviving stems by more than half. A 0.3 metre sea-level rise shifted the suitable band about 150 metres landward on a 1 to 500 slope. Conclusion: Elevation survey before planting is therefore the cheapest survival technology in mangrove restoration. Planting rows drawn on a map without tidal elevation invite failure, however healthy the seedlings look in the nursery.",
       "keywords": [
-        "fog harvesting",
-        "mesh collector",
-        "orientation",
-        "household water",
-        "coastal ridge",
-        "storage"
+        "mangrove restoration",
+        "planting elevation",
+        "tidal inundation",
+        "seedling survival",
+        "hydroperiod",
+        "sea-level rise"
       ],
-      "code": "6KXSsUPPaLXV"
+      "code": "5nYubqT1fuOU"
     },
     {
-      "slug": "parcel-locker-spacing-walking-catchment-car-collection-emissions-geography",
-      "title": "How close must parcel lockers be before walking collection beats the delivery van?",
+      "slug": "shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography",
+      "title": "A wall that lets the wind through: shelterbelt porosity, height, spacing and crop water saving",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T17:25:00Z",
-      "published_long": "26 December 2026, 17:25 UTC (GMT)",
-      "abstract": "Objective: To estimate how close parcel lockers must be before walking collection beats the delivery van, and the spacing at which consolidation jointly beats home delivery on carbon emissions. Method: A four-square-kilometre dense district receiving 2,560 parcels per day was modelled at locker spacing of 1,000, 700, 500 and 350 metres. Van distance used a continuous-approximation route formula, walking distance used grid geometry, car collection share used a distance-based logistic function, and emissions combined van and dedicated car-collection kilometres. Result: Home delivery required about 82 van kilometres and 53 kilograms of carbon dioxide equivalent per day. Locker spacing of 1,000 metres cut van distance to about 13 kilometres but total emissions only to about 42 kilograms, because dedicated car collection added about 198 kilometres. Spacing of 700, 500 and 350 metres gave total emissions of about 24, 18 and 16 kilograms per day. Conclusion: The emissions curve bends near 500-metre spacing, roughly a five-minute walk, capturing most of the available saving. Cities should plan walkable, anchor-sited, shared locker networks near that density and monitor collection mode share, rather than maximising locker count or accepting sparse car-dependent networks.",
+      "published_at": "2026-12-26T13:34:09Z",
+      "published_long": "26 December 2026, 13:34 UTC (GMT)",
+      "abstract": "Objective: To compare shelterbelt porosity, height and spacing together for crop water saving and wind erosion control on a dryland field. Method: A transparent scenario model used a 10 metre high belt beside a field 300 metres deep. It tested optical porosity of 20, 40 and 60 percent, belt widths of 8, 15 and 25 metres, and yield zones for competition, shelter gain and open field. Results: The 40 percent porosity belt gave the longest useful shelter, with relative wind speed below 0.8 out to about 20 tree heights. Seasonal crop evapotranspiration fell by about 23 millimetres averaged over the whole field. Net production rose 1.9 percent with a narrow 8 metre belt, despite land taken out of cropping. A 25 metre belt turned the balance negative at minus 3.8 percent. Conclusion: Shelterbelt design is therefore a spacing and width decision, not only a tree-planting decision. A porous, narrow, well-oriented belt protects crop water and soil, while a dense wide belt can consume the benefit it creates.",
       "keywords": [
-        "parcel lockers",
-        "last-mile delivery",
-        "walking catchment",
-        "spacing",
-        "collection travel",
-        "urban emissions"
+        "shelterbelt",
+        "optical porosity",
+        "wind erosion",
+        "evapotranspiration",
+        "crop yield",
+        "field spacing"
       ],
-      "code": "jY7fjamyebmc"
-    },
-    {
-      "slug": "permeable-pavement-cleaning-interval-clogging-infiltration-threshold-geography",
-      "title": "How often must permeable pavement be cleaned before clogging defeats the storm?",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T17:25:00Z",
-      "published_long": "26 December 2026, 17:25 UTC (GMT)",
-      "abstract": "Objective: To estimate how often permeable pavement must be cleaned before clogging defeats storm capture, and how cleaning interval governs the storm-capture service of permeable interlocking concrete pavers as sediment clogs their joints. Method: A 1,000 square metre pavement receiving run-on from twice its own area was modelled with exponential infiltration decay between cleanings and 70 percent recovery of lost infiltration at each visit. Cleaning every 3, 6, 12 and 24 months was compared in a settled rhythm, then tested against a 30 millimetre rainfall hour demanding 90 millimetres per hour of surface entry. Result: End-of-interval infiltration was about 182, 135, 79 and 31 millimetres per hour for the four calendars. Quarterly and semiannual cleaning captured the full test storm, annual cleaning captured about 88 percent, and biennial cleaning captured only about 35 percent. Sensitivity tests showed that dusty catchments need shorter intervals or sediment source control, while clean catchments can safely wait longer. Conclusion: Cities should manage permeable pavement by a measured end-of-interval infiltration threshold, tied to local storm intensity and run-on ratio, rather than by fixed calendar habit. Annual suction cleaning is a defensible default in the central scenario, with semiannual cleaning where sediment load or flood consequences are high.",
-      "keywords": [
-        "permeable pavement",
-        "clogging",
-        "infiltration rate",
-        "maintenance interval",
-        "urban stormwater",
-        "sediment"
-      ],
-      "code": "1WL5ZJ57Gkvb"
+      "code": "R2SLxJ2XTaih"
     }
   ],
   "rejected": [
     {
-      "file": "borderland-economies-dhaka-metropolis-flood-responses.json",
+      "file": "borderland-economies-euphrates-headwaters-heat-action-plans.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: borderland-economies-dhaka-metropolis-flood-responses | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: borderland-economies-euphrates-headwaters-heat-action-plans | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "footbridge-placement-river-crossing-detour-school-access-geography.json",
+      "reasons": [
+        "PDF missing title: expected text \"Where the bridge stands: footbridge placement, river detours and children's acce\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: footbridge-placement-river-crossing-detour-school-access-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Where the bridge stands: footbridge placement, river detours and children's acce\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-agriculture-remote-peer-mentoring-data-and-interpretation-149.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "repeated series theme: title starts with 'agriculture and' like 2 already published in this discipline ['geography-agriculture-migration-university-classrooms-evidence-and-practice-4', 'geography-agriculture-landscape-vocational-training-theory-and-application-91']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-agriculture-remote-peer-mentoring-data-and-interpretation-149 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'agriculture and' like 2 already published in this discipline ['geography-agriculture-migration-university-classrooms-evidence-and-practice-4', 'geography-agriculture-landscape-vocational-training-theory-and-application-91']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-industry-remote-community-workshops-data-and-interpretation-150.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-industry-remote-community-workshops-data-and-interpretation-150 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-urbanisation-remote-science-fairs-data-and-interpretation-148.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-urbanisation-remote-science-fairs-data-and-interpretation-148 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 178435,
+  "batch_inbox_bytes": 317251,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6KXSsUPPaLXV",
-    "Dragonfly-jY7fjamyebmc",
-    "Dragonfly-1WL5ZJ57Gkvb"
+    "Dragonfly-5nYubqT1fuOU",
+    "Dragonfly-R2SLxJ2XTaih"
   ]
 }
