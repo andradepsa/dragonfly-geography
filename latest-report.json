@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "cacao-farmers-ferment-beans-in-wooden-boxes-while-buyers-test-moisture-with-pocket-meters",
-      "title": "Cacao farmers ferment beans in wooden boxes while buyers test moisture with pocket meters",
+      "slug": "lyon-rhone-saone-confluence",
+      "title": "Lyon Rhone-Saone Confluence and the Geography of a River Crossroads",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:11:00Z",
-      "published_long": "25 December 2026, 20:11 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how cacao farmers ferment beans in wooden boxes while buyers test moisture with pocket meters, and what that encounter reveals about rewarding quality work in commodity chains. The method reviews research on global value chains, agrarian geography and commodity quality, then applies a declared protocol to composite farms, fermentation boxes and illustrative ranges in a cacao region. The result is that moisture meters discipline farmers fairly only when readings are shared, thresholds are known in advance and premiums reach the fermenters. The conclusion is that buyers and cooperatives should publish grading rules and fund farmer testing, so quality becomes income rather than a reason for rejection. This novel contribution compares fermenting cacao beans in wooden boxes before moisture testing across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: price premium paid for well fermented beans, loads rejected for moisture above the limit, farmers able to test moisture before selling. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the inland confluence metropolis of Lyon at the confluence of the Rhone and Saone rivers in France, where presqu'ile between two rivers, regenerated confluence district and floodplain parks. Its aim is to assess how transport crossroads of France can persist under the combined pressure of river flooding from both catchments and heat in dense districts, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for riverfront public space and floodplain biodiversity. Formal protection alone is insufficient. Outcomes depend on combining floodplain parks and resilient confluence design with greening and shade in dense districts, sustained over ecological timescales and judged by flood levels, summer temperatures by district and rent change. The central tension is that two rivers made the city rich and periodically remind it of the terms. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which flood coincidence from two rivers gives way to heat illness in top-floor flats. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "cacao",
-        "fermentation",
-        "global value chains",
-        "moisture testing",
-        "agrarian geography"
+        "inland confluence metropolis",
+        "lyon at the confluence of the rhone and saone rivers in france",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "flood levels, summer temperatures by district"
       ],
-      "code": "PL9P4dgXr5On"
+      "code": "MX5pBUSPSuou"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50241,
+  "batch_inbox_bytes": 41955,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-PL9P4dgXr5On"
+    "Dragonfly-MX5pBUSPSuou"
   ]
 }
