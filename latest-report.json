@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "oslo-fjord-urban-waterfront",
-      "title": "Oslo Fjord Waterfront Regeneration and Public Access to the Sea",
+      "slug": "palermo-sicily-water-scarcity-urban",
+      "title": "Palermo Water Scarcity and Urban Geography in Western Sicily",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the fjord capital waterfront in regeneration of Oslo at the head of the Oslofjord in Norway, where former port quays converted to housing, opera house and bathing places along a polluted fjord. Its aim is to assess how public access to the fjord can persist under the combined pressure of fjord eutrophication and oxygen loss and waterfront housing prices excluding ordinary residents, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for marine biodiversity recovery and compact housing near transit. Formal protection alone is insufficient. Outcomes depend on combining fjord restoration with nitrogen removal with affordable housing quotas on waterfront land, sustained over ecological timescales and judged by fjord oxygen levels, public shoreline access and housing affordability. The central tension is that opening the waterfront to the public can still price the public out of living there. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which luxury enclaves on former public port land gives way to algal blooms and dead zones. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the Mediterranean island city with intermittent water of Palermo on the Tyrrhenian coast of Sicily in Italy, where historic centre, sprawling suburbs and reservoirs in dry hills behind the city. Its aim is to assess how heritage and port trade can persist under the combined pressure of drought and reservoir depletion and leaking networks and intermittent supply, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for citrus agriculture in the Conca d'Oro and coastal tourism. Formal protection alone is insufficient. Outcomes depend on combining leak reduction and network renewal with reuse of treated wastewater, sustained over ecological timescales and judged by supply continuity by district, leakage rates and reservoir storage. The central tension is that scarcity is hydrological, but who goes dry first is political. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which rationing hitting poor districts first gives way to tanker dependence. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "fjord capital waterfront in regeneration",
-        "oslo at the head of the oslofjord in norway",
+        "Mediterranean island city with intermittent water",
+        "palermo on the tyrrhenian coast of sicily in italy",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "fjord oxygen levels, public shoreline access"
+        "supply continuity by district, leakage rates"
       ],
-      "code": "FWVYv3j48pHp"
+      "code": "jVvNACTW9vaF"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 41703,
+  "batch_inbox_bytes": 42536,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-FWVYv3j48pHp"
+    "Dragonfly-jVvNACTW9vaF"
   ]
 }
