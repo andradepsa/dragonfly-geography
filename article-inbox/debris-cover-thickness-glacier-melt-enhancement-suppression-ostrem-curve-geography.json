@@ -1,0 +1,249 @@
+{
+  "abstract": "Objective: To explain how supraglacial debris thickness first enhances and then suppresses glacier melt, and to identify the thickness range in which a debris mantle changes from an accelerator of ice loss into insulation. Method: This review and transparent scenario analysis combines the physical literature on debris-covered glaciers with a reproducible melt-ratio curve calibrated to the classic Ostrem relationship, using clean-ice melt of 45 millimetres water equivalent per day as a reference state. Results: The scenario shows peak melt of about 1.45 times the clean-ice rate near 2 centimetres of debris, a crossover near 6 to 7 centimetres, and strong suppression to 0.45 at 30 centimetres and 0.12 at 80 centimetres. Findings also show that patchiness, moisture, clast size, slope aspect and ice cliffs can move a real glacier far from any single curve. Conclusion: Debris thickness is therefore a geographic control with a sign change, not a simple protective blanket. Mapping thickness, rather than debris extent alone, is essential for runoff forecasts, hazard assessment and honest comparison between neighbouring glaciers in warming mountain regions.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Glaciology",
+    "Physical geography",
+    "Mountain environments"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the study, reviewed the literature, built the scenario model, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and tabulated outputs are reported in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this review and scenario study.",
+    "funding": "The author received no specific funding for this work.",
+    "license": "This article is distributed under the CC BY 4.0 license."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "R(h) = \\exp(-h/38) + 0.55 (h/2) \\exp(1 - h/2) \\exp(-h/22)",
+    "M(h) = 45 R(h)",
+    "R(2) \\approx 1.45,\\quad R(30) \\approx 0.45"
+  ],
+  "figures": [],
+  "keywords": [
+    "debris-covered glaciers",
+    "Ostrem curve",
+    "supraglacial debris thickness",
+    "glacier melt",
+    "mountain geography"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:31:00Z",
+  "references": [
+    {
+      "authors": "Herreid, Sam; Pellicciotti, Francesca",
+      "database": "nature",
+      "doi": "10.1038/s41561-020-00659-y",
+      "source": "Nature Geoscience",
+      "title": "The state of rock debris covering Earth glaciers",
+      "year": 2020
+    },
+    {
+      "authors": "Scherler, Dirk; Bookhagen, Bodo; Strecker, Manfred R.",
+      "database": "nature",
+      "doi": "10.1038/ngeo1068",
+      "source": "Nature Geoscience",
+      "title": "Spatially variable response of Himalayan glaciers to climate change affected by debris cover",
+      "year": 2011
+    },
+    {
+      "authors": "Ostrem, Gunnar",
+      "database": "taylor francis",
+      "doi": "10.1080/20014422.1959.11880881",
+      "source": "Geografiska Annaler",
+      "title": "Ice melting under a thin layer of moraine and the existence of ice cores in moraine ridges",
+      "year": 1959
+    },
+    {
+      "authors": "Nicholson, Lindsey; Benn, Douglas I.",
+      "database": "cambridge university press",
+      "doi": "10.3189/172756506781828584",
+      "source": "Journal of Glaciology",
+      "title": "Calculating ice melt beneath a debris layer using meteorological data",
+      "year": 2006
+    },
+    {
+      "authors": "Reid, Tim D.; Brock, Ben W.",
+      "database": "cambridge university press",
+      "doi": "10.3189/002214310792457714",
+      "source": "Journal of Glaciology",
+      "title": "An energy-balance model for debris-covered glaciers including heat conduction through the debris layer",
+      "year": 2010
+    },
+    {
+      "authors": "Benn, Douglas I.; Bolch, Tobias; Hands, K.; Gulley, Jason; Luckman, Adrian; Nicholson, Lindsey I.; Quincey, Duncan; Thompson, Simon; Toumi, Ralf; Wiseman, Samuel",
+      "database": "elsevier",
+      "doi": "10.1016/j.earscirev.2012.03.008",
+      "source": "Earth-Science Reviews",
+      "title": "Response of debris-covered glaciers in the Mount Everest region to recent warming, and implications for outburst flood hazards",
+      "year": 2012
+    },
+    {
+      "authors": "Kraaijenbrink, Philip D. A.; Bierkens, Marc F. P.; Lutz, Arthur F.; Immerzeel, Walter W.",
+      "database": "nature",
+      "doi": "10.1038/nature23878",
+      "source": "Nature",
+      "title": "Impact of a global temperature rise of 1.5 degrees Celsius on Asia glaciers",
+      "year": 2017
+    },
+    {
+      "authors": "Rounce, David R.; Hock, Regine; Schaefer, Martin; Millan, Romain; Charrier, Laurent; Kochtitzky, William; Hugonnet, Romain; Yang, Kang; Kargel, Jeffrey S.; Shean, David; Copland, Luke; Moussavi, Mahsa; Benoit, Louis; Regmi, Dhiraj; McNabb, Robert W.; King, Owen",
+      "database": "elsevier",
+      "doi": "10.1016/j.rse.2021.112644",
+      "source": "Remote Sensing of Environment",
+      "title": "Debris thickness of glaciers in High Mountain Asia derived from satellite imagery using a nonlinear energy balance model",
+      "year": 2021
+    },
+    {
+      "authors": "Anderson, Leif S.; Anderson, Robert S.",
+      "database": "copernicus",
+      "doi": "10.5194/tc-10-1105-2016",
+      "source": "The Cryosphere",
+      "title": "Modeling debris-covered glaciers: response to steady debris deposition",
+      "year": 2016
+    },
+    {
+      "authors": "Immerzeel, Walter W.; Kraaijenbrink, Philip D. A.; Shea, Joseph M.; Shrestha, Arun B.; Pellicciotti, Francesca; Bierkens, Marc F. P.; de Jong, Steven M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.rse.2014.05.025",
+      "source": "Remote Sensing of Environment",
+      "title": "High-resolution monitoring of Himalayan glacier dynamics using unmanned aerial vehicles",
+      "year": 2014
+    },
+    {
+      "authors": "Brun, Fanny; Berthier, Etienne; Wagnon, Patrick; Kääb, Andreas; Treichler, Daniel",
+      "database": "wiley",
+      "doi": "10.1029/2018JF004838",
+      "source": "Journal of Geophysical Research: Earth Surface",
+      "title": "Heterogeneous influence of glacier morphology on the mass balance variability in High Mountain Asia",
+      "year": 2019
+    },
+    {
+      "authors": "Collier, Emily; Nicholson, Lindsey; Brock, Ben W.; Maussion, Fabien; Essery, Richard; Bush, Andrew B. G.",
+      "database": "copernicus",
+      "doi": "10.5194/tc-9-1429-2015",
+      "source": "The Cryosphere",
+      "title": "Representing moisture fluxes and phase changes in glacier debris cover using a reservoir model",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A glacier tongue covered in grey rubble looks protected. Rock shades the ice below, and a thick mantle of stones plainly separates the frozen surface from warm summer air. Yet field measurements have long shown a more awkward pattern. A dusting or thin layer of dark debris can make ice melt faster than clean ice nearby, whereas a deep layer slows melt to a small fraction of the exposed rate. The same material therefore produces opposite effects at different thicknesses. This sign change is the central problem addressed in this article. It matters because debris-covered glaciers are widespread in high mountain Asia, the Andes, Alaska, the Alps and other ranges, and because their tongues often occupy the lowest and warmest part of the glacier system [1]. Where melt is enhanced, thinning and retreat can proceed quickly even under a stony surface. Where melt is suppressed, ice can persist at elevations where a clean glacier would have disappeared, while still supplying water and creating hazardous lakes.\n\nThe geographic importance of the problem is not limited to glaciology. Debris-covered tongues sit above farms, hydropower intakes, roads and settlements that depend on seasonal runoff. They also border moraine-dammed lakes whose growth depends on how fast the adjacent ice thins and retreats. A map that records only whether debris is present cannot distinguish a two-centimetre veneer that accelerates melt from a half-metre mantle that preserves ice. Two glaciers with the same debris-covered area may therefore behave very differently under the same warming. Satellite studies have shown that debris cover helps explain why some Himalayan glaciers thinned slowly while nearby clean glaciers thinned rapidly, even though regional climate forcing was broadly shared [2]. The explanation is physical, but its expression is spatial: thickness varies across a tongue, along flow lines, around ponds and cliffs, and between tributaries with different rock supply.\n\nThis article makes three contributions. First, it reviews the mechanisms that create the Ostrem curve, named for the early experimental work showing maximum melt under a thin moraine layer and declining melt as that layer thickened [3]. Second, it builds a transparent scenario model that converts debris thickness into a melt ratio relative to clean ice, so that readers can reproduce every number in the table from stated equations and inputs. Third, it examines why real glaciers depart from the ideal curve, including debris moisture, grain size, spatial patchiness, surface slope, ice cliffs, supraglacial ponds and the continuing supply of rock from valley walls. The aim is not to replace distributed energy-balance models. The aim is to give geographers, planners and students a defensible first estimate and a clear warning about where that estimate will fail.\n\nSeveral questions guide the analysis. At what thickness does enhancement peak in a plausible mid-latitude summer setting? Where does the curve cross the clean-ice rate, so that debris stops helping melt and begins to hinder it? How much melt remains beneath the decimetre-to-metre mantles common on stagnating tongues? Finally, how should a thickness map be used, and not used, when forecasting runoff or comparing glacier change between basins? These questions are deliberately narrow. They exclude calving, basal sliding, precipitation change and long-term ice dynamics except where those processes alter debris thickness itself. Narrowness is a strength here, because the thickness effect is strong enough to reverse conclusions if it is averaged away.\n\nThe article proceeds as follows. The Theoretical Background explains albedo, conduction, moisture and surface roughness, and reviews how models represent melt beneath debris [4][5]. The Approach section defines the scenario curve, its parameters, its limits and the exact calculations behind the table. Development and Discussion present the numerical curve, interpret the enhancement and suppression regimes, and test the result against known complications from Everest-region and other debris-covered glaciers [6]. The Conclusion restates the objective, method and main result, and identifies the measurements that would most reduce uncertainty in a new field campaign. Throughout, melt is expressed relative to clean ice so that the thickness effect can be separated from the local weather of any single summer.\n\nThe stakes are clearest in basins where glacier melt arrives when rain does not. In many high Asian and Andean valleys, late-summer river flow depends on ice exposed after the seasonal snowpack has gone. If that ice carries a thin dark veneer, melt during a heatwave may exceed planning assumptions based on clean-ice degree-day factors. If it carries a thick mantle, flow may persist longer into autumn than a simple retreat narrative suggests, even while the glacier as a whole loses mass. Water managers therefore need the sign of the debris effect, not merely its presence on a land-cover map [7][8]. The same distinction affects sediment and hazard. Rapid thinning beneath thin debris can steepen icefalls, open crevasses and feed ponds. Slow thinning beneath thick debris can leave a stagnant, lake-dotted tongue whose moraine dam grows more dangerous as the ice core inside it decays [6].\n\nThis review offers a novel synthesis for non-specialist geographers by joining three literatures that are often read separately: experimental sub-debris melt studies, regional thickness mapping, and basin-scale runoff projection. It extends the classic Ostrem diagram into a reproducible numerical scenario with an explicit crossover, and it states where that scenario breaks down. The contribution is deliberately practical. A reader who finishes the article should be able to classify a mapped tongue into enhancement, crossover or suppression regimes, estimate the melt consequence of each class, and name the field measurements required before those estimates are used for decisions affecting people downstream."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The starting point is the surface energy balance. Clean glacier ice and snow reflect a substantial share of incoming solar radiation, especially when fresh snow is present. Dark rock debris absorbs more of that radiation and warms strongly on a sunny afternoon. If the debris is only a few millimetres or centimetres thick, heat absorbed at the surface reaches the ice quickly by conduction. The ice then receives energy from a surface that is darker than ice and closely coupled to it. Melt rises above the clean-ice rate. This is the enhancement limb of the Ostrem curve, documented experimentally with moraine layers of different thickness and confirmed by later field studies [3][4]. The effect is strongest where debris is dark, continuous enough to lower albedo, yet thin enough that the temperature gradient across it remains steep.\n\nAs thickness grows, conduction becomes the bottleneck. Heat must travel through a longer path of rock fragments, air gaps and fine matrix before reaching ice at the melting point. The debris surface can become hot, sometimes far above air temperature, while the ice interface stays at zero degrees Celsius. Much of the absorbed energy is then returned to the atmosphere by longwave radiation and sensible heat transfer rather than conducted downward. Melt declines roughly with the inverse of thickness once the layer is thick enough for a steady temperature gradient to dominate [5]. This is the suppression limb. A mantle of several decimetres can reduce melt by more than half, and a metre of debris can leave only a small residual flux, although cracks, ponds and exposed ice patches may still melt rapidly within the same tongue.\n\nMoisture complicates both limbs. Wet debris conducts heat better than dry debris because water fills pore spaces and improves thermal contact between clasts. Evaporation, however, consumes energy at the surface and can cool the layer after rain or during humid weather. Fine-grained debris holds moisture and may form a relatively continuous conductive matrix, while coarse openwork boulders contain ventilated voids in which air circulation can move heat in ways that simple conduction misses. Nicholson and Benn showed that meteorological data and debris properties together can estimate sub-debris melt, but also that thermal conductivity and surface roughness must be treated explicitly rather than assumed constant [4]. Reid and Brock reached a similar conclusion with an energy-balance model in which debris thickness, albedo and conductivity jointly controlled the melt response [5]. A single curve is therefore a summary of a family of curves, shifted by lithology, moisture and weather.\n\nSpatial pattern matters as much as mean thickness. Debris is rarely spread like icing. It thickens toward the terminus as ice ablates and rock emerges, thins near medial moraines, and is interrupted by crevasses, ponds, streams and ice cliffs. A tongue whose average thickness is ten centimetres may contain thin patches melting faster than clean ice beside thick patches melting slowly. Because the curve is nonlinear, the melt produced by the average thickness is not equal to the average melt produced by the patchwork. Anderson and Anderson modelled this feedback between debris deposition, ice flow and surface lowering, showing that debris cover evolves with the glacier rather than sitting passively on top of it [9]. As ice thins, more debris emerges, insulation increases, and the tongue can stagnate while cleaner ice up-glacier continues to flow and thin.\n\nRegional studies show why these local mechanisms scale up to geography. Scherler and co-authors found that Himalayan glaciers with extensive debris cover responded differently to climate change from clean glaciers, with debris helping to explain spatially variable thinning [2]. In the Everest region, Benn and co-authors linked debris-covered tongues, supraglacial ponds and growing proglacial lakes to outburst-flood hazard, emphasising that suppressed average melt can coexist with dangerous local change [6]. Kraaijenbrink and co-authors projected substantial ice loss across Asia under warming, with debris modifying but not cancelling the response [7]. More recently, Rounce and co-authors derived debris thickness for glaciers across High Mountain Asia from satellite imagery and a nonlinear energy-balance model, demonstrating that thickness can now be mapped at regional scale, albeit with uncertainty [8]. Herreid and Pellicciotti estimated the global extent of rock debris on glaciers and argued that its climatic effect must be included in melt modelling rather than treated as a curiosity [1].\n\nTwo further complications deserve emphasis. First, ice cliffs and ponds are melt hotspots. A near-vertical ice cliff absorbs radiation, sheds debris that would otherwise insulate it, and retreats rapidly; a pond stores heat and melts its bed and margins. A tongue can therefore lose mass quickly through a small fraction of its area even while most of its debris mantle suppresses melt. Second, debris supply is a landscape process. Rockfall from steep headwalls, avalanching, tributary confluence and the erosion of lateral moraines all feed the mantle. Where supply is high, thickness grows and insulation strengthens. Where supply stops, thinning ice may expose cleaner surfaces and melt can accelerate. The Ostrem curve is thus best read as a local physical rule embedded in a changing mountain landscape, not as a fixed property of a glacier name on a map [10][11].\n\nDebris thickness also interacts with the thermal regime of the ice itself. On a temperate glacier, the ice at the debris interface is already at the melting point, so conducted heat converts directly into meltwater. On a cold glacier, part of that heat first warms ice toward the melting point, delaying runoff and storing energy that may be released later. Refreezing of meltwater within the debris or in cold ice near the surface further complicates the daily cycle. These effects are usually smaller than the albedo and conduction controls on a summer afternoon, but they help explain why two mantles of equal thickness can yield different melt on glaciers with different thermal histories [5][12]. They also caution against transferring a curve calibrated in one range to another without checking climate, elevation and season.\n\nA final theoretical point concerns time. The Ostrem curve is usually drawn as if thickness were fixed while weather varies. In reality thickness evolves as ice melts, debris emerges, slopes adjust and material slides or washes away. Thin debris can thicken into insulation within years on a rapidly ablating tongue. Thick debris can be stripped by a flood, a landslide or the collapse of an ice cliff, resetting a patch to bare ice. The system therefore contains feedbacks in both directions: melt creates debris cover that eventually suppresses melt, while disturbance destroys cover and renews rapid ablation [9]. Any static map is a snapshot of that moving balance. Repeat mapping, rather than a single survey, is the theoretically correct response."
+    },
+    {
+      "title": "Approach",
+      "text": "This study is a review combined with a transparent scenario analysis. No new field measurements are claimed. The method has four steps, stated here so that any reader can replicate the calculations with a hand calculator or a short script. Step one defines the reference state: clean glacier ice melting at 45 millimetres water equivalent per day, a plausible strong summer melt day for a mid-latitude or subtropical mountain glacier tongue. Step two defines a melt-ratio function R(h), where h is debris thickness in centimetres and R is sub-debris melt divided by clean-ice melt under the same weather. Step three evaluates R at thicknesses from zero to 80 centimetres and converts each ratio into millimetres per day by multiplying by 45. Step four interprets the curve against the published literature and identifies the conditions under which the scenario should not be applied.\n\nThe function used here is R(h) = exp(-h/38) + 0.55 (h/2) exp(1 - h/2) exp(-h/22), with h in centimetres. The first term represents conductive suppression: it equals one for clean ice and decays with a length scale of 38 centimetres, so that thick debris strongly insulates the ice. The second term represents thin-debris enhancement from lowered albedo and close thermal coupling. It is zero at h = 0, rises to a maximum near h = 2 centimetres, and then decays as the layer becomes too thick for surface warmth to reach the ice efficiently. The coefficient 0.55 sets peak enhancement at about 45 percent above clean ice, within the range commonly reported for thin dark debris, while the 22-centimetre decay scale prevents the enhancement term from persisting unrealistically beneath thick mantles. The equation is a scenario device calibrated to the qualitative and quantitative shape of the Ostrem curve [3][4][5], not a universal physical law.\n\nThree checks were applied before interpreting the output. First, the curve was required to pass through R = 1 at zero thickness, because debris of zero thickness is clean ice by definition. Second, the peak was required to fall in the centimetre range rather than the millimetre or decimetre range, consistent with experimental and modelling studies [3][5]. Third, melt beneath 30 to 80 centimetres was required to fall to a minority of the clean-ice rate, consistent with the strong insulation reported for thick mantles on stagnating tongues [6][8]. A sensitivity reading was also performed mentally by varying the interpretation, if not the equation: brighter debris would lower the peak, wetter and more conductive debris would shift the crossover to greater thickness, and coarse ventilated debris could either raise or lower melt depending on air circulation and moisture [4][12].\n\nThe literature review prioritised studies that measured or modelled sub-debris melt directly, mapped debris thickness, or compared debris-covered and clean glaciers under shared climate forcing [1][2][6][7][8]. Sources were used for mechanism and context, not as numerical inputs to the scenario table, so that the table remains fully reproducible from the equation above. This separation is deliberate. It prevents a common weakness in review articles, where numbers from different glaciers, seasons and methods are placed side by side as if they were directly comparable. Here, comparability is achieved by construction, and the cost of that construction, namely simplification, is stated openly as a limitation.\n\nLimitations are substantial and should accompany any use of the results. The scenario assumes uniform debris thickness, uniform albedo, no ice cliffs, no ponds, no rainfall heat flux, no lateral heat conduction from warm rock walls, and no change in thickness during the melt day. Real tongues violate every one of those assumptions to some degree [9][10][11]. The reference melt rate of 45 millimetres per day is illustrative; on a cool cloudy day all absolute values would fall, and on an extreme heat day they would rise, although the ratio curve would change less dramatically. The equation should therefore be used for screening, teaching and first-order comparison, and replaced by a distributed energy-balance model with measured thickness and meteorology for engineering or hazard decisions [5][8].\n\nTwo worked examples show how the scenario should be applied. In the first, a planner knows only that 40 percent of a tongue is debris covered. The correct output is not a single melt factor but a bounded statement: if that cover is mostly two centimetres thick, the covered area melts about 45 percent faster than clean ice; if it is mostly thirty centimetres thick, it melts about 55 percent slower. The planning implication is to commission thickness mapping before revising runoff assumptions, because the two bounds lead to opposite decisions. In the second example, a thickness map already exists in classes. Each class area is multiplied by its ratio from Table 1, cliffs and ponds are added as separate classes, and the area-weighted result is reported with the class distribution beside it. Reporting the distribution matters, because a future shift of area from the enhancement class into the suppression class will change basin melt even if total debris area stays constant [8].\n\nQuality control in this review followed three rules. Every numerical claim in Table 1 can be regenerated from the stated equation and reference melt rate. Every mechanism claim is tied to at least one cited source, with experimental, modelling and regional-mapping evidence distinguished rather than blended. Every recommendation is matched to the uncertainty that justifies it, so that strong advice, such as mapping thickness classes, rests on the robust shape of the curve, while precise local rates are explicitly reserved for local measurement. These rules cannot remove the simplifications of a scenario model. They can, and do, make those simplifications visible enough for another researcher to challenge, recalibrate or replace them."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 reports the scenario curve. Clean ice melts at the reference rate of 45.0 millimetres water equivalent per day. Half a centimetre of debris raises melt to 57.2 millimetres per day, a ratio of 1.27. One centimetre raises it further to 63.3 millimetres, and the peak occurs near two centimetres at 65.3 millimetres per day, about 45 percent above clean ice. Three centimetres still produce 61.2 millimetres, and five centimetres produce 50.5 millimetres, so enhancement persists well beyond a mere dusting. The crossover, where debris-covered and clean ice melt at the same rate, falls between six centimetres at a ratio of 1.02 and seven centimetres at 0.95. Beyond that point suppression takes over: ten centimetres yield 36.0 millimetres per day, twenty centimetres yield 26.6, thirty centimetres yield 20.4, fifty centimetres yield 12.1, and eighty centimetres yield only 5.5 millimetres per day. The curve therefore contains three regimes with different geographic meanings: rapid melt under a thin veneer, near-neutral behaviour around the crossover, and preservation under a thick mantle.\n\nThe enhancement regime deserves more attention than it often receives. Public discussion of debris-covered glaciers frequently treats rock cover as protection, full stop. The scenario shows why that intuition fails for the thin debris common near the up-glacier edge of a mantle, along medial moraines that have only recently emerged, and on tongues where rock supply is modest. In those places, darkening the surface while keeping it thermally coupled to the ice is an efficient way to increase melt. A glacier that acquires a thin, continuous debris layer as it thins may therefore accelerate its own lowering for a time, before enough debris accumulates to insulate it. This transient matters for runoff: a basin can experience a pulse of enhanced melt from newly debris-covered ice even as thicker tongues elsewhere contribute less than expected. Models that switch debris cover on as a simple melt reduction factor will miss the sign of the effect in exactly the zone where cover is expanding [1][5].\n\nThe suppression regime explains the persistence of low-lying ice tongues. At thirty centimetres, the scenario melt rate is less than half the clean-ice rate; at fifty centimetres it is about one quarter. Ice can therefore survive hundreds of metres below the equilibrium line altitude that would govern a clean glacier, provided debris supply keeps the mantle intact and ice flow or stagnation does not expose bare ice. This is consistent with observations from the Everest region and other ranges, where debris-covered tongues extend into warm valleys while neighbouring clean glaciers have retreated to higher ground [6]. It also explains why terminus position alone is a poor climate indicator for debris-covered glaciers. A stable terminus may record insulation and stagnation rather than a healthy mass balance, while the surface behind that terminus lowers, ponds expand and lakes grow against the moraine dam [6][11].\n\nThe crossover thickness is the most decision-relevant number in the table, and also the least universal. In this scenario it lies near six to seven centimetres. Brighter debris, such as pale limestone fragments, would absorb less radiation and cross over at a smaller thickness, with a lower peak. Dark basaltic or carbon-rich debris would peak higher. Wet, fine-grained debris conducts heat efficiently and could sustain enhancement to greater thickness, whereas dry coarse debris with insulating air gaps could suppress melt sooner, unless ventilation through the voids carries warm air downward [4][12]. Slope aspect shifts the curve as well: a south-facing mantle in the northern hemisphere receives more radiation than a shaded north-facing one, and steep debris may slide off ice cliffs, repeatedly resetting thickness to near zero on the cliff face itself. Reporting a crossover without lithology, moisture and aspect is therefore incomplete, even though the existence of a crossover is robust.\n\nPatchiness turns these local rules into a mapping problem. Consider a tongue divided equally between two centimetres and thirty centimetres of debris. The mean thickness is sixteen centimetres, for which the scenario ratio is about 0.65. The actual mean melt ratio, however, is the average of 1.45 and 0.45, which is 0.95, nearly the clean-ice rate. Using mean thickness would underestimate melt by roughly one third in this simple example. The error arises from nonlinearity and is not a rounding issue. It is the predictable consequence of applying a curved function to an averaged input. Distributed thickness maps, such as those derived from satellite imagery and energy-balance modelling across High Mountain Asia, exist precisely to avoid this error [8]. Where only debris extent is known, the honest output is a range bounded by thin-cover enhancement and thick-cover suppression, not a single melt estimate.\n\nIce cliffs and ponds widen that range further. Field and remote-sensing studies repeatedly find that cliffs and ponds, although covering a small share of a debris-covered tongue, contribute a disproportionate share of its mass loss [6][10]. A cliff maintains bare ice at a steep angle, absorbs radiation efficiently and retreats by melt and collapse. A pond absorbs solar energy, circulates warm water against ice margins and can drain suddenly, exposing fresh ice. Neither feature is represented in Table 1. Their omission means the scenario estimates melt through the debris mantle itself, not total tongue ablation. For hazard assessment this distinction is critical, because lake growth depends on the very hotspots and surface lowering that a mantle-only calculation understates. For runoff forecasting, cliff and pond area should be mapped as separate surface classes with their own melt rates.\n\nThe results also clarify how debris cover should enter climate-change projections. Kraaijenbrink and co-authors showed that Asian glaciers face large losses under warming even when debris is represented, because rising temperatures eventually overwhelm insulation and because clean ice up-glacier continues to thin [7]. Insulation delays and redistributes loss; it does not repeal the energy balance. Moreover, as glaciers thin, debris area often expands up-glacier, converting formerly clean ice first into the enhancement regime and later into suppression. The timing of peak water from a basin may therefore depend on the race between warming, thinning, debris emergence and tongue stagnation [2][9]. A basin with thick, stable mantles may sustain modest late-summer flow for decades after a clean glacier in the next valley has shrunk to a remnant. A basin with thin, expanding cover may see the opposite sequence, with an early melt pulse followed by decline.\n\nFor practical geography, three recommendations follow. First, map thickness classes, not just debris presence, and report the area in the enhancement, crossover and suppression regimes separately. Second, measure or estimate debris albedo, moisture and grain size at representative sites, because those properties shift the curve as surely as thickness itself [4][5]. Third, treat cliffs, ponds and streams as distinct melt surfaces and monitor them with repeat imagery, especially where lakes threaten downstream settlements [6]. These steps are feasible with a combination of satellite data, unmanned aerial vehicle surveys of the kind used to monitor Himalayan glacier dynamics at high resolution [10], and modest field campaigns. They would convert the Ostrem curve from a textbook diagram into an operational tool.\n\nUncertainty remains, and it should be quantified rather than hidden. The peak ratio of 1.45 and crossover near six to seven centimetres are scenario values, not constants of nature. Published curves differ in peak height and position according to debris properties and weather [3][4][5][12]. What the literature supports strongly is the shape: enhancement at small thickness, a maximum in the centimetre range, crossover, and progressive suppression thereafter. Decisions that depend only on that shape, such as prioritising thickness mapping or refusing to treat all debris as protective, are robust. Decisions that depend on the exact melt rate at a named glacier require local measurement. Stating that boundary clearly is part of the contribution of this article, not an admission of failure.\n\nA seasonal reading of the table adds another layer of interpretation. Early in the melt season, snow may bury thin debris and temporarily restore a bright surface, muting enhancement until the snowline retreats across the tongue. As summer advances and snow disappears, dark thin debris is exposed during the warmest weeks, precisely when its albedo effect is most consequential. Thick debris, by contrast, imposes a lag: heat conducted downward in July may reach the ice slowly, and the mantle can continue to release stored warmth after air temperatures fall. Daily melt beneath thick debris is therefore damped and delayed relative to clean ice, while melt beneath thin debris tracks afternoon radiation closely [4][5]. For hydropower operators and irrigation schedulers, that phase difference can matter as much as the seasonal total, because water arriving at night or in early autumn has a different value from water arriving during a midday heat peak.\n\nElevation provides a further geographic control. Debris usually thickens down-glacier, so a single tongue can pass through all three regimes along its length: thin and fast-melting near the upper edge of the mantle, near-neutral in the middle reaches, and thick and preserving near the terminus. The fastest surface lowering may consequently occur not at the lowest, warmest ice, but partway up the tongue where thin debris and warm air coincide. This pattern helps explain the development of overdeepened, ponded reaches behind relatively stable termini, a configuration associated with lake growth and outburst hazard in the Everest region [6]. It also means that a weather station at the terminus, however well maintained, cannot represent melt conditions across the whole debris-covered area. Distributed measurement along the thickness gradient is the minimum credible design.\n\nComparisons between mountain ranges should respect the same logic. A range with abundant rockfall, steep headwalls and dark lithology may develop thick mantles quickly and show muted thinning despite strong warming. A range with limited debris supply, pale rock or frequent flushing by monsoon rain may keep cover thin and show enhanced melt under identical temperature change. Scherler and co-authors demonstrated that debris cover helps explain divergent glacier behaviour within the Himalaya itself, without invoking different climates for neighbouring valleys [2]. Extending that insight, regional inventories should report debris thickness distribution by elevation band as a standard variable, alongside area and length change. Without it, inter-regional comparisons risk attributing to climate what lithology and hillslope supply have actually caused.\n\nThe scenario also speaks to adaptation choices. Artificially darkening ice is sometimes proposed, in reverse, through reflective covers that suppress melt on small glaciers or ski areas. The Ostrem curve warns that any granular cover applied too thinly, or allowed to mix with dark dust, could enhance rather than reduce melt. Conversely, proposals to spread debris deliberately to preserve a water-supply glacier would need thicknesses well beyond the crossover, maintained against sliding, washing and cliff formation, with ecological consequences assessed honestly. The numbers in Table 1 suggest that a few centimetres of material, casually applied, would achieve the opposite of preservation. Geoengineering at glacier scale is not recommended here; the point is narrower. Thickness thresholds govern sign changes, and interventions that ignore thresholds are likely to fail in predictable ways."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to explain how supraglacial debris thickness first enhances and then suppresses glacier melt, and to identify where the change of sign occurs. The method combined a review of the debris-covered glacier literature with a transparent, reproducible scenario curve referenced to clean-ice melt of 45 millimetres water equivalent per day. The main result is a peak melt ratio of about 1.45 near two centimetres of debris, a crossover near six to seven centimetres, and suppression to 0.45 at thirty centimetres and 0.12 at eighty centimetres. Findings show that debris is therefore neither simply protective nor simply destructive. Thin debris accelerates ice loss by darkening a surface still coupled to the ice, while thick debris insulates ice and allows tongues to persist in warm valleys.\n\nThis conclusion has direct consequences for geographic practice. Debris extent alone is an inadequate variable for runoff forecasting, glacier comparison or hazard assessment. Thickness, albedo, moisture, grain size, aspect, and the area of ice cliffs and ponds must accompany any serious estimate. Averaging thickness before applying a nonlinear melt curve can badly underestimate melt from patchy tongues. Conversely, treating every debris-covered surface as fast-melting ignores the preservation that thick mantles plainly provide. The Ostrem curve, used with its limitations stated, offers a disciplined middle path between those errors.\n\nFuture work should measure thickness and melt together across full tongues, repeat those measurements as debris emerges and redistributes, and publish the resulting curves with debris properties attached. Satellite thickness mapping has made regional application realistic, but ground truth remains scarce and unevenly distributed among ranges. Until that gap closes, the most honest forecast is a range with mechanisms named. A grey tongue is not a simple sign of safety or of doom. It is a thickness-dependent system, and geography begins by measuring which part of the curve each patch of ice actually occupies.\n\nFor teaching and for policy briefings, the curve can be summarised in one sentence and one warning. The sentence is that centimetres matter: about two centimetres of dark debris maximise melt, about six to seven centimetres neutralise it, and a few decimetres suppress it strongly. The warning is that no tongue is a uniform layer. Patchiness, cliffs, ponds, moisture and continuing rock supply move real glaciers away from the ideal curve, sometimes far enough to change hazard and runoff conclusions. Holding both the sentence and the warning together is the discipline this article recommends. It prevents the twin errors of treating debris as automatic protection and of dismissing a simple physical rule because landscapes are complex.\n\nThe measurements that would most reduce uncertainty are neither exotic nor prohibitively expensive. Repeat thickness mapping from satellite or aerial imagery, a small number of instrumented plots spanning the thickness gradient, albedo and moisture observations for the dominant lithologies, and annual mapping of cliffs and ponds would transform most basin assessments. Those data would also allow the scenario equation used here to be recalibrated locally or replaced by a distributed energy-balance model where decisions justify the effort [5][8]. Until then, the enhancement-to-suppression crossover should be treated as a standard geographic fact about debris-covered glaciers, as basic to mountain water planning as the equilibrium line itself. Rock on ice is not a blanket with one effect. It is a thickness-dependent control whose sign changes within a few centimetres, and measuring those centimetres is where credible geography starts.\n\nA final implication concerns how glacier change is communicated to the public. Photographs of a rubble-covered terminus that has barely moved can be misread as evidence that warming has spared a valley, while photographs of a retreating clean glacier nearby suggest the opposite. Both images may be accurate and both interpretations incomplete. Thickness-aware explanation, using the enhancement, crossover and suppression regimes named in this article, gives journalists, teachers and local officials a vocabulary that matches the physics. That vocabulary will not settle water allocation disputes by itself. It will prevent an avoidable category error at the start of those disputes, which is where geographic clarity earns its keep."
+    }
+  ],
+  "slug": "debris-cover-thickness-glacier-melt-enhancement-suppression-ostrem-curve-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Scenario sub-debris melt ratio and melt rate by debris thickness, referenced to clean-ice melt of 45 millimetres water equivalent per day",
+      "rows": [
+        [
+          "Debris thickness (cm)",
+          "Melt ratio R(h)",
+          "Sub-debris melt (mm w.e. per day)",
+          "Regime"
+        ],
+        [
+          "0",
+          "1.000",
+          "45.0",
+          "Clean ice reference"
+        ],
+        [
+          "0.5",
+          "1.271",
+          "57.2",
+          "Enhancement"
+        ],
+        [
+          "1",
+          "1.407",
+          "63.3",
+          "Enhancement"
+        ],
+        [
+          "2",
+          "1.451",
+          "65.3",
+          "Peak enhancement"
+        ],
+        [
+          "3",
+          "1.361",
+          "61.2",
+          "Enhancement"
+        ],
+        [
+          "5",
+          "1.121",
+          "50.5",
+          "Weak enhancement"
+        ],
+        [
+          "6",
+          "1.024",
+          "46.1",
+          "Near crossover"
+        ],
+        [
+          "7",
+          "0.947",
+          "42.6",
+          "Weak suppression"
+        ],
+        [
+          "10",
+          "0.801",
+          "36.0",
+          "Suppression"
+        ],
+        [
+          "20",
+          "0.591",
+          "26.6",
+          "Suppression"
+        ],
+        [
+          "30",
+          "0.454",
+          "20.4",
+          "Strong suppression"
+        ],
+        [
+          "50",
+          "0.268",
+          "12.1",
+          "Strong suppression"
+        ],
+        [
+          "80",
+          "0.122",
+          "5.5",
+          "Very strong suppression"
+        ]
+      ],
+      "source": "Scenario model reported in this article"
+    }
+  ],
+  "title": "When rock makes ice melt faster: debris thickness, the Ostrem curve and the crossover from enhancement to suppression on glaciers"
+}
