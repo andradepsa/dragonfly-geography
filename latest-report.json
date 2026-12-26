@@ -1,56 +1,56 @@
 {
   "approved": [
     {
-      "slug": "mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients",
-      "title": "Mountain guides mark avalanche slopes on laminated cards for winter clients",
+      "slug": "fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews",
+      "title": "Fisherfolk mend seine nets along a harbour wall claimed by rival boat crews",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:20:00Z",
-      "published_long": "26 December 2026, 03:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how mountain guides mark avalanche slopes on laminated cards for winter clients. The method reviews research on cartography, snow science and guided decision making, then reads declared composite guiding scenes across one winter season. The result shows that a laminated card is not a simplified copy of an official hazard bulletin. Evidence shows that guides, clients, hut keepers and rescue teams negotiate slope angle, aspect, wind loading and escape terrain through grease pencil marks, arrows and remembered accidents. The conclusion is that avalanche safety is produced in translation between forecast, terrain and group ability. Therefore the article contributes a novel reading of laminated cards as working maps. It concludes that when digital forecasts replace local annotation without discussion, clients may follow colours rather than terrain. The review also compares bulletin maps, guide cards and phone applications, showing why each format distributes attention, doubt, authority and responsibility differently across winter mountains.",
+      "published_at": "2026-12-26T03:26:00Z",
+      "published_long": "26 December 2026, 03:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how fisherfolk mend seine nets along a harbour wall claimed by rival boat crews. The method reviews research on commons governance, fisheries co-management and territoriality, then reads declared composite harbour scenes across one fishing season. The result shows that mending nets on a wall is not idle waiting between trips to sea. Evidence shows that crews, net menders, harbour officials, fish buyers and families negotiate space, gear, catch shares, safety and belonging through net piles, chalk marks, mooring ropes and remembered disputes. The conclusion is that fishing territories are produced on land as much as at sea. Therefore the article contributes a novel reading of harbour walls as commons institutions. It concludes that when policy maps only fishing grounds and ignores shore space, it misses where access, conflict and cooperation are actually organised. The review also compares customary wall claims, municipal harbour rules and digital catch reporting, showing why each setting distributes space, risk and recognition differently across fishing communities.",
       "keywords": [
-        "mountain guides",
-        "avalanche slopes",
-        "laminated cards",
-        "winter clients",
-        "risk mapping"
+        "fisherfolk",
+        "seine nets",
+        "harbour wall",
+        "boat crews",
+        "territoriality"
       ],
-      "code": "H9Ut2teEBUwL"
+      "code": "GlpIc4epcUD2"
     },
     {
-      "slug": "seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise",
-      "title": "Seasonal orchard workers queue for buses outside a rural hiring hall at sunrise",
+      "slug": "rice-millers-sort-broken-grains-on-bamboo-sieves-beside-a-canal-warehouse",
+      "title": "Rice millers sort broken grains on bamboo sieves beside a canal warehouse",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:22:00Z",
-      "published_long": "26 December 2026, 03:22 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how seasonal orchard workers queue for buses outside a rural hiring hall at sunrise. The method reviews research on labour migration, agricultural labour markets and mobility, then reads declared composite hiring scenes across one harvest season. The result shows that a sunrise queue is not a passive crowd waiting for transport. Evidence shows that workers, contractors, drivers, growers and hall clerks negotiate wages, housing, skill, language and return journeys through lists, wristbands, phone messages and remembered seasons. The conclusion is that population flows are organised at small thresholds long before borders or statistics record them. Therefore the article contributes a novel reading of the hiring hall queue as a geographical institution. It concludes that when policy counts migrants only at national scale, it misses the daily sorting that decides who eats, earns and returns. The review also compares hiring halls, informal roadside pickup and digital labour platforms, showing why each setting distributes risk, dignity and bargaining power differently across harvest regions.",
+      "published_at": "2026-12-26T03:24:00Z",
+      "published_long": "26 December 2026, 03:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how rice millers sort broken grains on bamboo sieves beside a canal warehouse. The method reviews research on global value chains, agrifood standards and rice economies, then reads declared composite milling scenes across one harvest season. The result shows that sorting broken grains is not a residual task after real milling ends. Evidence shows that millers, sorters, boat crews, traders and warehouse clerks negotiate moisture, grade, credit, transport and food quality through sieves, sample trays and remembered prices. The conclusion is that value in rice chains is decided at small grading thresholds as much as in fields or ports. Therefore the article contributes a novel reading of bamboo sieves as economic institutions. It concludes that when policy celebrates production volume and ignores grading labour, it misses where income, waste and nutrition are actually allocated. The review also compares hand sieving, mechanical grading and export certification, showing why each setting distributes value, risk and recognition differently across rice regions.",
       "keywords": [
-        "seasonal orchard workers",
-        "rural hiring hall",
-        "labour migration",
-        "harvest buses",
-        "population flows"
+        "rice millers",
+        "broken grains",
+        "bamboo sieves",
+        "canal warehouse",
+        "value chains"
       ],
-      "code": "dEN86P9GnVt9"
+      "code": "n9GjTGV49mqF"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95225,
+  "batch_inbox_bytes": 100294,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-H9Ut2teEBUwL",
-    "Dragonfly-dEN86P9GnVt9"
+    "Dragonfly-GlpIc4epcUD2",
+    "Dragonfly-n9GjTGV49mqF"
   ]
 }
