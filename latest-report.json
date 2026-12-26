@@ -1,36 +1,65 @@
 {
   "approved": [
     {
-      "slug": "mumbai-monsoon-coastal-megacity",
-      "title": "Mumbai Monsoon Flooding on a Narrow Coastal Peninsula",
+      "slug": "oyster-lease-poles-mark-mudflat-plots-vanish-high-tide",
+      "title": "Oyster lease poles mark mudflat plots that vanish at high tide",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the monsoon coastal peninsula megacity of Mumbai between the Arabian Sea and Thane Creek in India, where reclaimed bays, mangrove creeks and informal settlements along drains and rail lines. Its aim is to assess how financial capital functions can persist under the combined pressure of extreme monsoon rainfall coinciding with high tide and mangrove loss and drain encroachment, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for mangrove fish nursery and storm buffering and housing near jobs in informal settlements. Formal protection alone is insufficient. Outcomes depend on combining mangrove protection and drain restoration with pumping and tide gates with maintenance, sustained over ecological timescales and judged by rainfall-tide flood incidents, mangrove area and drain capacity. The central tension is that the mangroves cleared for development were part of the drainage system. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which citywide transport paralysis in deluges gives way to deaths in flooded settlements and underpasses. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-25T23:16:00Z",
+      "published_long": "25 December 2026, 23:16 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how oyster lease poles mark mudflat plots that vanish at high tide. The method reviews research on common pool resources, coastal tenure and fisheries governance, then reads declared composite lease scenes across one tidal cycle. The result shows that poles, ropes and corner markers do far more than locate shellfish beds. Evidence shows that they allocate work, deter theft, settle boundary disputes and make an invisible underwater claim legible to neighbours and inspectors. The conclusion is that tidal territory depends on repeated marking rather than on fences or permanent structures. Therefore the article contributes a novel reading of lease poles as temporary property made durable by rhythm, memory and mutual watching. It concludes that when poles rot, drift or go unreplaced, the plot itself begins to dissolve as a social fact long before the oysters disappear. The review also compares family plots, cooperative blocks and restoration reefs, showing why each tenure form distributes exclusion, stewardship, income and ecological care differently across the estuary and across generations of growers.",
       "keywords": [
-        "monsoon coastal peninsula megacity",
-        "mumbai between the arabian sea and thane creek in india",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "rainfall-tide flood incidents, mangrove area"
+        "oyster lease",
+        "mudflat tenure",
+        "common pool resources",
+        "coastal geography",
+        "tidal territory"
       ],
-      "code": "xtlwjxcYPj3L"
+      "code": "h4T2YiTuMwc4"
+    },
+    {
+      "slug": "seasonal-ferry-crews-rent-weekly-rooms-beside-harbour-timetable-office",
+      "title": "Seasonal ferry crews rent weekly rooms beside the harbour timetable office",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:02:00Z",
+      "published_long": "25 December 2026, 23:02 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how seasonal ferry crews rent weekly rooms beside the harbour timetable office. The method reviews research on circular migration, temporary labour and housing precarity, then reads declared composite scenes across one ferry season. The result shows that weekly rooms do far more than shelter workers between shifts. Evidence shows that room location, rent rhythm and landlord rules shape rest, remittances, union contact, family separation and the decision to return next season. The conclusion is that harbour labour markets cannot be understood from timetables and wages alone, because the room beside the office is part of the transport system. Therefore the article contributes a novel reading of weekly renting as mobility infrastructure for seasonal crews. It concludes that when rooms become scarce or unaffordable, sailings lose experienced hands, safety margins thin and the harbour discovers that housing was crew policy all along. The review also compares weekly rooms with dormitories, employer hostels and long leases, showing why each arrangement distributes risk differently between crew, landlord, ferry company and harbour town across the season and the quiet winter months that follow it.",
+      "keywords": [
+        "seasonal migration",
+        "ferry crews",
+        "weekly rooms",
+        "harbour housing",
+        "circular mobility"
+      ],
+      "code": "eik4DAOjtm7T"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "nairobi-informal-settlement-water.json",
+      "reasons": [
+        "title too similar to published 'food-deserts-retail-geography-access' (title word overlap 56%/38%, must be under 50%; shared words: ['access', 'and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'cape-town-water-crisis-geography' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'geography', 'of', 'the', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nairobi-informal-settlement-water | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'food-deserts-retail-geography-access' (title word overlap 56%/38%, must be under 50%; shared words: ['access', 'and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'cape-town-water-crisis-geography' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'geography', 'of', 'the', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42812,
+  "batch_inbox_bytes": 136280,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xtlwjxcYPj3L"
+    "Dragonfly-h4T2YiTuMwc4",
+    "Dragonfly-eik4DAOjtm7T"
   ]
 }
