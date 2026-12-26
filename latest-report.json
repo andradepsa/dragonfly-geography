@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "palermo-sicily-water-scarcity-urban",
-      "title": "Palermo Water Scarcity and Urban Geography in Western Sicily",
+      "slug": "porto-douro-river-urban-terraces",
+      "title": "Porto Douro Terraces, Port Wine and a River City Facing Tourism",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the Mediterranean island city with intermittent water of Palermo on the Tyrrhenian coast of Sicily in Italy, where historic centre, sprawling suburbs and reservoirs in dry hills behind the city. Its aim is to assess how heritage and port trade can persist under the combined pressure of drought and reservoir depletion and leaking networks and intermittent supply, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for citrus agriculture in the Conca d'Oro and coastal tourism. Formal protection alone is insufficient. Outcomes depend on combining leak reduction and network renewal with reuse of treated wastewater, sustained over ecological timescales and judged by supply continuity by district, leakage rates and reservoir storage. The central tension is that scarcity is hydrological, but who goes dry first is political. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which rationing hitting poor districts first gives way to tanker dependence. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the terraced river port city of Porto and Vila Nova de Gaia on the Douro River in Portugal, where granite terraces, port wine lodges and bridges over a tidal river gorge. Its aim is to assess how port wine heritage can persist under the combined pressure of tourism and short-term rentals in the historic centre and river flooding and coastal erosion at the mouth, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for river and coastal recreation and creative industries. Formal protection alone is insufficient. Outcomes depend on combining housing protection in the centre with flood-resilient riverside design, sustained over ecological timescales and judged by resident population, flood incidents and beach width. The central tension is that the wine lodges that built the city now compete with hotels for its buildings. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which resident loss from the centre gives way to flood damage to riverside districts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "Mediterranean island city with intermittent water",
-        "palermo on the tyrrhenian coast of sicily in italy",
+        "terraced river port city",
+        "porto and vila nova de gaia on the douro river in portugal",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "supply continuity by district, leakage rates"
+        "resident population, flood incidents"
       ],
-      "code": "jVvNACTW9vaF"
+      "code": "Yrn8HlP7udzV"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42536,
+  "batch_inbox_bytes": 41009,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jVvNACTW9vaF"
+    "Dragonfly-Yrn8HlP7udzV"
   ]
 }
