@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "stockholm-archipelago-urban-water",
-      "title": "Stockholm Archipelago, Lake Malaren and the Geography of Clean Urban Water",
+      "slug": "tokyo-earthquake-urban-resilience",
+      "title": "Tokyo Earthquake Resilience in a Dense Bay Metropolis",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the lake-sea archipelago capital of Stockholm between Lake Malaren and the Baltic Sea in Sweden, where island districts, locks regulating lake level and bathing waters in the city centre. Its aim is to assess how swimmable urban water can persist under the combined pressure of flooding risk to the old town from lake and sea and housing shortage and segregation in suburbs, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for archipelago recreation and compact transit city. Formal protection alone is insufficient. Outcomes depend on combining new lake regulation and flood barriers with housing near transit with tenure mix, sustained over ecological timescales and judged by lake flood levels, bathing water quality and housing completions. The central tension is that a city built on water must renegotiate the level of that water every generation. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which flood damage to tunnels and old town gives way to suburban segregation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the seismic bay megacity with reclaimed land of Tokyo and the Kanto Plain facing Tokyo Bay in Japan, where dense wooden districts, liquefiable reclaimed islands and an immense rail network. Its aim is to assess how national economic continuity can persist under the combined pressure of major subduction and inland earthquakes and liquefaction and fire following earthquake, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for dense low-carbon public transport and bay fisheries and wetlands. Formal protection alone is insufficient. Outcomes depend on combining seismic retrofitting and firebreak parks with district disaster hubs and stockpiles, sustained over ecological timescales and judged by retrofit rates, expected casualties and lifeline restoration times. The central tension is that density cuts emissions and raises exposure in the same buildings. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which cascading failure of power, water and transport gives way to fire spread in dense districts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "lake-sea archipelago capital",
-        "stockholm between lake malaren and the baltic sea in sweden",
+        "seismic bay megacity with reclaimed land",
+        "tokyo and the kanto plain facing tokyo bay in japan",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "lake flood levels, bathing water quality"
+        "retrofit rates, expected casualties"
       ],
-      "code": "TZlmSZCH7OLo"
+      "code": "M3VJbQxqaWz6"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42715,
+  "batch_inbox_bytes": 42488,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TZlmSZCH7OLo"
+    "Dragonfly-M3VJbQxqaWz6"
   ]
 }
