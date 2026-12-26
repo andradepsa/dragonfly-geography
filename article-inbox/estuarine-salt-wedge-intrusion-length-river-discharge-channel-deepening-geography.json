@@ -1,0 +1,229 @@
+{
+  "abstract": "Objective: To explain how far seawater intrudes into an estuary as a salt wedge, and how that intrusion length responds to river discharge and to navigation-channel deepening. Method: This review and transparent scenario analysis synthesises estuarine physics with a reproducible power-law model in which intrusion length scales with discharge to the power minus one third and with channel depth to the power three halves, referenced to 28 kilometres at 50 cubic metres per second and 10 metres depth. Results: Doubling discharge shortens intrusion by about one fifth, whereas deepening from 10 to 12 metres lengthens it by about one third, so modest dredging can outweigh a large flow increase. Findings show that drought, sea-level rise and channel works therefore combine multiplicatively rather than additively. Conclusion: Salt intrusion is a geographic threshold problem for drinking-water intakes, irrigation and ecosystems. Protecting freshwater uses requires managing discharge, depth and intake location together, with intrusion length monitored as a routine planning variable rather than discovered during drought emergencies.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Coastal geography",
+    "Estuarine physics",
+    "Water resources"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the study, reviewed the literature, built the scenario model, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and tabulated outputs are reported in the article.",
+    "ethics": "No human participants, animals or personal data were involved in this review and scenario study.",
+    "funding": "The author received no specific funding for this work.",
+    "license": "This article is distributed under the CC BY 4.0 license."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "L = 28 (50/Q)^{0.33} (H/10)^{1.5}",
+    "L(100,10) \\approx 22.3\\ \\mathrm{km},\\quad L(50,12) \\approx 36.8\\ \\mathrm{km}"
+  ],
+  "figures": [],
+  "keywords": [
+    "salt wedge",
+    "estuarine intrusion",
+    "river discharge",
+    "channel deepening",
+    "coastal geography"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:31:00Z",
+  "references": [
+    {
+      "authors": "Geyer, W. Rockwell; MacCready, Parker",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-fluid-010313-141302",
+      "source": "Annual Review of Fluid Mechanics",
+      "title": "The estuarine circulation",
+      "year": 2014
+    },
+    {
+      "authors": "Winterwerp, Johan C.; Wang, Zheng Bing",
+      "database": "springer",
+      "doi": "10.1007/s10236-013-0612-x",
+      "source": "Ocean Dynamics",
+      "title": "Man-induced regime shifts in small estuaries I: theory",
+      "year": 2013
+    },
+    {
+      "authors": "Hoitink, A. J. F.; Jay, David A.",
+      "database": "wiley",
+      "doi": "10.1002/2015RG000507",
+      "source": "Reviews of Geophysics",
+      "title": "Tidal river dynamics: implications for deltas",
+      "year": 2016
+    },
+    {
+      "authors": "MacCready, Parker; Geyer, W. Rockwell",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-marine-120308-081016",
+      "source": "Annual Review of Marine Science",
+      "title": "Advances in estuarine physics",
+      "year": 2010
+    },
+    {
+      "authors": "Burchard, Hans; Hetland, Robert D.",
+      "database": "american meteorological society",
+      "doi": "10.1175/2010JPO4270.1",
+      "source": "Journal of Physical Oceanography",
+      "title": "Quantifying the contributions of tidal straining and gravitational circulation to residual circulation in periodically stratified tidal estuaries",
+      "year": 2010
+    },
+    {
+      "authors": "Ralston, David K.; Geyer, W. Rockwell; Lerczak, James A.",
+      "database": "wiley",
+      "doi": "10.1029/2009JC005804",
+      "source": "Journal of Geophysical Research: Oceans",
+      "title": "Salt wedge structure, mixing, and stratification in a strongly tidal river plume",
+      "year": 2010
+    },
+    {
+      "authors": "MacDonald, David G.; Geyer, W. Rockwell",
+      "database": "wiley",
+      "doi": "10.1029/2003JC002094",
+      "source": "Journal of Geophysical Research: Oceans",
+      "title": "Turbulent energy production and entrainment at a highly stratified estuarine front",
+      "year": 2004
+    },
+    {
+      "authors": "Kuijper, C.; van Rijn, Leo C.",
+      "database": "springer",
+      "doi": "10.1007/s10236-011-0403-1",
+      "source": "Ocean Dynamics",
+      "title": "Analytical and numerical analysis of tides and salinities in estuaries; Part I: tidal waves in convergent estuaries",
+      "year": 2011
+    },
+    {
+      "authors": "Prandle, David",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511635567",
+      "source": "Cambridge University Press",
+      "title": "Estuaries: dynamics, mixing, sedimentation and morphology",
+      "year": 2009
+    },
+    {
+      "authors": "Savenije, Hubert H. G.",
+      "database": "elsevier",
+      "source": "Elsevier",
+      "title": "Salinity and tides in alluvial estuaries",
+      "url": "https://www.elsevier.com/books/salinity-and-tides-in-alluvial-estuaries/savenije/978-0-444-52101-3",
+      "year": 2005
+    },
+    {
+      "authors": "Jay, David A.; Smith, J. D.",
+      "database": "wiley",
+      "doi": "10.1029/JC095iC01p00711",
+      "source": "Journal of Geophysical Research: Oceans",
+      "title": "Residual circulation in shallow estuaries: 1. Highly stratified, indicative of nonlinearity",
+      "year": 1990
+    },
+    {
+      "authors": "Talke, Stefan A.; Jay, David A.",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-marine-010419-010727",
+      "source": "Annual Review of Marine Science",
+      "title": "Changing tides: the role of natural and anthropogenic factors",
+      "year": 2020
+    },
+    {
+      "authors": "Ralston, David K.; Geyer, W. Rockwell",
+      "database": "american meteorological society",
+      "doi": "10.1175/JPO-D-18-0097.1",
+      "source": "Journal of Physical Oceanography",
+      "title": "The geometry of the salt wedge, hydraulic control, and mixing in a strongly stratified estuary",
+      "year": 2019
+    },
+    {
+      "authors": "Warner, John C.; Geyer, W. Rockwell; Lerczak, James A.",
+      "database": "wiley",
+      "doi": "10.1029/2004JC002509",
+      "source": "Journal of Geophysical Research: Oceans",
+      "title": "Numerical modeling of an estuary: a comprehensive skill assessment",
+      "year": 2005
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every estuary is a negotiation between a river and the sea. Fresh water flows seaward at the surface. Denser seawater creeps landward along the bed. Where the two meet, a wedge of salt water can extend kilometres upstream beneath the river flow, invisible from the bank yet decisive for anyone abstracting water above it. The landward tip of that wedge, the toe of the salt intrusion, moves with tide, season, drought and human engineering. When it passes a drinking-water intake, a city must blend, store or find another source. When it reaches irrigation offtakes, crops receive water they cannot tolerate. When it shifts the brackish zone, fish nursery habitat and marsh vegetation move with it. The problem addressed in this article is therefore practical as well as physical: how far does salt intrude, and which human decisions move that distance most?\n\nEstuarine circulation theory explains the wedge as a density current maintained by the contrast between fresh and saline water and opposed by river flow and mixing [1]. In strongly stratified estuaries the interface between layers can be sharp enough that a boat crosses fresh water while salt water flows beneath its hull in the opposite direction. In weakly stratified systems, tidal mixing smears the contrast through the water column and salinity increases gradually seaward. Real estuaries move between these states with spring and neap tides, flood and drought. The geography of intrusion is thus a moving boundary, not a fixed line on a chart. Planning that treats it as fixed will be surprised, usually in the driest month when alternatives are scarcest.\n\nTwo controls dominate the planning debate. The first is river discharge, which pushes the wedge seaward and is partly managed through dams, abstractions and environmental-flow rules. The second is channel depth, which navigation authorities increase by dredging so that larger ships can reach inland ports. Deepening is usually justified in transport terms and assessed for sediment and ecology, but its effect on salt intrusion can be larger than the effect of plausible changes in river flow. Winterwerp and Wang showed theoretically that human deepening can shift small estuaries into a new regime, with stronger landward salt transport and turbidity [2]. Hoitink and Jay likewise emphasised that tidal rivers and their deltas respond as connected systems, so a dredged reach cannot be understood in isolation from the freshwater reach above it [3].\n\nThis article makes three contributions. First, it reviews the physics of salt-wedge intrusion in language accessible to geographers and planners, distinguishing gravitational circulation, tidal straining, mixing and hydraulic control. Second, it provides a novel, fully reproducible scenario model that quantifies the competing effects of discharge and depth with stated exponents and a stated reference state. Third, it extends that model into planning guidance for intake siting, drought operation, dredging assessment and monitoring. The contribution is not a substitute for three-dimensional hydrodynamic modelling of a named estuary. It is a screening tool that reveals, before expensive modelling begins, whether a proposed deepening is likely to matter more than the flow regime that is supposed to compensate for it.\n\nThe questions are specific. How much does intrusion length change when discharge halves in drought or doubles in flood? How much does it change when a channel is deepened by two metres for navigation? Which effect wins when both happen together, as they often do when a port expands during a dry decade? And what should be monitored so that managers see the wedge approaching an intake in time to act? Answering those questions requires keeping the physics and the geography in the same frame. The wedge is a fluid-mechanical object, but its consequences are distributed across cities, farms, ports and ecosystems arranged along the estuary. That distribution is why intrusion length belongs in regional planning, not only in coastal engineering reports.\n\nHistory shows that salt intrusion is rarely a surprise in retrospect. Ports deepen channels in stages, each stage modest, each justified by the ships of its decade. Water utilities extend intakes or build storage in response to the last drought, then watch demand grow into the new margin. Irrigation expands during wet years onto land that only saline water can reach in dry ones. None of these decisions mentions the wedge, yet together they determine where its toe will stop when drought, spring tides and low river flow coincide. A geographic account must therefore join engineering history to fluid physics. The channel that admits the sea was dug by people, maintained by budgets and defended by trade arguments. The river that repels the sea is allocated by licences, dams and drought orders. Intrusion length is where those human systems meet a density current that obeys neither committee nor calendar [2][3].\n\nThe distributional question is equally important. A deeper channel benefits shipping lines, port operators and consumers of traded goods, who may live far from the estuary. The salinity cost falls on the city whose intake is passed by the toe, the farmer whose offtake turns brackish, and the marsh that cannot migrate through an embankment. Those costs are local, delayed and often recorded as separate water-supply or agricultural problems rather than as consequences of navigation policy. Naming intrusion length as a shared variable makes the transfer visible. It allows a planning inquiry to ask, in numbers, how many kilometres of additional salt penetration a dredging proposal buys, who will pay for storage or relocation, and whether compensation is funded before the first bucket of sediment is removed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Salt intrusion begins with density. Seawater is roughly two to three percent denser than fresh water, depending on temperature and salinity. In an estuary, that contrast creates a horizontal pressure gradient that is stronger at depth than at the surface. Near the bed, pressure pushes seawater landward. Near the surface, river flow and the seaward slope of the water surface push fresh water toward the sea. The resulting two-layer exchange is called gravitational circulation, and it is the engine of the salt wedge [1][4]. Left alone, it would fill the estuary with salt. River discharge flushes salt seaward, while mixing across the interface dilutes the wedge and allows the river to carry the diluted mixture out. Intrusion length is the equilibrium, continually renegotiated, between landward density-driven transport and seaward flushing.\n\nTides complicate that equilibrium in two opposing ways. Tidal currents stir the water column, eroding stratification and mixing salt upward into the river flow, which helps export it. Tides also strain the salinity field: during flood, faster currents near the surface carry saltier water landward above fresher water, sharpening stratification, while during ebb the pattern reverses. Burchard and Hetland quantified how tidal straining and gravitational circulation each contribute to residual circulation in periodically stratified estuaries, showing that neither mechanism can be ignored across a tidal cycle [5]. In the scenario model used here, tidal effects are folded into the reference intrusion length for a given estuary. That is legitimate for comparing discharge and depth changes at the same site. It is not legitimate for comparing a macrotidal estuary with a microtidal one without recalibration.\n\nStratification determines the shape of the wedge and the sharpness of its toe. Ralston and co-authors studied salt-wedge structure and mixing in a strongly tidal river plume, documenting how the interface, internal waves and entrainment govern how much salt is transferred into the outflowing layer [6]. MacDonald and Geyer examined turbulent energy production and entrainment at a highly stratified estuarine front, where shear across the interface generates the mixing that limits intrusion [7]. Where mixing is weak, the wedge can advance far upstream as a coherent bottom layer, and bottom salinity at an intake can rise abruptly when the toe arrives. Where mixing is strong, salinity rises gradually and managers receive more warning, although the total salt load transported landward may still be large. The same intrusion length can therefore present different risks depending on stratification.\n\nChannel geometry exerts a powerful control that intuition often underestimates. A deeper channel reduces friction on the landward bottom flow, increases the cross-sectional area available to the wedge, and strengthens the density current for a given salinity contrast. Analytical and numerical studies of tides and salinity in estuaries show that depth, width convergence and friction jointly set the salinity distribution, with deepening generally allowing salt to penetrate farther [8]. Winterwerp and Wang warned that deepening can trigger regime shifts in which the estuary becomes more turbid and more saline, because the same changes that admit salt also import fine sediment [2]. Prandle's synthesis of estuarine dynamics, mixing, sedimentation and morphology makes the broader point that geometry is not a passive container; it is part of the mechanism [9]. A dredged channel is therefore a new estuary, not the old estuary with extra clearance.\n\nRiver discharge acts in the opposite direction but with diminishing returns. More fresh water increases seaward velocity, pushes the toe toward the mouth and strengthens flushing of mixed salt. Yet each additional increment of flow shortens intrusion by less than the previous increment, because the wedge retreats into a region where geometry and mixing differ and because the power-law response is sublinear. Savenije's work on salinity and tides in alluvial estuaries formalised such relationships for practical prediction, linking intrusion to discharge, tidal range and channel shape [10]. Jay and Smith showed that residual circulation in shallow, highly stratified estuaries is inherently nonlinear, so linear extrapolation from average flow to drought flow is unsafe [11]. Drought is precisely when intrusion matters most, and precisely where simple proportional reasoning fails.\n\nSea-level rise and land subsidence enter through the same depth term as dredging. A relative rise in sea level deepens the channel with respect to the bed and banks, reduces friction and can lengthen intrusion even if no dredger ever visits. Talke and Jay reviewed how natural and anthropogenic factors have changed tides in estuaries worldwide, including deepening, reclamation and sea-level rise, often amplifying tidal range and altering salinity patterns [12]. Ralston and Geyer analysed the geometry of the salt wedge, hydraulic control and mixing in a strongly stratified estuary, showing how constrictions and sills can pin the wedge until forcing exceeds a threshold, after which the toe can jump landward [13]. Threshold behaviour of that kind is the nightmare case for intake management: years of apparent stability followed by rapid salinisation during a drought that coincides with high tides. The scenario model below is smooth by design, and the discussion returns to thresholds as a stated limitation.\n\nWidth convergence adds a further geographic subtlety. Many estuaries narrow landward in a funnel shape that amplifies the tide as it propagates upstream, until friction finally dissipates it. Convergence also concentrates river flow into a smaller cross-section, increasing seaward velocity in the upper estuary. The balance between tidal amplification and river concentration helps set where the wedge toe rests and how sharply salinity falls above it. Reclamation that narrows an estuary, or training walls that confine its channel, can therefore alter intrusion even at constant depth and discharge [3][8]. Conversely, managed realignment that restores intertidal storage can dissipate tidal energy and change mixing patterns. Geometry in the scenario model is represented only by depth, which is the variable most directly changed by dredging and sea-level rise. A full assessment must add width, convergence, intertidal area and tributary junctions to that first approximation.\n\nSediment and salinity also travel together. The landward bottom current that carries salt also carries fine sediment toward the turbidity maximum near the toe, where flocculation in brackish water accelerates deposition. Deepening strengthens that import in many estuaries, increasing maintenance dredging, which in turn preserves the deepened geometry that caused the import. Winterwerp and Wang identified this feedback as part of the regime shift that can follow human deepening of small estuaries [2]. The feedback matters for salinity planning because a channel that silts back toward its former depth would partly self-correct, whereas a channel held deep by perpetual dredging locks in the longer intrusion. Budgets for maintenance dredging are thus, indirectly, budgets for maintaining a salinity regime. Few port accounts present them that way, but the physics does not respect accounting categories."
+    },
+    {
+      "title": "Approach",
+      "text": "This study is a review combined with a transparent scenario analysis. No new measurements are claimed, and no named estuary is modelled. The approach has four steps. Step one defines a reference estuary in which the salt wedge intrudes 28 kilometres from the mouth at a river discharge of 50 cubic metres per second and a representative channel depth of 10 metres. Step two applies a power-law model, L = 28 (50/Q)^0.33 (H/10)^1.5, where L is intrusion length in kilometres, Q is discharge in cubic metres per second and H is channel depth in metres. Step three evaluates the model across discharges from 10 to 400 cubic metres per second and depths from 8 to 14 metres. Step four interprets the resulting table for intake siting, drought management, dredging assessment and monitoring, and states the conditions under which the model should not be used.\n\nThe exponents encode the physics reviewed above in compressed form. The discharge exponent of minus one third expresses diminishing returns to flushing: doubling flow shortens intrusion by a factor of about 0.79, not by one half. That sublinear response is consistent with analytical salinity models and with the nonlinear residual circulation documented in stratified estuaries [10][11]. The depth exponent of three halves expresses the strong geometric control found in analytical and numerical studies, in which deepening simultaneously enlarges the wedge cross-section and weakens frictional retardation [2][8]. Neither exponent is universal. Together they form a screening model whose virtue is transparency: any reader can reproduce Table 1 from the equation, challenge the exponents, and rerun the comparison with locally calibrated values.\n\nThree checks were applied to the scenario before interpretation. First, the model was required to return the reference length exactly at the reference discharge and depth. Second, the direction of each effect was required to match theory: intrusion must shorten as discharge rises and lengthen as depth increases [1][4]. Third, the relative size of the effects was compared with the qualitative warning in the literature that deepening can dominate flow changes and shift estuarine regime [2][3]. A model in which doubling discharge easily cancelled several metres of deepening would have failed that check and demanded recalibration. The chosen exponents pass it, as the results show, while remaining simple enough for planning workshops.\n\nThe literature review prioritised estuarine physics, analytical salinity theory, and studies of human modification of channels and tides [1][2][3][8][12]. Sources supply mechanism and context. They do not supply the numbers in Table 1, which come solely from the stated equation. That separation prevents a common weakness in review articles, where intrusion lengths from different estuaries, seasons and definitions are compared as if they were equivalent. Here comparability is achieved by construction, and the cost, namely simplification, is declared. Intrusion length itself is defined as the distance from the mouth to the landward toe of bottom salinity clearly above fresh water under low-flow, high-tide conditions, the state that matters for intakes. A definition based on depth-averaged salinity or on a higher salinity threshold would give shorter lengths but the same comparative pattern.\n\nLimitations must accompany any use of the results. The model assumes a single channel without major tributaries, sills, bifurcations or lateral storage in marshes and floodplains. It omits wind setup, storm surge, waves, sediment-induced stratification and the spring-neap cycle, each of which can move the toe by kilometres over days [6][7][13]. It treats depth as uniform, whereas real deepening is often confined to a navigation channel beside shallower shoals, creating lateral circulation that a one-dimensional model cannot represent [14]. Above all, it is smooth, while real wedges can be pinned at constrictions and then jump landward when hydraulic control is lost [13]. The model is therefore fit for screening, teaching and comparing options. Decisions about a named intake or a named port require calibrated hydrodynamic modelling and field salinity data.\n\nA worked example illustrates the intended use. Suppose a city intake sits 34 kilometres from the mouth, the present channel depth is 10 metres, and drought discharge is 25 cubic metres per second. Table 1 gives intrusion of 35.2 kilometres, so the toe already passes the intake in drought and the city depends on storage or blending. A port proposal to deepen to 12 metres would extend drought intrusion to 46.3 kilometres, moving the toe more than 12 kilometres beyond the intake and lengthening the season during which raw water is saline. The screening conclusion is immediate: the proposal cannot be assessed as a navigation matter alone, and compensation must be designed before approval. A second example reverses the question. If the intake must be protected at 34 kilometres with a 12-metre channel, the model implies discharge must rise well above 50 cubic metres per second throughout drought, a release commitment whose reservoir cost can be priced and compared with intake relocation.\n\nQuality control followed three rules. Every number in Table 1 can be regenerated from the stated equation and reference state. Every mechanism claim is tied to cited estuarine literature, with theory, field structure and human modification distinguished. Every recommendation is matched to the robustness of its basis: strong advice, such as requiring a salinity budget for dredging, rests on the ordering of effects, while precise toe positions are reserved for calibrated local models. Those rules do not remove simplification. They make simplification visible enough for another researcher to challenge the exponents, substitute local values and rerun the comparison in minutes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 reports intrusion length across the discharge and depth scenarios. At the reference depth of 10 metres, intrusion extends 47.6 kilometres at a drought discharge of 10 cubic metres per second, 35.2 kilometres at 25, 28.0 kilometres at the reference 50, 22.3 kilometres at 100, 17.7 kilometres at 200 and 14.1 kilometres at 400. The pattern confirms diminishing returns to flushing. Halving discharge from 50 to 25 lengthens intrusion by about 26 percent. Doubling discharge from 50 to 100 shortens it by about 20 percent. Even an eightfold increase from 50 to 400 only halves the intrusion length. A reservoir release intended to repel the wedge during drought must therefore be large, sustained and timed against the tide to achieve a modest retreat. Managers who budget environmental flows by linear intuition will under-release and discover the error at the intake.\n\nDepth exerts the stronger lever. At the reference discharge of 50 cubic metres per second, intrusion is 20.0 kilometres at 8 metres depth, 28.0 kilometres at 10 metres, 36.8 kilometres at 12 metres and 46.4 kilometres at 14 metres. Deepening from 10 to 12 metres, a routine navigation project, lengthens intrusion by about 31 percent. That single engineering decision outweighs a doubling of river discharge, which shortens intrusion by only about 20 percent. Deepening from 10 to 14 metres lengthens intrusion by about 66 percent, an effect that would require roughly a fivefold discharge increase to offset within this model. The asymmetry is the central quantitative finding of the article. It echoes the theoretical warning that channel deepening can shift an estuary into a more saline, more turbid regime rather than merely accommodating larger vessels [2].\n\nCombined scenarios show how risks compound. Consider a port that deepens from 10 to 12 metres during a decade in which drought discharge falls from 50 to 25 cubic metres per second. Intrusion grows from 28.0 to 46.3 kilometres, an increase of about 65 percent, placing the toe more than 18 kilometres farther inland. An intake sited with a comfortable margin under historical conditions can find itself inside the wedge without any single decision appearing reckless in isolation. The dredging assessment may have assumed average flow. The water-supply plan may have assumed the historical channel. Climate projections may have been treated as a separate chapter. Multiplicative interaction is exactly what separate chapters miss. The scenario model, for all its simplicity, forces the interaction onto one page where decision-makers can see it [3][12].\n\nThe converse also holds and points to mitigation. Maintaining depth is a salinity policy, not only a navigation constraint. Where a channel has shoaled naturally, resisting re-deepening protects intakes. Where deepening proceeds, compensating measures must be sized by the same arithmetic: additional freshwater releases, a sill or salt barrier that restores hydraulic control, relocation of intakes upstream, off-channel storage filled during high flow, or some combination of these. Ralston and Geyer's analysis of hydraulic control suggests that a well-placed constriction can pin the wedge disproportionately to its size, because control sections govern exchange between reaches [13]. Such structures carry navigation, fish-passage and sediment consequences that require separate assessment. The point here is that compensation must match a 31 percent lengthening from two metres of deepening, not a symbolic gesture.\n\nEcological consequences follow the toe. Brackish habitat is defined by salinity regime, so a lengthening wedge moves nursery grounds, marsh zonation and the turbidity maximum landward into reaches that were previously fresh. Species with limited dispersal, and marshes hemmed in by embankments, cannot simply migrate. Winterwerp and Wang linked deepening to increased turbidity as well as salinity, compounding light limitation for submerged vegetation [2]. At the same time, a retreating wedge during high flow can freshen reaches abruptly, stressing organisms adapted to brackish conditions. Stability of the salinity field is itself an ecological resource. Planning that oscillates the toe across tens of kilometres between drought abstraction, flood release and progressive deepening imposes a moving-boundary disturbance on every community along the estuary.\n\nAgriculture feels the wedge through soil as much as through river water. Irrigation with slightly saline water, repeated over a dry season, accumulates salt in the root zone unless leaching water is available, which drought by definition restricts. Groundwater near the estuary can also salinise as the wedge raises the saline boundary in adjacent aquifers, so wells may fail after river salinity has recovered. These lagged effects mean that the cost of an intrusion event outlasts the event. They also mean that monitoring river salinity at one intake is insufficient. A credible programme tracks bottom salinity along the channel, electrical conductivity in irrigation drains, and water levels and salinity in sentinel wells, with trigger levels agreed before drought begins [10].\n\nMonitoring design follows from the physics. Because the wedge travels along the bed, surface samples can certify fresh water while salt water passes beneath. Sensors must therefore sit near the bed at intakes and at stations seaward of them, providing warning time as the toe advances. Because intrusion responds to discharge with diminishing returns, flow gauges must be paired with salinity records to calibrate the local exponent rather than borrowing the scenario value indefinitely. Because depth changes with dredging, shoaling and sea-level rise, bathymetric surveys belong in the water-supply evidence base, not only in port engineering files [8][12]. A public intrusion-length indicator, updated through each dry season, would convert an invisible bottom current into a governed variable. Cities already publish reservoir storage; publishing the distance from the salt toe to the intake is the estuarine equivalent.\n\nUncertainty deserves explicit statement. The exponents of minus one third for discharge and three halves for depth are scenario choices informed by theory, not constants measured for a named estuary [8][10][11]. A strongly mixed estuary may respond more to tidal range than to depth. A sill-controlled estuary may show little response until a threshold is crossed and then a rapid jump [13]. Wind, surge and tributary inflows can dominate individual events. None of that uncertainty rescues the assumption that deepening is salinity-neutral. Across plausible exponent values, depth remains a first-order control and discharge a sublinear remedy. Decisions that depend on that ordering are robust. Decisions that depend on whether the toe stops at kilometre 31 or kilometre 34 require local modelling and data, and should be presented with that provenance attached.\n\nSeasonality sharpens every number in the table. Intrusion is longest not simply when annual discharge is lowest, but when low flow coincides with spring tides, onshore winds and high sea level. A drought that peaks during neap tides may spare an intake that a milder drought would salinise a fortnight later. Operating rules based on monthly mean flow therefore misstate risk. Utilities need daily, tide-aware forecasts of toe position through the dry season, with storage and blending decisions triggered by forecast distance rather than by salinity already measured at the intake. By the time bottom salinity rises at the pumps, the wedge has arrived and options have narrowed to those prepared in advance. Warning stations seaward of intakes convert the wedge's travel time into decision time, but only if triggers, responsibilities and alternative supplies are agreed before the season begins [1][10].\n\nClimate change acts on both sides of the equation at once. In many regions, dry-season discharge is projected to fall or become more variable, lengthening intrusion through the discharge term. Simultaneously, sea-level rise deepens channels relative to banks and beds, lengthening intrusion through the depth term, while storm surge adds episodic excursions beyond the seasonal toe. Because the model is multiplicative, modest changes in each factor compound: a 20 percent discharge reduction and half a metre of relative sea-level rise together move the toe farther than either alone, and farther than a planning process that adds separate safety margins in separate chapters is likely to allow. Adaptation that addresses only one term, such as a larger reservoir without a depth policy, or a higher embankment without freshwater storage, leaves the other term free to erase the benefit [3].\n\nThere is also an equity dimension in adaptation finance. Port deepening generates revenue that could, in principle, fund intake relocation, off-channel storage or wetland restoration that dissipates tidal energy. In practice, those costs often fall on water customers and farmers who received little of the trade benefit. A salinity budget attached to dredging consent would correct that asymmetry by pricing the kilometres of intrusion created and assigning their management cost to the project that creates them. Such a budget need not block navigation improvement. It would force honest comparison between a deeper channel with compensation, a shallower channel with transshipment, and intermediate options such as tidal-window navigation for the largest vessels. Geography contributes the spatial accounting that makes those options commensurable: kilometres of toe movement, hectares of brackish habitat shifted, and populations whose raw water changes.\n\nFinally, the table invites a different reading of familiar estuary maps. A chart that shows channel depth, intake positions, irrigation offtakes, marsh extent and the modelled toe under drought and deepened scenarios tells a story no single-sector map can tell. It shows a port and a city competing for the same water column at different depths, ships above and salt below. It shows farmland whose viability depends on a bottom current kilometres away. It shows habitat squeezed between a moving salinity field and a fixed embankment. Producing that combined map, and updating it as bathymetry and flow records accumulate, is a concrete task for geographic information practice in coastal regions. The scenario model supplies the first version of the toe line; local calibration supplies the defensible one.\n\nOne further comparison helps non-specialist readers grasp the scale. At the reference discharge, deepening from 10 to 12 metres moves the toe from 28.0 to 36.8 kilometres, a shift of 8.8 kilometres. That distance can exceed the entire urban waterfront of the port city that benefits from the deepening, and it can carry salt past intakes, offtakes and freshwater marshes that were never mentioned in the navigation case. By contrast, doubling discharge at the original depth retreats the toe only from 28.0 to 22.3 kilometres. Framing proposals in kilometres of toe movement, rather than in metres of dredging or percentages of flow, therefore changes the political geography of the decision. Kilometres can be mapped against named places. They can be walked, photographed and recognised by the communities who will live with the result. A screening model that produces such a map, even approximately, has already done useful democratic work before the first hydrodynamic simulation is commissioned."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to explain how far seawater intrudes into an estuary as a salt wedge, and how intrusion length responds to river discharge and channel deepening. The method combined a review of estuarine physics with a transparent power-law scenario referenced to 28 kilometres of intrusion at 50 cubic metres per second and 10 metres depth. The main result is an asymmetry with direct planning consequences: doubling discharge shortens intrusion by about one fifth, while deepening from 10 to 12 metres lengthens it by about one third. Findings show that drought, sea-level rise and dredging combine multiplicatively, so separate assessments that assume historical values for the other factors will underestimate salinisation risk.\n\nThis conclusion reframes three familiar decisions. Dredging approval is also a freshwater decision and should carry a salinity budget with named compensation. Drought flow releases are a weak remedy applied late, valuable mainly when sized generously, timed with tides and paired with storage or intake flexibility. Intake siting is a bet on future channel geometry and climate, not only on present salinity, and should include margin for the combined scenario rather than the average year. In each case the intrusion length of the salt wedge is the variable that connects port, farm, city and ecosystem along the same channel.\n\nFuture work should calibrate the discharge and depth exponents for individual estuaries using bottom-salinity records, repeat bathymetry and discharge data, and should publish those calibrations where planners can use them. Threshold behaviour at sills and constrictions deserves particular attention, because smooth models understate the speed of change when control is lost. Until such local evidence exists, the screening arithmetic in this article offers a disciplined first estimate and a clear warning. The sea does not need to overtop a bank to enter a city's water supply. It only needs a deeper channel, a dry season, and a wedge travelling quietly along the bed toward an intake that was sited for a different estuary.\n\nFor public communication, the result can be carried in two numbers and one sentence. The numbers are the roughly one-fifth shortening from doubling discharge and the roughly one-third lengthening from deepening by two metres. The sentence is that depth beats flow at the margin where ports and droughts actually operate. That sentence will not settle a dredging inquiry, because navigation benefits, ecological costs and water-supply risks must still be weighed in their own terms. It will prevent the inquiry from proceeding as if salinity were a minor side effect to be handled by unspecified future releases. Once the arithmetic is on the table, compensation must be named, sized, funded and monitored, or the decision must be defended as a deliberate transfer of risk from shipping to freshwater users.\n\nThe measurements that would most reduce uncertainty are practical and comparatively cheap. Bottom-salinity moorings along the channel, maintained through dry seasons rather than deployed during emergencies, would calibrate the local discharge response. Repeat bathymetry, shared between port and water authorities, would track the depth term as dredging, shoaling and sea-level rise proceed. Paired records would allow the scenario exponents used here to be replaced by estuary-specific values and would reveal threshold behaviour at sills before it surprises an intake. Until that evidence exists, intrusion length should be reported as a range with mechanisms named. The wedge will keep travelling upstream along the bed regardless of whether it is measured. Geography's task is to make its journey visible in time for the decisions that govern it. Managing that journey jointly, across port, city, farm and marsh, is the practical meaning of estuarine geography in a deepening, drying and rising-sea century."
+    }
+  ],
+  "slug": "estuarine-salt-wedge-intrusion-length-river-discharge-channel-deepening-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Scenario salt-wedge intrusion length by river discharge and channel depth, referenced to 28 kilometres at 50 cubic metres per second and 10 metres depth",
+      "rows": [
+        [
+          "River discharge (m3/s)",
+          "Intrusion at 8 m depth (km)",
+          "Intrusion at 10 m depth (km)",
+          "Intrusion at 12 m depth (km)",
+          "Intrusion at 14 m depth (km)"
+        ],
+        [
+          "10",
+          "34.1",
+          "47.6",
+          "62.6",
+          "78.9"
+        ],
+        [
+          "25",
+          "25.2",
+          "35.2",
+          "46.3",
+          "58.3"
+        ],
+        [
+          "50",
+          "20.0",
+          "28.0",
+          "36.8",
+          "46.4"
+        ],
+        [
+          "100",
+          "15.9",
+          "22.3",
+          "29.3",
+          "36.9"
+        ],
+        [
+          "200",
+          "12.7",
+          "17.7",
+          "23.3",
+          "29.4"
+        ],
+        [
+          "400",
+          "10.1",
+          "14.1",
+          "18.5",
+          "23.4"
+        ]
+      ],
+      "source": "Scenario model reported in this article"
+    }
+  ],
+  "title": "The sea travelling upstream: estuarine salt-wedge intrusion length under changing river discharge and channel deepening"
+}
