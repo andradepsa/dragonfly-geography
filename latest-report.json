@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "fishing-families-paint-boat-names-and-mooring-numbers-on-a-tidal-creek-wall",
-      "title": "Fishing families paint boat names and mooring numbers on a tidal creek wall",
+      "slug": "cashew-pickers-sort-fallen-fruit-under-trees-while-buyers-weigh-nuts-in-tin-measures",
+      "title": "Cashew pickers sort fallen fruit under trees while buyers weigh nuts in tin measures",
       "discipline": "Geography",
-      "bncc": "EM13CHS205",
+      "bncc": "EM13CHS302",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:07:00Z",
-      "published_long": "26 December 2026, 01:07 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how fishing families paint boat names and mooring numbers on a tidal creek wall. The method reviews research on territoriality, commons governance and small-scale fisheries, then applies a declared coding protocol to composite creek scenes. The analysis compares painted numbers, rope lines, stone markers and harbour registers across calm seasons, storms and disputes with newcomers. Results show that painted moorings allocate scarce sheltered water, signal inheritance and warn strangers where conflict will begin. Evidence also shows that numbers survive because they are repainted after storms, witnessed by neighbours and tied to repair obligations. The strongest claims combine a painted name, a maintained wall section and a family history of landing fish at that spot. Findings further indicate that formal harbour registration can protect these claims or erase them, depending on who is consulted first. The conclusion is that painted mooring numbers are territorial infrastructure, recording rights that charts and cadastres usually miss. Therefore coastal planners should photograph, map and negotiate painted moorings before dredging, marinas or sea walls rearrange the creek.",
+      "published_at": "2026-12-26T01:11:00Z",
+      "published_long": "26 December 2026, 01:11 UTC (GMT)",
+      "abstract": "The objective of this review is to examine cashew pickers who sort fallen fruit under trees while buyers weigh nuts in tin measures. The method reviews research on global value chains, commodity trade and measurement politics, then applies a declared coding protocol to composite harvest scenes. The analysis compares tin measures, platform scales, moisture tests and price announcements across harvest peaks, rains and buyer competition. Results show that the tin measure is not a neutral container, because filling, heaping, moisture and conversion to kilograms decide picker income. Evidence also shows that sorting fallen fruit under trees transfers quality control costs to pickers while buyers capture grading premiums downstream. The strongest protections combine transparent conversion, witnessed weighing, moisture rules stated in advance and collective selling by picker groups. Findings further indicate that women pickers and child helpers bear heat, sap burns and price risk that value chain accounts rarely record. The conclusion is that measurement at the tree is value chain governance, deciding who gains from quality, moisture and time. Therefore buyers, cooperatives and regulators should publish tin conversions, calibrate measures publicly and pay for sorting labour explicitly.",
       "keywords": [
-        "territoriality",
-        "small-scale fisheries",
-        "mooring rights",
-        "tidal creek",
-        "commons governance"
+        "cashew value chain",
+        "tin measures",
+        "smallholder farmers",
+        "commodity trade",
+        "measurement politics"
       ],
-      "code": "ZyKUfw13rGvS"
-    },
-    {
-      "slug": "truck-drivers-sleep-in-hammocks-under-trailers-at-a-dry-port-waiting-for-customs-seals",
-      "title": "Truck drivers sleep in hammocks under trailers at a dry port waiting for customs seals",
-      "discipline": "Geography",
-      "bncc": "EM13CHS204",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:09:00Z",
-      "published_long": "26 December 2026, 01:09 UTC (GMT)",
-      "abstract": "The objective of this review is to examine truck drivers who sleep in hammocks under trailers at a dry port waiting for customs seals. The method reviews research on transport geography, dry ports and logistics labour, then applies a declared coding protocol to composite terminal scenes. The analysis compares waiting time, sleeping arrangements, seal queues and informal services across peak seasons, system failures and inspections. Results show that waiting is not empty time, because drivers guard cargo, chase documents, maintain vehicles and sustain a roadside economy. Evidence also shows that hammocks under trailers mark the gap between terminal design for containers and terminal life for people. The strongest terminals combine predictable seal queues, shaded rest space, water, toilets and information drivers can actually use. Findings further indicate that customs delay costs are transferred to drivers through unpaid waiting, heat, insecurity and missed return loads. The conclusion is that driver waiting is border infrastructure, and dry ports should be designed and audited around the people who wait. Therefore operators and customs agencies should publish queue times, provide rest facilities and count waiting hours as a performance cost.",
-      "keywords": [
-        "dry ports",
-        "truck drivers",
-        "customs clearance",
-        "logistics labour",
-        "border infrastructure"
-      ],
-      "code": "rlrP9b9kRO5y"
+      "code": "06zzTSr6a2am"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98146,
+  "batch_inbox_bytes": 49494,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ZyKUfw13rGvS",
-    "Dragonfly-rlrP9b9kRO5y"
+    "Dragonfly-06zzTSr6a2am"
   ]
 }
