@@ -1,20 +1,36 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "singapore-land-reclamation-coast.json",
-      "reasons": [
-        "title too similar to published 'cattle-market-pens-truck-queues-town-centre-land' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'and', 'land', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "stockholm-archipelago-urban-water",
+      "title": "Stockholm Archipelago, Lake Malaren and the Geography of Clean Urban Water",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the lake-sea archipelago capital of Stockholm between Lake Malaren and the Baltic Sea in Sweden, where island districts, locks regulating lake level and bathing waters in the city centre. Its aim is to assess how swimmable urban water can persist under the combined pressure of flooding risk to the old town from lake and sea and housing shortage and segregation in suburbs, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for archipelago recreation and compact transit city. Formal protection alone is insufficient. Outcomes depend on combining new lake regulation and flood barriers with housing near transit with tenure mix, sustained over ecological timescales and judged by lake flood levels, bathing water quality and housing completions. The central tension is that a city built on water must renegotiate the level of that water every generation. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which flood damage to tunnels and old town gives way to suburban segregation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "lake-sea archipelago capital",
+        "stockholm between lake malaren and the baltic sea in sweden",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "lake flood levels, bathing water quality"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: singapore-land-reclamation-coast | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cattle-market-pens-truck-queues-town-centre-land' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'and', 'land', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "TZlmSZCH7OLo"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43220,
+  "batch_inbox_bytes": 42715,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-TZlmSZCH7OLo"
+  ]
 }
