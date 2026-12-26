@@ -1,138 +1,85 @@
 {
   "approved": [
     {
-      "slug": "coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography",
-      "title": "How many doors in a dune: boardwalk access spacing, trampling and vegetation recovery",
+      "slug": "desert-road-crews-clearing-sand-drifts-from-single-carriageway-highways",
+      "title": "Desert road crews clearing sand drifts from single carriageway highways",
       "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
+      "bncc": "EM13CHS204",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:11:23Z",
-      "published_long": "26 December 2026, 13:11 UTC (GMT)",
-      "abstract": "Objective: To compare coastal dune access designs by vegetation loss and walking distance together. Method: A two kilometre dune front receiving three thousand visitors a day was modelled under five designs: two informal sand paths, four informal paths, four boardwalks, eight boardwalks, and eight boardwalks with fencing and signs. Loss combined the formal path footprint, a trampling halo, and informal crossing by visitors who leave the designated route. Result: Two informal paths lost about 3,735 square metres of vegetated surface and left a mean walk of 250 metres to an access point. Four boardwalks cut loss to about 1,296 square metres with a mean walk of 125 metres. Eight boardwalks halved the walk again but raised loss to about 2,268 square metres, because each new structure adds its own footprint and halo. Fencing and signs reduced that figure to about 1,814 square metres without removing access. Conclusion: Dune access has an optimum, not a maximum. Enough boardwalks to make the legal route the easy route, then fencing and signs to hold visitors on it, protect more vegetation than either scarcity or abundance of access points.",
+      "published_at": "2026-12-26T16:14:00Z",
+      "published_long": "26 December 2026, 16:14 UTC (GMT)",
+      "abstract": "The objective of this review is to examine desert road crews clearing sand drifts from single carriageway highways, and to ask how aeolian processes, road design and maintenance labour interact where sand repeatedly buries the travelled way. The method reviews aeolian geomorphology, desert dust and hazard research, then compares declared composite highway regimes across dune proximity, wind exposure, clearing equipment, warning systems and closure policy. The results show that clearing succeeds only when crews read saltation, surface crusts and dune migration as a connected system, rather than treating each drift as an isolated obstruction. Roads fail when fences, cuttings and embankments trap sand faster than budgets remove it. The conclusion is that desert highways need geomorphological maintenance, funded as continuous negotiation with moving sand. The contribution is a geomorphological maintenance framework, and a novel clearing burden ratio for comparing highway segments. Crew knowledge, closure authority and source control emerge as connected investments rather than separate operational details.",
       "keywords": [
-        "coastal dune",
-        "boardwalk access",
-        "trampling",
-        "vegetation recovery",
-        "access spacing",
-        "coastal geography"
+        "desert roads",
+        "sand drifts",
+        "aeolian processes",
+        "road crews",
+        "highway maintenance"
       ],
-      "code": "FOoUxxPMxR3v"
+      "code": "rJXTkgfNetSB"
     },
     {
-      "slug": "four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography",
-      "title": "Four Pharmacies, One Corner, None in the Periphery: A Catchment Walk-Time Audit",
+      "slug": "mountain-refuge-wardens-carrying-gas-cylinders-up-mule-tracks-before-winter",
+      "title": "Mountain refuge wardens carrying gas cylinders up mule tracks before winter",
       "discipline": "Geography",
       "bncc": "EM13CHS206",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:29:09Z",
-      "published_long": "26 December 2026, 16:29 UTC (GMT)",
-      "abstract": "Four pharmacies share one busy avenue corner. No pharmacy serves the district periphery where half the residents live. The objective of this theoretical study is to audit that pattern through walk time, fares, rent and passing trade. The method builds a declared invented district of 120,000 residents in three zones. It compares the clustered base case with relocating one or two shops. Results show a mean round trip of 65 minutes in the base case. Residents spend 780,000 travel hours each year collecting medicines. The periphery supplies half the people but 76.9 percent of those hours. Moving one shop to the periphery halves mean travel time. It also saves 390,000 hours and 1,260,000 currency units in bus fares yearly. Yet the moving shop loses 3,000 currency units monthly against corner passing trade. A yearly subsidy of 36,000 units therefore buys each saved hour for about 0.09 units. The conclusion is that clustering can be privately rational and socially expensive at once. Therefore, licensing and small location subsidies should be judged by catchment walk time, not shop counts alone. This novel audit offers a new framework for that judgement.",
+      "published_at": "2026-12-26T16:13:00Z",
+      "published_long": "26 December 2026, 16:13 UTC (GMT)",
+      "abstract": "The objective of this review is to examine mountain refuge wardens carrying gas cylinders up mule tracks before winter, and to ask what that provisioning labour reveals about the geography of high mountain hospitality. The method reviews mountain tourism, adventure commodification and risk research, then compares declared composite refuge regimes across access, energy, staffing, waste and seasonal closure. The results show that a cylinder on a mule condenses altitude, weather windows, animal welfare, fuel policy and the price of a hot meal into one visible load. Refuges fail when provisioning is treated as invisible background rather than planned, funded and fairly shared work. The conclusion is that warden labour deserves explicit recognition in tariffs, safety rules and transition plans toward lower carbon mountain energy. The contribution is a provisioning centred framework for refuge sustainability, and a novel burden ratio linking carried kilograms to bed nights. Menus, tariffs, animal welfare and relief staffing emerge as connected decisions rather than background details.",
       "keywords": [
-        "pharmacy deserts",
-        "spatial accessibility",
-        "retail location",
-        "walk time",
-        "urban geography",
-        "health geography"
+        "mountain refuges",
+        "refuge wardens",
+        "mule tracks",
+        "winter provisioning",
+        "mountain tourism"
       ],
-      "code": "Ev2VmC6m3cAP"
+      "code": "7AaIFXEJbQzs"
     },
     {
-      "slug": "jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography",
-      "title": "From Valley Ore to a European Car: A Mass-Balance and Value-Share Audit of Jequitinhonha Lithium",
+      "slug": "volunteer-rain-gauges-on-school-roofs-mapping-street-flooding-in-a-coastal-city",
+      "title": "Volunteer rain gauges on school roofs mapping street flooding in a coastal city",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
-      "article_type": "theoretical",
+      "bncc": "EM13CHS106",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:22:24Z",
-      "published_long": "26 December 2026, 16:22 UTC (GMT)",
-      "abstract": "Lithium leaves a Brazilian valley as grey rock and returns, indirectly, inside a European electric car. The objective of this theoretical study is to audit that journey through mass, water, land, work and value. The method builds a declared invented mine in the Jequitinhonha Valley, mining one million tonnes of ore per year. It follows the ore through concentration, conversion, transport and battery manufacture using stated recovery rates and prices. Results show that the model mine yields about 20,031 tonnes of lithium carbonate equivalent each year. That output supplies roughly 417,319 cars with 60 kilowatt-hour batteries under the stated intensity assumption. Each car therefore carries about 2.40 tonnes of mined ore behind it. It also carries 9.23 tonnes of waste rock and tailings, plus 1.80 cubic metres of net process water. A declared local payment of two percent of gross lithium value equals only about fourteen dollars per car. The conclusion is that clean transport abroad can rest on concentrated burdens and thin local returns at home. Therefore, lithium projects should publish a per-car mass balance and a per-car local benefit figure before approval.",
+      "published_at": "2026-12-26T16:12:00Z",
+      "published_long": "26 December 2026, 16:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine volunteer rain gauges on school roofs mapping street flooding in a coastal city, and to ask when a dense amateur network improves decisions beyond an official sparse network. The method reviews citizen science, urban hydrology and cartographic communication research, then compares declared composite school-network regimes across roof exposure, reading routine, quality control, map design and municipal response. The results show that gauge density matters less than disciplined siting, timestamped readings, transparent rejection rules and a flood layer that residents can challenge street by street. Networks fail when rooftop turbulence, holiday gaps and uncritical colour ramps turn enthusiasm into false precision. The conclusion is that school gauges earn authority through audit trails, paired reference instruments and public correction, not through sheer numbers of coloured dots on a map. The contribution is a decision centred framework that separates density from value, and a novel audit routine linking completeness, reference pairing and correction rights. Schools in flood prone wards, funded coordination and plain language legends emerge as conditions for credible, equitable street level evidence.",
       "keywords": [
-        "lithium",
-        "Jequitinhonha Valley",
-        "mass balance",
-        "global value chains",
-        "extractivism",
-        "electric vehicles"
+        "volunteer rain gauges",
+        "school roofs",
+        "street flooding",
+        "citizen science",
+        "coastal city"
       ],
-      "code": "8xV7TnUKVMFz"
+      "code": "Whq4dhTVAUpd"
     }
   ],
   "rejected": [
     {
-      "file": "air-pollution-arabian-peninsula-climate-change.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'air-pollution-exposure-environmental-justice' title 'Air Pollution Exposure and Environmental Justice Mapping' (title word overlap 50%/25%, must be under 40%; shared words: ['air', 'exposure', 'pollution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: air-pollution-arabian-peninsula-climate-change | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'air-pollution-exposure-environmental-justice' title 'Air Pollution Exposure and Environmental Justice Mapping' (title word overlap 50%/25%, must be under 40%; shared words: ['air', 'exposure', 'pollution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "glacial-varves-and-meltwater-rhythms-in-swedish-lake-basins.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'himalayan-glacial-lakes-outburst-floods' title 'Glacial Lake Outburst Floods in the Himalaya' (title word overlap 40%/20%, must be under 40%; shared words: ['glacial', 'lake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glacial-varves-and-meltwater-rhythms-in-swedish-lake-basins | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'himalayan-glacial-lakes-outburst-floods' title 'Glacial Lake Outburst Floods in the Himalaya' (title word overlap 40%/20%, must be under 40%; shared words: ['glacial', 'lake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "highway-wildlife-crossings-and-fragmented-forests-in-banff.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: highway-wildlife-crossings-and-fragmented-forests-in-banff | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "informal-paratransit-regulation-and-route-licensing-in-nairobi.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: informal-paratransit-regulation-and-route-licensing-in-nairobi | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "loess-bluff-gullies-above-the-missouri-river-floodplain.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'room-for-river-floodplain-netherlands' title 'Room for the River: Floodplain Widening in the Netherlands' (title word overlap 40%/20%, must be under 40%; shared words: ['floodplain', 'river']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: loess-bluff-gullies-above-the-missouri-river-floodplain | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'room-for-river-floodplain-netherlands' title 'Room for the River: Floodplain Widening in the Netherlands' (title word overlap 40%/20%, must be under 40%; shared words: ['floodplain', 'river']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "port-city-waterfront-redevelopment-and-working-harbour-loss-in-genoa.json",
+      "file": "migrant-arrival-neighbourhoods-and-language-services-in-malm.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: port-city-waterfront-redevelopment-and-working-harbour-loss-in-genoa | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "schoolyard-depaving-rain-gardens-stormwater-retention-urban-geography.json",
-      "reasons": [
-        "already published as Dragonfly-lziD0kmZ06yS; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "urban-cemeteries-canopy-cooling-biodiversity-green-infrastructure-geography.json",
-      "reasons": [
-        "already published as Dragonfly-rnOZbDPINBI7; redundant inbox copy removed"
-      ]
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: migrant-arrival-neighbourhoods-and-language-services-in-malm | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 491756,
+  "batch_inbox_bytes": 190587,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-FOoUxxPMxR3v",
-    "Dragonfly-Ev2VmC6m3cAP",
-    "Dragonfly-8xV7TnUKVMFz"
+    "Dragonfly-rJXTkgfNetSB",
+    "Dragonfly-7AaIFXEJbQzs",
+    "Dragonfly-Whq4dhTVAUpd"
   ]
 }
