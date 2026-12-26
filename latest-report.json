@@ -1,65 +1,56 @@
 {
   "approved": [
     {
-      "slug": "oyster-lease-poles-mark-mudflat-plots-vanish-high-tide",
-      "title": "Oyster lease poles mark mudflat plots that vanish at high tide",
+      "slug": "rooftop-beekeepers-negotiate-hive-placement-above-market-hall",
+      "title": "Rooftop beekeepers negotiate hive placement above a market hall",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:16:00Z",
-      "published_long": "25 December 2026, 23:16 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how oyster lease poles mark mudflat plots that vanish at high tide. The method reviews research on common pool resources, coastal tenure and fisheries governance, then reads declared composite lease scenes across one tidal cycle. The result shows that poles, ropes and corner markers do far more than locate shellfish beds. Evidence shows that they allocate work, deter theft, settle boundary disputes and make an invisible underwater claim legible to neighbours and inspectors. The conclusion is that tidal territory depends on repeated marking rather than on fences or permanent structures. Therefore the article contributes a novel reading of lease poles as temporary property made durable by rhythm, memory and mutual watching. It concludes that when poles rot, drift or go unreplaced, the plot itself begins to dissolve as a social fact long before the oysters disappear. The review also compares family plots, cooperative blocks and restoration reefs, showing why each tenure form distributes exclusion, stewardship, income and ecological care differently across the estuary and across generations of growers.",
+      "published_at": "2026-12-25T22:48:00Z",
+      "published_long": "25 December 2026, 22:48 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how rooftop beekeepers negotiate hive placement above a market hall. The method reviews research on pollinator decline, urban ecology and rooftop governance, then reads declared composite scenes across one beekeeping season. The result shows that hive placement does far more than find a sunny corner for boxes. Evidence shows that placement allocates forage, sting risk, roof access, honey income, public trust and responsibility for neighbouring wild pollinators. The conclusion is that a market hall roof becomes ecological infrastructure only through negotiated rules, not through good intentions alone. Therefore the article contributes a novel reading of hive negotiation as urban environmental governance in miniature. It concludes that when placement ignores forage limits, market crowds and roof maintenance, bees become a public relations symbol. When placement is negotiated well, the same hives teach a city how food, flowers and shared space depend on one another. The review also compares market hall roofs with school, office and community garden sites, showing why each roof distributes access, risk, forage and public attention differently across the flowering season and the quiet winter months.",
       "keywords": [
-        "oyster lease",
-        "mudflat tenure",
-        "common pool resources",
-        "coastal geography",
-        "tidal territory"
+        "rooftop beekeeping",
+        "urban pollinators",
+        "market hall",
+        "hive placement",
+        "urban ecology"
       ],
-      "code": "h4T2YiTuMwc4"
+      "code": "tJYiQyCFWdeJ"
     },
     {
-      "slug": "seasonal-ferry-crews-rent-weekly-rooms-beside-harbour-timetable-office",
-      "title": "Seasonal ferry crews rent weekly rooms beside the harbour timetable office",
+      "slug": "toll-tokens-sort-bridge-traffic-into-local-through-journeys",
+      "title": "Toll tokens sort bridge traffic into local and through journeys",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:02:00Z",
-      "published_long": "25 December 2026, 23:02 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how seasonal ferry crews rent weekly rooms beside the harbour timetable office. The method reviews research on circular migration, temporary labour and housing precarity, then reads declared composite scenes across one ferry season. The result shows that weekly rooms do far more than shelter workers between shifts. Evidence shows that room location, rent rhythm and landlord rules shape rest, remittances, union contact, family separation and the decision to return next season. The conclusion is that harbour labour markets cannot be understood from timetables and wages alone, because the room beside the office is part of the transport system. Therefore the article contributes a novel reading of weekly renting as mobility infrastructure for seasonal crews. It concludes that when rooms become scarce or unaffordable, sailings lose experienced hands, safety margins thin and the harbour discovers that housing was crew policy all along. The review also compares weekly rooms with dormitories, employer hostels and long leases, showing why each arrangement distributes risk differently between crew, landlord, ferry company and harbour town across the season and the quiet winter months that follow it.",
+      "published_at": "2026-12-25T22:34:00Z",
+      "published_long": "25 December 2026, 22:34 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how toll tokens sort bridge traffic into local and through journeys. The method reviews research on transport geography, mobility and distributive justice, then reads declared composite scenes at one river crossing. The result shows that tokens do far more than collect payment from drivers. Evidence shows that token price, colour, sale points and exemptions allocate time, belonging, freight cost and the right to cross without stopping. The conclusion is that a bridge toll is a geography of citizenship in miniature, not a neutral charge for concrete and steel. Therefore the article contributes a novel reading of toll tokens as instruments that classify journeys and travellers. It concludes that when token systems ignore local dependence, a bridge built to connect can divide the very communities on its banks. The review also compares tokens with cash tolls, electronic tags and free crossings, showing why each payment form distributes delay, privacy, exclusion and revenue differently between residents, freight operators, visitors and the authority that maintains the bridge.",
       "keywords": [
-        "seasonal migration",
-        "ferry crews",
-        "weekly rooms",
-        "harbour housing",
-        "circular mobility"
+        "toll tokens",
+        "bridge traffic",
+        "transport geography",
+        "local journeys",
+        "access and equity"
       ],
-      "code": "eik4DAOjtm7T"
+      "code": "VaLOlcYXZwve"
     }
   ],
-  "rejected": [
-    {
-      "file": "nairobi-informal-settlement-water.json",
-      "reasons": [
-        "title too similar to published 'food-deserts-retail-geography-access' (title word overlap 56%/38%, must be under 50%; shared words: ['access', 'and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'cape-town-water-crisis-geography' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'geography', 'of', 'the', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nairobi-informal-settlement-water | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'food-deserts-retail-geography-access' (title word overlap 56%/38%, must be under 50%; shared words: ['access', 'and', 'geography', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'cape-town-water-crisis-geography' (title word overlap 56%/33%, must be under 50%; shared words: ['and', 'geography', 'of', 'the', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 136280,
+  "batch_inbox_bytes": 93836,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-h4T2YiTuMwc4",
-    "Dragonfly-eik4DAOjtm7T"
+    "Dragonfly-tJYiQyCFWdeJ",
+    "Dragonfly-VaLOlcYXZwve"
   ]
 }
