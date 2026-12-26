@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "santiago-air-pollution-basin",
-      "title": "Santiago Air Pollution in an Andean Basin City",
+      "slug": "seville-guadalquivir-heat-river",
+      "title": "Seville Guadalquivir River, Extreme Heat and Urban Adaptation",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the basin capital with winter thermal inversions of Santiago in its mountain-ringed basin in Chile, where smog trapped below the Andes over a segregated, car-dependent metropolis. Its aim is to assess how public health and mountain amenity can persist under the combined pressure of winter inversions trapping particulate pollution and wood smoke in poor districts, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for wine and farm land at the fringe and public transport investment. Formal protection alone is insufficient. Outcomes depend on combining clean heating replacement with subsidies with bus and metro expansion, sustained over ecological timescales and judged by fine-particle exceedance days by commune and wood stove replacement rates. The central tension is that the cleanest air and the shortest commutes are both sold to the highest incomes. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which respiratory illness concentrated in low-income communes gives way to restrictions burdening wood-dependent households. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the inland river city with extreme summer heat of Seville on the Guadalquivir River in Andalusia, Spain, where orange-tree streets, river promenades and districts exposed to forty-degree summers. Its aim is to assess how heritage and festival culture can persist under the combined pressure of heatwaves intensifying in a paved city and river water quality and drought, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for river navigation and port and shaded public space traditions. Formal protection alone is insufficient. Outcomes depend on combining shade, water features and cool pavements with heat refuges and work-hour adaptation, sustained over ecological timescales and judged by heat index by district, heat admissions and shaded street length. The central tension is that traditional shade knowledge is being relearned as climate policy. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which heat illness in unshaded districts gives way to water demand for cooling and irrigation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "basin capital with winter thermal inversions",
-        "santiago in its mountain-ringed basin in chile",
+        "inland river city with extreme summer heat",
+        "seville on the guadalquivir river in andalusia",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "fine-particle exceedance days by commune"
+        "heat index by district, heat admissions"
       ],
-      "code": "CnnkVjjfNxHv"
+      "code": "n9DOOFk9GLMb"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43212,
+  "batch_inbox_bytes": 42625,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-CnnkVjjfNxHv"
+    "Dragonfly-n9DOOFk9GLMb"
   ]
 }
