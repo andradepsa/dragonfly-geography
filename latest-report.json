@@ -1,35 +1,84 @@
 {
   "approved": [
     {
-      "slug": "customs-brokers-stamp-transit-permits-beside-a-river-border-post-at-dawn",
-      "title": "Customs brokers stamp transit permits beside a river border post at dawn",
+      "slug": "danakil-depression-salt-caravans",
+      "title": "Danakil Depression Salt Caravans and Extreme Heat Livelihoods",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T07:00:00Z",
-      "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how customs brokers stamp transit permits beside a river border post at dawn. The method reviews research on border studies, frontier occupation and bureaucratic practice, then reads declared composite scenes from a river crossing. The result shows that a stamped transit permit is not mere paperwork before trade begins. Evidence shows that brokers, drivers, inspectors, ferry crews and traders negotiate passage, delay, trust and livelihood through queues, seals, ledgers and remembered precedents. The conclusion is that frontiers are produced at desks and docks as much as on maps. Therefore the article contributes a novel reading of the border post as a working institution. It concludes that when policy maps only the boundary line and ignores the queue, it misses where occupation, mobility and state authority are actually organised. The review also compares paper permits, digital clearance and informal mediation, showing why each setting distributes time, risk and recognition differently across border communities.",
+      "published_at": "2026-12-24T21:45:19Z",
+      "published_long": "24 December 2026, 21:45 UTC (GMT)",
+      "abstract": "This article examines the below-sea-level volcanic desert of the Danakil Depression of Ethiopia, where salt flats, sulfur springs and camel caravans in extreme heat. Its aim is to assess how Afar salt trade livelihoods can persist under the combined pressure of heat intensification and potash mining, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for unique extremophile ecosystems and geothermal potential. Formal protection alone is insufficient. Outcomes depend on combining worker heat protection with mining regulation, sustained over ecological timescales and judged by temperature extremes and salt output. The central tension is that one of Earth's hottest workplaces runs on camels. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which heat illness among workers gives way to aquifer contamination. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "customs brokers",
-        "transit permits",
-        "river border",
-        "border post",
-        "frontier occupation"
+        "below-sea-level volcanic desert",
+        "the danakil depression of ethiopia",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "temperature extremes"
       ],
-      "code": "T3MYMDcNBu8b"
+      "code": "yeKUCNwaebpc"
+    },
+    {
+      "slug": "ethiopian-simien-highland-erosion",
+      "title": "Simien Highlands Erosion, Geladas and Mountain Farming",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:45:19Z",
+      "published_long": "24 December 2026, 21:45 UTC (GMT)",
+      "abstract": "This article examines the high Afroalpine mountain landscape of the Simien Mountains of Ethiopia, where basalt pinnacles, giant lobelia and barley fields on steep slopes. Its aim is to assess how gelada and walia ibex habitat can persist under the combined pressure of population pressure on steep land and soil erosion and deforestation, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for mountain farming livelihoods and watershed protection. Formal protection alone is insufficient. Outcomes depend on combining terracing and exclosure areas with community tourism revenue sharing, sustained over ecological timescales and judged by soil loss rates and gelada group counts. The central tension is that the roof of Africa is farmed to its edges. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which gully erosion and soil loss gives way to grazing pressure in the park. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "high Afroalpine mountain landscape",
+        "the simien mountains of ethiopia",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "soil loss rates"
+      ],
+      "code": "Q4hBk1Q6iLhc"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "geography-agriculture-borders-distance-learning-assessment-and-feedback-33.json",
+      "reasons": [
+        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-agriculture-borders-distance-learning-assessment-and-feedback-33 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-industry-borders-university-classrooms-assessment-and-feedback-34.json",
+      "reasons": [
+        "title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'classrooms', 'in', 'university']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-industry-borders-university-classrooms-assessment-and-feedback-34 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'classrooms', 'in', 'university']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-relief-borders-community-workshops-assessment-and-feedback-30.json",
+      "reasons": [
+        "title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-relief-borders-community-workshops-assessment-and-feedback-30 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-energy-migration-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48969,
+  "batch_inbox_bytes": 228202,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-T3MYMDcNBu8b"
+    "Dragonfly-yeKUCNwaebpc",
+    "Dragonfly-Q4hBk1Q6iLhc"
   ]
 }
