@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "boundary-surveyors-repaint-border-stones-where-cattle-paths-cross-dry-scrubland",
-      "title": "Boundary surveyors repaint border stones where cattle paths cross dry scrubland",
+      "slug": "oslo-fjord-urban-waterfront",
+      "title": "Oslo Fjord Waterfront Regeneration and Public Access to the Sea",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:46:00Z",
-      "published_long": "26 December 2026, 02:46 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how boundary surveyors repaint border stones where cattle paths cross dry scrubland. The method reviews research on borders, territory and pastoral mobility, then reads declared composite borderland scenes across one dry season. The result shows that a painted stone is not a passive marker of a line already decided. Evidence shows that surveyors, herders, officials and traders negotiate sovereignty, grazing, water and passage through paint, cairns, maps and remembered paths. The conclusion is that frontiers are maintained in practice, not only proclaimed in treaties. Therefore the article contributes a novel reading of repainting as territorial work. It concludes that when demarcation, fencing or patrols are designed without borderland livelihoods, enforcement can destroy the very mobility that keeps drylands habitable. The review also compares treaty lines, local cairns and digital coordinates, showing why each setting distributes access, risk, labour and control differently across scrubland frontiers.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the fjord capital waterfront in regeneration of Oslo at the head of the Oslofjord in Norway, where former port quays converted to housing, opera house and bathing places along a polluted fjord. Its aim is to assess how public access to the fjord can persist under the combined pressure of fjord eutrophication and oxygen loss and waterfront housing prices excluding ordinary residents, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for marine biodiversity recovery and compact housing near transit. Formal protection alone is insufficient. Outcomes depend on combining fjord restoration with nitrogen removal with affordable housing quotas on waterfront land, sustained over ecological timescales and judged by fjord oxygen levels, public shoreline access and housing affordability. The central tension is that opening the waterfront to the public can still price the public out of living there. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which luxury enclaves on former public port land gives way to algal blooms and dead zones. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "boundary surveyors",
-        "border stones",
-        "cattle paths",
-        "dry scrubland",
-        "frontiers"
+        "fjord capital waterfront in regeneration",
+        "oslo at the head of the oslofjord in norway",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "fjord oxygen levels, public shoreline access"
       ],
-      "code": "p1xJqzTUJDTD"
+      "code": "FWVYv3j48pHp"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46256,
+  "batch_inbox_bytes": 41703,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-p1xJqzTUJDTD"
+    "Dragonfly-FWVYv3j48pHp"
   ]
 }
