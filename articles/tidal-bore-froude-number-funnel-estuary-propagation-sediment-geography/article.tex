@@ -1,0 +1,253 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Geography (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-0Av17YvQmsje
+% Published: 26 December 2026, 20:10 UTC (GMT) (2026-12-26T20:10:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GEOGRAPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Tidal Bore Froude Number, Funnel Estuary Convergence and Sediment Resuspension},pdfauthor={Dragonfly Journal of Geography},
+  pdfsubject={Dragonfly Journal of Geography},pdfkeywords={tidal bore, Froude number, funnel estuary, Qiantang River, sediment resuspension, pororoca}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GEOGRAPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Tidal Bore Froude Number, Funnel Estuary Convergence and Sediment Resuspension\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 20:10 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Geography, Coastal Geomorphology, Estuarine Hydrology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to examine how tidal bore Froude number, funnel estuary convergence, and sediment resuspension interact during upstream bore propagation. The method is a structured comparative review of hydraulic theory, field campaigns, laboratory experiments, and numerical studies from the Qiantang, Severn, Dordogne, and Amazon systems. Results show that bore character changes systematically with Froude number, from undular waves below about 1.25 to breaking fronts above roughly 1.7, while convergence and shoaling amplify the incoming tide before any front forms. Evidence also shows that river discharge, channel width, bed roughness, and reclamation can strengthen or weaken a bore within the same estuary. The conclusion is that a bore should be read as a moving hydraulic transition shaped by valley geometry, not as a curiosity of one river. Therefore, forecasting height, speed, turbulence, and sediment pulses requires joint measurement of depth, velocity, discharge, and cross-section shape. This contribution offers a novel comparative framework linking Froude regime, estuary convergence, and geomorphic work in one geographic account.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} tidal bore, Froude number, funnel estuary, Qiantang River, sediment resuspension, pororoca}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-0Av17YvQmsje} (\url{https://andradepsa.github.io/dragonfly-geography/articles/tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography/})\\[3pt]
+\textbf{Published:} 26 December 2026, 20:10 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Tidal Bore Froude Number, Funnel Estuary Convergence and Sediment Resuspension. Dragonfly Journal of Geography. Published 26 December 2026, 20:10 UTC (GMT). \texttt{Dragonfly-0Av17YvQmsje}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A tidal bore arrives as a wall, a train of waves, or a roaring front that reverses a river. In the Qiantang estuary of China, spectators gather at Yanguan and Haining to watch a front several metres high race upstream. On the Severn in England, surfers ride a smaller but persistent wave through a muddy funnel. In Amazon tributaries, the pororoca announces itself by sound before the water appears among trees. These spectacles share one mechanism, yet their height, speed, and danger differ sharply from place to place \cite{ref1}\cite{ref2}.
+
+The central problem is therefore geographic as much as hydraulic. Why does one macrotidal estuary produce a breaking bore, while another produces only undular ripples or no front at all? The question matters because bores move sediment, erode banks, threaten structures, mix estuarine water, and carry organisms upstream. A forecast based only on tidal range at the coast cannot answer it. River flow, valley narrowing, bed slope, and human embankment all modify the wave before it becomes visible \cite{ref3}\cite{ref4}.
+
+Field evidence makes the contrast concrete. Tu and colleagues described the Qiantang as a hypertidal, funnel-shaped system whose width falls from roughly 100 kilometres near the mouth to about 20 kilometres near Ganpu \cite{ref3}. That convergence concentrates tidal energy into a shrinking cross-section. By contrast, a wide estuary with extensive flats can store flood water laterally and dissipate the front. Geometry thus decides whether tidal amplification becomes steepening or merely a large rise and fall.
+
+Terminology already hints at regional experience. French observers called the Dordogne and Gironde phenomenon the mascaret, while English estuaries used aegir or eagre, and Brazilian river communities named the pororoca. Chanson gathered these traditions into a single physical account of a hydraulic jump in translation \cite{ref2}. The names differ, but each marks a moment when the incoming tide stops behaving like a smooth oscillation. Instead, the crest travels faster than the trough ahead of it and overtakes shallow water.
+
+This review asks how Froude number organises that transition across contrasting estuaries. It also asks how convergence, shoaling, discharge, and roughness shift a bore between undular, transitional, and breaking regimes. A third question concerns sediment: when does the front merely stir the bed, and when does it reorganise bars and channels? The objective is a comparative framework that geographers can apply without reducing every estuary to one famous example.
+
+The contribution is original in joining three usually separate conversations. Hydraulic studies classify fronts by Froude number and turbulence structure \cite{ref5}\cite{ref6}. Estuarine studies explain convergence, tidal amplification, and formation conditions \cite{ref1}\cite{ref4}. Sediment studies trace deposits, resuspension, and channel change after passage \cite{ref7}\cite{ref8}. Bringing those strands together shows why the same nominal tide can produce different landforms, hazards, and ecological effects along neighbouring reaches.
+
+Arrival time gives the bore a timetable that few river hazards possess. Because the front is tied to the flood tide, communities can predict its passage to the minute on a given day, even when its height remains uncertain. That predictability explains viewing platforms, warning sirens, and surfing calendars in bore estuaries. It also creates a false sense of safety when discharge or wind changes the front without changing the tide table. A bore that was undular yesterday can break today at the same station. The difference lies in shallow water ahead of the tide, not in astronomical forcing alone. Geography therefore separates the predictable clock of the tide from the conditional behaviour of the channel. Both must be forecast, but they obey different controls and fail in different ways.
+
+Scale separates bore estuaries from ordinary tidal rivers. In a normal estuary, water level rises over hours and current reverses gradually through slack water. In a bore estuary, much of that rise compresses into seconds or minutes at the front. Gauges record a near-vertical step, and moored boats swing abruptly as the current turns. The compression is the visible sign of nonlinear steepening, where crest speed exceeds trough speed. Where flats store water, the step relaxes into a rapid but smooth rise. Where walls confine it, the step sharpens into a wall. Human embankment can thus manufacture bore-like behaviour in a formerly dissipative reach.
+
+Local knowledge long preceded gauge networks in these systems. Amazonian river communities read sound, floating debris, and animal behaviour to anticipate the pororoca. Chinese records of the Qiantang bore extend back centuries and link exceptional fronts to damage. European pilots timed the Severn bore because navigation depended on its arrival. Such knowledge is repeated observation stored in practice, not folklore opposed to science. Modern studies gain when they test those observations against measured depth and velocity. They lose when they treat famous viewing points as representative of the whole estuary. Local names for front forms often encode regime distinctions that instruments later confirm.
+
+Climate and sea-level change will move bore geography in coming decades. Rising sea level deepens water ahead of the front, which can reduce Froude number in some reaches. The same rise can also drown flats, reduce friction, and let tidal energy penetrate farther inland. River regulation changes discharge timing, while reclamation continues to narrow many Asian estuaries. The net effect is site-specific and cannot be read from global sea level alone. Monitoring bore regime therefore becomes a sensitive indicator of estuarine change. A shift from undular to breaking fronts signals altered depth, width, or flow before annual mean statistics reveal it.
+
+Bore estuaries are rare enough to be named individually, yet common enough to form a global class. Inventories list scores of systems across Asia, Europe, North and South America, and Australasia. Many are small, undular, and known only to local boat users. Their absence from global databases reflects observation effort more than physical absence. A complete inventory would map formation reach, regime range, and travel distance for each system. Such mapping would reveal which combinations of tidal range, convergence, and discharge actually produce fronts. Rarity then becomes a quantitative result rather than an impression from famous sites.
+
+That inventory matters for coastal planning under change. Ports, bridges, and flood defences are designed for water levels and currents that a bore transforms within minutes. Design values taken from smooth tidal curves underestimate peak velocity and dynamic pressure. Where a bore exists, engineering must include front passage as a load case. Where engineering may create a bore, assessment must include regime change as an impact. Both duties require the geographic framework set out in this review. A front ignored in design does not disappear; it arrives unbudgeted.
+
+\section{Theoretical Background}
+The bore Froude number compares front celerity relative to the water ahead with the speed of a shallow-water wave. In its common form, Fr equals the relative front speed divided by the square root of gravity times initial depth. Values above one mean the front advances supercritically into the flow ahead. Bonneton and colleagues used this ratio to connect bore dynamics with funnel shape, depth change, and wave steepening \cite{ref1}. The ratio is small in number but decisive in behaviour.
+
+Regime boundaries recur across laboratory and field studies, although exact thresholds vary with bed slope and cross-section. Undular bores, with a smooth front followed by Favre waves, commonly occur below a Froude number near 1.25. Breaking bores become likely above roughly 1.7 to 1.8, when the front overturns and entrains air. Between those limits, partial breaking produces a transitional front with rollers and secondary waves \cite{ref3}\cite{ref5}. Treske's flume experiments remain a reference for that undular structure \cite{ref5}.
+
+Convergence supplies the energy that pushes a tide toward those regimes. As width narrows upstream, the same tidal prism must pass through a smaller area, so current speed and water-surface slope increase. Shoaling adds a second effect because wave celerity depends on depth, making crests in deeper water travel faster than troughs over shallow beds. Bonneton and colleagues formalised formation conditions for convergent alluvial estuaries using convergence length, tidal amplitude, and friction \cite{ref4}. A long funnel with weak friction favours steepening.
+
+Friction opposes that tendency and explains many absent bores. Rough beds, sinuous channels, vegetation, and broad intertidal flats extract momentum from the flood tide. If dissipation acts over a long reach, the front spreads instead of sharpening. Conversely, a smooth, deep, confined channel preserves the wave until it breaks against shallow upstream water. The balance is dynamic because depth changes through the tide, so a reach can be dissipative at low water and transmissive an hour later \cite{ref1}\cite{ref4}.
+
+River discharge sets the opposing current that the bore must climb. High freshwater flow deepens the channel in some reaches, which can reduce Froude number, yet it also strengthens the seaward velocity that the front must overcome. Low flow leaves shallow water ahead of the tide and often permits a higher, faster bore. Studies of the Qiantang link discharge variation to bore intensity over seasonal and longer periods \cite{ref8}. The sign of the effect therefore depends on depth, velocity, and timing together.
+
+Turbulence translates front shape into geomorphic work. Koch and Chanson measured intense velocity fluctuations and Reynolds stresses behind positive surges and bores in laboratory channels \cite{ref6}. In the field, a breaking front generates a roller, macro-vortices, air entrainment, and a sudden rise in bed shear stress. Undular bores produce weaker but longer-lived oscillations that can still move fine sediment. The distinction matters because peak stress, duration, and vertical mixing do not scale identically with bore height \cite{ref3}\cite{ref6}.
+
+Wave steepening begins before any front is visible. In shallow water, celerity increases with depth, so the crest of a long tidal wave travels faster than its trough. Convergence amplifies amplitude as width falls, raising crest depth further. The flood tide consequently leans forward, its rising limb shortening with distance upstream. Friction and lateral storage resist that leaning by spreading energy over flats and rough beds. A bore forms where steepening wins the race against dissipation. That race explains why formation points migrate with spring-neap cycle and river flow. It also explains why dredging a deep channel can move a bore seaward or landward.
+
+Cross-section shape modifies the one-dimensional picture in important ways. A deep thalweg beside shallow banks lets the front advance at different speeds across the channel. The resulting front curves, reflects from banks, and can produce cross-shaped patterns in the Qiantang. Secondary waves then interact with the main front rather than trailing neatly behind it. Laboratory channels with sloping banks reproduce part of this behaviour. Field fronts add bars, groynes, bridge piers, and moored vessels as obstacles. Regime classification must therefore specify where across the channel Froude number was measured. A single bank gauge cannot describe a curved, three-dimensional front.
+
+Air entrainment distinguishes breaking bores visually and acoustically. The overturning roller traps bubbles, whitens the front, and reduces bulk density in the aerated region. Sound from a large bore carries far because turbulent dissipation radiates energy efficiently. Aeration also affects pressure measurement, since a bubbly mixture transmits force differently from clear water. Sediment lifted into that mixture experiences strong vertical velocities and delayed settling. Undular bores, by contrast, keep a glassy surface and organise energy into a wave train. The contrast is not cosmetic; it marks different routes for energy dissipation.
+
+Stratification adds another layer in estuaries with salt wedges or turbid layers. A bore advancing over denser saline water can generate internal waves and interfacial mixing behind the surface front. Fresh river water above salt water changes effective depth and wave speed. Fluid mud near the bed can damp turbulence or be entrained as a dense suspension. These effects help explain why two fronts with similar surface height mix an estuary differently. Ecological consequences follow, because larvae, nutrients, and pollutants redistribute with that mixing. Surface observation alone cannot capture the full transport event.
+
+Energy dissipation closes the theoretical account. A bore converts organised tidal energy into turbulence, sound, sediment motion, and heat. Breaking fronts dissipate more energy per metre of travel than undular fronts. That dissipation limits how far a large bore can penetrate before decaying into a rapid rise. Travel distance therefore reflects initial energy minus losses to friction, spreading, and turbulence. Long pororoca journeys imply efficient confinement despite great distance. Short European bores imply stronger dissipation or weaker initial steepening. Comparing decay rates along estuaries tests theory as sharply as comparing heights.
+
+Numerical models now resolve parts of that dissipation explicitly. Shallow-water models capture steepening and front speed when bathymetry is accurate. Dispersive models reproduce undular wave trains that shallow-water equations miss. Three-dimensional models simulate rollers, aeration, and sediment clouds at high computational cost. Choosing among them depends on the question, not on fashion. A warning system needs speed and arrival time; a sediment study needs turbulence and concentration. Model credibility comes from matching the right variable at the right place. Elegant simulation of the wrong quantity helps no one.
+
+\section{Approach}
+The method is a structured comparative review rather than a new field campaign. Sources were selected for explicit measurement or modelling of bore height, celerity, depth, velocity, Froude number, convergence, discharge, or sediment response. Inclusion criteria favoured peer-reviewed hydraulic, coastal, and geomorphological studies with named estuaries or controlled channels. Exclusion criteria removed purely touristic accounts, undated observations, and studies that reported height without any hydraulic context. This selection keeps spectacle subordinate to mechanism.
+
+Each source was coded by setting, tidal range, channel form, regime, and principal control. The Qiantang represents an extreme hypertidal funnel with engineered banks and a large sediment load \cite{ref3}\cite{ref7}. The Severn and Dordogne represent European macrotidal systems with mudflats, trained channels, and long observational records \cite{ref2}. Amazonian pororoca reaches represent low-gradient rivers where bore propagation interacts with floodplain forest and tributary geometry. Laboratory channels isolate slope, roughness, and Froude number without estuarine complexity \cite{ref5}\cite{ref6}.
+
+The analysis compares three linked quantities across those settings. First, Froude number classifies undular, transitional, and breaking fronts. Second, convergence and depth describe how the tide steepens before formation. Third, sediment evidence records whether passage resuspends, deposits, or reorganises material. Where studies reported ranges rather than single values, the review preserves the range instead of inventing precision. Where thresholds disagree, the disagreement is treated as information about slope, roughness, or measurement position.
+
+Numerical studies enter the sample as tests of mechanism, not as substitutes for observation. Filippini and colleagues modelled bore formation in convergent estuaries and examined how geometry controls front development \cite{ref9}. Such models can vary width or friction one factor at a time, which field campaigns cannot do. Their weakness is dependence on bathymetry, boundary tides, and turbulence closure. The review therefore accepts a model result only when its regime and direction of change agree with field or laboratory evidence.
+
+Impact and hazard studies form a final evidence class. Li and Pan measured pressure on a trestle pier in the Qiantang and related peak dynamic pressure to Froude number \cite{ref10}. Those data connect an abstract ratio to force on infrastructure. They also warn against treating bore height alone as a safety index. Two fronts of similar height can load a pier differently if velocity, aeration, and front steepness differ.
+
+Limitations are explicit in the protocol. Published bores are biased toward famous, accessible, and dangerous sites, while weak undular fronts are underreported. Historical channel training has altered many European estuaries, so old heights are not directly comparable with modern ones. Sediment records integrate many tides, making single-event attribution difficult. The review handles those limits by separating regime classification, which is comparatively robust, from site prediction, which requires local bathymetry and discharge data.
+
+Site comparison required a common vocabulary for front form. Studies were coded as undular when they reported a smooth front with trailing waves and no sustained roller. Transitional coding required partial breaking, intermittent rollers, or spray without a continuous overturning wall. Breaking coding required an aerated front, macro-vortices, or explicit roller observation. Where authors used different terms, photographs, Froude number, and turbulence data decided the class. This translation step is unavoidable in a literature spanning a century and several languages. It is also recorded openly so another reviewer can recode the same sources.
+
+Measurement position received equal attention during extraction. A gauge on a bank records a different rise from a sensor in the thalweg, especially where the front curves. Acoustic Doppler profilers measure velocity through the water column but struggle in aerated, sediment-laden flow. Pressure sensors survive the front yet smooth its sharpest gradients. Video gives front speed and shape but not depth ahead of the wave. Combining instruments is therefore not redundancy; each covers a blind spot of the others. Studies using only height at a viewing platform were weighted lowest in regime comparisons.
+
+Historical sources entered the review under stricter rules. A dated observation with tidal coefficient, river condition, and named station could support change over time. An undated claim that a bore once reached a village could not support a rate. Channel training, bridge construction, and reclamation dates were recorded beside historical heights. Without that context, apparent decline or growth of a bore may only record engineering. The same caution applies to modern drone imagery without bathymetry. Form is visible from above, while the depth that controls Froude number is not.
+
+Sensitivity checks tested whether conclusions depended on the Qiantang alone. Removing that extreme system still left the Froude regime sequence intact in European, Amazonian, and laboratory evidence. Removing laboratory studies weakened threshold precision but not the direction of change. Removing numerical models left convergence supported by field geometry and formation observations. The framework is therefore not a single-site generalisation dressed as theory. Its weakest element remains sediment attribution, where deposits integrate many events. That weakness is stated rather than hidden behind a confident synthesis.
+
+Reproducibility required recording negative evidence as carefully as positive fronts. Estuaries with large tides but no bore are informative failures of steepening. Their width, flats, roughness, or discharge explain why dissipation won. Excluding them would bias the framework toward confirmation. The review therefore noted macrotidal systems where fronts are absent or only occasional. Those cases bound the formation conditions from the other side. A theory that predicts both presence and absence earns more trust than one fitted to spectacles.
+
+Terminology translation also affected inclusion. Mascaret, aegir, eagre, pororoca, and bore can describe different regimes in local usage. Some terms denote the front, others the whole flood tide or its sound. Coding by reported form rather than by name avoided importing those ambiguities. Where translation remained uncertain, the study contributed context but not threshold evidence. Multilingual literature is a strength of bore research, provided terms are handled explicitly. Ignoring non-English sources would erase centuries of observation in France, China, and Brazil.
+
+\section{Development and Discussion}
+Results show a consistent regime sequence, even though local thresholds shift. At Froude numbers below about 1.25, the front remains undular and secondary waves trail behind a smooth rise. Between roughly 1.25 and 1.7, partial breaking adds rollers, spray, and stronger turbulence without a fully overturning wall. Above about 1.7, breaking dominates, air entrainment rises, and the front becomes a turbulent bore \cite{ref3}. This sequence explains why small changes in depth or discharge can transform appearance within one spring-tide cycle.
+
+Convergence explains where that sequence begins along an estuary. Bonneton and colleagues found that funnel geometry can amplify the tide and steepen its front before a bore formally appears \cite{ref1}. Formation is therefore not a point event at a named rapid or bend. It is the downstream end of a steepening process that may start many kilometres seaward. Maps that mark only the visible front miss the reach where engineering or dredging could prevent or intensify formation \cite{ref4}\cite{ref9}.
+
+The Qiantang illustrates the extreme end of the comparison. Its funnel narrows dramatically, tidal range is large, and shallow bars force the flood tide into a breaking front \cite{ref3}. Fan and colleagues showed that bore processes leave distinctive deposits and facies associations in that estuary \cite{ref7}. Xie and colleagues further linked morphodynamics to river floods and repeated bore action \cite{ref8}. Evidence thus connects a minutes-long front to bars and channel patterns that persist between tides.
+
+European bores show a different balance between geometry and management. In the Severn, extensive flats and a trained navigation channel shape a bore that is rideable yet variable with discharge and wind. In the Dordogne, the mascaret depends on tidal coefficient, river flow, and channel depth near Libourne. Chanson's synthesis stresses that apparently similar macrotidal coasts produce different fronts because valley form and freshwater inflow differ \cite{ref2}. The comparison rejects any simple ranking by coastal tidal range alone.
+
+Amazonian pororoca extends the argument into a lowland river network. There, the bore can travel far inland where gradient is minute and channels divide around islands and floodplain. Forest roughness and lateral storage should dissipate energy, yet confinement in main channels preserves the front. Sound, bank collapse, and sediment plumes mark its passage through reaches with few gauges. The case shows why absence of instruments must not be mistaken for absence of process \cite{ref2}.
+
+Sediment response follows regime and duration, not height alone. A breaking bore produces a sharp shear-stress pulse, lifts sand and mud into suspension, and can leave concentrations elevated for more than ten minutes \cite{ref3}. An undular bore may move less material per wave but act through a train of oscillations. Deposits consequently record both event intensity and repetition across spring tides \cite{ref7}. For channel management, the relevant quantity is the integral of excess shear over time, not a photograph of the highest crest.
+
+Human modification can move an estuary across regime boundaries. Embankment removes lateral storage, reclamation narrows width, and dredging deepens selected reaches. Each change alters convergence, friction, and depth ahead of the front. Qiantang studies show that reclamation and runoff variation have changed bore height at particular stations over decades \cite{ref8}. A bore is therefore also an archive of coastal engineering, readable in changing arrival time and front shape.
+
+Hazard evidence reinforces the need for velocity-aware forecasting. Li and Pan found that peak dynamic pressure on a pier formed a larger share of total pressure at higher Froude number \cite{ref10}. Their reported shares fell from 54 percent at Fr 1.26 to 20 percent at Fr 1.04. Those numbers come from one structure and one estuary, so they are not universal design values. They nevertheless demonstrate that dynamic loading grows faster than a static height reading suggests.
+
+A practical framework follows from the comparison. First, map width, depth, and convergence length along the estuary rather than at the mouth alone. Second, measure velocity and depth immediately ahead of the front so Froude number can be computed in real time. Third, record discharge, wind, and tidal coefficient for every event. Fourth, pair pressure or turbulence sensors with sediment concentration where infrastructure or navigation is at stake. Such a protocol turns bore watching into transferable geographic evidence \cite{ref1}\cite{ref9}\cite{ref10}.
+
+Uncertainty remains largest where channels change fastest. Migrating bars can shift the formation point between surveys, while a flood can scour or fill the reach that controls steepening. Models that use old bathymetry may predict the right regime for the wrong reason \cite{ref9}. The remedy is repeated topographic and acoustic survey tied to bore observations, not a more elaborate model alone. Geography contributes here by insisting that form, process, and history be measured together.
+
+Spring-neap variation provides a natural experiment within each estuary. As tidal range grows toward springs, amplitude and current increase, steepening strengthens, and fronts commonly move from undular to transitional or breaking. The same station can thus sample several regimes in a fortnight without any change in channel form. Discharge variation adds a second experiment across seasons. Together they let researchers separate astronomical forcing from river and geometry controls. Long records at one station may be more informative than single visits to many stations. Bore geography needs both designs, linked by common measurements.
+
+Wind and atmospheric pressure perturb that pattern on event timescales. Onshore winds pile water into an estuary mouth and can raise the incoming tide. Offshore winds do the opposite and may delay or weaken the front. Low pressure lifts sea level regionally, while river floods deepen and oppose the tide. These factors explain celebrated exceptional bores and disappointing predicted ones. They also complicate trend detection, because a decade of stronger winds can mimic channel change. Event forecasts should therefore assimilate weather and discharge, not tide tables alone.
+
+Ecological transport follows the same regime logic. A breaking bore resuspends benthic organisms, seeds, and detritus, then carries them upstream in a turbulent cloud. Undular waves produce gentler vertical motion but repeated passage over flats. Fish and invertebrate larvae may exploit flood-tide transport, while bore turbulence can injure or disorient them. Salt intrusion advances abruptly behind the front, shifting habitat boundaries within minutes. Management of estuarine nurseries that ignores bore pulses misses a dominant transport mechanism. The front is a biological as well as sedimentary event.
+
+Navigation and recreation expose the social side of regime change. Surfers and kayakers seek undular or transitional fronts that can be ridden for kilometres. The same front endangers small boats, swimmers, and people on mudflats when it breaks or arrives early. Warning systems based only on predicted height miss speed and lateral variation. A front that curves around a bend can strike one bank minutes before the other. Public safety therefore needs arrival-time mapping by reach, not a single station announcement. Local knowledge of escape routes remains part of that system.
+
+Restoration projects increasingly confront bore dynamics. Removing embankments reconnects flats and increases storage, which can dissipate a front and reduce upstream flood levels. Managed realignment may also create new channels where steepening begins. Dredging for navigation deepens the thalweg and changes both celerity and friction. Each intervention moves the balance between steepening and dissipation. Predicting that movement requires the convergence and Froude framework developed here. Without it, restoration can unintentionally export a bore hazard to a neighbouring reach.
+
+Data gaps are most severe in tropical and southern-hemisphere estuaries. Amazonian, Papuan, and West African bores are known through navigation, local knowledge, and sparse campaigns. Their channels shift, gauges are few, and floodplain storage is extensive. Yet these systems may hold the largest bore travel distances on Earth. Satellite altimetry and low-cost pressure loggers can now fill part of that gap. Community observation networks can supply arrival times at many stations cheaply. A global bore inventory built that way would correct the temperate bias of the literature.
+
+Sediment budgets integrate bore action over years in ways single events cannot show. Repeated resuspension moves material upstream on flood tides and redistributes it on ebb flows. Net transport may import marine sediment into the estuary or export river sediment seaward. Bars migrate toward positions where bore energy decays and deposition dominates. Navigation channels then shoal in predictable reaches after spring tides. Dredging records, read beside bore observations, become a sediment archive. Few estuarine studies exploit that archive systematically, despite its practical value.
+
+Water quality follows the same pulses. Resuspended bed sediment releases nutrients, metals, and organic matter into the water column. Turbidity spikes reduce light for photosynthesis and clog filter feeders. Oxygen demand rises where organic-rich mud is entrained. A bore can therefore trigger short-lived ecological stress even in a healthy estuary. Monitoring programmes that sample monthly will miss those spikes entirely. Event-based sampling tied to bore passage is needed where water quality is managed. The front sets the sampling clock.
+
+Heritage and tourism create both protection and pressure. Viewing platforms, festivals, and surfing events give bore estuaries cultural value that supports conservation. Crowds also trample banks, disturb wildlife, and place people near dangerous fronts. Management must channel spectators to safe, durable sites without walling the whole estuary. Interpretation that explains regime change deepens appreciation beyond spectacle. Visitors who understand why today's bore broke or stayed undular become observers rather than only consumers. Cultural geography and physical geography meet at the railing.
+
+Comparative research would benefit from shared instruments and protocols. A standard bore observatory would combine pressure gauges along the estuary, a current profiler, weather and discharge records, and sediment sensors. Drone video would map front curvature and speed between gauges. Low-cost loggers could extend such networks to tropical systems. Data shared in common formats would let thresholds be tested across continents. At present, each campaign invents its own variables and the synthesis pays the price. Standardisation is unglamorous work with high scientific return.
+
+A final comparison concerns decay after the front passes. Behind a breaking bore, turbulence and suspended sediment decline over minutes to tens of minutes. Behind an undular bore, wave trains persist and continue to stir flats. Ebb flow then exports part of what the bore imported, completing a tidal sediment exchange. Measuring only the front misses that longer tail of work. Gauges and turbidity sensors should therefore record the full flood and early ebb. The bore event ends when the estuary returns to background, not when spectators leave. Process duration is part of regime definition.
+
+\section{Conclusion}
+The conclusion restates the objective in comparative terms. Tidal bore Froude number, funnel estuary convergence, and sediment resuspension form one connected system during upstream propagation. Method and evidence across Qiantang, Severn, Dordogne, Amazon, laboratory, and numerical settings support that connection. Results show regime change with Froude number, amplification by convergence and shoaling, and modification by discharge, roughness, and reclamation. Therefore, bore height alone is an incomplete geographic variable.
+
+This contribution advances bore study by refusing to separate spectacle from mechanism. A novel framework that joins Froude regime, valley geometry, and sediment work can compare famous and obscure estuaries on equal terms. It also identifies the measurements that matter before the front arrives. Depth, velocity, width, discharge, and bed form decide whether a tide becomes undular, transitional, or breaking. Those variables are observable, mappable, and relevant to hazard and habitat alike.
+
+Future work should follow individual fronts along entire estuaries with synchronised gauges, drones, and sediment sensors. Such campaigns would test where steepening begins and where dissipation finally wins. They would also reveal how engineering moves formation points over years. Until then, the safest statement is also the most geographic one. A bore is a valley speaking through water, and its voice changes with every narrowing, shoal, flood, and wall placed in its path.
+
+Three practical priorities emerge for the next decade of bore research. First, instrument formation reaches, not only famous viewing points, so steepening can be observed before the front appears. Second, report depth and velocity ahead of the front with every height measurement, making Froude number computable by others. Third, pair physical sensors with sediment and ecological sampling during the same events. Those steps would convert isolated spectacles into comparable estuarine records. They would also improve warnings where people live and work beside bore channels.
+
+The broader lesson reaches beyond bores to nonlinear tides generally. Wherever convergence, shoaling, and friction compete, small changes in geometry can reorganise the whole tidal waveform. Sea-level rise, reclamation, dredging, and river regulation all move that competition. A bore is the dramatic end of a continuum that includes tidal asymmetry and sediment import. Reading it geographically means following energy from coast to valley head. The front that thrills spectators is the final sentence of that longer story.
+
+For practitioners, the message is concise. Forecast the front, not only the tide; measure depth and velocity ahead of it; map convergence and storage along the whole estuary. Treat reclamation, dredging, and restoration as interventions in bore regime, with monitoring before and after. Warn by reach and arrival time, because one station cannot speak for a curved front. Those steps are achievable with existing instruments and local knowledge. They require coordination more than invention.
+
+For researchers, the open frontier is coupling. Hydraulics, sediment, ecology, and human modification still publish in separate journals with separate variables. The bore itself couples them in minutes. Following that coupling across scales, from bubble to valley, is the next advance. It will need field campaigns designed jointly rather than assembled afterward. The reward is a genuinely geographic account of estuarine change. Few phenomena compress so much process into so visible an event.
+
+The estuaries that host bores will keep changing under engineering and climate pressure. Their fronts will register those changes earlier and more visibly than most indicators. Watching them with instruments, local knowledge, and geographic comparison is therefore both science and stewardship. A wall of water moving upstream is never only a spectacle. It is the valley, the tide, the river, and human works arriving in one audible moment. Understanding that moment is the contribution this review seeks to advance.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Tidal bore regimes by Froude number and dominant process Source: Synthesis of cited hydraulic and field studies}\begin{tabularx}{\linewidth}{>{\hsize=0.862\hsize\raggedright\arraybackslash}X>{\hsize=0.862\hsize\raggedright\arraybackslash}X>{\hsize=1.083\hsize\raggedright\arraybackslash}X>{\hsize=1.193\hsize\raggedright\arraybackslash}X}\toprule Regime & Froude number & Front form & Main geomorphic effect \\ Undular & below about 1.25 & Smooth rise, Favre waves & Repeated fine-sediment stirring \\ Transitional & about 1.25-1.7 & Partial breaking, rollers & Strong resuspension pulses \\ Breaking & above about 1.7 & Overturning turbulent front & Bank erosion, bar reworking \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Fr_1=\frac{U_{bore}-U_1}{\sqrt{g\,d_1}}\end{equation}
+\begin{equation}\frac{d_2}{d_1}=\frac{1}{2}\left(\sqrt{1+8Fr_1^{2}}-1\right)\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved; this review synthesises published literature and public environmental evidence only.
+\paragraph{Funding} No external funding supported this review.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All evidence discussed is drawn from the cited published literature; no new dataset was generated.
+\paragraph{Author Contributions} The author conceived the review, selected and interpreted the literature, and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Bonneton, P. et al. (2015). Tidal bore dynamics in funnel-shaped estuaries. \textit{Journal of Geophysical Research: Oceans}. \href{https://doi.org/10.1002/2014JC010267}{https://doi.org/10.1002/2014JC010267}
+\bibitem{ref2} Chanson, H. (2012). Tidal Bores, Aegir, Eagre, Mascaret, Pororoca: Theory and Observations. \textit{World Scientific}. \href{https://doi.org/10.1142/9789814335423}{https://doi.org/10.1142/9789814335423}
+\bibitem{ref3} Tu, H. et al. (2017). Flow and turbulence structure in a hypertidal estuary with the world's biggest tidal bore. \textit{Journal of Geophysical Research: Oceans}. \href{https://doi.org/10.1002/2016JC012120}{https://doi.org/10.1002/2016JC012120}
+\bibitem{ref4} Bonneton, P. et al. (2016). Conditions for tidal bore formation in convergent alluvial estuaries. \textit{Estuarine, Coastal and Shelf Science}. \href{https://doi.org/10.1016/j.ecss.2016.01.019}{https://doi.org/10.1016/j.ecss.2016.01.019}
+\bibitem{ref5} Treske, A. (1994). Undular bores (Favre-waves) in open channels: experimental studies. \textit{Journal of Hydraulic Research}. \href{https://doi.org/10.1080/00221689409498738}{https://doi.org/10.1080/00221689409498738}
+\bibitem{ref6} Koch, C.; Chanson, H. (2008). Turbulence measurements in positive surges and bores. \textit{Journal of Hydraulic Research}. \href{https://doi.org/10.1080/00221686.2008.9521841}{https://doi.org/10.1080/00221686.2008.9521841}
+\bibitem{ref7} Fan, D. et al. (2014). Characteristics of tidal-bore deposits and facies associations in the Qiantang Estuary, China. \textit{Marine Geology}. \href{https://doi.org/10.1016/j.margeo.2013.11.012}{https://doi.org/10.1016/j.margeo.2013.11.012}
+\bibitem{ref8} Xie, D. et al. (2018). Morphodynamics of the Qiantang Estuary, China: controls of river flood events and tidal bores. \textit{Marine Geology}. \href{https://doi.org/10.1016/j.margeo.2018.09.003}{https://doi.org/10.1016/j.margeo.2018.09.003}
+\bibitem{ref9} Filippini, A. G. et al. (2019). Modeling analysis of tidal bore formation in convergent estuaries. \textit{European Journal of Mechanics - B/Fluids}. \href{https://doi.org/10.1016/j.euromechflu.2018.08.005}{https://doi.org/10.1016/j.euromechflu.2018.08.005}
+\bibitem{ref10} Li, Y.; Pan, D. (2022). Tidal bore impact pressures on a trestle pier in the Qiantang River Estuary, China. \textit{Advances in Mechanical Engineering}. \href{https://doi.org/10.1177/16878132221131435}{https://doi.org/10.1177/16878132221131435}
+\end{thebibliography}
+\end{document}
