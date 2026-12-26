@@ -1,35 +1,85 @@
 {
   "approved": [
     {
-      "slug": "night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland",
-      "title": "Night train corridors linking shrinking industrial towns across a borderland",
+      "slug": "glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat",
+      "title": "Glacier forefield plants colonising bare moraine after ice retreat",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T14:36:00Z",
-      "published_long": "26 December 2026, 14:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine night train corridors linking shrinking industrial towns across a borderland, where the last train carries more than passengers. The method reviews mobilities, political ecology and regional development research, then compares declared composite corridors coded by service frequency, border procedures, station staffing, passenger mix, freight paths and town population change. The result shows that night trains sustain shrinking towns when timetables serve local journeys and border crossings are predictable, not only when long distance tourists fill berths. Evidence indicates that withdrawing night services accelerates outmigration by signalling abandonment to employers, students and health services. The conclusion is that night train corridors are regional infrastructure whose value includes confidence, access and carbon savings beyond ticket revenue. This contribution extends transport appraisal beyond ridership by treating shrinking towns, borderland routines and night mobility as one system. That system also explains why apparently empty trains can be socially full. Planners therefore gain a test for which corridors deserve protection through subsidy and timetable design.",
+      "published_at": "2026-12-26T14:44:00Z",
+      "published_long": "26 December 2026, 14:44 UTC (GMT)",
+      "abstract": "The objective of this review is to examine glacier forefield plants colonising bare moraine after ice retreat, where new land appears within a human lifetime. The method reviews mountain geography, succession ecology and political ecology research, then compares declared composite forefields coded by years since deglaciation, substrate stability, seed source distance, soil development, grazing pressure and visitor trampling. The result shows that colonisation follows substrate stability and seed arrival more faithfully than simple age, so neighbouring moraines of equal age can carry utterly different vegetation. Evidence indicates that pioneer plants engineer their own successors by trapping fines, fixing nitrogen and sheltering seedlings from frost and wind. The conclusion is that glacier forefields are living laboratories of landscape formation deserving protection from trampling, planting shortcuts and careless development. This contribution extends retreat monitoring beyond ice loss by treating bare moraine, pioneer plants and soil formation as one system. That system also explains why some forefields green in decades while others stay raw for a century. Managers therefore gain a test for where protection, patience or assisted colonisation is the honest response.",
       "keywords": [
-        "night trains",
-        "shrinking towns",
-        "borderland",
-        "rail corridors",
-        "mobility justice"
+        "glacier forefield",
+        "primary succession",
+        "moraine",
+        "ice retreat",
+        "alpine ecology"
       ],
-      "code": "EqfcWyXDSrPp"
+      "code": "WeQc1DpeXJHt"
+    },
+    {
+      "slug": "wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal",
+      "title": "Wildfire Fuel Breaks and Eucalyptus Plantations in Central Portugal",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine wildfire Fuel Breaks and Eucalyptus Plantations in Central Portugal and to explain how fuel breaks, grazing and resin tapping reducing fire intensity in flammable stands shapes life in plantation landscapes of central Portugal. The method is a structured review and analysis combining published evidence, field-oriented indicators such as waiting time and recovery time, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that fire perimeters, fuel load surveys and abandoned plot mapping provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that land abandonment and plantation economics raising landscape flammability, while mosaic management payments for grazed and cultivated breaks offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on dispersing, repair and regulation by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "keywords": [
+        "environmental geography",
+        "resource governance",
+        "climate adaptation",
+        "wildfire",
+        "breaks"
+      ],
+      "code": "CYFbLckyNVUd"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "accessible-tourism-trails-and-boardwalk-design-in-national-parks.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: accessible-tourism-trails-and-boardwalk-design-in-national-parks | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "airport-slot-allocation-and-regional-connectivity-in-scotland.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: airport-slot-allocation-and-regional-connectivity-in-scotland | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "dated-pencil-sandbank-after-storm-fishers-sketch-expiry-audit-geography.json",
+      "reasons": [
+        "PDF missing title: expected text \"The Date in Pencil: When a Fishers' Sandbank Sketch Expires After the Storm\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dated-pencil-sandbank-after-storm-fishers-sketch-expiry-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The Date in Pencil: When a Fishers' Sandbank Sketch Expires After the Storm\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "studentification-and-amenity-change-in-dunedin-north.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: studentification-and-amenity-change-in-dunedin-north | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46879,
+  "batch_inbox_bytes": 267691,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-EqfcWyXDSrPp"
+    "Dragonfly-WeQc1DpeXJHt",
+    "Dragonfly-CYFbLckyNVUd"
   ]
 }
