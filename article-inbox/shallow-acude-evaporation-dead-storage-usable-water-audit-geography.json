@@ -1,0 +1,314 @@
+{
+  "title": "A Full Reservoir Is Not a Usable Reservoir: Evaporation, Dead Storage and Dry-Season Water in a Shallow Sertao Acude",
+  "slug": "shallow-acude-evaporation-dead-storage-usable-water-audit-geography",
+  "discipline": "Geography",
+  "bncc": "EM13CHS206",
+  "journal": "Dragonfly Journal of Geography",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T16:50:57Z",
+  "article_type": "theoretical",
+  "abstract": "A reservoir announced by its nameplate capacity can still fail a town before the dry season ends. The objective of this theoretical study is to audit usable water in an invented shallow sertao acude against an invented deep reservoir with the same capacity. The method applies a declared daily water balance over 180 dry days, separating dead storage, evaporation, seepage and a fixed demand of 30,000 cubic metres per day. Results show that both reservoirs hold 12.0 million cubic metres when full, yet the shallow acude starts with only 10.2 million usable and the deep reservoir with 11.4 million. Evaporation then removes 3.672 million cubic metres from the shallow surface and 1.377 million from the deep surface. The shallow acude therefore covers about 184 days when full but only about 141 days when it starts at 80 percent. The deep reservoir covers about 284 and 224 days in the same two states. The conclusion is that capacity announcements should report usable water, surface area, dead storage and days of demand covered. A full shallow reservoir is not automatically a secure dry-season supply.",
+  "keywords": [
+    "shallow reservoir",
+    "evaporation",
+    "dead storage",
+    "usable water",
+    "dry season",
+    "sertao acude"
+  ],
+  "classification": [
+    "Geography",
+    "Water Resources and Semi-Arid Landscapes"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A reservoir is usually announced by one proud number. A mayor, an agency or a newspaper reports that a new dam will store twelve million cubic metres. The number sounds like security. It fits in a headline and on an inauguration plaque. Yet nobody drinks nameplate capacity. People drink the water that remains above the intake, after evaporation, seepage and months without rain. The problem studied here is the gap between stored volume and usable water in a shallow reservoir of the Brazilian sertao, where such reservoirs are called acudes [1].\n\nThe question is geographical before it is arithmetical. Rain in the sertao is concentrated in a short wet season. Rivers run strongly for weeks and then shrink or stop. A dam therefore moves water across time, from wet months to dry months. Its shape decides how well that transfer works. A deep reservoir in a narrow valley exposes a small surface to sun and wind. A shallow acude spread over flat land exposes a large surface. Both may hold the same volume on the day they fill. They do not keep the same volume until the rains return [2][3].\n\nThis article compares two invented reservoirs, declared as inventions throughout. Each holds 12.0 million cubic metres when full. The shallow acude covers 4.0 square kilometres at full level, with a mean depth of 3.0 metres. The deep reservoir covers 1.5 square kilometres, with a mean depth of 8.0 metres. A town and its small irrigated plots draw 30,000 cubic metres every day. The dry season lasts 180 days without effective inflow. Every input is stated before any result is drawn from it.\n\nThree deductions separate capacity from supply. The first is dead storage, the water below the lowest usable intake or buried in sediment. The second is evaporation from the open surface during hot, windy months. The third is seepage through the dam body, its foundation and the reservoir bed. Demand is the fourth term, and it is the only one that serves people. A serious announcement should show all four terms. A single capacity figure hides three of them inside a reassuring total.\n\nThe audit asks a narrow, testable question. How many days of declared demand can each reservoir cover, first when full and then when the dry season begins at 80 percent of capacity? The second state matters because many dry seasons do not begin with a full reservoir. A weak wet season, earlier withdrawals or a late refill can leave the level below the spillway. Planning that only works from a perfect start is fragile planning. The uncertain starting level is therefore part of the problem, not an afterthought [4].\n\nThe contribution of this study is a transparent accounting frame that any reader can repeat. It is a new approach only in its discipline, not in its physics. Evaporation, dead storage and seepage are old concepts in hydrology. The original step is to force them into the same sentence as the announced capacity. Days of demand covered then replace cubic metres stored as the headline measure. That measure speaks directly to households, farmers and municipal managers.\n\nThe argument also corrects a common visual error. A wide sheet of water looks abundant from a road or a drone photograph. Width, however, is exactly what evaporation taxes. The shallow acude looks larger than the deep reservoir while holding the same volume. Its beauty is also its leak to the sky. Geography teaches that form and process belong together. Here the form is a broad, thin water body, and the process is steady loss under a dry atmosphere [5].\n\nNothing in this article describes a real dam, town or farm. The sertao setting is real as a climatic and cultural region. The two reservoirs, their dimensions and their demand are teaching constructions. Their numbers are round so that every step can be checked by hand. Real design would require gauged inflows, bathymetry, soil tests and operating rules. The audit instead isolates one mechanism and follows it to its consequence. That isolation is the point of a theoretical study.\n\nThe sertao makes this accounting urgent rather than abstract. Families there plan planting, animal watering and household storage around the calendar of rain. A reservoir that fails in the fifth dry month forces expensive water trucking. It can also force migration, debt and the sale of animals at low prices. Those costs rarely appear in the inauguration speech. They appear later, household by household, when the level falls below the intake. Honest days-covered accounting is therefore a form of social protection [4].\n\nThe comparison also speaks to places far from Brazil. Semi-arid regions on every continent store seasonal rain behind dams. Their engineers face the same choice between wide shallow basins and narrow deep ones. Land price, geology and resettlement often push projects toward shallow sites. Flat land is cheaper and easier to flood. The evaporation penalty then arrives silently, year after year. Naming that penalty in advance allows a fair comparison of sites. A cheap site that loses a third of its water may not be cheap at all."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The water balance is the first theoretical anchor. Storage change equals inflow minus outflow over any chosen period [6]. Inflows include rain on the surface, runoff from the catchment and any transfer. Outflows include withdrawals, evaporation, seepage and spills. During a rainless dry season the balance becomes stark. Storage can only fall, and every outflow competes with human demand. Writing the balance explicitly prevents a common rhetorical trick. That trick counts the initial volume and forgets the losses that follow.\n\nEvaporation is governed by energy, vapour deficit and wind. Reference evapotranspiration methods combine radiation, temperature, humidity and wind speed [2]. Open water often evaporates faster than a reference crop surface. In hot semi-arid interiors, daily rates of several millimetres are normal in the dry season. Six millimetres sounds tiny on a ruler. Spread over four square kilometres, it is 24,000 cubic metres in one day. That volume rivals the daily demand of the invented town. Small depths over large areas are large volumes, and area is the multiplier that announcements omit.\n\nReservoir geometry links volume, area and depth. Mean depth is volume divided by surface area. For a fixed volume, doubling the area halves the mean depth. The shallow acude has a mean depth of 3.0 metres. The deep reservoir has a mean depth of 8.0 metres. Evaporation removes a depth of water, not a fixed volume. The same 1.08 metres of seasonal evaporation is 36 percent of the shallow mean depth. It is only 13.5 percent of the deep mean depth. Geometry therefore converts identical weather into unequal losses [6][7].\n\nDead storage is the second anchor. Intakes cannot safely draw the last layer above the bed. Sediment also occupies the bottom of the reservoir over time. Research on semi-arid Brazilian reservoirs shows that sediment deposition reduces volume and water availability [1]. The loss is slow, quiet and easy to ignore in speeches. Yet every cubic metre of sediment is a cubic metre that rain cannot store. Dead storage should be surveyed, not assumed away. A reservoir that has silted for decades is smaller than its plaque claims.\n\nSedimentation connects the reservoir to its catchment. Bare soil, overgrazing, roads and intense storms deliver sediment to the inflow. The first rains after drought can carry a heavy load. Vegetation cover and small check dams can slow that delivery. Dredging can recover volume, but it is expensive and disruptive. Prevention in the catchment is usually cheaper than removal from the bed. Geography again joins the dam to the landscape around it. The reservoir begins at the hilltops that feed it, not at the concrete wall [1][8].\n\nWater security theory adds a social dimension. Global assessments show that scarcity is produced by demand, infrastructure and governance together [9]. A reservoir can be hydrologically sound and socially unfair. Allocation rules decide whether farms, households or industry receive the last water. Pricing, rationing and priority rules shape who suffers first. This article holds demand fixed to isolate the physical balance. That simplification is declared, and its limits are discussed later. Physical accounting comes first because no allocation rule can distribute water that has evaporated.\n\nClimate change raises the stakes of the same accounting. Warming increases the vapour-holding capacity of air and can raise evaporative demand [3]. Rainfall may become more concentrated in intense events in many dry regions. Intense rain fills reservoirs quickly but also carries sediment and spills more water. Longer dry spells extend the period over which evaporation acts. A design based only on average rainfall misses both changes. The relevant question is reliability across sequences of years, including poor ones [3][10].\n\nThe sertao has a long history of drought policy built around storage. Large and small dams were promoted as protection against dry years. Storage remains essential where rivers are intermittent. The critique here is not of reservoirs themselves. It is of capacity as a sufficient measure of protection. A well-sited deep reservoir with protected catchment and honest operating rules is a strong asset. A shallow, silted acude announced by its original volume can be a weak one. The difference is measurable before the drought arrives.\n\nYield and reliability concepts complete the frame. Firm yield is the demand that can be met through a chosen drought sequence. Reliability states how often that demand is fully supplied. Both concepts force the analyst to specify demand, losses and starting storage. They also expose the trade-off between serving more users and failing more often. Days of demand covered is a simpler cousin of firm yield. It suits public communication because residents understand calendars. A town can plan around 141 days in a way it cannot plan around an abstract volume [7][11].\n\nFinally, the theory warns against single-number governance. Indicators guide attention, and a bad indicator misguides it. Capacity rewards building wide reservoirs and announcing large totals. Usable water rewards depth, catchment care and honest surveys. Days covered rewards matching demand to the dry season that actually occurs. Choosing the indicator is therefore a policy act. This article proposes reporting all three numbers together. Capacity may stay on the plaque, but it should not travel alone [4][12].\n\nArea-volume curves formalise the geometry described above. Each reservoir has a relationship between water level, surface area and stored volume. In a steep valley, area grows slowly as level rises. In a flat basin, a small rise floods a large new margin. The same curve read downward shows how area shrinks during drawdown. Evaporation loss at any moment is the rate multiplied by the current area. Integrating that product over the season gives total evaporation. The 85 percent average-area factor in this article is a simple stand-in for that integration [6][7].\n\nOperating rules form another theoretical layer. A rule curve states target levels for each month of the year. Releases for irrigation may be allowed only above a stated threshold. Household supply usually receives priority as storage falls. Such rules convert physical scarcity into ordered sacrifice. Without them, early users can empty a reservoir before late users arrive. With them, the community shares shortage according to agreed principles. The water balance sets the outer limit; governance decides distribution inside that limit [11][12].\n\nThe distinction between stock and flow runs through all of this theory. Capacity and usable water are stocks, measured at an instant. Evaporation, seepage and demand are flows, measured per day. Dividing a stock by a flow yields time, which is why days covered is so informative. Many public disputes confuse the two categories. A large stock can coexist with a ruinous flow. A modest stock with small losses can outlast it. Keeping units visible prevents that confusion. Cubic metres answer how much; days answer how long, and households live in time [6][7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared-model audit in six steps. First, the two invented reservoirs are given the same full capacity. Second, dead storage is subtracted to obtain usable water. Third, seasonal evaporation is computed from rate, area and time. Fourth, seepage and demand are added as daily outflows. Fifth, usable water is divided by total daily outflow to obtain days covered. Sixth, the calculation is repeated for an 80 percent start and for sensitivity cases. Each step uses only inputs stated in this article, so the procedure is fully replicable [6].\n\nThe sample consists of two constructed cases, not observed dams. The shallow acude stores 12.0 million cubic metres over 4.0 square kilometres. The deep reservoir stores 12.0 million cubic metres over 1.5 square kilometres. Mean depths follow by division and are 3.0 and 8.0 metres. Dead storage is declared as 1.8 million cubic metres in the shallow case. That is 15 percent of capacity, reflecting a low intake and accumulated sediment. Dead storage in the deep case is 0.6 million, or 5 percent of capacity.\n\nEvaporation criteria are fixed before results are computed. The dry season lasts 180 days. The evaporation rate is 6 millimetres per day, a declared mid-range value for the model. Surface area shrinks as the level falls, so average area is set at 85 percent of full area. Average area is therefore 3.4 square kilometres for the shallow acude. It is 1.275 square kilometres for the deep reservoir. A constant-area upper bound is also computed for comparison. The shrinking-area assumption is conservative because it reduces the loss.\n\nSeepage is declared as a daily volume rather than a rate. The shallow acude loses 5,000 cubic metres per day to seepage. Its long dam and broad bed justify the larger value in the model. The deep reservoir loses 2,500 cubic metres per day. Demand is 30,000 cubic metres per day in both cases. That demand could represent a small town plus modest irrigation. No inflow, rainfall on the surface or emergency transfer is allowed. The dry season is deliberately rainless so that losses stand alone.\n\nThe analysis compares three states for each reservoir. The first state begins completely full at the start of the dry season. The second begins at 80 percent of capacity, or 9.6 million cubic metres. The third set of states varies one input at a time. Evaporation is tested at 5 and 7 millimetres per day. Demand is tested 20 percent higher, at 36,000 cubic metres per day. Sensitivity analysis shows which assumption moves the answer most. It also prevents the base case from masquerading as a prediction [7].\n\nInclusion and exclusion rules are explicit. Evaporation, seepage, dead storage and demand are included. Water quality, salinity, algae and treatment losses are excluded. Ecological releases downstream are excluded, although real operation may require them. Groundwater recharge from seepage is excluded from the supply account. That exclusion is honest for the town, even if seepage helps nearby wells. Costs of construction, dredging and rationing are also excluded. The audit is physical, and its conclusions stay physical.\n\nData sources for the theory are cited in the reference list. The numerical inputs, however, come from the declared model alone. No gauge record was consulted and no real reservoir was measured. This distinction protects the reader from false precision. Results are exact consequences of stated assumptions, not measurements of the sertao. Anyone may substitute local evaporation, area and demand values. The equations are arranged so that substitution takes minutes with a hand calculator.\n\nTwo checks guard the arithmetic. First, every volume is computed twice, once seasonally and once daily. Seasonal evaporation must equal daily evaporation multiplied by 180. Second, days covered multiplied by daily outflow must return usable water. Rounding is kept to three decimal places in millions of cubic metres. Small rounding differences are reported rather than hidden. The tables collect inputs, balances and sensitivity results separately. A reader who distrusts a conclusion can locate the exact input that drives it.\n\nA worked miniature example shows how a reader can audit the audit. Take one millimetre of evaporation over one square kilometre. That layer contains exactly 1,000 cubic metres of water. Six millimetres over 3.4 square kilometres therefore contain 20,400 cubic metres. The multiplication needs no software and no hidden constant. Every other term in the model has the same transparent structure. Volumes are rates multiplied by areas or by days. Days covered are volumes divided by daily outflows. Simplicity is a deliberate methodological choice, not a lack of sophistication.\n\nUncertainty is handled by ranges rather than false confidence intervals. The evaporation sensitivity spans 5 to 7 millimetres per day. Demand sensitivity adds 20 percent without changing losses. Sediment sensitivity removes 0.800 million cubic metres over twenty years. Each range is wide enough to matter and narrow enough to remain plausible. Results are reported as whole days because fractions of a day imply false precision. The word about accompanies every coverage figure in the text. That small word carries the honesty of the whole exercise [3][7]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The two reservoirs begin equal only on the plaque. Each holds 12.0 million cubic metres when full. Dead storage immediately separates them. The shallow acude has 10.2 million cubic metres of usable water. The deep reservoir has 11.4 million cubic metres usable. The difference is 1.2 million cubic metres before the dry season starts. At the declared demand, that difference alone equals 40 days of supply. Sediment and intake position have already spent more than a month of water [1].\n\nEvaporation widens the gap every day. Average shallow area is 3.4 square kilometres. At 6 millimetres per day, evaporation removes 20,400 cubic metres daily. Over 180 days the loss is 3.672 million cubic metres. Average deep area is 1.275 square kilometres. Its daily evaporation is 7,650 cubic metres, or 1.377 million over the season. The shallow acude loses 2.295 million cubic metres more to the sky. That extra loss equals 76.5 days of town demand. Weather is identical; geometry is not [2][6].\n\nThe constant-area bound shows that the shrinking-area assumption is gentle. If shallow area stayed at 4.0 square kilometres, seasonal evaporation would be 4.32 million cubic metres. That is 36 percent of total capacity. If deep area stayed at 1.5 square kilometres, evaporation would be 1.62 million, or 13.5 percent. Real area falls as level falls, so the base case uses 85 percent of full area. Even with that mercy, shallow evaporation consumes 36 percent of usable water. The deep reservoir loses about 12 percent of its usable water to evaporation.\n\nSeepage adds a smaller but steady drain. The shallow acude seeps 5,000 cubic metres per day, totalling 0.900 million over the season. The deep reservoir seeps 2,500 per day, totalling 0.450 million. Demand removes 5.400 million cubic metres in both cases. Total seasonal outflow from usable storage is therefore 9.972 million for the shallow acude. It is 7.227 million for the deep reservoir. Starting full, the shallow acude ends with 0.228 million usable cubic metres. The deep reservoir ends with 4.173 million still usable.\n\nDays covered translate those volumes into a calendar. Total daily outflow from the shallow acude is 55,400 cubic metres. Demand is 30,000, evaporation 20,400 and seepage 5,000. Dividing 10.2 million by 55,400 gives about 184 days. The shallow acude just survives the 180-day season when it starts full. Total daily outflow from the deep reservoir is 40,150 cubic metres. Dividing 11.4 million by 40,150 gives about 284 days. The deep reservoir could face a much longer dry season. Same capacity, different calendar: that is the central finding.\n\nThe 80 percent start exposes the fragility. Storage is then 9.6 million cubic metres in both cases. Usable water falls to 7.8 million in the shallow acude. It falls to 9.0 million in the deep reservoir. Keeping the same daily outflows as a conservative simplification, shallow coverage drops to about 141 days. The town runs dry roughly 39 days before the season ends. Deep coverage drops to about 224 days, still comfortably beyond 180. A weak wet season is an inconvenience for one reservoir and a crisis for the other.\n\nThat contrast matters because perfect starts are rare. Reservoirs enter dry seasons after withdrawals, evaporation and incomplete refill. A sequence of two poor wet seasons compounds the problem. The shallow acude that ends a full-start season with 0.228 million usable has almost no carryover. If the next wet season is weak, the following dry season begins in danger. The deep reservoir ends with 4.173 million usable, a genuine buffer. Carryover storage is drought insurance across years, not only within one season [10][11].\n\nSensitivity analysis shows which inputs deserve measurement. At 5 millimetres per day, shallow evaporation falls to 17,000 cubic metres daily. Total outflow becomes 52,000, and full-start coverage rises to about 196 days. At 7 millimetres, evaporation rises to 23,800 daily. Total outflow becomes 58,800, and coverage falls to about 173 days. One millimetre per day of evaporation error moves the answer by roughly eleven days. Local evaporation measurement is therefore not academic decoration. It decides whether rationing begins in month five or month six [2][3].\n\nDemand growth is equally powerful. If demand rises 20 percent to 36,000 cubic metres per day, shallow outflow becomes 61,400 daily. Full-start coverage falls to about 166 days. The acude fails two weeks before the rains even from a perfect start. Deep outflow becomes 46,150 daily, and coverage remains about 247 days. New irrigation plots or a growing town can thus erase the shallow margin quickly. Approving new demand without recomputing days covered is a hidden decision to ration later [9][12].\n\nRainfall inflow, excluded from the base case, can be sized honestly. Suppose a catchment of 60 square kilometres receives 100 millimetres of rain. Suppose only 8 percent becomes runoff reaching the reservoir. Inflow is then 480,000 cubic metres. That volume extends shallow coverage by about nine days at total outflow. It is welcome, but it does not rescue a 39-day deficit. To cover that deficit, inflow of about 2.16 million cubic metres would be needed. At the same runoff coefficient, that requires roughly 450 millimetres over the catchment. Hope is not a substitute for that arithmetic.\n\nSedimentation slowly rewrites the model against the shallow acude. Suppose sediment arrives at 40,000 cubic metres per year. After twenty years, 0.800 million cubic metres of capacity is buried. If that volume comes from usable storage, shallow usable water falls to 9.4 million. Full-start coverage drops from about 184 to about 170 days. The reservoir fails the season it once survived, with no change in climate or demand. Catchment erosion control is therefore water-supply infrastructure. Trees, contour works and protected stream banks defend the calendar [1][8].\n\nSeveral remedies follow, each attacking a named term. Deepening or raising the dam changes geometry and reduces area per unit volume. Lowering or relocating the intake can recover part of dead storage, if water quality allows. Lining or repairing seepage paths cuts the daily drain. Demand management, leak repair and efficient irrigation reduce the largest outflow. Floating covers can cut evaporation on small reservoirs, though cost and ecology need care. None of these remedies is magic. Each must be credited only with the days it demonstrably adds.\n\nOperating rules deserve the same discipline. Early, mild rationing stretches water more fairly than late, severe cuts. A trigger level can be set from days covered rather than from percentage full. Eighty percent full sounds reassuring in a speech. One hundred and forty-one days against a 180-day season does not. Publishing both numbers each month would let residents see the trajectory. Transparency also protects managers from pressure to release water they cannot replace. The calendar indicator turns an abstract stock into a shared deadline [4][12].\n\nThe limits of the model must be stated plainly. Real evaporation varies daily with wind, humidity and water temperature. Area changes with level according to the reservoir bathymetry. Seepage may fall as pressure head declines. Demand varies between weekdays, harvests and festivals. Inflows arrive in pulses, and spills waste part of large floods. Water quality can make the last usable volume undrinkable. A real study would simulate daily balances over decades of records. The declared model isolates mechanisms; it does not forecast a named place.\n\nEven with those limits, the direction of the result is robust. Any shallow reservoir pays more evaporation per unit stored than a deep one. Any dead storage subtracts from supply before demand is served. Any incomplete refill shortens coverage in proportion to daily outflow. These are identities of the water balance, not quirks of the chosen numbers [6][7]. Changing inputs changes the dates, not the logic. That is why the audit frame travels beyond its invented sertao. It applies wherever a wide, thin reservoir meets a long dry season.\n\nA monthly view makes the trajectory easier to imagine. After thirty days, the shallow acude has released or lost 1.662 million cubic metres. Usable water falls from 10.2 million to about 8.538 million. After ninety days, cumulative outflow reaches 4.986 million. Roughly half the usable stock is gone at the midpoint of the season. After 150 days, only about 1.890 million usable cubic metres remain. The final month is therefore lived close to the intake. Any breakdown, heat wave or extra demand in that month has outsized effect.\n\nThe deep reservoir follows a calmer monthly path. Thirty days remove 1.205 million cubic metres from usable storage. Ninety days remove 3.614 million, leaving about 7.786 million usable. Even after the full 180 days, 4.173 million cubic metres remain. Managers can plan maintenance, support a neighbouring town or carry water into another year. Options are the real dividend of depth. Scarcity removes options one by one; surplus preserves them. That difference in freedom never appears in a capacity headline [9][10].\n\nEquity sharpens the contrast further. When the shallow acude approaches failure, rationing rarely falls evenly. Households with tanks, wells or money for trucking cope better. Poor families queue longer and pay more per litre. Small farmers may lose a crop that larger irrigators protect with private storage. Early publication of days covered cannot abolish those inequalities. It can, however, trigger support before the queue becomes a crisis. Water trucking, cash assistance and crop advice all need lead time. A calendar indicator buys that lead time at almost no cost [4][12].\n\nA final comparison puts the losses in human units. Shallow evaporation of 20,400 cubic metres per day could supply 680 people at 30 litres each, many times over, if it could be captured. That conversion is illustrative, not a proposal to harvest vapour. It shows the scale of water surrendered to the atmosphere by a broad surface. Deep evaporation of 7,650 cubic metres per day is still substantial. Depth reduces the tribute to the sky; it does not abolish it. Every reservoir pays that tribute, and honest accounts record the payment [2][5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated in the abstract. This study set out to audit usable water in a shallow sertao acude against a deep reservoir of equal capacity. The method was a declared daily water balance over 180 dry days. Dead storage, evaporation, seepage and fixed demand were separated before any result was claimed. That separation is the contribution. It converts a proud capacity figure into days of demand covered, a number residents can use.\n\nResults show that equal capacity hides unequal security. Both reservoirs hold 12.0 million cubic metres when full. Usable water is 10.2 million in the shallow acude and 11.4 million in the deep reservoir. Seasonal evaporation removes 3.672 million from the shallow surface and 1.377 million from the deep surface. The shallow acude covers about 184 days from full and only about 141 days from an 80 percent start. The deep reservoir covers about 284 and 224 days in the same states. A full shallow reservoir is therefore not automatically a secure dry-season supply.\n\nThe practical rule follows directly. Every reservoir announcement should report four numbers together. Those numbers are nameplate capacity, usable water after dead storage, average surface area and days of declared demand covered. The starting level assumed in the calculation should be printed beside them. Sensitivity to evaporation and demand growth should accompany any promise. Sediment surveys should update usable water at regular intervals. Without those companions, capacity is advertising rather than information [1][4].\n\nGeography gives the rule its meaning. Rainfall distribution explains why storage exists in the sertao. Reservoir form explains how fast storage leaks to the sky. Catchment land use explains how fast sediment steals the bottom. Demand growth explains how quickly a margin disappears. Place, form and process meet in one water balance. Reading that balance honestly is a geographical skill with civic consequences. It tells a town when to ration, when to repair and when to refuse new demand.\n\nFuture work should replace declared inputs with measured ones. Bathymetric surveys can map area against level precisely. Evaporation stations can replace the assumed 6 millimetres per day. Gauged inflows can support reliability simulation over long drought sequences. Social research can examine how rationing burdens different households. Each extension would refine the dates without changing the accounting logic. The frame is ready for those data whenever a real municipality chooses honesty.\n\nTherefore the plaque should change. Let it still celebrate the dam and the workers who built it. Beneath the capacity, let it state usable water and days covered in a dry season. A community that knows its calendar can defend its water. A community told only a volume may discover the truth at an empty tap. The shallow acude teaches that lesson with simple arithmetic. Stored water is a stock; usable water is a promise, and promises should be dated [6][12].\n\nThe shallow acude is not a failure of engineering imagination. It is a warning about the questions asked before concrete is poured. Ask how much water the reservoir holds, and the answer flatters every design. Ask how many days of demand it covers, and design differences become visible. Ask what happens from an 80 percent start, and fragility can no longer hide. Those three questions cost nothing and change everything. They should be asked in every council chamber where a dam is approved.\n\nNone of this requires new technology or expensive instruments to begin. A tape measure, a level survey and the arithmetic in this article already separate stock from promise. Better instruments can refine the estimate in later years. The first honest announcement can be made with the data a municipality already holds. Waiting for perfect data while publishing only capacity is itself a choice. This study recommends choosing the calendar now and improving its precision over time [4][6]."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented reservoirs: declared geometry and usable water compared.",
+      "source": "Declared model inputs in this article; no real reservoir was observed.",
+      "rows": [
+        [
+          "Indicator",
+          "Shallow acude",
+          "Deep reservoir"
+        ],
+        [
+          "Full capacity",
+          "12.0 million m3",
+          "12.0 million m3"
+        ],
+        [
+          "Full surface area",
+          "4.0 km2",
+          "1.5 km2"
+        ],
+        [
+          "Mean depth",
+          "3.0 m",
+          "8.0 m"
+        ],
+        [
+          "Dead storage",
+          "1.8 million m3 (15%)",
+          "0.6 million m3 (5%)"
+        ],
+        [
+          "Usable water when full",
+          "10.2 million m3",
+          "11.4 million m3"
+        ],
+        [
+          "Average dry-season area",
+          "3.4 km2",
+          "1.275 km2"
+        ]
+      ]
+    },
+    {
+      "caption": "Dry-season water balance over 180 days at 6 mm per day evaporation.",
+      "source": "Computed in this article from the declared inputs; see equations.",
+      "rows": [
+        [
+          "Term",
+          "Shallow acude",
+          "Deep reservoir"
+        ],
+        [
+          "Evaporation per day",
+          "20,400 m3",
+          "7,650 m3"
+        ],
+        [
+          "Evaporation in 180 days",
+          "3.672 million m3",
+          "1.377 million m3"
+        ],
+        [
+          "Seepage in 180 days",
+          "0.900 million m3",
+          "0.450 million m3"
+        ],
+        [
+          "Demand in 180 days",
+          "5.400 million m3",
+          "5.400 million m3"
+        ],
+        [
+          "Total daily outflow",
+          "55,400 m3",
+          "40,150 m3"
+        ],
+        [
+          "Usable water left from full",
+          "0.228 million m3",
+          "4.173 million m3"
+        ],
+        [
+          "Days covered from full",
+          "184",
+          "284"
+        ],
+        [
+          "Days covered from 80 percent",
+          "141",
+          "224"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity of shallow acude coverage to evaporation and demand.",
+      "source": "Computed in this article by varying one declared input at a time.",
+      "rows": [
+        [
+          "Case",
+          "Daily outflow",
+          "Days from full"
+        ],
+        [
+          "Base: 6 mm/day, demand 30,000 m3/day",
+          "55,400 m3",
+          "184"
+        ],
+        [
+          "Evaporation 5 mm/day",
+          "52,000 m3",
+          "196"
+        ],
+        [
+          "Evaporation 7 mm/day",
+          "58,800 m3",
+          "173"
+        ],
+        [
+          "Demand plus 20 percent",
+          "61,400 m3",
+          "166"
+        ],
+        [
+          "After 20 years of sediment at 40,000 m3/year",
+          "55,400 m3",
+          "170"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Mean depth = full capacity / full surface area",
+    "Shallow mean depth: 12.0 million m3 / 4.0 km2 = 3.0 m",
+    "Deep mean depth: 12.0 million m3 / 1.5 km2 = 8.0 m",
+    "Usable water = full capacity - dead storage",
+    "Shallow usable water: 12.0 - 1.8 = 10.2 million m3",
+    "Deep usable water: 12.0 - 0.6 = 11.4 million m3",
+    "Shallow evaporation per day: 3.4 km2 x 0.006 m = 20,400 m3",
+    "Deep evaporation per day: 1.275 km2 x 0.006 m = 7,650 m3",
+    "Shallow evaporation in 180 days: 20,400 x 180 = 3.672 million m3",
+    "Deep evaporation in 180 days: 7,650 x 180 = 1.377 million m3",
+    "Shallow total daily outflow: 30,000 + 20,400 + 5,000 = 55,400 m3",
+    "Deep total daily outflow: 30,000 + 7,650 + 2,500 = 40,150 m3",
+    "Shallow days from full: 10,200,000 / 55,400 = 184 days",
+    "Deep days from full: 11,400,000 / 40,150 = 284 days",
+    "Shallow days from 80 percent: 7,800,000 / 55,400 = 141 days",
+    "Deep days from 80 percent: 9,000,000 / 40,150 = 224 days"
+  ],
+  "references": [
+    {
+      "authors": "de Araujo, J. C.; Guntner, A.; Bronstert, A.",
+      "year": 2006,
+      "title": "Loss of reservoir volume by sediment deposition and its impact on water availability in semiarid Brazil",
+      "source": "Hydrological Sciences Journal",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Allen, R. G.; Pereira, L. S.; Raes, D.; Smith, M.",
+      "year": 1998,
+      "title": "Crop evapotranspiration: guidelines for computing crop water requirements",
+      "source": "FAO Irrigation and Drainage Paper 56",
+      "url": "https://www.fao.org/",
+      "database": "fao",
+      "source_site": "https://www.fao.org/"
+    },
+    {
+      "authors": "IPCC",
+      "year": 2021,
+      "title": "Climate Change 2021: The Physical Science Basis",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "UNESCO",
+      "year": 2024,
+      "title": "The United Nations World Water Development Report 2024: Water for Prosperity and Peace",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/",
+      "database": "unesco",
+      "source_site": "https://www.unesco.org/"
+    },
+    {
+      "authors": "Gleick, P. H.",
+      "year": 1993,
+      "title": "Water in Crisis: A Guide to the World's Fresh Water Resources",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Maidment, D. R.",
+      "year": 1993,
+      "title": "Handbook of Hydrology",
+      "source": "McGraw-Hill",
+      "url": "https://www.mheducation.com/",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/"
+    },
+    {
+      "authors": "Chow, V. T.; Maidment, D. R.; Mays, L. W.",
+      "year": 1988,
+      "title": "Applied Hydrology",
+      "source": "McGraw-Hill",
+      "url": "https://www.mheducation.com/",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/"
+    },
+    {
+      "authors": "Postel, S. L.; Daily, G. C.; Ehrlich, P. R.",
+      "year": 1996,
+      "title": "Human appropriation of renewable fresh water",
+      "source": "Science",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Vorosmarty, C. J. et al.",
+      "year": 2010,
+      "title": "Global threats to human water security and river biodiversity",
+      "source": "Nature",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "World Bank",
+      "year": 2016,
+      "title": "High and Dry: Climate Change, Water, and the Economy",
+      "source": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "database": "world bank",
+      "source_site": "https://www.worldbank.org/"
+    },
+    {
+      "authors": "Falkenmark, M.; Widstrand, C.",
+      "year": 1992,
+      "title": "Population and water resources: a delicate balance",
+      "source": "Population Bulletin",
+      "url": "https://www.prb.org/",
+      "database": "population reference bureau",
+      "source_site": "https://www.prb.org/"
+    },
+    {
+      "authors": "Braga, B. P. F. et al.",
+      "year": 2009,
+      "title": "Integrated water resources management in a federation: the case of Brazil",
+      "source": "International Journal of Water Resources Development",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; both reservoirs, the town and every demand figure are invented teaching constructions declared as such in the text, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented reservoir model and every calculation are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
