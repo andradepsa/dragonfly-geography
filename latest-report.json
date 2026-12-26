@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "seasonal-workers-pick-coffee-without-registration-specialty-european-cafes",
-      "title": "Seasonal workers pick coffee without registration for specialty cups in European cafes",
+      "slug": "sunlit-shaded-facades-divide-narrow-street-tall-apartment-blocks",
+      "title": "Sunlit and shaded facades divide one narrow street between tall apartment blocks",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
+      "bncc": "EM13CHS206",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T23:30:00Z",
       "published_long": "25 December 2026, 23:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how seasonal workers pick coffee without registration while the same harvest reaches specialty cups in European cafes. The method reviews value chain research, labour studies and certification audits, then applies a declared protocol comparing farm gate records, picker testimony and cafe marketing claims. The result is that quality premiums reward altitude, variety and processing, whereas the hands that select ripe cherries remain seasonal, mobile and frequently unregistered. Evidence shows that traceability usually stops at the cooperative or exporter, so the picker disappears exactly where the story becomes most valuable. The conclusion is that specialty coffee cannot claim ethical distinction while registration, housing and payment records exclude seasonal workers. This novel contribution therefore proposes picker level traceability, dated payment receipts and housing inspection as conditions for any credible specialty claim in European cafes. The review also compares seasonal coffee pickers without registration supplying specialty cafes in Europe across contrasting places and periods, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should therefore judge the argument by the dated evidence, named actors and declared categories presented in the tables and sections that follow.",
+      "abstract": "The objective of this review is to examine how sunlit and shaded facades divide one narrow street between tall apartment blocks into two different climates. The method reviews urban climatology, architecture and public space research, then applies a declared protocol comparing radiation, temperature, wind and everyday use across the street. The result is that a few metres of width can separate winter sun from permanent shadow, with consequences for heating bills, pavement life and health. Evidence shows residents, shopkeepers and elderly pedestrians read the shaded side and sunlit side as distinct places with distinct seasons. The conclusion is that solar access should be treated as a distributional question in planning, not only as a technical standard. This novel contribution proposes facade level shadow accounting before approving taller buildings on narrow streets. The review also compares sunlit and shaded facades dividing one narrow street between tall apartment blocks across contrasting places and periods, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should therefore judge the argument by the dated evidence, named actors and declared categories presented in the tables and sections that follow.",
       "keywords": [
-        "coffee value chain",
-        "seasonal labour",
-        "specialty coffee",
-        "informal work",
-        "certification"
+        "urban microclimate",
+        "street canyon",
+        "solar access",
+        "thermal comfort",
+        "urban form"
       ],
-      "code": "T8shLqiHcHOH"
+      "code": "VBd8LEsWNIQ0"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "pilgrims-walking-three-hundred-kilometres-aparecida-sustain-roadside-inns.json",
+      "reasons": [
+        "title too similar to published 'pilgrims-walk-aparecida-inns-villages-geography-review' (title word overlap 58%/39%, must be under 50%; shared words: ['aparecida', 'inns', 'kilometres', 'pilgrims', 'to', 'villages', 'walking']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pilgrims-walking-three-hundred-kilometres-aparecida-sustain-roadside-inns | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pilgrims-walk-aparecida-inns-villages-geography-review' (title word overlap 58%/39%, must be under 50%; shared words: ['aparecida', 'inns', 'kilometres', 'pilgrims', 'to', 'villages', 'walking']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48993,
+  "batch_inbox_bytes": 97186,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-T8shLqiHcHOH"
+    "Dragonfly-VBd8LEsWNIQ0"
   ]
 }
