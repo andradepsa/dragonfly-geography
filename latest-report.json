@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "tide-gauge-readers-chalk-harbour-water-levels-on-a-painted-board-each-morning",
-      "title": "Tide gauge readers chalk harbour water levels on a painted board each morning",
+      "slug": "new-orleans-levee-subsidence",
+      "title": "New Orleans Levees, Subsidence and Unequal Flood Risk",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:26:00Z",
-      "published_long": "26 December 2026, 02:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how tide gauge readers chalk harbour water levels on a painted board each morning. The method reviews research on cartography, environmental monitoring and local knowledge, then reads declared composite harbour scenes across one tidal month. The result shows that a chalk board is a map, a warning system and a public archive at once. Evidence shows that readers record height, time, wind and anomalies in handwriting that fishers, ferry crews and residents learn to trust or question. The conclusion is that cartographic language includes numbers, marks and routines displayed where decisions are made, not only printed maps. Therefore the article contributes a novel reading of the harbour board as geographical inscription linking instrument, body, weather and public safety. It concludes that when sensors replace readers without preserving local interpretation, harbours may gain data while losing accountable judgement. The review also compares chalk boards, river gauges and rainfall charts, showing why each inscription distributes trust, access and warning differently across exposed communities.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the levee-protected delta city below sea level of New Orleans between the Mississippi River and Lake Pontchartrain, Louisiana, where pumping stations, canals and neighbourhoods on sinking former marsh soils. Its aim is to assess how port and river trade can persist under the combined pressure of hurricane surge and intense rainfall and land subsidence from drainage and sediment starvation, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for distinctive Creole and African American neighbourhood cultures and coastal wetlands beyond the levees. Formal protection alone is insufficient. Outcomes depend on combining surge barrier and levee upgrades with wetland restoration with home elevation and buyouts in deepest bowls, sustained over ecological timescales and judged by subsidence rates, pump capacity and flood insurance coverage. The central tension is that protection encourages building in the bowl while the bowl keeps sinking. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which catastrophic breach flooding gives way to insurance withdrawal from risky districts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "tide gauge",
-        "harbour board",
-        "cartographic language",
-        "environmental monitoring",
-        "local knowledge"
+        "levee-protected delta city below sea level",
+        "new orleans between the mississippi river and lake pontchartrain",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "subsidence rates, pump capacity"
       ],
-      "code": "NvlMpdq3grfX"
+      "code": "46rMSyXP354w"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47730,
+  "batch_inbox_bytes": 44062,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-NvlMpdq3grfX"
+    "Dragonfly-46rMSyXP354w"
   ]
 }
