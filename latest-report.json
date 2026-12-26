@@ -1,36 +1,35 @@
 {
   "approved": [
     {
-      "slug": "marseille-mediterranean-port-urban",
-      "title": "Marseille Mediterranean Port and the Segregated Geography of a Gateway City",
+      "slug": "bus-conductors-redraw-informal-route-maps-on-cardboard-when-roadworks-move-the-terminal",
+      "title": "Bus conductors redraw informal route maps on cardboard when roadworks move the terminal",
       "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13CHS106",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the Mediterranean port city of northern districts and calanques of Marseille on the French Mediterranean coast, where Old Port, northern housing estates and limestone calanques at the city edge. Its aim is to assess how gateway trade with North Africa can persist under the combined pressure of port and cruise emissions and housing segregation and poverty in northern districts, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for calanque national park and multicultural urban culture. Formal protection alone is insufficient. Outcomes depend on combining shore power and cleaner port operations with investment and transit for northern districts, sustained over ecological timescales and judged by air pollutant levels by district, investment per capita and fire incidents. The central tension is that the port connects the city to the Mediterranean while its costs settle in the poorest districts. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which air pollution near port and motorways gives way to stigma and underinvestment in northern districts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-26T01:05:00Z",
+      "published_long": "26 December 2026, 01:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how bus conductors redraw informal route maps on cardboard when roadworks move the terminal. The method reviews research on mobilities, critical cartography and paratransit, then applies a declared coding protocol to composite terminal scenes. The analysis compares cardboard maps, shouted destinations, painted boards and phone photographs across calm, crowded and disrupted mornings. Results show that conductors preserve three things passengers actually need: boarding point, fare stage and the landmark where one should alight. Evidence also shows that redrawn maps fail when arrows multiply, handwriting shrinks or old terminal names survive beside new ones. The strongest maps are dated, signed by a crew and corrected in a second colour after the first confused journey. Findings further indicate that cardboard succeeds because it can be carried, pointed at, argued over and replaced within one shift. The conclusion is that informal route maps are working infrastructure, not decoration, and cities should photograph and archive them during roadworks. Therefore transport planners should treat conductors as cartographers whose revisions record how a moving terminal remains legible to strangers.",
       "keywords": [
-        "Mediterranean port city of northern districts and calanques",
-        "marseille on the french mediterranean coast",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "air pollutant levels by district, investment per capita"
+        "informal transport",
+        "route maps",
+        "cartographic literacy",
+        "urban mobility",
+        "paratransit"
       ],
-      "code": "tdvziYzdeTDZ"
+      "code": "f2TM5LFNBdGZ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43341,
+  "batch_inbox_bytes": 48531,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-tdvziYzdeTDZ"
+    "Dragonfly-f2TM5LFNBdGZ"
   ]
 }
