@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "boundary-surveyors-repaint-border-stones-where-cattle-paths-cross-dry-scrubland",
+      "title": "Boundary surveyors repaint border stones where cattle paths cross dry scrubland",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:46:00Z",
+      "published_long": "26 December 2026, 02:46 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how boundary surveyors repaint border stones where cattle paths cross dry scrubland. The method reviews research on borders, territory and pastoral mobility, then reads declared composite borderland scenes across one dry season. The result shows that a painted stone is not a passive marker of a line already decided. Evidence shows that surveyors, herders, officials and traders negotiate sovereignty, grazing, water and passage through paint, cairns, maps and remembered paths. The conclusion is that frontiers are maintained in practice, not only proclaimed in treaties. Therefore the article contributes a novel reading of repainting as territorial work. It concludes that when demarcation, fencing or patrols are designed without borderland livelihoods, enforcement can destroy the very mobility that keeps drylands habitable. The review also compares treaty lines, local cairns and digital coordinates, showing why each setting distributes access, risk, labour and control differently across scrubland frontiers.",
+      "keywords": [
+        "boundary surveyors",
+        "border stones",
+        "cattle paths",
+        "dry scrubland",
+        "frontiers"
+      ],
+      "code": "p1xJqzTUJDTD"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 46256,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-p1xJqzTUJDTD"
+  ]
 }
