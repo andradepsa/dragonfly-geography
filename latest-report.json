@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "austral-patagonia-kelp-forest-coast",
-      "title": "Austral Patagonian Kelp Forests and a Cold-Water Coast",
+      "slug": "azores-caldera-lakes-agriculture",
+      "title": "Azores Caldera Lakes, Dairy Farming and Volcanic Water Quality",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:45:19Z",
       "published_long": "24 December 2026, 21:45 UTC (GMT)",
-      "abstract": "This article examines the temperate fjord and kelp forest coast of the fjords of Chilean Patagonia, where kelp beds, mussel farms and rainforest shores under heavy rainfall. Its aim is to assess how kelp carbon and fish nursery can persist under the combined pressure of salmon farming expansion and warming and acidifying seas, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for artisanal fisheries and fjord biodiversity. Formal protection alone is insufficient. Outcomes depend on combining marine spatial planning with kelp restoration, sustained over ecological timescales and judged by kelp canopy area and bloom frequency. The central tension is that underwater forests guard a drowned mountain coast. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which kelp loss from grazing and heat gives way to farm waste and escapes. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the volcanic island caldera lake landscape of Sao Miguel and the Azores archipelago, Portugal, where crater lakes ringed by pasture, hydrangea hedges and geothermal fields. Its aim is to assess how drinking water from caldera lakes can persist under the combined pressure of nutrient runoff from dairy pasture and invasive plants, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for dairy livelihoods and endemic laurisilva remnants. Formal protection alone is insufficient. Outcomes depend on combining buffer strips around lakes with manure management, sustained over ecological timescales and judged by lake phosphorus and chlorophyll levels. The central tension is that the pasture that feeds the island clouds its lakes. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which lake eutrophication and algal blooms gives way to soil erosion on steep pasture. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "temperate fjord and kelp forest coast",
-        "the fjords of chilean patagonia",
+        "volcanic island caldera lake landscape",
+        "sao miguel and the azores archipelago",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "kelp canopy area"
+        "lake phosphorus"
       ],
-      "code": "aRGPfrYYHHrK"
+      "code": "6ShnGBvkTCW1"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 41378,
+  "batch_inbox_bytes": 42584,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-aRGPfrYYHHrK"
+    "Dragonfly-6ShnGBvkTCW1"
   ]
 }
