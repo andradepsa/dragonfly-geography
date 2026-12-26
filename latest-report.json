@@ -1,36 +1,58 @@
 {
   "approved": [
     {
-      "slug": "azores-caldera-lakes-agriculture",
-      "title": "Azores Caldera Lakes, Dairy Farming and Volcanic Water Quality",
+      "slug": "canadian-shield-peatland-carbon",
+      "title": "Canadian Shield Peatlands and Boreal Carbon Geography",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:45:19Z",
       "published_long": "24 December 2026, 21:45 UTC (GMT)",
-      "abstract": "This article examines the volcanic island caldera lake landscape of Sao Miguel and the Azores archipelago, Portugal, where crater lakes ringed by pasture, hydrangea hedges and geothermal fields. Its aim is to assess how drinking water from caldera lakes can persist under the combined pressure of nutrient runoff from dairy pasture and invasive plants, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for dairy livelihoods and endemic laurisilva remnants. Formal protection alone is insufficient. Outcomes depend on combining buffer strips around lakes with manure management, sustained over ecological timescales and judged by lake phosphorus and chlorophyll levels. The central tension is that the pasture that feeds the island clouds its lakes. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which lake eutrophication and algal blooms gives way to soil erosion on steep pasture. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the boreal peatland and shield landscape of the Hudson Bay Lowlands and Canadian Shield, where sphagnum bogs, eskers and slow rivers over ancient rock. Its aim is to assess how one of Earth's largest peat carbon stores can persist under the combined pressure of mining development (Ring of Fire) and wildfire intensification, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for Indigenous homelands and migratory bird habitat. Formal protection alone is insufficient. Outcomes depend on combining Indigenous-led protected areas with peatland carbon accounting, sustained over ecological timescales and judged by peat depth, fire area and water table. The central tension is that the carbon is invisible, the stakes are not. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which carbon release from drained peat gives way to road fragmentation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "volcanic island caldera lake landscape",
-        "sao miguel and the azores archipelago",
+        "boreal peatland and shield landscape",
+        "the hudson bay lowlands and canadian shield",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "lake phosphorus"
+        "peat depth, fire area"
       ],
-      "code": "6ShnGBvkTCW1"
+      "code": "KJTib4j1cMcT"
+    },
+    {
+      "slug": "canary-islands-desalination-tourism-water",
+      "title": "Canary Islands Desalination, Tourism and Arid Island Water",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:45:19Z",
+      "published_long": "24 December 2026, 21:45 UTC (GMT)",
+      "abstract": "This article examines the arid volcanic island water system of the Canary Islands, Spain, off northwest Africa, where barrancos, terraced fields and desalination plants serving resorts. Its aim is to assess how resident water security can persist under the combined pressure of tourism water demand and aquifer overexploitation, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for irrigated export agriculture and endemic dryland ecosystems. Formal protection alone is insufficient. Outcomes depend on combining reuse of treated wastewater with demand management in resorts, sustained over ecological timescales and judged by per-capita use by sector and aquifer levels. The central tension is that the sea provides water at a price in energy. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which aquifer salinisation gives way to brine disposal impacts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "arid volcanic island water system",
+        "the canary islands",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "per-capita use by sector"
+      ],
+      "code": "vOuqG25modQH"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42584,
+  "batch_inbox_bytes": 84248,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6ShnGBvkTCW1"
+    "Dragonfly-KJTib4j1cMcT",
+    "Dragonfly-vOuqG25modQH"
   ]
 }
