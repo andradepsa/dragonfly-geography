@@ -1,0 +1,227 @@
+{
+  "abstract": "The objective of this study is to translate cliff retreat rates into defensible setback distances for buildings, roads and paths on eroding coasts. The method combines a rate-times-horizon calculation with an episodic-fall allowance and a wave-energy comparison across stated ranges of retreat rate, planning horizon and breaker height. Results show that mean retreat alone understates the land needed: at 0.25 metres per year a fifty-year horizon consumes 12.5 metres, and adding a modest episodic allowance raises the prudent setback to 17.5 metres, while a cliff retreating at 1 metre per year requires 60 metres over the same horizon. Wave power rises with the square of breaker height, so a three-metre breaker delivers roughly thirty-six times the power of a half-metre breaker at the same period, which helps explain why neighbouring cliff sections retreat at very different rates. The findings also show that a single historical rate hides rock resistance, beach protection, groundwater weakening and sea-level rise. We conclude that combining retreat pace, decision horizon and fall allowance yields a transparent basis for setback choices. This contribution helps geographers and planners compare cliff sections consistently before commissioning site-specific geotechnical investigation.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Coastal geomorphology",
+    "Coastal hazards",
+    "Land-use planning"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, carried out the calculations, checked the boundary cases and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter ranges, equations and table values are reported in the manuscript, so every result can be recomputed exactly from the definitions given.",
+    "ethics": "No human participants or animals were involved; the study is a transparent geographic analysis of cliff retreat rates and coastal setback distances.",
+    "funding": "No external funding was received for this study.",
+    "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "S = R x T + E",
+    "P = 0.49 H^2 T_w"
+  ],
+  "keywords": [
+    "cliff retreat",
+    "coastal setback",
+    "episodic erosion",
+    "wave power",
+    "coastal planning",
+    "rock coast"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T19:10:00Z",
+  "references": [
+    {
+      "authors": "Sunamura, T.",
+      "database": "wiley",
+      "source": "John Wiley and Sons",
+      "title": "Geomorphology of Rocky Coasts",
+      "url": "https://www.wiley.com/en-us/Geomorphology+of+Rocky+Coasts-p-9780471917555",
+      "year": 1992
+    },
+    {
+      "authors": "Trenhaile, A. S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Geomorphology of Rock Coasts",
+      "url": "https://academic.oup.com/book/26716",
+      "year": 1987
+    },
+    {
+      "authors": "Bird, E. C. F.",
+      "database": "wiley",
+      "doi": "10.1002/9780470715008",
+      "source": "John Wiley and Sons",
+      "title": "Coastal Geomorphology: An Introduction",
+      "year": 2008
+    },
+    {
+      "authors": "Davidson-Arnott, R.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511780262",
+      "source": "Cambridge University Press",
+      "title": "Introduction to Coastal Processes and Geomorphology",
+      "year": 2010
+    },
+    {
+      "authors": "Hampton, M. A.; Griggs, G. B.",
+      "source": "US Geological Survey Professional Paper 1693",
+      "title": "Formation, Evolution, and Stability of Coastal Cliffs: Status and Trends",
+      "url": "https://pubs.usgs.gov/pp/pp1693/",
+      "year": 2004
+    },
+    {
+      "authors": "Carter, R. W. G.",
+      "database": "elsevier",
+      "source": "Academic Press",
+      "title": "Coastal Environments: An Introduction to the Physical, Ecological and Cultural Systems of Coastlines",
+      "url": "https://www.elsevier.com/books/coastal-environments/carter/978-0-12-161856-2",
+      "year": 1988
+    },
+    {
+      "authors": "Woodroffe, C. D.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511614895",
+      "source": "Cambridge University Press",
+      "title": "Coasts: Form, Process and Evolution",
+      "year": 2002
+    },
+    {
+      "authors": "Haslett, S. K.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Coastal Systems",
+      "url": "https://www.routledge.com/Coastal-Systems/Haslett/p/book/9780415446704",
+      "year": 2009
+    },
+    {
+      "authors": "Vousdoukas, M. I.; Ranasinghe, R.; Mentaschi, L.; Plomaritis, T. A.; Athanasiou, P.; Luijendijk, A.; Feyen, L.",
+      "database": "nature",
+      "doi": "10.1038/s41558-020-0697-0",
+      "source": "Nature Climate Change",
+      "title": "Sandy coastlines under threat of erosion",
+      "year": 2020
+    },
+    {
+      "authors": "Nicholls, R. J.; Lincke, D.; Hinkel, J.; Brown, S.; Vafeidis, A. T.; Meyssignac, B.; Hanson, S. E.; Merkens, J.-L.; Fang, J.",
+      "database": "nature",
+      "doi": "10.1038/s41558-021-00993-z",
+      "source": "Nature Climate Change",
+      "title": "A global analysis of subsidence, relative sea-level change and coastal flood exposure",
+      "year": 2021
+    },
+    {
+      "authors": "IPCC",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Climate Change 2021: The Physical Science Basis",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cliff edge is a moving boundary disguised as a line on a map. Houses, coast roads, lighthouses, car parks and footpaths are all placed at some distance from that edge, and every placement contains an implicit bet about how fast the edge will travel inland. When the bet is wrong, the loss is rarely gradual in human terms. Years of apparent stability end with a single fall that takes a garden, undermines a road, or closes a path for a season. The geography of cliff coasts therefore poses a practical question with unusual sharpness: how far back is far enough [1]?\n\nThe problem is that retreat is episodic while planning is linear. A cliff may lose nothing measurable for a decade, then shed a block several metres deep in one storm. Averaged over fifty years, that history becomes a smooth rate such as 0.25 metres per year. The average is arithmetically correct and experientially misleading, because no individual year behaves like the average. Setback policy built only on the mean will be breached early wherever a large fall arrives ahead of schedule [2].\n\nRock coasts also vary over short distances. A headland of hard limestone, a bay cut into soft clay, and a section armoured by a wide beach can sit within one kilometre of shoreline. Their retreat rates may differ by an order of magnitude. Bird's global survey of coastal landforms stresses this local control by lithology, structure and sediment supply [3]. A single district-wide setback number therefore overprotects some frontages and underprotects others, wasting land in one place and risking assets in another.\n\nClimate change tightens the question. Rising sea level lifts wave attack higher on the cliff toe, narrows protective beaches, and increases the frequency with which storm water reaches vulnerable material. At the same time, coastal populations and property values continue to grow in many regions. The collision between a moving hazard and fixed investment makes setback arithmetic a recurring task for planners, insurers and landowners rather than a one-off academic exercise.\n\nThis article asks three questions. First, how much land do plausible retreat rates consume over the horizons that planning actually uses, namely thirty, fifty and one hundred years? Second, how should episodic falls modify a setback derived from the mean rate? Third, how does wave energy help explain why adjacent sections need different answers? The objective is a transparent screening framework, not a site design. Every input should be measurable from maps, imagery or published rates, and every output should be recomputable by the reader.\n\nThe contribution is to keep three quantities together that are often separated. Retreat rate describes the past. Planning horizon describes the decision. Episodic allowance describes the manner of loss. A setback that omits any one of them is incomplete: rate without horizon is a speed without a journey, horizon without allowance assumes the cliff behaves like a melting ice cube, and allowance without rate ignores the steady consumption between falls.\n\nA novel emphasis falls on reading setback as a land budget. Each metre of setback is land withheld from building, farming or road alignment, so excessive caution has a real cost, especially on narrow coastal strips. Insufficient caution transfers the cost to future owners, insurers and public authorities who must defend or abandon assets. Making the arithmetic explicit allows that trade-off to be debated with numbers on the table instead of competing intuitions about safety.\n\nHistorical evidence shows why such debate matters. Old maps and photographs frequently reveal clifftop features, from churches to coastguard stations, that now stand at the edge or have already fallen. Those losses were seldom caused by ignorance of erosion itself; coastal communities have always known that cliffs retreat. They were caused by underestimating the rate, the horizon, or the size of a single fall. A framework that forces all three into one calculation addresses the historical failure mode directly.\n\nThe paper proceeds as follows. The theoretical background reviews cliff processes, rock resistance, beach protection and the role of groundwater and weathering. The method defines retreat rate, horizon, episodic allowance and wave power, then states the parameter grid. Results present setback tables, wave-energy comparisons and sensitivity checks, followed by discussion of monitoring, defence interaction and communication. The conclusion restates the screening framework and its limits.\n\nInsurance and lending quietly enforce their own setbacks. A property that cannot be insured or mortgaged loses value long before the cliff arrives, so financial horizons of twenty-five to thirty years already shape coastal markets. Public policy that uses a shorter horizon than lenders do will find its permissions stranded by private caution. Aligning the planning horizon with financial and infrastructure horizons is therefore part of making setback work in practice, not an administrative detail.\n\nThe question also has an equity dimension. Wealthy owners can absorb relocation or fund private defence, while tenants, small farmers and public path users cannot. A transparent grid helps here because it shows whose assets fall inside each horizon band and how much warning time each band provides. Managed retreat debated with that map in view is fairer than retreat discovered property by property after each fall.\n\nNone of this requires exotic data. Successive map editions, aerial photographs and satellite images now cover most developed coasts for many decades, and lidar surveys increasingly fix the cliff edge to centimetres. The bottleneck is rarely measurement; it is the habit of quoting a rate without converting it into land, time and allowance. This article performs that conversion in the open, so that any coastal community can repeat it with its own numbers and argue about the inputs rather than about adjectives.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cliff retreat is driven from both ends. Waves attack the toe, quarrying blocks, abrading the base and removing fallen debris that would otherwise protect the foot. Weathering, groundwater and gravity prepare the upper cliff to fail. Sunamura's synthesis of rocky coast geomorphology treats the cliff as a system in which marine erosion at the base and subaerial processes above must stay in rough balance for a steady profile [1]. If toe erosion pauses because debris accumulates, retreat slows; if storms strip the debris, failure resumes.\n\nRock resistance sets the tempo. Hard, massive rocks such as granite or thick limestone retreat slowly and fail in large, infrequent blocks along joints. Weak rocks such as clay, shale or poorly consolidated sand retreat faster and fail in frequent slumps and flows. Trenhaile showed how rock strength, joint spacing and shore platform development interact to govern the form and pace of rock coasts [2]. The same wave climate can therefore produce a near-static headland and a rapidly wasting bay within sight of each other.\n\nThe shore platform at the cliff foot is both product and protector. As the cliff retreats, it leaves a gently sloping rock surface across which waves lose energy before reaching the toe. Wider platforms dissipate more energy, which can slow further retreat. Davidson-Arnott's treatment of coastal processes emphasises this feedback between platform width, water depth and wave attenuation [4]. Sea-level rise works against the feedback by deepening water over the platform and allowing larger waves to reach the toe more often.\n\nBeaches play a similar protective role where sediment is available. A wide, high beach absorbs wave energy and buries the cliff toe, sometimes for years. Storms that strip the beach expose the toe and trigger a pulse of retreat. Hampton and Griggs documented how cliff erosion in California responds to this alternation of beach protection and exposure, together with groundwater and seismic triggers [5]. A retreat rate measured during a beach-rich decade may badly understate the rate during a beach-poor one.\n\nGroundwater is the quiet accomplice. Rain infiltrating the clifftop raises pore pressures, adds weight, and lubricates failure planes, especially in clay-rich cliffs. Many large falls follow wet winters rather than the largest waves. Carter's account of coastal environments integrates these terrestrial and marine processes, warning against attributing every fall to the storm that happened to precede it [6]. Drainage management on the clifftop is therefore part of cliff management, a point setback policy often misses.\n\nWeathering prepares material between falls. Salt crystallisation, wetting and drying, frost action and biological boring weaken the cliff face and the platform. Woodroffe placed these micro-processes within the longer evolution of coasts, where form reflects the cumulative balance of erosion, deposition and sea-level change [7]. On soft cliffs, weathering alone can produce a steady rain of small debris that amounts to significant retreat even without dramatic collapses.\n\nSediment released by retreat feeds neighbouring shores. Cliff erosion is a source of beach material for downdrift bays, so defending one section can starve another. Haslett's coastal systems perspective stresses these linkages between cliff, beach and nearshore sediment budgets [8]. Setback, unlike a sea wall, preserves the sediment supply because the cliff continues to retreat naturally. That advantage counts in favour of setback wherever land availability permits it.\n\nEpisodicity follows from the mechanics. Toe erosion undercuts, cracks open behind the crest, and the eventual fall removes in minutes what preparation took years to arrange. The size of a single fall relates to cliff height, joint geometry and the depth of undercutting. Tall cliffs in jointed rock can shed blocks many metres deep, while low soft cliffs slump in smaller increments. Any allowance for episodic loss should therefore scale with cliff character, not merely with the mean rate [1][5].\n\nSea-level rise and storminess shift the baseline. Vousdoukas and colleagues projected widespread sandy shoreline retreat under climate change, driven by sea-level rise and changing wave conditions [9]. Rocky cliffs respond more slowly than sand, but the direction is the same: higher water at the toe, more frequent attack, and thinner protective beaches. Nicholls and colleagues showed how subsidence and relative sea-level change compound coastal flood and erosion exposure in many deltas and lowlands [10]. A historical cliff rate is thus a starting point, not a ceiling, for future planning.\n\nThe Intergovernmental Panel on Climate Change concluded that coastal hazards will intensify through the twenty-first century even under strong mitigation, because sea level continues rising for centuries [11]. For setback policy the implication is asymmetric risk. Overestimating future retreat wastes some land; underestimating it strands assets in a hazard zone that becomes progressively more expensive to defend or abandon. Screening calculations should reflect that asymmetry by testing faster future rates, not only repeating the historical mean.\n\nCliff height modulates hazard in a way rate alone misses. A low cliff retreating quickly threatens land but rarely life, because falls are small and the edge is visible. A tall cliff retreating slowly can kill without warning when a large block detaches above a beach or path. Setback for buildings addresses land loss; exclusion zones at the toe and crest address life safety. Both belong in coastal policy, and confusing them produces either excessive land sterilisation or inadequate public protection [5].\n\nAspect and fetch create further variety. Cliffs facing prevailing storm tracks receive direct wave attack, while those in the lee of headlands or offshore banks are sheltered. Longshore variation in platform width, beach volume and rock type can change retreat rates severalfold within one bay. Bird's insistence on local control is thus not a counsel of despair for general frameworks [3]. It is an instruction to apply the framework section by section, with local inputs, rather than to publish one number for a whole coastline.\n\nOffshore bathymetry quietly governs how much wave energy survives to the toe. Shallow banks and reefs force breaking far from the cliff, dissipating energy that would otherwise quarry the base. Deep water close inshore lets large waves arrive unbroken. Two cliffs with identical rock and identical offshore climate can therefore retreat at different rates because their nearshore profiles differ. Charted depth contours, often ignored in setback debates, belong in the evidence pack alongside historical rates [4].\n"
+    },
+    {
+      "title": "Method",
+      "text": "The analysis is a deterministic screening calculation over a stated parameter grid. It uses no proprietary data and no hidden calibration. Inputs are quantities that can be obtained from published retreat rates, map comparison or field survey. Outputs follow from multiplication and addition. That simplicity is deliberate: a planner who disputes an input can substitute a local value and immediately see the consequence for the setback line.\n\nRetreat rate, written R, is the mean horizontal landward movement of the cliff edge or toe, in metres per year, over a stated historical window. The grid spans 0.05 to 2 metres per year. The slow end represents hard-rock cliffs where change is barely measurable over a human lifetime. The fast end represents soft clay or sand cliffs where a field can lose a tractor width within a decade. Rates above 2 metres per year occur but usually trigger site-specific study rather than screening.\n\nPlanning horizon, written T, takes values of 30, 50 and 100 years. Thirty years approximates a mortgage or a road maintenance cycle. Fifty years approximates the design life of housing and local infrastructure. One hundred years approximates the horizon for settlements, heritage assets and irreversible land-use decisions. Choosing the horizon is a policy act, not a scientific measurement, and the method keeps it visible instead of burying it inside a single recommended distance.\n\nMean land consumption equals R multiplied by T. Episodic allowance, written E, is then added to represent the depth of a plausible single fall or a cluster of falls arriving ahead of the mean schedule. The tables use 5 metres for slower cliffs and 10 metres for faster ones, reflecting the larger failure blocks typical of actively retreating sections. These allowances are illustrative screening values. A site study should replace them with evidence from local fall history, cliff height and joint geometry [1][5].\n\nTotal setback, S, therefore equals R times T plus E. The formula is intentionally additive rather than probabilistic. A full risk analysis would model fall size and timing as distributions and choose a setback for a stated exceedance probability. Screening has a different job: to show, with auditable arithmetic, how rate, horizon and episodicity combine, and to identify sections where the answer is so large or so uncertain that detailed study is unavoidable.\n\nWave power provides the explanatory comparison. For deep-water waves, power per metre of crest is approximately 0.49 times breaker height squared times wave period, in kilowatts per metre when height is in metres and period in seconds. The analysis holds period at 8 seconds and varies height from 0.5 to 3 metres. Because height enters as a square, modest differences in exposure produce large differences in energy available for toe erosion and debris removal [4].\n\nMeasurement protocol matters. Retreat rates should state whether they track the cliff top edge, the toe, or a vegetation line, because those markers move differently. Top-edge rates suit setback for buildings; toe rates suit process studies. Historical windows should span several decades where possible, so that episodic falls average into the rate rather than dominating or escaping it. Imagery must be orthorectified and tide state noted, since a high-tide waterline can masquerade as erosion.\n\nSensitivity checks accompany the main grid. The first doubles the historical rate to represent accelerated attack under sea-level rise [9][11]. The second removes the episodic allowance to show how much of the setback it contributes. The third shortens the horizon to expose how much apparent safety is borrowed from a short planning window. Each check is reported as a change in metres, the unit in which land is actually withheld or risked.\n\nExclusion criteria are plain. The framework does not design sea defences, predict individual fall dates, or replace geotechnical investigation where lives or major assets are at stake. It excludes cliffs whose retreat is dominated by deep-seated landsliding with headscarps far inland, because a simple edge rate cannot capture that geometry. It also excludes artificial cliffs, quarries and reclaimed edges whose behaviour reflects engineering rather than coastal processes.\n\nA worked miniature illustrates the protocol. Suppose map comparison gives 18 metres of top-edge retreat over 60 years, a mean rate of 0.3 metres per year. For housing with a fifty-year horizon, mean consumption is 15 metres. Local fall records show single events up to 6 metres deep, so the allowance is set at 6 rather than the illustrative 5. The screening setback is therefore 21 metres, and the calculation can be audited line by line by any resident who doubts it.\n\nUncertainty enters as intervals. Rate uncertainty reflects survey error and window choice; allowance uncertainty reflects the short fall record; horizon is chosen, not measured. Reporting setback as a range across plausible rates, for the chosen horizon, keeps those sources distinct. A council can then decide how much precaution to buy, instead of receiving a single line whose hidden assumptions it cannot interrogate.\n\nA second miniature shows the allowance logic. A tall jointed cliff retreating at only 0.08 metres per year might still shed 12 metre blocks, so its fifty-year setback is 4 metres of mean consumption plus a 12 metre allowance, totalling 16 metres. A low soft cliff retreating at 0.6 metres per year with 3 metre slumps needs 30 plus 3, totalling 33 metres. The slower cliff needs half the land but far more than its rate alone suggests, which is exactly the insight the additive formula preserves.\n"
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The setback grid delivers its first lesson immediately: horizon dominates quiet cliffs. At 0.05 metres per year, mean consumption is only 1.5 metres over thirty years, 2.5 over fifty and 5 over a century. Adding the 5 metre episodic allowance gives setbacks of 6.5, 7.5 and 10 metres. Even the slowest cliff in the grid therefore needs a double-digit setback for century-scale decisions, mostly because one fall can take what the mean rate needs a hundred years to consume [1][2].\n\nAt 0.1 metres per year the picture remains modest but no longer trivial. Mean consumption reaches 3, 5 and 10 metres across the three horizons, and setbacks with allowance become 8, 10 and 15 metres. A garden, a coast path or a minor road can absorb such distances with planning. A house placed 8 metres from the edge, however, has effectively bet on the thirty-year horizon and on no large fall arriving early. The grid makes that bet explicit.\n\nModerate rates change the land budget fundamentally. At 0.25 metres per year, fifty years consume 12.5 metres and the setback with allowance is 17.5 metres; a century consumes 25 metres and needs 30 metres of setback. At 0.5 metres per year, the fifty-year setback rises to 35 metres and the century setback to 60 metres. These are no longer margins around a building plot. They are strips of land wider than many coastal fields, and they force a choice between relocation, defence and acceptance of loss.\n\nFast cliffs remove any ambiguity. At 1 metre per year, setbacks reach 40 metres over thirty years, 60 over fifty and 110 over a century. At 2 metres per year they reach 70, 110 and 210 metres. No ordinary building should be newly placed inside such zones, and existing settlements inside them face a managed-retreat conversation whether or not anyone wishes to start it. The arithmetic does not make that conversation easy, but it prevents it from being postponed by vague language about erosion being slow.\n\nThe episodic allowance contributes most where rates are slowest, which is precisely where complacency is likeliest. For the 0.05 metre cliff over fifty years, the allowance is twice the mean consumption. For the 2 metre cliff over the same horizon, it is a tenth of the total. Policy that ignores episodicity therefore errs most on apparently safe coasts. Hampton and Griggs' documentation of infrequent large failures supports treating the allowance as a core component rather than a safety garnish [5].\n\nWave power explains why neighbouring sections can sit in different rows of the grid. At an 8 second period, a 0.5 metre breaker delivers about 0.98 kilowatts per metre. A 1 metre breaker delivers 3.92, a 1.5 metre breaker 8.82, a 2 metre breaker 15.68 and a 3 metre breaker 35.28 kilowatts per metre. The largest breaker thus carries roughly thirty-six times the power of the smallest. A headland intercepting ocean swell and a bay sheltered behind it inhabit different energy worlds, and their setbacks should differ accordingly [4].\n\nRock resistance then filters that energy. Sunamura and Trenhaile both emphasised that identical wave attack produces very different retreat depending on strength and structure [1][2]. A hard cliff under high wave power may retreat at the slow end of the grid while shedding rare large blocks, demanding a generous episodic allowance. A soft cliff under modest waves may retreat steadily at a moderate rate with smaller individual falls. Rate and allowance must therefore be chosen as a pair informed by lithology, not copied independently from a table.\n\nBeach protection introduces time variation that a single rate conceals. A section fronted by a wide beach may show near-zero retreat for a decade, then lose several metres when storms strip the sediment. Carter and Haslett both placed such alternation within the wider sediment system [6][8]. The screening response is to prefer long historical windows and to ask where the beach sediment comes from. If the beach depends on cliff erosion updrift, defending that cliff to protect property may export erosion to the section being assessed.\n\nSensitivity to accelerated retreat is sobering. Doubling a 0.25 metre rate to 0.5 metres per year raises the fifty-year setback from 17.5 to 35 metres. Doubling a 0.5 metre rate raises it from 35 to 60 metres. Vousdoukas and colleagues' projections of shoreline change under climate forcing, and the IPCC assessment of intensifying coastal hazards, both argue for testing such acceleration rather than assuming stationarity [9][11]. A setback line drawn from history alone is a line drawn for a climate that no longer exists.\n\nRemoving the allowance shows the opposite temptation. Without it, the fifty-year setback at 0.25 metres per year falls from 17.5 to 12.5 metres, releasing 5 metres of developable land. That release is purchased by assuming falls arrive exactly on schedule. Given the mechanics of undercutting and collapse, the assumption is indefensible for housing, though it might be acceptable for a movable asset such as a seasonal kiosk or a path that can be rerouted. Asset mobility, in other words, should modulate the allowance.\n\nHorizon choice is equally consequential and equally political. Shortening the horizon from fifty to thirty years at 0.5 metres per year cuts the setback from 35 to 25 metres. Nothing about the cliff changed; only the decision window shrank. Presenting all three horizons side by side exposes that manoeuvre. Nicholls and colleagues' work on compounding coastal exposure reinforces the case for long horizons where settlement patterns lock in risk for generations [10].\n\nMonitoring design follows from the grid. Slow cliffs need precise periodic survey, because annual change hides inside measurement error while a single fall matters. Fast cliffs need frequent imagery and post-storm inspection, because the edge moves visibly and paths or fences may need moving each year. In both cases, recording fall size and date builds the local evidence that replaces the illustrative allowance with a measured one. Bird's emphasis on local control implies that such records, accumulated section by section, are the real foundation of setback policy [3].\n\nDefence interaction deserves explicit mention. A sea wall at the toe can halt retreat locally, but it also cuts sediment supply, may increase scour, and commits future generations to maintenance. Setback preserves natural sediment feed and avoids that commitment, at the cost of land. Woodroffe's long view of coastal evolution suggests that coasts defended everywhere eventually lose the beaches that made them attractive [7]. The screening grid cannot settle that value judgement, but it prices the land that the natural option requires.\n\nCommunication is the final result. A setback expressed as rate, horizon and allowance can be challenged component by component: dispute the rate with better survey, dispute the horizon as a policy choice, dispute the allowance with fall history. A single unexplained line on a planning map invites only acceptance or rejection. Davidson-Arnott's process-based approach supports the component presentation, because each term corresponds to a physical or social mechanism that audiences can grasp [4].\n\nLimitations remain clear. The grid assumes a roughly linear coast, a definable cliff edge, and retreat that a mean rate plus allowance can summarise. It does not model deep-seated landslides, cliff-top drainage failures far behind the edge, or the feedbacks of defence works. It treats future acceleration as a sensitivity test rather than a forecast. Those limits define the boundary between screening and site investigation, and crossing that boundary should be a deliberate, funded decision.\n\nConsider how the grid treats heritage and lifeline infrastructure. A lighthouse, a coast road with no inland alternative, or a sewage outfall cannot simply observe a setback; each needs a relocation trigger tied to remaining distance. The grid supplies that trigger by converting distance into years at the measured rate. When remaining life falls inside the lead time for design, funding and construction, the project must start. Framing the decision that way avoids both premature abandonment and crisis engineering after a fall.\n\nAgricultural land sits at the opposite pole. Fields can be cropped until close to the edge, fences moved annually, and losses absorbed as a cost of coastal farming. Applying housing setbacks to farmland would sterilise productive soil unnecessarily. The allowance component, in particular, can shrink for assets that are movable or whose loss is tolerable. Setback policy should therefore be asset-specific, using one physical grid but several tolerance classes.\n\nThe interaction with beach nourishment also deserves scrutiny. Importing sediment to widen a beach protects the toe and can pause retreat, but the sediment must be replaced as it disperses, and the source site bears its own impacts. Haslett's systems view warns that nourishment relocates rather than abolishes the sediment deficit [8]. A setback calculation that assumes permanent nourishment without secured funding is optimistic in a way the grid can expose by testing the un-nourished rate alongside.\n\nPublic access complicates the politics in a productive way. Coast paths are among the most loved features of cliff landscapes, and their users notice retreat quickly. Rerouting a path inland by agreement, before a fall forces closure, preserves access and builds public understanding of coastal change. The grid's thirty-year band is a natural planning unit for such rerouting, matching the horizon over which access authorities can negotiate with landowners.\n\nFinally, the numbers discipline a common rhetorical move. Claims that erosion is negligible usually cite a slow rate without a horizon, while claims of catastrophe cite a large fall without a rate. The grid forces both into one sentence: this rate, over this horizon, plus this allowance, equals this distance. Debates conducted in that form can be settled with evidence. Debates conducted with adjectives cannot.\n\nInternational comparison underlines the range. Soft-cliff coasts in eastern England, clay cliffs on the Baltic, and rapidly wasting sections of the North American Pacific coast all sit in the faster rows of the grid, while granitic and limestone coasts of Atlantic Europe and southern Australia sit in the slower rows. The framework travels because its inputs are local; the conclusions differ because the inputs do. That portability is what a screening tool should offer a discipline that works everywhere.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to translate cliff retreat rates into defensible setback distances for buildings, roads and paths on eroding coasts. The method combined a rate-times-horizon calculation with an episodic-fall allowance and a wave-energy comparison across stated ranges of retreat rate, planning horizon and breaker height. Mean retreat by itself understates the land required, since five decades at a quarter-metre yearly pace take 12.5 metres before any fall allowance lifts the prudent line to 17.5 metres.\n\nFaster cliffs demand land budgets of a different order. At 1 metre per year the fifty-year setback reaches 60 metres, and at 2 metres per year even a thirty-year horizon needs 70 metres. Wave power rising with the square of breaker height helps explain why neighbouring sections retreat so differently, while rock resistance, beach protection and groundwater decide how that energy converts into land loss.\n\nThe findings also show where simple arithmetic must be handled with care. Historical rates embed past climate and past beach conditions. Episodic falls punish setbacks built on the mean alone, especially on slow cliffs where complacency is likeliest. Horizon choice is a policy decision that can quietly halve or double the land withheld.\n\nTherefore, pace of retreat, decision horizon and fall allowance jointly provide an open screening tool for setback choices. The framework helps geographers and planners compare cliff sections consistently, price the land that safety requires, and identify where site-specific geotechnical investigation is unavoidable. Used within its stated limits, it replaces vague reassurance with challengeable numbers.\n\nFuture work should replace illustrative allowances with measured fall-size distributions from local records, and test accelerated rates against the sea-level scenarios now available. Until then, the grid stands as a disciplined first look at a moving boundary. Cliffs will keep retreating on their own schedule; planning succeeds when it budgets land for that schedule honestly, including the falls that arrive ahead of time.\n\nThe framework also clarifies what to measure next. Long-window top-edge rates, local fall-size records, beach volume history and clifftop drainage condition each refine one component of the calculation. None requires exotic technology; all reward consistent record-keeping section by section.\n\nFor planners, the practical output is a set of horizon bands rather than a single line, letting housing, farmland, paths and lifeline infrastructure each adopt the tolerance that fits its value and mobility. For residents, the output is an auditable explanation of why a line falls where it does. That explainability is not decoration; it is what allows difficult land-use decisions to survive public scrutiny.\n\nNo screening arithmetic replaces geotechnical investigation where lives or major assets are at stake. What it replaces is guesswork dressed as certainty. A geographer who reports rate, horizon, allowance and wave exposure has given decision makers the structure of the problem in numbers they can challenge, and that challengeable clarity is the contribution claimed here.\n\nA last word concerns timing. Setback decisions are cheapest before development pressure arrives and hardest after assets stand near the edge. Applying the grid early, while land is still farmland or open coast, preserves options that later money cannot buy back. The moving boundary rewards those who measure it soonest.\n\n\nReaders applying the grid should begin with the longest reliable rate, the horizon that matches the asset, and the largest credible single fall, then test faster future rates before fixing any line. That order of operations, evidence first and precaution explicit, is the practical legacy this analysis aims to leave on eroding coasts everywhere.\n The arithmetic is simple; the discipline lies in refusing to omit any of its three terms when land, safety and money are being decided together under uncertainty about the next storm season."
+    }
+  ],
+  "slug": "cliff-retreat-rate-setback-distance-planning-horizon-episodic-fall-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Setback distance in metres by retreat rate and planning horizon, including episodic allowance",
+      "rows": [
+        [
+          "Retreat rate (m/yr)",
+          "30 years",
+          "50 years",
+          "100 years"
+        ],
+        [
+          "0.05",
+          "6.5",
+          "7.5",
+          "10.0"
+        ],
+        [
+          "0.10",
+          "8.0",
+          "10.0",
+          "15.0"
+        ],
+        [
+          "0.25",
+          "12.5",
+          "17.5",
+          "30.0"
+        ],
+        [
+          "0.50",
+          "25.0",
+          "35.0",
+          "60.0"
+        ],
+        [
+          "1.00",
+          "40.0",
+          "60.0",
+          "110.0"
+        ],
+        [
+          "2.00",
+          "70.0",
+          "110.0",
+          "210.0"
+        ]
+      ],
+      "source": "Author screening calculation, S = R x T + E, with E = 5 m below 0.5 m/yr and 10 m at or above"
+    },
+    {
+      "caption": "Table 2. Wave power per metre of crest at 8 second period by breaker height",
+      "rows": [
+        [
+          "Breaker height (m)",
+          "Wave power (kW/m)"
+        ],
+        [
+          "0.5",
+          "0.98"
+        ],
+        [
+          "1.0",
+          "3.92"
+        ],
+        [
+          "1.5",
+          "8.82"
+        ],
+        [
+          "2.0",
+          "15.68"
+        ],
+        [
+          "3.0",
+          "35.28"
+        ]
+      ],
+      "source": "Author calculation, P = 0.49 H squared T, deep-water approximation"
+    }
+  ],
+  "title": "How far back is far enough: cliff retreat rate, planning horizon and episodic fall allowance in coastal setback"
+}
