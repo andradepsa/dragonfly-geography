@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "niger-inland-delta-pastoral-fisheries",
-      "title": "Niger Inland Delta: Pastoral Mobility and Floodplain Fisheries",
+      "slug": "orinoco-llanos-seasonal-savanna",
+      "title": "Orinoco Llanos Seasonal Savanna and the Geography of Wet-Dry Extremes",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,36 +10,36 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:45:19Z",
       "published_long": "24 December 2026, 21:45 UTC (GMT)",
-      "abstract": "This article examines the inland delta of seasonal lakes and grasslands of the Inner Niger Delta of Mali, where bourgou grasslands, rice fields and fishing camps following the flood. Its aim is to assess how transhumant pastoralism can persist under the combined pressure of upstream dams reducing flood and drought and conflict, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for floodplain rice and fish and migratory bird habitat. Formal protection alone is insufficient. Outcomes depend on combining flood-based resource agreements with dam release coordination, sustained over ecological timescales and judged by maximum flood area and fish landings. The central tension is that every livelihood here is scheduled by one flood. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which shrinking flood extent gives way to farmer-herder conflict. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the seasonally inundated tropical savanna of the Llanos of Venezuela and Colombia, where grasslands alternating between sheet flooding and cracked dry-season soils. Its aim is to assess how wetland bird and fish habitat can persist under the combined pressure of oil and agroindustrial expansion and drainage of esteros, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for extensive livestock livelihoods and flood storage for the Orinoco. Formal protection alone is insufficient. Outcomes depend on combining esteros protection in ranch plans with prescribed early burning, sustained over ecological timescales and judged by wetland extent in dry season and bird counts. The central tension is that the landscape is too wet and too dry in the same year. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which wetland drainage and fragmentation gives way to dry-season water scarcity for wildlife. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "inland delta of seasonal lakes and grasslands",
-        "the inner niger delta of mali",
+        "seasonally inundated tropical savanna",
+        "the llanos of venezuela and colombia",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "maximum flood area"
+        "wetland extent in dry season"
       ],
-      "code": "UowcYkjpcJs7"
+      "code": "JYSUPS7caZTC"
     }
   ],
   "rejected": [
     {
-      "file": "geography-regionalisation-landscape-extension-programmes-challenges-and-responses-115.json",
+      "file": "pamir-high-pasture-transhumance.json",
       "reasons": [
-        "title too similar to published 'geography-coastlines-landscape-online-courses-challenges-and-responses-107' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'challenges', 'in', 'landscape', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'geography-coastlines-landscape-online-courses-challenges-and-responses-107' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'pastoral-transhumance-passes-and-sheep-bells-in-pyrenean-high-pastures' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pastures']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pamir']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-regionalisation-landscape-extension-programmes-challenges-and-responses-115 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'geography-coastlines-landscape-online-courses-challenges-and-responses-107' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'challenges', 'in', 'landscape', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'geography-coastlines-landscape-online-courses-challenges-and-responses-107' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pamir-high-pasture-transhumance | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pastoral-transhumance-passes-and-sheep-bells-in-pyrenean-high-pastures' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pastures']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pamir']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90722,
+  "batch_inbox_bytes": 84835,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UowcYkjpcJs7"
+    "Dragonfly-JYSUPS7caZTC"
   ]
 }
