@@ -1,36 +1,56 @@
 {
   "approved": [
     {
-      "slug": "altai-mountain-steppe-nomadism",
-      "title": "Altai Mountain Steppe and Nomadic Pastoral Geographies",
+      "slug": "mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients",
+      "title": "Mountain guides mark avalanche slopes on laminated cards for winter clients",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:45:19Z",
-      "published_long": "24 December 2026, 21:45 UTC (GMT)",
-      "abstract": "This article examines the mountain steppe pastoral landscape of the Altai Mountains of Mongolia, Russia and Kazakhstan, where larch forests, steppe valleys and eagle-hunting Kazakh communities. Its aim is to assess how nomadic pastoral culture can persist under the combined pressure of mining expansion and pasture fragmentation, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for snow leopard and argali habitat and river headwaters. Formal protection alone is insufficient. Outcomes depend on combining community pasture management with mining exclusion zones, sustained over ecological timescales and judged by livestock survival and pasture biomass. The central tension is that nomadism persists where fences would fail. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which winter livestock losses gives way to pasture degradation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-26T03:20:00Z",
+      "published_long": "26 December 2026, 03:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how mountain guides mark avalanche slopes on laminated cards for winter clients. The method reviews research on cartography, snow science and guided decision making, then reads declared composite guiding scenes across one winter season. The result shows that a laminated card is not a simplified copy of an official hazard bulletin. Evidence shows that guides, clients, hut keepers and rescue teams negotiate slope angle, aspect, wind loading and escape terrain through grease pencil marks, arrows and remembered accidents. The conclusion is that avalanche safety is produced in translation between forecast, terrain and group ability. Therefore the article contributes a novel reading of laminated cards as working maps. It concludes that when digital forecasts replace local annotation without discussion, clients may follow colours rather than terrain. The review also compares bulletin maps, guide cards and phone applications, showing why each format distributes attention, doubt, authority and responsibility differently across winter mountains.",
       "keywords": [
-        "mountain steppe pastoral landscape",
-        "the altai mountains of mongolia",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "livestock survival"
+        "mountain guides",
+        "avalanche slopes",
+        "laminated cards",
+        "winter clients",
+        "risk mapping"
       ],
-      "code": "3BF4aW3wb626"
+      "code": "H9Ut2teEBUwL"
+    },
+    {
+      "slug": "seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise",
+      "title": "Seasonal orchard workers queue for buses outside a rural hiring hall at sunrise",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:22:00Z",
+      "published_long": "26 December 2026, 03:22 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how seasonal orchard workers queue for buses outside a rural hiring hall at sunrise. The method reviews research on labour migration, agricultural labour markets and mobility, then reads declared composite hiring scenes across one harvest season. The result shows that a sunrise queue is not a passive crowd waiting for transport. Evidence shows that workers, contractors, drivers, growers and hall clerks negotiate wages, housing, skill, language and return journeys through lists, wristbands, phone messages and remembered seasons. The conclusion is that population flows are organised at small thresholds long before borders or statistics record them. Therefore the article contributes a novel reading of the hiring hall queue as a geographical institution. It concludes that when policy counts migrants only at national scale, it misses the daily sorting that decides who eats, earns and returns. The review also compares hiring halls, informal roadside pickup and digital labour platforms, showing why each setting distributes risk, dignity and bargaining power differently across harvest regions.",
+      "keywords": [
+        "seasonal orchard workers",
+        "rural hiring hall",
+        "labour migration",
+        "harvest buses",
+        "population flows"
+      ],
+      "code": "dEN86P9GnVt9"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42503,
+  "batch_inbox_bytes": 95225,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3BF4aW3wb626"
+    "Dragonfly-H9Ut2teEBUwL",
+    "Dragonfly-dEN86P9GnVt9"
   ]
 }
