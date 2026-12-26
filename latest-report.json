@@ -1,8 +1,28 @@
 {
   "approved": [
     {
-      "slug": "irrigation-well-spacing-interference-drawdown-alluvial-aquifer-geography",
-      "title": "Neighbours in the cone: irrigation well spacing, interference drawdown and alluvial aquifer management",
+      "slug": "atoll-freshwater-lens-thickness-island-width-recharge-pumping-geography",
+      "title": "Fresh water floating on the sea: atoll lens thickness, island width, recharge and pumping limits",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:31:00Z",
+      "published_long": "26 December 2026, 16:31 UTC (GMT)",
+      "abstract": "Objective: To explain how thick the freshwater lens beneath an atoll island can be, and how island width, rainfall recharge, aquifer permeability and pumping control that thickness. Method: This review and transparent scenario analysis combines atoll hydrogeology with a reproducible Dupuit and Ghyben-Herzberg strip-island model, in which maximum lens thickness scales with island width and with the square root of recharge divided by hydraulic conductivity. Results: At recharge of 1 millimetre per day and conductivity of 25 metres per day, maximum thickness rises from about 2.9 metres on a 200-metre-wide island to 11.5 metres at 800 metres and 17.2 metres at 1,200 metres, while halving recharge in drought thins the lens by about 29 percent. Findings show that narrow islands hold fragile lenses in which modest pumping can draw salt water upward into wells. Conclusion: Lens thickness is a geographic survival variable for atoll communities. Protecting it requires managing island width and land cover, recharge areas, pumping rates and drought storage together, with lens monitoring treated as essential infrastructure rather than occasional research.",
+      "keywords": [
+        "atoll freshwater lens",
+        "Ghyben-Herzberg",
+        "island width",
+        "groundwater recharge",
+        "seawater intrusion"
+      ],
+      "code": "HtXLBum3ZL28"
+    },
+    {
+      "slug": "riparian-buffer-width-groundwater-nitrate-removal-residence-time-geography",
+      "title": "Width is not treatment: riparian buffer width, groundwater residence time and nitrate removal",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "research",
@@ -10,50 +30,28 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T16:21:00Z",
       "published_long": "26 December 2026, 16:21 UTC (GMT)",
-      "abstract": "Objective: To estimate how irrigation well spacing affects interference drawdown in an alluvial aquifer when neighbouring wells pump through a dry season. Method: A transparent scenario model used the Cooper-Jacob approximation and superposition for a well pumping 1,200 cubic metres per day for 90 days, with transmissivity of 600 square metres per day and storativity of 0.12. Spacings from 100 to 800 metres and transmissivities from 200 to 1,500 square metres per day were compared. Result: Two neighbours at 200 metres added about 1.03 metres of interference drawdown, at 400 metres about 0.59 metres and at 800 metres about 0.15 metres. Keeping interference below 0.5 metres required roughly 460 metres in the central case. Conclusion: Therefore, well spacing should be set from transmissivity, pumping rate, season length and an explicit interference allowance, not from a fixed distance. The contribution is a new framework for spacing, scheduling and licensing wells as one connected aquifer system.",
+      "abstract": "Objective: To estimate how wide a riparian buffer must be for groundwater nitrate removal when residence time, rather than width alone, controls denitrification. Method: A transparent scenario model converted buffer width into groundwater travel time using hydraulic conductivity, gradient and porosity, then applied first-order nitrate decay across widths from 5 to 60 metres. Three sediment conductivities and a deep bypass flow path were compared. Result: In the central case, 90 percent removal required about 20 metres, while a coarse sediment required about 61 metres and a fine sediment only about 5 metres. A 20 percent bypass capped removal at 80 percent at any width. Conclusion: Therefore, riparian buffer width should be prescribed from measured groundwater velocity and flow-path depth, not from a universal distance. Width protects water quality only where nitrate-bearing groundwater actually spends enough time in carbon-rich, saturated riparian soil. The study therefore offers a new framework for variable-width design, source control and honest nitrate accounting in agricultural catchments facing different sediments, gradients, drainage systems and land constraints.",
       "keywords": [
-        "well spacing",
-        "interference drawdown",
-        "alluvial aquifer",
-        "irrigation wells",
-        "transmissivity",
-        "superposition"
+        "riparian buffer",
+        "groundwater nitrate",
+        "residence time",
+        "denitrification",
+        "buffer width",
+        "flow path"
       ],
-      "code": "fiylAHWswn3U"
+      "code": "HCeUCYDIjHjV"
     }
   ],
-  "rejected": [
-    {
-      "file": "air-pollution-caspian-lowlands-air-quality-regulation.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'air-pollution-exposure-environmental-justice' title 'Air Pollution Exposure and Environmental Justice Mapping' (title word overlap 50%/23%, must be under 40%; shared words: ['air', 'exposure', 'pollution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: air-pollution-caspian-lowlands-air-quality-regulation | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'air-pollution-exposure-environmental-justice' title 'Air Pollution Exposure and Environmental Justice Mapping' (title word overlap 50%/23%, must be under 40%; shared words: ['air', 'exposure', 'pollution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "contour-bund-spacing-slope-runoff-soil-loss-semiarid-cropland-geography.json",
-      "reasons": [
-        "theme already published or too similar to published 'one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography' title 'One Low Breach Drains the Hillside: Contour Bund Continuity, Storm Runoff and Soil Loss' (title word overlap 42%/24%, must be under 40%; shared words: ['bund', 'contour', 'loss', 'runoff', 'soil']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: contour-bund-spacing-slope-runoff-soil-loss-semiarid-cropland-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography' title 'One Low Breach Drains the Hillside: Contour Bund Continuity, Storm Runoff and Soil Loss' (title word overlap 42%/24%, must be under 40%; shared words: ['bund', 'contour', 'loss', 'runoff', 'soil']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "peatland-rewetting-and-carbon-accounting-in-the-irish-midlands.json",
-      "reasons": [
-        "theme already published or too similar to published 'peatland-carbon-northern-wetlands' title 'Peatland Carbon Storage in Northern Wetlands' (title word overlap 40%/22%, must be under 40%; shared words: ['carbon', 'peatland']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: peatland-rewetting-and-carbon-accounting-in-the-irish-midlands | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'peatland-carbon-northern-wetlands' title 'Peatland Carbon Storage in Northern Wetlands' (title word overlap 40%/22%, must be under 40%; shared words: ['carbon', 'peatland']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 182219,
+  "batch_inbox_bytes": 86768,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-fiylAHWswn3U"
+    "Dragonfly-HtXLBum3ZL28",
+    "Dragonfly-HCeUCYDIjHjV"
   ]
 }
