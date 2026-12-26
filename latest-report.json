@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "venice-lagoon-subsidence-tourism",
-      "title": "Venice Lagoon Subsidence, Flooding and the Geography of Mass Tourism",
+      "slug": "zurich-lake-urban-waterfront",
+      "title": "Zurich Lake Waterfront, Housing Pressure and a Financial City by Water",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the tidal lagoon city on subsiding islands of the Venetian lagoon and historic centre in Italy, where canals, salt marshes and movable MOSE barriers facing acqua alta across stone pavements. Its aim is to assess how world heritage fabric can persist under the combined pressure of relative sea-level rise from subsidence and ocean warming and cruise and day-visitor pressure, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for lagoon fisheries and salt marsh carbon and resident everyday life. Formal protection alone is insufficient. Outcomes depend on combining MOSE operation with marsh restoration with visitor management and housing protection, sustained over ecological timescales and judged by flood frequency, marsh area and resident population change. The central tension is that saving the stones while losing the residents would preserve a stage set, not a city. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which more frequent flooding of ground floors gives way to marsh erosion and channel deepening. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the lake-end financial city with protected waterfront of Zurich at the northern end of Lake Zurich in Switzerland, where lake promenades, bathing places and housing estates climbing wooded hills. Its aim is to assess how swimmable lake water can persist under the combined pressure of housing unaffordability and displacement and lake water quality under recreation pressure, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for compact transit city and hillside forest recreation. Formal protection alone is insufficient. Outcomes depend on combining affordable housing quotas and densification near stations with lake protection and wastewater treatment, sustained over ecological timescales and judged by rent levels, lake water quality and commuting distances. The central tension is that clean water and good transit make the city desirable enough to exclude its own workers. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which residents priced out to distant suburbs gives way to algal and micro-pollutant risks. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "tidal lagoon city on subsiding islands",
-        "the venetian lagoon and historic centre in italy",
+        "lake-end financial city with protected waterfront",
+        "zurich at the northern end of lake zurich in switzerland",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "flood frequency, marsh area"
+        "rent levels, lake water quality"
       ],
-      "code": "TawkiGknyCYq"
+      "code": "Z1w8e9THKIC6"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42591,
+  "batch_inbox_bytes": 42495,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TawkiGknyCYq"
+    "Dragonfly-Z1w8e9THKIC6"
   ]
 }
