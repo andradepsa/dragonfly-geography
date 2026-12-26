@@ -1,72 +1,58 @@
 {
   "approved": [
     {
-      "slug": "transitional-justice-memorials-and-urban-space-in-belfast",
-      "title": "Transitional Justice Memorials and Urban Space in Belfast",
+      "slug": "irrigation-canal-rotation-scheduling-tail-end-water-equity-geography",
+      "title": "Last in line, first in turn: canal rotation scheduling and tail-end water equity",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:00:00Z",
-      "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine transitional Justice Memorials and Urban Space in Belfast and to explain how murals, memorial gardens and peace walls marking contested territory in everyday streets shapes life in interface areas of Belfast. The method is a structured review and analysis combining published evidence, field-oriented indicators such as catch per unit effort and waiting time, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that memorial inventories, interface gate opening hours and tour routes provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that tourism framing of conflict against residents living beside the walls, while resident-led decisions on wall removal sequencing and memorial care offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on stewardship, gap and privatisation by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "published_at": "2026-12-26T13:11:23Z",
+      "published_long": "26 December 2026, 13:11 UTC (GMT)",
+      "abstract": "Objective: To compare irrigation canal schedules by the equity of water actually delivered to head, middle, and tail farms. Method: A twelve kilometre canal losing 2.2 percent of flow per kilometre supplied three equal-entitlement zones. Five schedules were modelled: head-first continuous supply, proportional gates without loss compensation, equal timed rotation, tail-first rotation, and telemetry-based loss-compensated delivery. Result: Head-first supply delivered 42, 33, and 18 units to the three zones, a minimum-to-maximum ratio of 0.43. Proportional gates improved the ratio to 0.82 but still left the tail short, because equal releases at the head become unequal deliveries after conveyance loss. Equal timed rotation reached 0.90, tail-first rotation 0.93, and loss-compensated telemetry 0.98, with total delivery between 86 and 88 units in every managed schedule. Conclusion: Equity on a canal is a scheduling problem before it is a technology problem. Rotation order alone recovers most of the fairness that sensors later refine, so water user associations should fix the roster first and buy telemetry second. The roster costs nothing but agreement, and agreement is easier to reach when every farmer can see the arithmetic.",
       "keywords": [
-        "urban geography",
-        "city governance",
-        "social equity",
-        "transitional",
-        "justice"
+        "irrigation canal",
+        "rotation scheduling",
+        "tail-end equity",
+        "conveyance loss",
+        "water user association",
+        "agricultural geography"
       ],
-      "code": "MbmFR2jm6Qkp"
+      "code": "JSM267uesTWH"
     },
     {
-      "slug": "volcanic-ash-farmers-planting-potatoes-in-black-sand-fields-after-eruptions",
-      "title": "Volcanic ash farmers planting potatoes in black sand fields after eruptions",
+      "slug": "mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography",
+      "title": "Longer is gentler: switchback grade, drainage bars and mountain trail erosion",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:15:00Z",
-      "published_long": "26 December 2026, 16:15 UTC (GMT)",
-      "abstract": "The objective of this review is to examine volcanic ash farmers planting potatoes in black sand fields after eruptions, and to ask how fresh ash becomes, or fails to become, a fertile growing medium. The method reviews volcanic soil science, Andean potato diversity and climate adaptation research, then compares declared composite farm regimes across ash depth, weathering, amendments, seed choice and market access. The results show that black sand rewards patient soil building, phosphorus management, wind protection and diverse seed, while punishing haste after eruptions. Ash alone is not fertility; time, organic matter and knowledge convert mineral surfaces into harvests. The conclusion is that recovery policy should fund soil building and seed diversity across several seasons, not only emergency planting in the first spring. The contribution is a recovery framework separating ash material from soil achievement, and a novel ash burden ratio for setting honest timelines. Cover, shelter, amendment logistics and seed diversity emerge as connected multi season investments.",
+      "published_at": "2026-12-26T13:11:23Z",
+      "published_long": "26 December 2026, 13:11 UTC (GMT)",
+      "abstract": "Objective: To compare mountain trail alignments by erosion risk rather than by walking distance alone. Method: Five alignments climbing the same 180 metre hillslope were modelled with an index joining trail grade, uninterrupted drainage length, exposed soil fraction, and soil erodibility. The variants were a direct fall-line path, switchbacks with sparse drainage, switchbacks with drainage bars every 50 metres, a gentler and longer switchback line, and the same line with hardened turning platforms. Result: The fall-line path scored 69.6 on the erosion index, about twenty-seven times the sparse-drainage switchbacks and ninety times the switchbacks drained every 50 metres. The gentlest line scored lowest, at 0.25, but added roughly eighteen minutes of walking. Hardened turns cut the remaining score by about one third without lengthening the route. Conclusion: Grade and drainage spacing act together, because a moderate grade still erodes when water runs far along the tread. Managers should first break the drainage length, then harden turns, and only then buy extra length where soils or rainfall demand it. The index needs only a clinometer, a tape, and a soil note, so a trail crew can rank repairs before the next storm season.",
       "keywords": [
-        "volcanic ash soils",
-        "potato farming",
-        "black sand fields",
-        "eruption recovery",
-        "soil fertility"
+        "switchback trail",
+        "trail grade",
+        "drainage bars",
+        "soil erosion",
+        "mountain geography",
+        "trail management"
       ],
-      "code": "cYooWWDC6Bxc"
+      "code": "bxPO9l6SlvVM"
     }
   ],
-  "rejected": [
-    {
-      "file": "north-side-towers-noon-shadow-bus-stop-waiting-exposure-audit-geography.json",
-      "reasons": [
-        "theme already published or too similar to published 'bus-stop-shade-audits-and-heat-exposure-mapping-in-tucson' title 'Bus stop shade audits and heat exposure mapping in Tucson' (title word overlap 50%/25%, must be under 40%; shared words: ['bus', 'exposure', 'shade', 'stop']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'pavement-vendors-follow-bus-stop-shade-across-noon-street' title 'Pavement vendors follow bus stop shade across a noon street' (title word overlap 44%/24%, must be under 40%; shared words: ['bus', 'noon', 'shade', 'stop']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: north-side-towers-noon-shadow-bus-stop-waiting-exposure-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'bus-stop-shade-audits-and-heat-exposure-mapping-in-tucson' title 'Bus stop shade audits and heat exposure mapping in Tucson' (title word overlap 50%/25%, must be under 40%; shared words: ['bus', 'exposure', 'shade', 'stop']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'pavement-vendors-follow-bus-stop-shade-across-noon-street' title 'Pavement vendors follow bus stop shade across a noon street' (title word overlap 44%/24%, must be under 40%; shared words: ['bus', 'noon', 'shade', 'stop']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sandstone-weathering-pits-and-tafoni-on-corsican-coasts.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sandstone-weathering-pits-and-tafoni-on-corsican-coasts | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 183541,
+  "batch_inbox_bytes": 88796,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-MbmFR2jm6Qkp",
-    "Dragonfly-cYooWWDC6Bxc"
+    "Dragonfly-JSM267uesTWH",
+    "Dragonfly-bxPO9l6SlvVM"
   ]
 }
