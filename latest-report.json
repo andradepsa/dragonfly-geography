@@ -1,80 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "floating-wetland-coverage-ratio-nutrient-removal-urban-reservoir-geography",
-      "title": "How much lake should float: coverage ratio and nutrient removal in an urban reservoir",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T14:10:00Z",
-      "published_long": "26 December 2026, 14:10 UTC (GMT)",
-      "abstract": "Objective: To estimate how floating treatment wetland coverage governs nitrogen and phosphorus removal in a nutrient-rich urban reservoir. Method: A two-hectare basin receiving one kilogram of nitrogen and seventy-five grams of phosphorus daily was modelled at zero, two, five, ten and twenty percent coverage. Seasonal areal removal rates, removal caps, harvest export and open-water loss were compared. Results: Five percent coverage removed forty-five percent of summer nitrogen load and about fifty-three percent of phosphorus load. Ten percent reached the summer caps. Twenty percent added mainly winter removal while occupying one fifth of the surface. Placement across inflow paths, separated modules and harvest discipline strongly affected durable performance. Conclusion: Coverage should be approved in stages from measured load, flow paths, target season and competing water uses. Five to ten percent is the plausible treatment range for many urban reservoirs, while larger coverage needs explicit winter or habitat justification. This contribution offers a new framework for staged, place-sensitive coverage decisions in cities.",
-      "keywords": [
-        "floating treatment wetland",
-        "coverage ratio",
-        "nutrient removal",
-        "urban reservoir",
-        "eutrophication",
-        "water geography"
-      ],
-      "code": "bXgr0s7fBu2h"
-    },
-    {
-      "slug": "peatland-ditch-block-spacing-slope-water-table-rewetting-geography",
-      "title": "How close should peat dams be? Ditch block spacing, slope and water table rewetting",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:59:00Z",
-      "published_long": "26 December 2026, 16:59 UTC (GMT)",
-      "abstract": "Objective: To estimate how peat dam spacing and ditch slope govern water table rewetting in drained peatlands. Method: Spacings from five to fifty metres were combined with slopes from half a percent to three percent and seasonal drawdown scenarios. A transparent step-height model calculated the fraction of each reach keeping the water table within twenty centimetres of the surface. Lateral influence, dam count and disturbed footprint were also estimated. Results: Ten to fifteen metre spacing performed robustly on gentle slopes under moderate drawdown. Steeper ditches required closer spacing, and very steep reaches needed alternative restoration. Summer drawdown changed outcomes more than small construction differences. Extra dams beyond a step height near ten centimetres gave diminishing returns. Conclusion: Managers should measure slope segment by segment and choose the widest spacing meeting a stated seasonal depth target. Dipwell verification through a dry summer should govern credited rewetted area. This slope-sensitive rule contributes a testable alternative to universal dam spacing.",
-      "keywords": [
-        "peatland restoration",
-        "ditch blocking",
-        "water table",
-        "rewetting",
-        "carbon storage",
-        "blanket bog"
-      ],
-      "code": "t7MI08MsjgaK"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "aquaculture-expansion-kyiv-city-remote-work.json",
+      "file": "gondola-station-spacing-hillside-settlement-walking-catchment-geography.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'peatland-ditch-block-spacing-slope-water-table-rewetting-geography' title 'How close should peat dams be? Ditch block spacing, slope and water table rewetting' (title word overlap 40%/21%, must be under 40%; shared words: ['close', 'how', 'should', 'spacing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aquaculture-expansion-kyiv-city-remote-work | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "aquaculture-expansion-magdalena-valley-short-term-rentals.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aquaculture-expansion-magdalena-valley-short-term-rentals | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tidal-turbine-array-spacing-staggered-wake-blockage-geography.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tidal-turbine-array-spacing-staggered-wake-blockage-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gondola-station-spacing-hillside-settlement-walking-catchment-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'peatland-ditch-block-spacing-slope-water-table-rewetting-geography' title 'How close should peat dams be? Ditch block spacing, slope and water table rewetting' (title word overlap 40%/21%, must be under 40%; shared words: ['close', 'how', 'should', 'spacing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 227920,
+  "batch_inbox_bytes": 41646,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-bXgr0s7fBu2h",
-    "Dragonfly-t7MI08MsjgaK"
-  ]
+  "code_check": []
 }
