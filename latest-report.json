@@ -1,36 +1,35 @@
 {
   "approved": [
     {
-      "slug": "nantes-loire-estuary-wetlands",
-      "title": "Nantes Loire Estuary Wetlands and the Remaking of an Atlantic Port",
+      "slug": "night-bakers-load-bread-vans-in-an-alley-shared-with-refuse-trucks",
+      "title": "Night bakers load bread vans in an alley shared with refuse trucks",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:05:00Z",
-      "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the estuary city with island regeneration of Nantes on the Loire River near its Atlantic estuary in France, where former shipyard island, marshes and a river channel deepened for navigation. Its aim is to assess how estuary bird habitat can persist under the combined pressure of estuary silting and channel dredging and wetland loss to port and housing, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for cultural regeneration on the island and river navigation. Formal protection alone is insufficient. Outcomes depend on combining marsh restoration and flood storage with island development with affordable housing, sustained over ecological timescales and judged by marsh area, flood incidents and housing affordability on the island. The central tension is that regeneration on the island raises the question of who the renewed riverfront is for. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which marsh fragmentation gives way to flood risk behind dikes. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "published_at": "2026-12-26T02:20:00Z",
+      "published_long": "26 December 2026, 02:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how night bakers load bread vans in an alley shared with refuse trucks. The method reviews research on production of space, urban night work and logistics, then reads declared composite alley scenes across one working night. The result shows that the alley is not leftover space between buildings. Evidence shows that bakers, drivers, refuse crews and residents negotiate the same narrow passage through timing, reversing signals, crate stacks and informal priority rules. The conclusion is that urban space is produced as much by nocturnal scheduling as by daytime land use maps. Therefore the article contributes a novel reading of the service alley as a timed territory where food distribution and waste removal depend on each other. It concludes that when loading bays, collection rounds or van routes are redesigned separately, conflict is built into the street before dawn. The review also compares bakery alleys, market service yards and hospital loading docks, showing why each setting distributes noise, access, risk and rest differently across the sleeping city.",
       "keywords": [
-        "estuary city with island regeneration",
-        "nantes on the loire river near its atlantic estuary in france",
-        "urban geography",
-        "environmental hazards",
-        "ecosystem services",
-        "marsh area, flood incidents"
+        "night bakers",
+        "service alley",
+        "production of space",
+        "urban night",
+        "refuse collection"
       ],
-      "code": "Om4yH9DFLE9c"
+      "code": "FOVn5HVECx6M"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 41952,
+  "batch_inbox_bytes": 46105,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Om4yH9DFLE9c"
+    "Dragonfly-FOVn5HVECx6M"
   ]
 }
