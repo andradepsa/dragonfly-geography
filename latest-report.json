@@ -1,45 +1,45 @@
 {
   "approved": [
     {
-      "slug": "orinoco-llanos-seasonal-savanna",
-      "title": "Orinoco Llanos Seasonal Savanna and the Geography of Wet-Dry Extremes",
+      "slug": "rapa-nui-erosion-heritage-landscape",
+      "title": "Rapa Nui Erosion, Heritage and a Remote Island Landscape",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:45:19Z",
       "published_long": "24 December 2026, 21:45 UTC (GMT)",
-      "abstract": "This article examines the seasonally inundated tropical savanna of the Llanos of Venezuela and Colombia, where grasslands alternating between sheet flooding and cracked dry-season soils. Its aim is to assess how wetland bird and fish habitat can persist under the combined pressure of oil and agroindustrial expansion and drainage of esteros, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for extensive livestock livelihoods and flood storage for the Orinoco. Formal protection alone is insufficient. Outcomes depend on combining esteros protection in ranch plans with prescribed early burning, sustained over ecological timescales and judged by wetland extent in dry season and bird counts. The central tension is that the landscape is too wet and too dry in the same year. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which wetland drainage and fragmentation gives way to dry-season water scarcity for wildlife. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the remote volcanic island with monumental heritage of Rapa Nui (Easter Island) in the southeastern Pacific, where moai platforms, crater lakes and grasslands over eroded volcanic soils. Its aim is to assess how world heritage fabric can persist under the combined pressure of tourism pressure on fragile sites and invasive plants and grazing, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for Rapa Nui cultural revival and island food security. Formal protection alone is insufficient. Outcomes depend on combining community-led site management with reforestation of crater slopes, sustained over ecological timescales and judged by erosion rates, visitor numbers and well salinity. The central tension is that protecting the statues requires protecting the soil beneath them. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which gully erosion exposing burials gives way to freshwater lens salinisation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "seasonally inundated tropical savanna",
-        "the llanos of venezuela and colombia",
+        "remote volcanic island with monumental heritage",
+        "rapa nui (easter island) in the southeastern pacific",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "wetland extent in dry season"
+        "erosion rates, visitor numbers"
       ],
-      "code": "JYSUPS7caZTC"
+      "code": "BY94chMWxTmL"
     }
   ],
   "rejected": [
     {
-      "file": "pamir-high-pasture-transhumance.json",
+      "file": "pantanal-flood-pulse-cattle-wetlands.json",
       "reasons": [
-        "title too similar to published 'pastoral-transhumance-passes-and-sheep-bells-in-pyrenean-high-pastures' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pastures']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pamir']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'pantanal-wetland-fire-drought-cycles' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'pantanal', 'wetland']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone' (title word overlap 62%/42%, must be under 50%; shared words: ['and', 'cattle', 'flood', 'pantanal', 'pulse']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pamir-high-pasture-transhumance | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pastoral-transhumance-passes-and-sheep-bells-in-pyrenean-high-pastures' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pastures']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'high', 'pamir']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pantanal-flood-pulse-cattle-wetlands | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pantanal-wetland-fire-drought-cycles' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'pantanal', 'wetland']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone' (title word overlap 62%/42%, must be under 50%; shared words: ['and', 'cattle', 'flood', 'pantanal', 'pulse']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 84835,
+  "batch_inbox_bytes": 85240,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-JYSUPS7caZTC"
+    "Dragonfly-BY94chMWxTmL"
   ]
 }
