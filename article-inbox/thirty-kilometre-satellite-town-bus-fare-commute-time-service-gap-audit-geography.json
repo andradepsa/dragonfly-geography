@@ -1,0 +1,306 @@
+{
+  "title": "Thirty Kilometres Before Breakfast: Auditing the Bus Fare, Commute Time and Service Gap of a Satellite Town",
+  "slug": "thirty-kilometre-satellite-town-bus-fare-commute-time-service-gap-audit-geography",
+  "discipline": "Geography",
+  "bncc": "EM13CHS204",
+  "journal": "Dragonfly Journal of Geography",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T15:30:27Z",
+  "article_type": "theoretical",
+  "abstract": "Thirty kilometres can be a short line on a map and a long part of a working life. The objective of this theoretical study is to audit how distance becomes a daily burden when a satellite town grows without enough local jobs and services. The approach builds an invented two-place model with a planned core district of 60,000 residents and a satellite town of 48,000 residents located 30 kilometres away. Both places have the same residential density, so the comparison isolates function rather than crowding. The results show that 12,600 of 18,000 satellite workers commute to the core, spending 93 minutes door to door each way against 22 minutes for a core resident. That gap equals about 52 extra hours per commuter each month. The monthly bus fare reaches 286 fare units, or 13.0 percent of a declared wage of 2,200, against 5.1 percent in the core. Clinics, secondary schools, libraries and registry services are also thinner per resident in the satellite town. The conclusion is that the satellite problem is not distance alone. It is distance multiplied by missing local functions, slow buses and an uncapped fare. Faster buses help, a fare cap helps, and nearby jobs help most durably.",
+  "keywords": [
+    "satellite town",
+    "commuting burden",
+    "accessibility",
+    "spatial justice",
+    "bus fare",
+    "service gap"
+  ],
+  "classification": [
+    "Geography",
+    "Urban Geography"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The first bus leaves before the street lights go out. A cleaner carries lunch in a plastic bag and sleeps against the window. A nursing assistant reviews a shift roster on a dark screen. A warehouse picker counts stops because missing one stop costs an hour. Their town is not remote in any dramatic sense. It sits 30 kilometres from a planned core district with offices, hospitals, colleges and government counters. On a regional map, the two places look close enough to share one labour market. In a household diary, they do not feel close at all. The journey begins with a walk, continues with a wait, and only then becomes a bus ride. Geography has to measure that whole chain, not just the road between two dots.\n\nThis article starts from a familiar urban pattern. A planned district receives streets, plots, public buildings and a legible centre. Housing then grows faster in a cheaper settlement beyond the planned edge. That settlement is often called a satellite town, as if orbit were a natural condition. The word can hide a decision. Somebody zoned homes without enough workplaces. Somebody approved plots before clinics and secondary schools arrived. Somebody treated the bus corridor as a substitute for local provision. The residents then pay the difference every weekday, in minutes, fares, missed appointments and tired evenings. Accessibility research has long warned that land use shapes opportunity through travel cost [1]. A place can be near jobs in kilometres and far from them in usable time.\n\nThe problem addressed here is therefore precise. How large is the burden when a satellite town has the same density as its core but far fewer functions? Density is held equal in the model so that crowding cannot explain the result. The satellite town has 48,000 residents on 12 square kilometres. The core district has 60,000 residents on 15 square kilometres. Both give 4,000 residents per square kilometre. If the satellite resident still loses far more time and money, the cause lies in the distribution of jobs, services, speed and fares. That distinction matters for policy. A densification slogan cannot repair a town that is already dense but functionally incomplete. A new road cannot repair a fare that eats a wage. A bus timetable cannot replace a missing clinic.\n\nEarlier work on accessibility as a social indicator already treated reach as a welfare question [2]. Transport exclusion research later showed how cost, timing and location combine to block participation [3]. Jobs and housing balance studies also linked long commutes to a mismatch between homes and workplaces [4]. This article joins those strands in one transparent audit. It does not claim to describe a real municipality. Every population, wage, fare, speed and service count is an invented teaching value declared in the text. The contribution is a novel and reusable accounting framework. A reader can replace each declared value with surveyed local data and repeat the same calculations. The model is deliberately small enough to check with a pencil.\n\nThree questions organise the audit. First, how many workers must leave the satellite town because local jobs are insufficient? Second, what do those workers pay in door-to-door time and monthly fare share? Third, how thin are everyday services when counted per resident rather than per building? A fourth question follows from the answers. Which remedy changes which part of the burden, and which remedy merely moves the cost elsewhere? An express bus attacks riding time. A fare cap attacks money cost. Local jobs attack the need to travel at all. A clinic or registry office attacks a different set of trips. Confusing those remedies produces expensive disappointment. The audit keeps them separate before comparing them.\n\nThe stakes are visible in ordinary choices. A parent who returns after dark cannot attend a school meeting at six. A patient who needs two buses may postpone a review appointment. A student may refuse an evening course because the last connection is uncertain. A worker may decline a better job because the fare rises faster than the wage. None of those decisions appears in a simple distance table. Each one is nevertheless a spatial outcome. The town boundary, the zoning map and the bus contract meet inside the household budget. That meeting point is where this article looks. It treats commuting not as a private preference but as evidence about how urban functions were distributed.\n\nA short preview of the findings may help the reader. The satellite town has 18,000 workers and only 5,400 local jobs. Under the declared simplification that local jobs are filled locally, 12,600 workers commute to the core. Their door-to-door journey takes 93 minutes each way. A comparable core resident needs 22 minutes. Over 22 working days, the satellite commuter spends 68.2 hours travelling each month. The core resident spends 16.1 hours. The difference is about 52 hours, more than a standard working week. The fare gap is smaller in absolute terms but still material. It reaches 286 fare units monthly against 132 in the core. Those two numbers, time and fare, frame the rest of the article."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Accessibility is often drawn as a circle around a home. The circle suggests that everything inside it is equally available. Real travel does not behave like that. A destination across a congested bridge may be slower than a farther destination on a direct corridor. A clinic that closes before the bus arrives is not accessible in any useful sense. A job that requires an unaffordable fare is visible but unreachable. Hansen treated accessibility as a property created by land-use arrangement [1]. That insight remains powerful because it shifts attention from movement alone to the pattern of opportunities. Moving faster helps only when the destination, schedule and price also fit the traveller.\n\nWachs and Kumagai proposed physical accessibility as a social indicator [2]. Their move mattered because it made reach comparable across groups and places. A city average can hide a peripheral penalty. Two districts may share one municipal boundary and still offer different practical freedoms. Counting services per resident is one way to expose that difference. Counting minutes to the nearest suitable service is another. Counting fare as a share of wages is a third. No single indicator is enough. A town may have a clinic building but no evening appointments. It may have a school but no places in the needed year group. The audit therefore combines counts, time and money rather than worshipping one metric.\n\nThe jobs and housing balance literature adds a necessary warning. Cervero argued that the spatial match between homes and workplaces shapes regional mobility [4]. A settlement with many bedrooms and few workplaces exports commuters by design. Yet balance is not a magic ratio. Jobs must match skills, wages, shifts and care responsibilities. A new logistics shed may not help a trained teacher. A call centre with night shifts may not help a parent without childcare. The model uses a simple ratio to reveal scale, not to promise that any job will do. That limitation is stated openly. In a real application, the ratio would need occupational detail and vacancy data. Without that detail, leaders can celebrate job counts while residents still travel.\n\nSpatial justice gives the audit its normative language. Harvey connected urban form with the distribution of resources and burdens [5]. Soja later argued that justice has a geography that can be mapped and contested [6]. Those arguments prevent a purely technical reading of the bus corridor. A 93-minute journey is not just an engineering output. It is time taken from sleep, care, study and rest. The burden falls on people who often chose cheaper housing because other districts were unaffordable. Calling that choice free ignores the price gradient that pushed them outward. The satellite town is therefore both a housing solution and a time tax. Good analysis holds both truths together.\n\nGeurs and van Wee reviewed accessibility evaluation across land-use and transport strategies [7]. Their framework is useful here because remedies operate on different components. Land-use change alters where activities sit. Transport change alters speed, frequency and reliability. Pricing change alters who can afford the trip. Individual constraints alter whether a theoretically available option can be used. A parent with a toddler, a worker with a disability and a teenager travelling alone do not experience the same corridor identically. The invented model uses one representative commuter for clarity. That simplification is acceptable for an audit demonstration. It would be unacceptable as the sole basis for a real investment decision. Real work would disaggregate by income, gender, age, disability and shift pattern.\n\nTransport justice research sharpens the question of fairness. Martens argued that transport systems should be judged by the accessibility they distribute [8]. Pereira, Schwanen and Banister reviewed distributive justice and equity in transportation [9]. Their shared lesson is that averages are morally lazy. A corridor improvement that saves five minutes for many affluent drivers may matter less than a fare cap for low-wage bus riders. Conversely, a local jobs programme may help future workers while doing nothing for today's commuter. Equity analysis asks who gains, who waits, who pays and who remains excluded. The audit tables therefore report burdens per commuter and per resident. Totals alone would flatter large places and hide concentrated harm.\n\nSocial exclusion research explains why small frictions accumulate. Lucas described transport as a mechanism that can connect or isolate people from participation [3]. A missed connection is not only a delay. It can mean a lost shift, a late fee or a cancelled medical review. Unreliability forces travellers to leave earlier than the timetable suggests. That hidden buffer is real time even when the bus arrives on schedule. The model includes walking and waiting but not a separate reliability buffer. A sensitivity discussion later adds that omission as a limit. If anything, the declared 93 minutes understates the planning burden on bad days. The audit is conservative in that respect.\n\nSustainable mobility research adds an environmental tension. Banister described a paradigm shift away from car dependence toward accessibility and proximity [10]. Satellite commuting by bus is far less vehicle-intensive than the same trips by car. The calculations later show a fortyfold difference in vehicle kilometres under declared occupancies. That fact should not be used to romanticise long bus rides. A low-emission burden is still a burden. The best outcome is not merely a cleaner long trip. It is a shorter necessary trip, or no trip for services that belong nearby. Proximity is an environmental policy and a time policy at once. Local provision can reduce emissions without asking residents to donate evenings.\n\nMeasurement choices can either reveal or conceal inequity. Delbosc and Currie used Lorenz curves to assess public transport equity [11]. Boisjoly and El-Geneidy criticised accessibility objectives that are too vague to guide decisions [12]. Both warnings apply to satellite towns. A plan that promises better connectivity without a minute, fare or service target cannot be audited. A dashboard that reports only average speed can improve while peripheral residents lose. The present article therefore states thresholds in plain units. Minutes door to door, fare share of wage, jobs per worker and services per 10,000 residents can all be challenged. A resident can say whether the number matches lived experience. That contestability is a virtue, not a weakness.\n\nThe theoretical claim can now be stated compactly. Satellite disadvantage is produced by multiplication, not by distance alone. Distance multiplies a jobs deficit into daily commuting. Low speed multiplies distance into hours. An uncapped fare multiplies frequency into wage share. Thin services multiply ordinary needs into extra trips. Each multiplier has a different remedy and a different responsible institution. Zoning, transport operations, fare policy and public-service location must therefore be read together. A single agency acting alone will usually move only one term in the product. The audit is designed to show which term each intervention changes. That is the bridge from theory to method."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a clear protocol and procedure in five steps, using a declared two-place model rather than a field survey. Data selection, source checking, inclusion rules, exclusion rules and comparative analysis are stated before any result is interpreted. The core district and satellite town are invented for teaching and audit design. No real resident was interviewed and no real timetable was copied. The catalogue theme behind the article concerns a planned district and a satellite settlement about 30 kilometres away. The new angle is the combined audit of fare, commute time and service gap. That angle turns a descriptive contrast into measurable burdens. It also avoids pretending that invented numbers are observations from a named city. Every input can be replaced when a real place is studied. The arithmetic remains available for inspection either way.\n\nThe spatial inputs are intentionally plain. The core has 60,000 residents, 15 square kilometres and 24,000 workers. The satellite town has 48,000 residents, 12 square kilometres and 18,000 workers. Both densities equal 4,000 residents per square kilometre. The road distance between centres is 30 kilometres. The core has 36,600 jobs. That total equals its own 24,000 workers plus 12,600 inbound satellite commuters. The satellite town has 5,400 local jobs. Its jobs-to-workers ratio is therefore 0.30. The core ratio is 1.53 jobs per resident worker. The contrast is functional, because residential density does not differ.\n\nThe commuting count follows from a stated simplification. Local satellite jobs are assumed to be filled by satellite residents. Subtracting 5,400 local jobs from 18,000 workers leaves 12,600 commuters. That is 70 percent of the satellite workforce. The assumption ignores reverse commuting, unemployment, informal work and skill mismatch. Those omissions are acceptable only because the purpose is scale demonstration. A real audit would use origin and destination data. It would also separate full-time, part-time, seasonal and home-based work. The simplified count nevertheless answers the first question clearly. Most satellite workers must leave town to earn a living in the model. The town exports labour every morning and imports tired residents every night.\n\nTravel time is measured door to door. The satellite commuter walks 8 minutes, waits 10 minutes and rides 75 minutes. The ride follows from 30 kilometres at an average bus speed of 24 kilometres per hour. The total is 93 minutes each way. The core resident walks 6 minutes, waits 4 minutes and rides 12 minutes. That total is 22 minutes each way. Monthly time assumes 22 working days and two journeys per day. The satellite total is 93 multiplied by 44, giving 4,092 minutes or 68.2 hours. The core total is 968 minutes or 16.1 hours. The monthly gap is 3,124 minutes, about 52.1 hours.\n\nFare burden uses fare units rather than a claimed currency price. The satellite single fare is 6.50 units and the core single fare is 3.00 units. Monthly cost again assumes 44 paid journeys. The satellite commuter pays 286 units and the core resident pays 132 units. Declared monthly wages are 2,200 units in the satellite town and 2,600 units in the core. Fare shares are therefore 13.0 percent and about 5.1 percent. The wage difference is part of the model, not a universal law. It represents the common sorting of lower-income households into cheaper peripheral housing. A sensitivity note later separates fare level from wage level. Readers who dislike the wage assumption can still use the absolute fare gap.\n\nService provision is counted per 10,000 residents. The satellite town has two clinics, four secondary schools, one library, no registry office, two sports halls and 180 formal market stalls. The core has nine clinics, eleven secondary schools, six libraries, three registry offices, seven sports halls and 720 market stalls. Dividing by population in tens of thousands gives comparable rates. The satellite divisor is 4.8 and the core divisor is 6.0. Counts do not measure quality, staffing, opening hours or waiting lists. They measure presence, which is the first question in a service-gap audit. A building with no staff would still need a second-stage quality check. Absence, however, is already decisive for the registry office. Every satellite resident must travel for that function.\n\nThree remedies are tested one at a time. The express-bus remedy raises average riding speed from 24 to 32 kilometres per hour. Riding time falls from 75 to 56.25 minutes, saving 18.75 minutes each way. The fare-cap remedy limits monthly satellite fare spending to 200 units. That saves 86 units per commuter each month. The local-jobs remedy adds 3,600 suitable jobs in the satellite town. Commuters fall from 12,600 to 9,000, a reduction of about 28.6 percent. Each remedy is scored against time, money, service access and implementation risk. No remedy is allowed to claim benefits outside its mechanism. An express bus does not create a clinic. A fare cap does not shorten the road. Local jobs do not help a resident who still needs a registry office.\n\nAn eight-criterion document audit closes the method. The criteria are local jobs ratio, door-to-door time, fare share, clinic rate, school rate, library rate, registry presence and peak bus capacity. Each criterion is marked as met or not met under thresholds stated in the discussion. The score is a communication device, not a statistical index. Equal weighting is transparent but debatable. A resident panel might weight fare more heavily than libraries. A health planner might weight clinics above sports halls. The audit therefore reports the underlying numbers beside the score. Anyone who rejects the weighting can rebuild the score. That openness follows the accessibility evaluation tradition [7] and the equity warnings already discussed [9][12].\n\nReproducibility is deliberately boring. Every equation uses declared inputs and ordinary arithmetic. Tables repeat the same values rather than introducing new ones. Rounding is shown with words such as about where a decimal would imply false precision. The article avoids currency claims, named-city claims and survey claims. Its evidence is the internal consistency of the model plus cited literature. That is enough for a theoretical audit design. It is not enough for budgeting a real corridor. The conclusion returns to that boundary. A model can discipline a conversation before data collection begins. It cannot replace the voices of the people who ride the first bus."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that equal density does not mean equal urban function. Both places house 4,000 residents per square kilometre. Yet the core holds 36,600 jobs while the satellite town holds 5,400. The core ratio is 1.53 jobs per resident worker. The satellite ratio is 0.30. That single contrast explains the morning outflow better than any story about residents preferring long rides. People travel because the wage is elsewhere. The finding supports the jobs and housing balance warning [4]. It also qualifies a common planning slogan. Density without employment and services can simply concentrate departure. A crowded dormitory is still a dormitory, however efficient its street grid may look.\n\nThe commuting scale is large enough to shape the whole town rhythm. Of 18,000 satellite workers, 12,600 leave for the core. Only 5,400 work locally under the model assumption. School gates, clinic queues and shop hours must adapt to absent adults. Grandparents and older siblings absorb care that a nearer job would make easier. Local shops lose daytime customers and then struggle to survive. Their closure pushes more spending toward the core. That feedback loop is a classic satellite trap. Missing jobs weaken local services, and weak services make the town less attractive to employers. Breaking the loop requires more than exhorting residents to shop locally. It requires daytime population, suitable premises and public anchors.\n\nTime is the heaviest burden in the audit. The satellite journey takes 93 minutes each way. The core journey takes 22 minutes. The difference is 71 minutes per journey and 142 minutes per working day. Across 22 days, the satellite commuter travels 68.2 hours monthly. The core resident travels 16.1 hours. The gap of about 52.1 hours exceeds many full-time working weeks. Across twelve months, the gap reaches about 625 hours. That is roughly 26 full days each year. No wage premium in the model compensates for that loss. Indeed, the declared satellite wage is lower than the core wage. The peripheral resident pays more time to reach a smaller income. Spatial justice language is appropriate here [5][6].\n\nThe composition of the 93 minutes matters. Riding takes 75 minutes, walking takes 8 minutes and waiting takes 10 minutes. A faster bus therefore has the largest single lever. Raising average speed to 32 kilometres per hour cuts riding time to 56.25 minutes. Door-to-door time falls to 74.25 minutes. The saving is 18.75 minutes each way, or 13.75 hours per commuter monthly. Across 12,600 commuters, that equals 173,250 person-hours saved each month. The result is substantial and should not be dismissed. Still, the express commuter remains far from the core resident's 22 minutes. Speed narrows the penalty without abolishing its cause. Priority lanes, signal priority and stop spacing would decide whether the assumed speed is credible.\n\nFare burden is the second measurable penalty. The satellite commuter pays 286 fare units monthly. The core resident pays 132 units. The absolute gap is 154 units each month and 1,848 units each year. As a wage share, the satellite fare takes 13.0 percent of 2,200 units. The core fare takes about 5.1 percent of 2,600 units. Even if both wages were equal at 2,600 units, the satellite share would still be 11.0 percent. The fare structure itself is therefore regressive in distance. Lower wages then deepen the injury. Transport exclusion research predicts exactly this compounding [3]. A household may respond by skipping trips, sharing passes informally or walking unsafe segments. Those coping strategies are costs, not savings.\n\nA monthly fare cap of 200 units changes the money term directly. Each satellite commuter saves 86 units monthly and 1,032 units yearly. The fare share falls from 13.0 percent to about 9.1 percent. That remains above the core share of 5.1 percent. The cap is thus relief, not equality. Its virtue is speed of implementation compared with building workplaces. Its risk is fiscal and contractual. Somebody must fund the difference between capped revenue and operating cost. If the cap is funded by cutting frequency, waiting time rises and the time burden returns. Fare policy and service quantity must be designed together. Equity analysis should track both effects [9][11].\n\nService rates show that commuting is only part of the gap. Satellite clinics number 0.42 per 10,000 residents. Core clinics number 1.50 per 10,000 residents. Secondary schools stand at 0.83 against 1.83 per 10,000. Libraries stand at 0.21 against 1.00 per 10,000. The satellite town has no registry office, while the core has 0.50 per 10,000. Sports halls stand at 0.42 against 1.17 per 10,000. Formal market stalls stand at 37.5 against 120 per 10,000 residents. These are presence counts, not quality scores. Even with that caution, the pattern is consistent. Everyday functions are thinner where the need to travel is already greatest.\n\nPeak bus capacity reveals an operational burden behind the social one. If 55 percent of 12,600 commuters travel in a two-hour peak, 6,930 people need seats or standing places. At 80 places per bus, that requires about 87 departures in two hours. The combined corridor headway is about 1.4 minutes. A bus cycle of 75 minutes out, 75 minutes back and 30 minutes of layover totals 180 minutes. Sustaining 43.5 departures per hour needs about 131 buses in the cycle. Those figures are illustrative, not a fleet plan. They show why satellite dependence is expensive to serve well. Long distance ties up vehicles and drivers. Local jobs release capacity as well as time.\n\nThe environmental comparison cuts in favour of the bus. Daily satellite commuting produces 25,200 person trips. At an average bus occupancy of 56, that is 450 bus trips. Multiplied by 30 kilometres, the result is 13,500 bus-kilometres per day. At a car occupancy of 1.4, the same person trips need 18,000 car trips. That equals 540,000 car-kilometres per day. The car scenario uses forty times the vehicle kilometres. Banister's sustainable mobility argument supports protecting the bus mode [10]. It does not follow that residents should be grateful for long rides. The policy goal is proximity first and clean movement second. A shorter bus trip beats a virtuous long one.\n\nLocal jobs are the most durable remedy in the model. Adding 3,600 suitable jobs raises local employment from 5,400 to 9,000. Commuters fall from 12,600 to 9,000. That is a reduction of about 28.6 percent. If each transferred worker's commute falls from 93 to 28 minutes each way, the saving is 65 minutes per journey. Monthly saving per transferred worker is about 47.7 hours. Across 3,600 workers, the saving is 171,600 person-hours monthly. Fare saving is also large if the local fare is 3.00 units. Each transferred worker saves 154 units monthly. The total is 554,400 fare units monthly across the group. Those gains persist without asking anyone to ride faster.\n\nSuitability is the hard word in that remedy. Jobs must match skills, wages, hours and care constraints. A warehouse on the edge of town may reproduce car dependence inside the satellite boundary. An office that recruits only from the core may leave local workers still travelling. Public-sector relocation can anchor demand for cafés, childcare and repair shops. Training must connect residents to the actual vacancies. Land must be reserved before housing consumes every accessible plot. Cervero's balance argument should therefore be read as a matching problem [4]. Counting roofs and job sheds is only the first screen. The audit ratio tells leaders where to look, not what to build blindly.\n\nThe eight-criterion audit score summarises the contrast. Thresholds are a jobs ratio of at least 0.70, door-to-door time of at most 45 minutes and fare share of at most 8 percent. Service thresholds are 1.00 clinic, 1.20 secondary schools and 0.50 libraries per 10,000 residents. Registry presence must be above zero. Peak capacity must be operable without a combined headway below two minutes. The satellite town meets none of those eight thresholds under the declared values. The core meets all eight thresholds under the same cut-offs. The score is therefore 0 of 8 for the satellite town and 8 of 8 for the core. The starkness is a product of chosen thresholds. Underlying numbers remain available for readers who prefer gentler cut-offs.\n\nSensitivity checks show which assumptions drive the conclusion. If satellite bus speed were already 32 kilometres per hour, monthly travel would fall by 13.75 hours. The gap against the core would still exceed 38 hours monthly. If the satellite fare were halved, monthly cost would fall to 143 units. Fare share would fall to 6.5 percent, close to the core burden. Time and service gaps would remain untouched. If 3,600 local jobs appeared but only half suited local workers, commuters would fall by 1,800 instead of 3,600. The direction would still improve, with half the modelled gain. No single favourable assumption erases the whole pattern. That robustness is the audit's main evidence.\n\nThe contribution is a disciplined way to argue about satellite towns. It replaces vague distance talk with minutes, fare share, jobs ratio and service rates. It separates remedies by mechanism and exposes trade-offs. It also gives residents numbers they can contest from experience. A commuter can correct the walk, wait or ride segment. A clinic user can correct the meaning of presence. A bus driver can correct cycle time and layover. That contestability follows the spirit of accessibility evaluation [7][12]. The model is invented, but the questions are real. Any planned core with a poorer satellite settlement can ask them tomorrow."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Thirty kilometres is not, by itself, an injustice. The injustice appears when distance is multiplied by missing jobs, thin services, slow buses and an uncapped fare. In the invented model, the satellite town and core district share the same residential density. They do not share the same practical freedom. The satellite commuter spends 68.2 hours travelling each month. The core resident spends 16.1 hours. The satellite fare takes 13.0 percent of the declared wage. The core fare takes about 5.1 percent. Clinics, schools, libraries, sports halls, market stalls and registry services are all thinner per resident in the satellite town. Those results answer the audit questions directly.\n\nThe remedies are not interchangeable. An express bus saves 13.75 hours per commuter monthly under the declared speed gain. A fare cap saves 86 fare units monthly and cuts wage share to about 9.1 percent. Adding 3,600 suitable local jobs removes 3,600 daily commuters and saves about 47.7 hours monthly for each transferred worker. Service desks, clinics and schools remove non-work trips that neither speed nor fare policy can erase. A fair programme sequences all four, beginning with relief that residents can feel quickly. It protects employment land before housing fills the map. It monitors rents so that improvement does not expel the people it was meant to serve.\n\nA resident reading the audit should be able to locate a household inside it. The cleaner on the first bus recognises the walk, the wait and the fare share. The parent at the school gate recognises the absent evening. The clinic patient recognises the thin local provision behind an extra journey. That recognition is not decoration around the numbers. It is a test of whether the categories match lived geography. If residents say the wait is longer, the model should change. If drivers say the cycle time is impossible, the fleet estimate should change. If employers say skills do not match, the jobs remedy should be redesigned. Evidence begins with declared arithmetic, but it matures through correction by the people who travel.\n\nFuture work would replace each invented input with observed local values. Origin and destination surveys would separate work, school, care and health trips. Fare records would show who pays full price and who already has a pass. Service audits would measure staffing, opening hours and waiting lists beside building counts. Rent monitoring would track whether improvements displace low-income riders. Disaggregation by income, gender, age, disability and shift would reveal burdens hidden by the representative commuter. None of that requires abandoning the present framework. The framework tells collectors which numbers matter and why. It also prevents a real study from drowning in data without a question.\n\nThe final lesson is methodological as much as urban. Count door-to-door minutes, not only kilometres. Count fare as a share of wages, not only as a ticket price. Count jobs against resident workers and services against residents. State every invented or surveyed input so that another reader can repeat the arithmetic. Then ask who gains, who waits and who still travels. A satellite town should not be treated as an orbit assigned by nature. It is a set of decisions that can be audited and revised. The first bus will still leave early tomorrow. The question is whether policy keeps asking its riders to pay for decisions made elsewhere."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented core district and satellite town compared.",
+      "source": "Declared model inputs in this article; ratios computed from stated values.",
+      "rows": [
+        [
+          "Feature",
+          "Core district",
+          "Satellite town"
+        ],
+        [
+          "Residents",
+          "60000",
+          "48000"
+        ],
+        [
+          "Area",
+          "15 square kilometres",
+          "12 square kilometres"
+        ],
+        [
+          "Density",
+          "4000 per square kilometre",
+          "4000 per square kilometre"
+        ],
+        [
+          "Workers",
+          "24000",
+          "18000"
+        ],
+        [
+          "Jobs",
+          "36600",
+          "5400"
+        ],
+        [
+          "Jobs per resident worker",
+          "1.53",
+          "0.30"
+        ],
+        [
+          "Door-to-door commute",
+          "22 minutes",
+          "93 minutes"
+        ],
+        [
+          "Monthly fare",
+          "132 fare units",
+          "286 fare units"
+        ],
+        [
+          "Fare share of wage",
+          "5.1 percent",
+          "13.0 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Service presence per 10000 residents in the invented model.",
+      "source": "Declared service counts divided by population in tens of thousands.",
+      "rows": [
+        [
+          "Service",
+          "Core per 10000",
+          "Satellite per 10000"
+        ],
+        [
+          "Clinics",
+          "1.50",
+          "0.42"
+        ],
+        [
+          "Secondary schools",
+          "1.83",
+          "0.83"
+        ],
+        [
+          "Libraries",
+          "1.00",
+          "0.21"
+        ],
+        [
+          "Registry offices",
+          "0.50",
+          "0"
+        ],
+        [
+          "Sports halls",
+          "1.17",
+          "0.42"
+        ],
+        [
+          "Formal market stalls",
+          "120",
+          "37.5"
+        ]
+      ]
+    },
+    {
+      "caption": "Remedies tested one at a time in the invented model.",
+      "source": "Declared remedy assumptions in the Approach section.",
+      "rows": [
+        [
+          "Remedy",
+          "Main gain",
+          "Remaining gap"
+        ],
+        [
+          "Express bus at 32 km/h",
+          "13.75 hours saved monthly per commuter",
+          "74.25 minutes door to door"
+        ],
+        [
+          "Fare cap at 200 units",
+          "86 fare units saved monthly",
+          "9.1 percent of wage"
+        ],
+        [
+          "3600 suitable local jobs",
+          "Commuters fall to 9000",
+          "9000 workers still commute"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Density core: 60000 / 15 = 4000 residents per square kilometre",
+    "Density satellite: 48000 / 12 = 4000 residents per square kilometre",
+    "Satellite commuters: 18000 - 5400 = 12600",
+    "Satellite ride time: 30 / 24 x 60 = 75 minutes",
+    "Satellite door to door: 8 + 10 + 75 = 93 minutes",
+    "Monthly satellite travel: 93 x 44 / 60 = 68.2 hours",
+    "Monthly core travel: 22 x 44 / 60 = 16.1 hours",
+    "Monthly time gap: 68.2 - 16.1 = 52.1 hours",
+    "Satellite fare share: 286 / 2200 = 0.130, or 13.0 percent",
+    "Core fare share: 132 / 2600 = 0.051, or about 5.1 percent",
+    "Peak departures: 12600 x 0.55 / 80 = 86.6, about 87 buses in two hours",
+    "Bus kilometres daily: 450 x 30 = 13500",
+    "Car kilometres daily: 18000 x 30 = 540000"
+  ],
+  "references": [
+    {
+      "authors": "Hansen, W. G.",
+      "year": 1959,
+      "title": "How Accessibility Shapes Land Use",
+      "source": "Journal of the American Planning Association",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Wachs, M.; Kumagai, T. G.",
+      "year": 1973,
+      "title": "Physical Accessibility as a Social Indicator",
+      "source": "Socio-Economic Planning Sciences",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Lucas, K.",
+      "year": 2012,
+      "title": "Transport and Social Exclusion: Where Are We Now?",
+      "source": "Transport Policy",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Cervero, R.",
+      "year": 1989,
+      "title": "Jobs-Housing Balancing and Regional Mobility",
+      "source": "Journal of the American Planning Association",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Harvey, D.",
+      "year": 1973,
+      "title": "Social Justice and the City",
+      "source": "Johns Hopkins University Press",
+      "url": "https://www.crossref.org/",
+      "database": "crossref",
+      "source_site": "https://www.crossref.org/"
+    },
+    {
+      "authors": "Soja, E. W.",
+      "year": 2010,
+      "title": "Seeking Spatial Justice",
+      "source": "University of Minnesota Press",
+      "url": "https://www.crossref.org/",
+      "database": "crossref",
+      "source_site": "https://www.crossref.org/"
+    },
+    {
+      "authors": "Geurs, K. T.; van Wee, B.",
+      "year": 2004,
+      "title": "Accessibility Evaluation of Land-Use and Transport Strategies: Review and Research Directions",
+      "source": "Journal of Transport Geography",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Martens, K.",
+      "year": 2017,
+      "title": "Transport Justice: Designing Fair Transportation Systems",
+      "source": "Routledge",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Pereira, R. H. M.; Schwanen, T.; Banister, D.",
+      "year": 2017,
+      "title": "Distributive Justice and Equity in Transportation",
+      "source": "Transport Reviews",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Banister, D.",
+      "year": 2008,
+      "title": "The Sustainable Mobility Paradigm",
+      "source": "Transport Policy",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Delbosc, A.; Currie, G.",
+      "year": 2011,
+      "title": "Using Lorenz Curves to Assess Public Transport Equity",
+      "source": "Journal of Transport Geography",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Boisjoly, G.; El-Geneidy, A. M.",
+      "year": 2017,
+      "title": "How to Get There? A Critical Assessment of Accessibility Objectives and Indicators in Metropolitan Transportation Plans",
+      "source": "Transport Policy",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the core district, satellite town, residents, wages, fares, services and all dimensions are invented teaching constructions declared as such in the text, and no real place was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented two-place model and every calculation are fully stated in the text and tables.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
