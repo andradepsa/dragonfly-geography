@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "night-bakers-load-bread-vans-in-an-alley-shared-with-refuse-trucks",
-      "title": "Night bakers load bread vans in an alley shared with refuse trucks",
+      "slug": "ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes",
+      "title": "Ferry ticket clerks log island schoolchildren crossing to mainland classes",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:20:00Z",
-      "published_long": "26 December 2026, 02:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how night bakers load bread vans in an alley shared with refuse trucks. The method reviews research on production of space, urban night work and logistics, then reads declared composite alley scenes across one working night. The result shows that the alley is not leftover space between buildings. Evidence shows that bakers, drivers, refuse crews and residents negotiate the same narrow passage through timing, reversing signals, crate stacks and informal priority rules. The conclusion is that urban space is produced as much by nocturnal scheduling as by daytime land use maps. Therefore the article contributes a novel reading of the service alley as a timed territory where food distribution and waste removal depend on each other. It concludes that when loading bays, collection rounds or van routes are redesigned separately, conflict is built into the street before dawn. The review also compares bakery alleys, market service yards and hospital loading docks, showing why each setting distributes noise, access, risk and rest differently across the sleeping city.",
+      "published_at": "2026-12-26T02:22:00Z",
+      "published_long": "26 December 2026, 02:22 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how ferry ticket clerks log island schoolchildren crossing to mainland classes. The method reviews research on mobilities, education access and island geographies, then reads declared composite ferry terminal scenes across one school week. The result shows that a simple logbook does far more than count passengers. Evidence shows that clerks record weather delays, missing children, fare exemptions and boat capacity, turning a daily crossing into a system of care and accountability. The conclusion is that population flow is produced by timetables, trust and paperwork as much as by water and distance. Therefore the article contributes a novel reading of the ferry log as geographical infrastructure linking island homes, mainland schools and public responsibility. It concludes that when routes are cut or logs digitised carelessly, the children most dependent on the crossing become invisible first. The review also compares school ferries, rural school buses and mountain cable cars, showing why each system distributes risk, cost and belonging differently across dispersed communities.",
       "keywords": [
-        "night bakers",
-        "service alley",
-        "production of space",
-        "urban night",
-        "refuse collection"
+        "school ferry",
+        "island children",
+        "population flows",
+        "mobilities",
+        "education access"
       ],
-      "code": "FOVn5HVECx6M"
+      "code": "N3XAy5J8hvW6"
+    },
+    {
+      "slug": "rope-makers-twist-sisal-fibres-along-a-village-football-touchline",
+      "title": "Rope makers twist sisal fibres along a village football touchline",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:24:00Z",
+      "published_long": "26 December 2026, 02:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how rope makers twist sisal fibres along a village football touchline. The method reviews research on global value chains, rural livelihoods and natural fibres, then reads declared composite village scenes across one working week. The result shows that the touchline is a workshop, a market and a social boundary at once. Evidence shows that fibre quality, hand skill, buyer prices, land access and football schedules shape whether rope making sustains households or traps them in low paid piece work. The conclusion is that productive chains begin in ordinary village spaces long before export statistics record them. Therefore the article contributes a novel reading of sisal rope making as geographical production linking plant ecology, bodily skill and distant demand. It concludes that when buyers, officials or researchers overlook touchline workshops, they misunderstand both rural income and the true cost of natural fibre goods. The review also compares sisal rope, cotton weaving and palm basketry, showing why each chain distributes risk, seasonality and bargaining power differently across producing communities.",
+      "keywords": [
+        "sisal rope",
+        "value chains",
+        "rural livelihoods",
+        "natural fibres",
+        "village production"
+      ],
+      "code": "PblJAqbrCUzg"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46105,
+  "batch_inbox_bytes": 94926,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-FOVn5HVECx6M"
+    "Dragonfly-N3XAy5J8hvW6",
+    "Dragonfly-PblJAqbrCUzg"
   ]
 }
