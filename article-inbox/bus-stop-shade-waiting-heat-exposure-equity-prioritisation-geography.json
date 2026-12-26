@@ -1,0 +1,283 @@
+{
+  "abstract": "Objective: To rank bus stops for shade investment by heat exposure equity rather than by boardings alone. Method: Five stop archetypes were compared with an index joining expected waiting time, shade fraction, temperature above a 32 degree threshold, daily boardings, and neighbourhood vulnerability on a 36 degree afternoon. Result: The peripheral unshaded stop produced an 18 minute wait and 70.0 degree minutes of exposure per rider, almost five times the central shaded stop, despite fewer boardings. A shelter roof alone cut exposure by about 17 percent, while combined tree shade and better frequency cut priority exposure by about 61 percent. Conclusion: Bus-stop shade, waiting time, and heat exposure equity belong in one calculation, because frequency is heat protection and shade is transport quality for riders with few alternatives. Sensitivity checks at 34 and 38 degrees, with weaker and stronger shade effects, and without vulnerability weighting, leave the ranking unchanged. The index can be computed from timetable, boarding, canopy, and census data already held by agencies, and it directs quick shelters, tree planting, and frequency improvements first to the stops where waiting in heat is longest and alternatives are fewest.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Urban geography",
+    "Heat exposure equity",
+    "Public transport waiting environments"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the prioritisation index, defined the archetypes, performed the scenario calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a scenario analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Wait = Headway/2 + UnreliabilityAllowance",
+    "Exposure_{rider} = Wait \\times (T-32) \\times (1 - 0.55 \\times ShadeFraction)",
+    "PriorityExposure = Boardings \\times Exposure_{rider} \\times VulnerabilityWeight"
+  ],
+  "keywords": [
+    "bus stop shade",
+    "waiting time",
+    "heat exposure",
+    "equity",
+    "urban geography",
+    "tree canopy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T12:45:00Z",
+  "references": [
+    {
+      "authors": "Oke, Timothy R.; Mills, Gerald; Christen, Andreas; Voogt, James A.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781139016476",
+      "source": "Cambridge University Press",
+      "title": "Urban Climates",
+      "year": 2017
+    },
+    {
+      "authors": "Hsu, Angel; Sheriff, Glenn; Chakraborty, Tirthankar; Manya, Diego",
+      "database": "nature",
+      "doi": "10.1038/s41467-021-22799-5",
+      "source": "Nature Communications",
+      "title": "Disproportionate exposure to urban heat island intensity across major US cities",
+      "year": 2021
+    },
+    {
+      "authors": "Ebi, Kristie L.; Capon, Anthony; Berry, Peter; Broderick, Carolyn; de Dear, Richard; Havenith, George; Honda, Yasushi; Kovats, R. Sari; Ma, Wenjia; Malik, Arunima; Morris, Norman B.; Nybo, Lars; Seneviratne, Sonia I.; Vanos, Jennifer; Jay, Ollie",
+      "database": "the lancet",
+      "doi": "10.1016/S0140-6736(21)01208-3",
+      "source": "The Lancet",
+      "title": "Hot weather and heat extremes: health risks",
+      "year": 2021
+    },
+    {
+      "authors": "Harlan, Sharon L.; Brazel, Anthony J.; Prashad, Lela; Stefanov, William L.; Larsen, Larissa",
+      "database": "elsevier",
+      "doi": "10.1016/j.socscimed.2006.01.030",
+      "source": "Social Science & Medicine",
+      "title": "Neighborhood microclimates and vulnerability to heat stress",
+      "year": 2006
+    },
+    {
+      "authors": "Reid, Colleen E.; O'Neill, Marie S.; Gronlund, Carina J.; Brines, Shannon J.; Brown, Daniel G.; Diez-Roux, Ana V.; Schwartz, Joel",
+      "database": "pubmed central",
+      "doi": "10.1289/ehp.0900683",
+      "source": "Environmental Health Perspectives",
+      "title": "Mapping community determinants of heat vulnerability",
+      "year": 2009
+    },
+    {
+      "authors": "Ziter, Carly D.; Pedersen, Eric J.; Kucharik, Christopher J.; Turner, Monica G.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.1817561116",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer",
+      "year": 2019
+    },
+    {
+      "authors": "Bowler, Diana E.; Buyung-Ali, Lisette; Knight, Teri M.; Pullin, Andrew S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.landurbplan.2010.05.006",
+      "source": "Landscape and Urban Planning",
+      "title": "Urban greening to cool towns and cities: a systematic review of the empirical evidence",
+      "year": 2010
+    },
+    {
+      "authors": "Mishalani, Rabi G.; McCord, Mark R.; Wirtz, John",
+      "database": "crossref",
+      "doi": "10.5038/2375-0901.9.4.5",
+      "source": "Journal of Public Transportation",
+      "title": "Passenger wait time perceptions at bus stops: empirical results and impact on evaluating real-time bus arrival information",
+      "year": 2006
+    },
+    {
+      "authors": "Hoffman, Jeremy S.; Shandas, Vivek; Pendleton, Nicholas",
+      "database": "crossref",
+      "doi": "10.3390/cli8010012",
+      "source": "Climate",
+      "title": "The effects of historical housing policies on resident exposure to intra-urban heat: a study of 108 US urban areas",
+      "year": 2020
+    },
+    {
+      "authors": "Jay, Ollie; Capon, Anthony; Berry, Peter; Broderick, Carolyn; de Dear, Richard; Havenith, George; Honda, Yasushi; Kovats, R. Sari; Ma, Wenjia; Malik, Arunima; Morris, Norman B.; Nybo, Lars; Seneviratne, Sonia I.; Vanos, Jennifer; Ebi, Kristie L.",
+      "database": "the lancet",
+      "doi": "10.1016/S0140-6736(21)01209-5",
+      "source": "The Lancet",
+      "title": "Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities",
+      "year": 2021
+    },
+    {
+      "authors": "Voogt, James A.; Oke, Timothy R.",
+      "database": "elsevier",
+      "doi": "10.1016/S0034-4257(03)00079-8",
+      "source": "Remote Sensing of Environment",
+      "title": "Thermal remote sensing of urban climates",
+      "year": 2003
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bus stop looks like a small piece of street furniture. In a hot city it is also a place where a person must stand still, often in full sun, for a length of time set by somebody else. The timetable decides the wait. The street decides the shade. The neighbourhood decides who has a car, who can shift a trip to a cooler hour, and who must travel at midday for work, school, care, or a clinic appointment. This paper asks a simple geographical question with a practical edge. Where should shade at bus stops be installed first if the aim is to cut heat exposure fairly, rather than to decorate stops that are already comfortable?\n\nThe problem is not only high temperature. It is the meeting of temperature, waiting time, and unequal capacity to avoid the wait. Urban climate research shows that built surfaces store heat and release it slowly, so districts with little vegetation run hotter than greener districts nearby [1]. Satellite studies across many cities find that lower income residents and racialised minorities often live where surface heat intensity is highest [2]. Health research links extreme heat to cardiovascular strain, kidney injury, lost work capacity, and death, with risk concentrated among older people, outdoor workers, and people with chronic illness [3]. A stop with no shade therefore does more harm where buses are infrequent and where riders have the fewest alternatives.\n\nYet transport planning and heat planning still tend to count different things. Transport agencies count boardings, headways, reliability, and shelter condition. Heat programmes count canopy cover, surface temperature, and vulnerable population by census tract. A stop can score well in one ledger and badly in the other. A busy central stop may receive a shelter because many people board there, even when buses come every few minutes and trees already shade the pavement. A peripheral stop may wait years for the same shelter, even when the bus comes twice an hour and the nearest tree is across a wide road. The gap between these ledgers is the research problem addressed here.\n\nThe objective is to build a transparent prioritisation method that joins the two ledgers at the scale of the stop. The method combines expected waiting time, shade fraction, air temperature above a threshold, daily boardings, and a neighbourhood vulnerability weight. It is tested on five stop archetypes that recur in many cities. They range from a shaded central stop with frequent service to an unshaded peripheral stop with long and unreliable waits. The archetypes are synthetic. They are not measurements from one named city, and no claim is made that they describe a particular network. Their value is comparative. They show how the ranking of stops changes when exposure, rather than boardings alone, guides investment.\n\nThree questions organise the analysis. First, how large is the exposure gap between a frequent shaded stop and an infrequent unshaded stop on the same hot afternoon? Second, which lever cuts exposure more at the worst stop: a shelter roof, tree shade, better frequency, or a combined upgrade? Third, what priority rule would direct a limited shade budget to the riders who bear the most heat, without ignoring how many people use each stop? These questions matter because shade budgets are small, shelters are contested on narrow pavements, and trees take years to mature. A city that ranks stops badly can spend its whole budget and leave the hottest waits untouched.\n\nThe contribution is a new approach to an old street object. The bus stop is treated as a microclimate, a timetable, and a social location at once. That triple view extends heat equity work, which usually maps where vulnerable people live, by adding when and how long they must wait outdoors. It also extends transit access work, which usually measures distance to a stop and service frequency, by adding the thermal quality of the wait itself. The result is a ranking index that a transport agency, a health department, or a neighbourhood group can compute from data they already hold, then argue about in public with the assumptions visible.\n\nConsider two riders leaving the same hospital on the same afternoon. One walks to a central stop, waits under a plane tree, and boards within minutes. The other walks to a peripheral stop beside a six lane road, where the shelter was removed after vandalism and never replaced. Both paid the same fare. Both are counted as one boarding in agency statistics. Their thermal experiences have almost nothing in common. Geography is the discipline that notices this difference, because it asks how a universal service lands in particular places. A fare is uniform. A wait is not. A network map shows lines and dots of equal size. It does not show which dot stands in shade and which dot stands on radiating asphalt at the hottest hour of the day.\n\nThe stakes rise as heatwaves lengthen and as cities ask residents to shift trips from cars to buses. Every climate plan that promotes public transport implicitly promises that waiting for the bus will be tolerable. If the wait is punishing, the promise fails first for the people with the least choice, and then for the mode shift itself. Shade at stops is therefore not cosmetic streetscape. It is part of the operating conditions of a low carbon transport system in a warming climate. The same logic applies to school gates, clinic entrances, and market queues, but the bus stop is a clean test case because its wait can be measured from a timetable and its shade can be measured from a photograph."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Urban heat is produced by surfaces, geometry, and missing vegetation. Asphalt and concrete absorb solar radiation during the day and release stored heat after sunset. Tall buildings can shade a street at noon and trap longwave radiation at night. Trees cool by shading surfaces and by evapotranspiration, which converts energy into water vapour rather than sensible heat [1]. The balance differs by street orientation, building height, soil moisture, and wind. For a waiting rider, the key variable is not the citywide average temperature. It is the radiant load on a body standing in one place. Direct sun on skin and clothing raises mean radiant temperature far above air temperature. Shade cuts that load quickly, even when the air itself stays warm.\n\nExposure research adds a social layer to this physical picture. Harlan and colleagues showed in Phoenix that neighbourhood microclimates and social vulnerability overlap, so the residents least able to cope with heat often live in the hottest places [4]. Reid and colleagues mapped determinants of heat vulnerability across the United States and found that poverty, age, race, and lack of air conditioning cluster in space [5]. These studies warn against treating temperature as a neutral field. The same 36 degree afternoon is a discomfort for a rider who can wait inside a cafe and a health risk for an older rider who must stand on hot pavement with medication in a bag. Vulnerability is therefore not a decorative weight added at the end. It is part of the exposure itself.\n\nVegetation studies give shade a measurable, if variable, effect. Ziter and colleagues found that daytime air temperature falls as tree canopy cover rises, with the strongest cooling where canopy is dense and impervious cover is low [6]. Bowler and colleagues reviewed urban greening and found that parks and trees cool surrounding areas, although the size of the effect depends on scale, species, water, and design [7]. A single street tree will not cool a whole district. It can still shade the exact square metres where riders queue. That distinction between district cooling and point shade is central here. A shelter roof also shades a point, but it does not cool the pavement, store carbon, or help a pedestrian who arrives early and stands outside the shelter. Trees and shelters are partial substitutes with different side effects and different lead times.\n\nWaiting time research supplies the transport half of the theory. Mishalani and colleagues showed that perceived wait time at bus stops exceeds clock time and rises with uncertainty, crowding, and poor stop conditions [8]. A long wait in heat is thus doubly costly. It lengthens physical exposure and it makes the service feel worse, which can push riders with a choice toward cars and leave captive riders with a deteriorating service. Frequency is therefore a heat intervention, even though it is rarely budgeted as one. Cutting a headway from 24 minutes to 14 minutes shortens the average wait and reduces the penalty of a missed or cancelled bus. Reliability matters for the same reason. A scheduled 12 minute wait that often becomes 20 minutes is a different exposure from a dependable 12 minute wait.\n\nHistorical policy shapes where these burdens fall. Hoffman, Shandas, and Pendleton found that formerly redlined districts in many United States cities are hotter today than districts that were favoured by mortgage policy [9]. The mechanism runs through tree planting, lot size, industrial land, road width, and decades of uneven investment. A stop level index cannot repair that history. It can avoid repeating it. If shade follows boardings alone, investment flows to dense central places that already attract service. If shade follows exposure weighted by vulnerability, investment flows toward peripheral and historically neglected districts where waits are long and canopy is thin. The choice of ranking rule is therefore a distributional decision, not a technical footnote.\n\nHealth guidance points in the same direction. Jay and colleagues argue that protection from hot weather combines personal cooling, building design, and green cities, with priority for people who cannot cool themselves at home or at work [10]. Voogt and Oke caution that surface temperature from satellites is not the same as the thermal experience of a person at street level [11]. That caution supports a stop level measure built from wait, shade, and vulnerability rather than a map of hot pixels alone. A satellite can find a hot district. It cannot tell whether the bus comes every eight minutes or every half hour, nor whether the shelter roof is broken, nor whether riders queue on the sunny side of the road because the stop flag faces the traffic.\n\nThree ideas from this literature shape the method. First, exposure is duration multiplied by intensity, so waiting time belongs inside the heat calculation. Second, shade acts at the point of the body, so shade fraction at the queue matters more than canopy averaged over a tract. Third, equal treatment of stops is not equitable treatment of riders, so vulnerability must weight the result. The next section turns those ideas into a small set of equations and archetypes that can be inspected, criticised, and replaced with local data.\n\nA further theoretical strand concerns time geography. People move through space under capability, coupling, and authority constraints. A rider must be at the stop before the bus, must travel with children or goods, and must obey school, shift, and appointment times set by institutions. Heat narrows those constraints. A trip that is easy at eight in the morning becomes risky at two in the afternoon, yet the appointment may not move. Waiting exposure is thus a constraint on the daily path, not a momentary discomfort. When shade and frequency improve together, the feasible set of trips expands. An older rider can accept a midday appointment. A parent can collect a child without calculating whether the return wait is safe. These gains rarely appear in transport appraisal, which values minutes saved but not degrees avoided.\n\nEnvironmental justice theory adds a procedural point. A ranking index is not only a measurement tool. It is a public argument about whose burden counts. Publishing the inputs lets residents challenge a shade fraction, correct a boarding count, or dispute a vulnerability weight with local knowledge. That contestability is a virtue. A hidden model that allocates shelters by unexplained scores invites suspicion that favoured districts jumped the queue. A visible index, even an imperfect one, gives a neighbourhood group the numbers it needs to ask why its stop ranked fortieth when its wait is the longest on the route. Theory therefore supports transparency as strongly as it supports weighting."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a scenario analysis, not a field campaign. Its purpose is to compare ranking rules under stated assumptions before a city spends money on sensors or shelters. Five stop archetypes were defined from common combinations of headway, reliability, shade, boardings, and neighbourhood vulnerability. The archetypes are deliberately plain. A central shaded stop has frequent buses, many boardings, and lower vulnerability. A peripheral unshaded stop has infrequent buses, fewer boardings, and higher vulnerability. Two upgrade variants change the peripheral stop in different ways. A mid income stop with partial shade sits between them. Table 1 lists the inputs so that any reader can substitute local values and rerun the arithmetic.\n\nThe selection criteria were contrast and realism rather than statistical representation. Each archetype had to differ from the others on at least two inputs, so that the ranking could actually move. Headways span 8 to 24 minutes. Shade fraction spans 0.05 to 0.75 of the queue area at mid afternoon. Daily boardings span 650 to 900, a narrow range chosen on purpose. If boardings varied by a factor of ten, the busiest stop would win every ranking and the equity question would vanish. Vulnerability weights span 0.8 to 1.4. They stand for a composite of age, chronic illness, income, air conditioning access, and outdoor work, following the determinants mapped in earlier vulnerability research [5]. The weight is a policy choice, and the paper reports results with and without it so the choice stays visible.\n\nExpected wait was computed as half the headway plus an unreliability allowance. Half the headway is the standard expectation for riders who arrive at random, which fits frequent services better than infrequent ones [8]. For infrequent services, riders often time their arrival, so the formula may overstate the wait of a well informed regular rider. It understates the wait after a cancellation, a late connection, or a trip that cannot be timed, such as leaving a clinic. The unreliability allowance runs from 2 minutes at the central stop to 6 minutes at the peripheral stop. It represents bunching, traffic delay, and the extra minutes a rider adds as insurance against missing the bus. That insurance time is real exposure, even when the bus arrives on schedule, because the rider was already standing in the sun.\n\nHeat exposure per rider was defined as degree minutes above a 32 degree threshold, reduced by shade. The scenario afternoon air temperature is 36 degrees, giving 4 degrees of excess heat. Shade reduces exposure by up to 55 percent at full cover, a conservative value for direct radiant load at a point [6][7]. The equation is Exposure equals Wait multiplied by Excess Temperature multiplied by one minus 0.55 times Shade Fraction. Daily exposure multiplies the per rider value by boardings. Priority exposure multiplies daily exposure by the vulnerability weight. These are index units, not clinical doses. They do not predict illness for an individual. They rank stops by the heat burden a shade budget can remove.\n\nFour comparisons structure the analysis. The first compares archetypes as they are. The second asks what a shelter roof alone achieves at the worst stop, raising shade fraction to 0.35. The third combines tree shade and frequency improvement, raising shade to 0.70 and cutting headway to 14 minutes. The fourth tests sensitivity. Temperature varies from 34 to 38 degrees, the shade effect from 40 to 70 percent, and the vulnerability weight is switched off. A ranking that survives those changes is more trustworthy than one that depends on a single guessed parameter. Inclusion and exclusion rules were simple. All five archetypes enter every comparison. No archetype was dropped for giving an inconvenient result.\n\nData sources for a local application are ordinary. Headways and reliability come from timetable and vehicle location records. Boardings come from fare or counter data. Shade fraction can be estimated from aerial imagery, street tree inventories, and a short site visit at the hour of peak heat. Vulnerability can be built from census variables already used in heat plans [4][5]. The protocol therefore needs no new sensor network to begin. Sensors can refine the temperature term later, especially where street canyons or coastal breezes create sharp local differences [11]. The method section closes with a warning that returns in the discussion. An index can rank stops. It cannot decide how much a city should spend, which pavement can hold a shelter, or whose tree pit will survive. Those decisions need engineering, budgets, and local consent.\n\nA worked example shows the arithmetic without mystery. Take the peripheral unshaded stop. Half the 24 minute headway gives 12 minutes. The unreliability allowance adds 6 minutes, for an expected wait of 18 minutes. Excess temperature is 36 minus 32, which is 4 degrees. Shade fraction is 0.05, so the shade factor is one minus 0.55 times 0.05, which is 0.9725. Exposure per rider is 18 times 4 times 0.9725, which is 70.0 degree minutes after rounding. Daily exposure multiplies by 650 boardings, giving 45,513 degree minutes. Priority exposure multiplies by the vulnerability weight of 1.4, giving 63,718 units. Every other row in Table 2 follows the same three steps, so a reader with a pocket calculator can audit the whole result.\n\nTwo alternative specifications were considered and set aside. The first used wet bulb globe temperature, which is the occupational health standard for heat stress. It was rejected for the archetype stage because humidity and wind at each stop are rarely measured, and a method that needs unmeasured inputs will not be used by a small agency. The second specification ranked stops by exposure per boarding only, without multiplying by total boardings. It was rejected because a stop used by twelve people a day should not outrank a stop used by six hundred people with nearly the same wait. The chosen index balances intensity per rider, total burden, and vulnerability. A local application can test all three specifications and report whether the top ten stops change. If they do not change, the argument about formula choice matters less than the decision to act."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a wide exposure gap hidden by similar boarding counts. On the scenario afternoon, the central shaded stop gives an expected wait of 6 minutes and exposure of 14.1 degree minutes per rider. The peripheral unshaded stop gives a wait of 18 minutes and exposure of 70.0 degree minutes per rider. That is almost five times the exposure for a rider who may also be older, poorer, and less able to cool down at home. Daily exposure reaches 45,513 degree minutes at the peripheral stop against 12,690 at the central stop, even though the central stop has more boardings. The finding is stark. Boardings alone would send the next shelter to the centre. Exposure sends it to the periphery.\n\nVulnerability weighting widens the gap further. Priority exposure at the peripheral stop reaches 63,718 units, more than six times the central value of 10,152. The mid income stop with partial shade sits in between, at 26,208 units, with a 12 minute wait and 37.4 degree minutes per rider. Table 2 reports the full set. The ranking by priority exposure is peripheral unshaded first, mid income second, central last among the three existing stops. The ranking by boardings is exactly reversed. This reversal is the core evidence for changing the rule. A city that rewards only ridership will keep improving the stops where waiting is already shortest and shadiest.\n\nA shelter roof alone helps, but it does not close the gap. Raising shade fraction at the peripheral stop to 0.35 cuts exposure per rider from 70.0 to 58.1 degree minutes, a reduction of about 17 percent. Priority exposure falls to 52,907 units and remains the highest of any archetype. The reason is arithmetic. The wait is still 18 minutes, so most exposure comes from duration rather than from the unshaded share alone. A shelter is visible, quick to install, and easy to photograph at an opening ceremony. It is also, on these numbers, a partial answer to a problem caused jointly by sun and timetable. Evidence from waiting research suggests riders will still perceive the wait as long and uncertain [8], so the shelter may not restore trust in the service either.\n\nThe combined upgrade performs far better. Tree shade at 0.70 cover plus a 14 minute headway cuts the wait to 10 minutes and exposure to 24.6 degree minutes per rider. Priority exposure falls to 24,797 units, below the mid income stop and about 61 percent below the unshaded peripheral baseline. Neither lever alone reaches that result. Shade without frequency leaves a long wait under a cooler roof. Frequency without shade shortens the wait but leaves riders in full sun. The combined result supports the theoretical claim that duration and intensity multiply each other [1][10]. It also carries a budget lesson. Transport operating money spent on frequency buys heat protection, and heat money spent on trees buys transport quality. Separate budgets hide that exchange.\n\nSensitivity checks show the ranking is robust. At 34 degrees, all exposures halve, but their order does not change. At 38 degrees, all exposures rise by half, and the peripheral stop still leads by a wide margin. If shade is only 40 percent effective at full cover, the shelter only variant improves less and the combined upgrade still wins. If shade is 70 percent effective, trees gain value and the gap between shelter and combined upgrade narrows but does not close. Removing the vulnerability weight lowers the peripheral priority value, yet it remains first by daily exposure alone. The conclusion does not depend on the exact weight. It depends on the joint fact of long waits and thin shade, which is exactly the pattern heat equity studies describe at district scale [2][9].\n\nThree practical implications follow. First, agencies should publish stop level exposure rankings beside boarding rankings, so the distributional choice is debated openly. Second, shade programmes should be allowed to fund frequency or reliability on the hottest routes, and transport programmes should be allowed to fund trees and shelters, because the benefit crosses the budget line. Third, quick shelters should go to the worst stops immediately while trees mature, rather than waiting for a perfect canopy plan. A shelter that cuts exposure by 17 percent this summer is worth having, provided nobody mistakes it for the whole solution. Temporary shade cloth, relocated stop flags to the shaded side of the street, and benches placed under existing trees are cheap variants of the same logic.\n\nThe limits of the analysis are clear. Archetypes are not a network, and five stops cannot represent a city. The exposure index is not a dose response model, so it cannot estimate avoided illness or deaths [3]. Shade fraction at one hour ignores morning and evening sun angles, seasonal leaf loss, and the side of the street where the queue forms. Vulnerability weights compress many social facts into one number and can be contested. Boardings may rise after an upgrade, which is a success that also raises total exposure even as exposure per rider falls. Each limit points to a local refinement rather than a reason to keep ranking by boardings alone. A city can replace every input with measured values and keep the structure.\n\nA further discussion point concerns who waits. Captive riders include school students, care workers, cleaners, and patients whose trips cannot move to cooler hours. Choice riders can drive, cycle in shade, or work from home. When exposure concentrates on captive riders, the stop becomes a site of environmental injustice in miniature [4][5]. The index makes that miniature visible at a scale where a crew can act this year. District heat maps remain necessary for housing, tree planting, and emergency planning. Stop rankings add the missing timetable. Together they describe both where heat lives and how long people must stand in it.\n\nThe geography of the result deserves emphasis. The worst stop is not worst because its riders behave badly, choose poor clothing, or fail to carry water. It is worst because service is thin, canopy is thin, and alternatives are thin in the same place. That triple thinness is a spatial pattern produced by investment history, land values, road design, and the political weight of districts. Treating shade as a reward for high boardings reproduces the pattern. Treating shade as compensation for high exposure interrupts it. The index is therefore best read as a corrective rule. It does not claim that central stops deserve no investment. It claims that the next unit of investment does more good, and more justice, at the exposed peripheral stop.\n\nImplementation can be staged without waiting for a perfect dataset. In the first month, an agency can rank stops from timetable, boarding, and aerial shade data, then visit the top thirty stops at the hottest hour to verify queue position and shelter condition. In the first season, it can install temporary shade, move flags to existing tree shade, repair roofs, and add benches where riders actually stand. In the first year, it can plant trees with watering contracts, negotiate pavement space, and adjust frequency or reliability on the routes serving the worst stops. Each stage uses the same ranking, updated as inputs improve. The staged approach also creates visible proof. Riders who see shade arrive at the stop that ranked first learn that the index was not a paper exercise, and that learning builds consent for the harder work of tree planting and service change.\n\nDirection of travel deserves separate treatment because the two stops serving one junction rarely share a microclimate. A westbound queue may stand against a sunlit wall at the afternoon peak, while passengers opposite wait beneath a building shadow that arrives an hour earlier. Averaging the pair would hide precisely the exposure that a shelter crew could remove. Audits should therefore record each flag, kerb, and boarding point independently, noting where people actually cluster when a bus approaches rather than where the shelter drawing assumes they stand. Small offsets matter: moving a flag a few metres into existing tree shade can help only if sightlines to the driver remain clear, the boarding pad stays level for wheelchair users, and the queue does not spill across a cycle lane or driveway. Transfer stops need a second adjustment. Their riders may endure two waits on one journey, sometimes after walking between stops on reflective pavement, so a modest score at each node can accumulate into a severe trip burden. Network analysis should flag these chained waits instead of treating every boarding as an isolated event. Shelter specification also changes the outcome. A dark, low, unventilated roof can block direct sun yet reradiate heat and trap still air, whereas a pale, high canopy with open sides preserves breeze and reduces radiant load. Perforated screens on the sunward side, a bench placed inside the moving shadow, and drinking water within a short safe walk turn a nominal shelter into usable protection. Tree planting must be matched to pit volume, underground utilities, salt and drought tolerance, and a watering responsibility for the first summers; a dead sapling contributes no shade fraction. Finally, agencies should revisit the ranking after each intervention at the same hour and in comparable weather. Boardings may rise once waiting becomes tolerable, and that success should not be mistaken for failure merely because total exposure is spread across more riders. Exposure per rider, priority exposure, and the experience reported by regular passengers together show whether the original inequity has genuinely narrowed."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to rank bus stops for shade by heat exposure equity rather than by boardings alone. The method joined expected waiting time, shade fraction, temperature above a threshold, daily boardings, and neighbourhood vulnerability in a transparent index. Five stop archetypes tested the ranking under a hot afternoon scenario. The main result is a reversal. The peripheral unshaded stop, with an 18 minute wait and 70.0 degree minutes of exposure per rider, carries the highest priority burden. The central shaded stop, with a 6 minute wait and 14.1 degree minutes, carries the lowest, despite having the most boardings. A shelter roof alone cuts the worst exposure by about 17 percent. Combined tree shade and better frequency cut priority exposure by about 61 percent and bring the worst stop below the mid income archetype.\n\nThe contribution is a new framework for a familiar street object. Bus stop shade, waiting time, and heat exposure equity belong in one calculation because duration and intensity multiply each other. Frequency is heat protection. Shade is transport quality. Vulnerability weighting makes the distributional choice explicit instead of hiding it inside a boarding count. The framework extends district heat equity mapping by adding the timetable, and it extends transit access analysis by adding the thermal quality of the wait. Any city can compute the index from timetable, boarding, canopy, and census data, then replace archetypes with its own stops.\n\nThe conclusion for practice is direct. Publish exposure rankings beside boarding rankings. Send quick shelters to the worst stops now. Plant and protect trees where queues actually form. Let heat budgets and transport budgets fund each other where the benefit crosses the line. The shade where the bus is late is not a minor comfort. It is a measurable share of urban heat exposure, borne by the riders with the fewest alternatives, and it can be cut first where it hurts most.\n\nFuture work should replace archetypes with a full network and test the index against rider reports. A short intercept survey on hot afternoons can ask how long people waited, where they stood, and whether shade changed their decision to travel. Vehicle location data can replace scheduled headways with observed waits, including the long tail after cancellations that averages hide. Thermal cameras or globe thermometers at a sample of stops can check whether shade fraction predicts radiant load well enough for ranking. Health data should be used with care, because illness at a stop is rare, under recorded, and ethically sensitive. The nearer test is simpler. Did exposure fall at the stops the index ranked first, and did riders notice?\n\nThe wider lesson reaches beyond one street object. Cities now hold heat maps, canopy maps, vulnerability maps, and transport data in separate departments, each accurate within its own frame. The burden on a resident arises where the frames overlap in a single body at a single hour. Applied geography earns its keep by joining those frames at the scale where action is possible. A bus stop is small enough to fix this season and large enough to reveal whether a city protects the people who wait longest in the heat. Ranking shade by exposure equity is a modest rule with a clear direction. Start where the wait is long, the sun is direct, and the alternatives are few. Then measure again, publish the new ranking, and move to the next stop."
+    }
+  ],
+  "slug": "bus-stop-shade-waiting-heat-exposure-equity-prioritisation-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Bus stop archetype inputs for the shade exposure scenario",
+      "rows": [
+        [
+          "Archetype",
+          "Headway (min)",
+          "Unreliability (min)",
+          "Shade fraction",
+          "Boardings/day",
+          "Vulnerability weight"
+        ],
+        [
+          "Central shaded frequent",
+          "8",
+          "2",
+          "0.75",
+          "900",
+          "0.8"
+        ],
+        [
+          "Peripheral unshaded infrequent",
+          "24",
+          "6",
+          "0.05",
+          "650",
+          "1.4"
+        ],
+        [
+          "Peripheral shelter only",
+          "24",
+          "6",
+          "0.35",
+          "650",
+          "1.4"
+        ],
+        [
+          "Peripheral shade and frequency upgrade",
+          "14",
+          "3",
+          "0.70",
+          "720",
+          "1.4"
+        ],
+        [
+          "Mid income partial shade",
+          "16",
+          "4",
+          "0.40",
+          "700",
+          "1.0"
+        ]
+      ],
+      "source": "Scenario assumptions defined in the Method section"
+    },
+    {
+      "caption": "Table 2. Waiting heat exposure by archetype at 36 degrees",
+      "rows": [
+        [
+          "Archetype",
+          "Wait (min)",
+          "Exposure per rider (degree min)",
+          "Daily exposure",
+          "Priority exposure"
+        ],
+        [
+          "Central shaded frequent",
+          "6",
+          "14.1",
+          "12690",
+          "10152"
+        ],
+        [
+          "Peripheral unshaded infrequent",
+          "18",
+          "70.0",
+          "45513",
+          "63718"
+        ],
+        [
+          "Peripheral shelter only",
+          "18",
+          "58.1",
+          "37791",
+          "52907"
+        ],
+        [
+          "Peripheral shade and frequency upgrade",
+          "10",
+          "24.6",
+          "17712",
+          "24797"
+        ],
+        [
+          "Mid income partial shade",
+          "12",
+          "37.4",
+          "26208",
+          "26208"
+        ]
+      ],
+      "source": "Author scenario calculation from Table 1 inputs"
+    },
+    {
+      "caption": "Table 3. Ranking reversal between boardings and priority exposure",
+      "rows": [
+        [
+          "Ranking rule",
+          "First priority",
+          "Second",
+          "Third"
+        ],
+        [
+          "Boardings alone",
+          "Central shaded",
+          "Mid income partial",
+          "Peripheral unshaded"
+        ],
+        [
+          "Daily exposure",
+          "Peripheral unshaded",
+          "Mid income partial",
+          "Central shaded"
+        ],
+        [
+          "Priority exposure",
+          "Peripheral unshaded",
+          "Mid income partial",
+          "Central shaded"
+        ]
+      ],
+      "source": "Author scenario calculation"
+    }
+  ],
+  "title": "Shade where the bus is late: bus-stop shade, waiting time and heat exposure equity"
+}
