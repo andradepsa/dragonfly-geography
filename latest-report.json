@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "goat-herders-negotiate-grazing-corridors-between-soybean-fields-and-a-new-highway-fence",
-      "title": "Goat herders negotiate grazing corridors between soybean fields and a new highway fence",
+      "slug": "cacao-farmers-ferment-beans-in-wooden-boxes-while-buyers-test-moisture-with-pocket-meters",
+      "title": "Cacao farmers ferment beans in wooden boxes while buyers test moisture with pocket meters",
       "discipline": "Geography",
-      "bncc": "EM13CHS206",
+      "bncc": "EM13CHS302",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:07:00Z",
-      "published_long": "25 December 2026, 20:07 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how goat herders negotiate grazing corridors between soybean fields and a new highway fence, and what those negotiations reveal about pastoral mobility inside an agricultural frontier. The method reviews research on political ecology, agrarian geography and pastoralist mobility, then applies a declared protocol to composite herds, corridor agreements and illustrative ranges on a dry farming frontier. The result is that corridors survive when they are mapped with herders, timed to crop calendars and defended by compensation rules both sides can invoke. The conclusion is that frontier planning should treat grazing corridors as infrastructure, not as empty land awaiting a fence. This novel contribution compares negotiating grazing corridors across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: corridors kept open through the dry season, goats lost to traffic or crop disputes, agreements honoured without a police escort. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
+      "published_at": "2026-12-25T20:11:00Z",
+      "published_long": "25 December 2026, 20:11 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how cacao farmers ferment beans in wooden boxes while buyers test moisture with pocket meters, and what that encounter reveals about rewarding quality work in commodity chains. The method reviews research on global value chains, agrarian geography and commodity quality, then applies a declared protocol to composite farms, fermentation boxes and illustrative ranges in a cacao region. The result is that moisture meters discipline farmers fairly only when readings are shared, thresholds are known in advance and premiums reach the fermenters. The conclusion is that buyers and cooperatives should publish grading rules and fund farmer testing, so quality becomes income rather than a reason for rejection. This novel contribution compares fermenting cacao beans in wooden boxes before moisture testing across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: price premium paid for well fermented beans, loads rejected for moisture above the limit, farmers able to test moisture before selling. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
       "keywords": [
-        "pastoralism",
-        "grazing corridors",
-        "soybean frontier",
-        "political ecology",
-        "mobility"
-      ],
-      "code": "Qd9PoAs57GIP"
-    },
-    {
-      "slug": "seasonal-coffee-pickers-follow-harvest-calendars-pinned-inside-rural-bus-stations",
-      "title": "Seasonal coffee pickers follow harvest calendars pinned inside rural bus stations",
-      "discipline": "Geography",
-      "bncc": "EM13CHS201",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:09:00Z",
-      "published_long": "25 December 2026, 20:09 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how seasonal coffee pickers follow harvest calendars pinned inside rural bus stations, and what those calendars reveal about migration with fair recruitment. The method reviews research on migration geography, agrarian labour and rural transport, then applies a declared protocol to composite pickers, bus station noticeboards and illustrative ranges in a coffee region of varied altitudes. The result is that public calendars reduce broker power when wages, dates and transport are posted together and updated by returning workers. The conclusion is that municipalities and growers should maintain harvest information as public infrastructure, so seasonal movement begins with knowledge rather than debt. This novel contribution compares following harvest calendars across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: pickers hired from posted calendars without a broker fee, days lost waiting between harvests, journeys completed to farms that honour posted wages. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
-      "keywords": [
-        "seasonal migration",
-        "coffee harvest",
-        "labour recruitment",
-        "rural transport",
+        "cacao",
+        "fermentation",
+        "global value chains",
+        "moisture testing",
         "agrarian geography"
       ],
-      "code": "L8LMG2J2Oxn2"
+      "code": "PL9P4dgXr5On"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98388,
+  "batch_inbox_bytes": 50241,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Qd9PoAs57GIP",
-    "Dragonfly-L8LMG2J2Oxn2"
+    "Dragonfly-PL9P4dgXr5On"
   ]
 }
