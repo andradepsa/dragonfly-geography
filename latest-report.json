@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "mexico-city-lacustrine-subsidence",
-      "title": "Mexico City on a Drained Lakebed: Subsidence and Water Geography",
+      "slug": "mumbai-monsoon-coastal-megacity",
+      "title": "Mumbai Monsoon Flooding on a Narrow Coastal Peninsula",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,27 +10,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:05:00Z",
       "published_long": "24 December 2026, 21:05 UTC (GMT)",
-      "abstract": "This article examines the lacustrine megacity on compressible clays of the Valley of Mexico and the former Lake Texcoco basin, where sinking avenues, deep drainage tunnels and remnants of chinampa wetlands at Xochimilco. Its aim is to assess how water supply for a vast metropolis can persist under the combined pressure of groundwater pumping compacting lake clays and flooding where subsidence reverses drainage gradients, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for chinampa farming heritage and flood storage in remaining wetlands. Formal protection alone is insufficient. Outcomes depend on combining leak reduction and rainwater harvesting with managed aquifer recharge, sustained over ecological timescales and judged by subsidence rates, leakage losses and per-district water continuity. The central tension is that the city drains a lake, pumps its aquifer and floods in the depression it creates. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which differential subsidence cracking buildings and pipes gives way to water shortages in peripheral districts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the monsoon coastal peninsula megacity of Mumbai between the Arabian Sea and Thane Creek in India, where reclaimed bays, mangrove creeks and informal settlements along drains and rail lines. Its aim is to assess how financial capital functions can persist under the combined pressure of extreme monsoon rainfall coinciding with high tide and mangrove loss and drain encroachment, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for mangrove fish nursery and storm buffering and housing near jobs in informal settlements. Formal protection alone is insufficient. Outcomes depend on combining mangrove protection and drain restoration with pumping and tide gates with maintenance, sustained over ecological timescales and judged by rainfall-tide flood incidents, mangrove area and drain capacity. The central tension is that the mangroves cleared for development were part of the drainage system. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which citywide transport paralysis in deluges gives way to deaths in flooded settlements and underpasses. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "lacustrine megacity on compressible clays",
-        "the valley of mexico and the former lake texcoco basin",
+        "monsoon coastal peninsula megacity",
+        "mumbai between the arabian sea and thane creek in india",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "subsidence rates, leakage losses"
+        "rainfall-tide flood incidents, mangrove area"
       ],
-      "code": "n9bhMGZh5Lnf"
+      "code": "xtlwjxcYPj3L"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42324,
+  "batch_inbox_bytes": 42812,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-n9bhMGZh5Lnf"
+    "Dragonfly-xtlwjxcYPj3L"
   ]
 }
