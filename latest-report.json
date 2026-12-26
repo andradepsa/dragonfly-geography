@@ -1,77 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "groundnut-sorters-winnow-kernels-on-woven-trays-at-a-buying-station",
-      "title": "Groundnut sorters winnow kernels on woven trays at a buying station",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:42:00Z",
-      "published_long": "26 December 2026, 02:42 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how groundnut sorters winnow kernels on woven trays at a buying station. The method reviews research on agrarian change, state marketing and rural livelihoods, then reads declared composite buying station scenes across one harvest season. The result shows that the tray is not a passive surface before export begins. Evidence shows that sorters, farmers, clerks and traders negotiate grade, weight, moisture and price through gestures, samples and disputed handfuls. The conclusion is that a buying station is a territory where state rules, merchant capital and household needs meet in public. Therefore the article contributes a novel reading of winnowing as quality making and bargaining at once. It concludes that when grading, credit or mechanisation are designed without sorters and farmers, reform can remove the very knowledge that makes a crop saleable. The review also compares village buying, cooperative depots and factory intake, showing why each setting distributes income, risk, dust exposure and control differently across the countryside.",
-      "keywords": [
-        "groundnut sorters",
-        "woven trays",
-        "buying station",
-        "grading",
-        "rural livelihoods"
-      ],
-      "code": "FheAZNO2CJvv"
-    },
-    {
-      "slug": "shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees",
-      "title": "Shea butter processors knead paste in clay bowls under mango trees",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:40:00Z",
-      "published_long": "26 December 2026, 02:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how shea butter processors knead paste in clay bowls under mango trees. The method reviews research on global value chains, gendered labour and West African parkland landscapes, then reads declared composite processing scenes across one harvest season. The result shows that the shaded work yard is not a leftover space before export begins. Evidence shows that women who collect, boil, dry, pound, roast, grind and knead shea kernels govern quality, timing and income at every step. The conclusion is that a productive chain is made as much by hands, shade, water and firewood as by buyers and shipping contracts. Therefore the article contributes a novel reading of the clay bowl as a site of value creation. It concludes that when standards, credit or mechanisation are designed without processors, upgrading can remove the very skill that makes the butter saleable. The review also compares village processing, cooperative sheds and industrial extraction, showing why each setting distributes income, risk, smoke exposure and control differently across the savanna.",
-      "keywords": [
-        "shea butter",
-        "women processors",
-        "value chains",
-        "parkland landscape",
-        "clay bowls"
-      ],
-      "code": "LXyONWeULjR7"
-    },
-    {
-      "slug": "vanilla-growers-hand-pollinate-orchid-flowers-under-shade-cloth-at-dawn",
-      "title": "Vanilla growers hand pollinate orchid flowers under shade cloth at dawn",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:44:00Z",
-      "published_long": "26 December 2026, 02:44 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how vanilla growers hand pollinate orchid flowers under shade cloth at dawn. The method reviews research on plant domestication, agroforestry and global commodity chains, then reads declared composite vanilla garden scenes across one flowering season. The result shows that the shaded garden is not a passive backdrop before export begins. Evidence shows that growers who lift a floral membrane with a splinter of bamboo govern fruit set, quality and income flower by flower. The conclusion is that production of space in a vanilla garden joins shade, humidity, support trees, labour timing and distant flavour markets in one delicate system. Therefore the article contributes a novel reading of hand pollination as skilled manufacture. It concludes that when standards, credit or planting schemes are designed without growers, expansion can destroy the very care that makes vanilla valuable. The review also compares forest gardens, shade cloth plots and plantation blocks, showing why each setting distributes income, risk, heat exposure and control differently across the tropics.",
-      "keywords": [
-        "vanilla growers",
-        "hand pollination",
-        "shade cloth",
-        "orchid flowers",
-        "production of space"
-      ],
-      "code": "78cpzMEhVOis"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 134896,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-FheAZNO2CJvv",
-    "Dragonfly-LXyONWeULjR7",
-    "Dragonfly-78cpzMEhVOis"
-  ]
+  "code_check": []
 }
