@@ -1,50 +1,72 @@
 {
   "approved": [
     {
-      "slug": "resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams",
-      "title": "Resident drawn bus maps recording informal stops missing from official network diagrams",
+      "slug": "fisheries-closed-seasons-and-octopus-refuges-in-madagascar",
+      "title": "Fisheries Closed Seasons and Octopus Refuges in Madagascar",
       "discipline": "Geography",
-      "bncc": "EM13CHS106",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T15:13:00Z",
-      "published_long": "26 December 2026, 15:13 UTC (GMT)",
-      "abstract": "The objective of this review is to examine resident drawn bus maps recording informal stops missing from official network diagrams, and to ask what transport planning loses when lived routes stay invisible. The method reviews critical cartography and informal transport research, then compares declared composite mapping scenarios coded by stop recognition, route flexibility, data ownership, safety, fares and planning uptake. The result shows that informal stops are not disorder, because they encode demand, walking shortcuts, market rhythms and care trips that official diagrams omit. Evidence indicates that resident mapping improves planning only when residents control data, stops gain safe infrastructure and flexible services are not forced into rigid timetables that destroy their value. The conclusion is that a bus map is a claim to the city, deciding whose journeys count as transport and whose remain folklore. This contribution extends cartographic geography beyond official networks by treating hand drawn stops, driver knowledge and passenger routines as one connected system. Planners therefore gain a practical test for recognising informal mobility without crushing the flexibility that makes it work.",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine fisheries Closed Seasons and Octopus Refuges in Madagascar and to explain how temporary closures letting octopus grow before a concentrated reopening harvest shapes life in reef flats of southwestern Madagascar. The method is a structured review and analysis combining published evidence, field-oriented indicators such as travel time and maintenance spending, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that catch sizes at reopening, compliance patrols and income timing provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that closure fatigue when benefits leak to outside fishers, while village bylaws with graduated sanctions offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on bunding, mosaic and regeneration by linking process, evidence, scale and governance in a transferable framework for similar places.",
       "keywords": [
-        "bus maps",
-        "informal stops",
-        "paratransit",
-        "counter mapping",
-        "urban mobility"
+        "environmental geography",
+        "resource governance",
+        "climate adaptation",
+        "fisheries",
+        "closed"
       ],
-      "code": "bX8J3yOKl98u"
+      "code": "G0jVM0ORvKKK"
+    },
+    {
+      "slug": "pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography",
+      "title": "Water Every Ten Kilometres: Auditing Rest, Shade and Spacing on a Three-Hundred-Kilometre Pilgrim Route",
+      "discipline": "Geography",
+      "bncc": "EM13CHS201",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:40:35Z",
+      "published_long": "26 December 2026, 15:40 UTC (GMT)",
+      "abstract": "A pilgrim route is measured by feet before it is measured by maps. The objective of this theoretical study is to audit rest, water, shade and spacing on an invented three-hundred-kilometre pilgrim route walked in ten days. The approach builds a declared model with thirty-kilometre stages, a moving speed of four kilometres per hour and a two-litre bottle. It then compares invented inventories of water points, shade rests, toilets, beds and village spending against explicit spacing standards. The results show that the longest water gap reaches twenty-six kilometres, although a bottle empties after about thirteen kilometres at the declared drinking rate. Shade gaps reach nineteen kilometres and toilet gaps reach thirty-eight kilometres. Eleven added water points, thirty-one shade shelters and eleven toilet blocks would bring every gap inside its standard. Their combined capital cost is 187,500 fare units, about forty-seven units per annual walker in the model. Peak demand also exceeds stage-town beds by 440 places. The conclusion is that devotion does not remove geography. Safe pilgrimage depends on small, evenly spaced provisions, not only on shrines, inns and total distance. A spacing audit gives villages, parishes and road authorities a shared, checkable language for care.",
+      "keywords": [
+        "pilgrim route",
+        "water spacing",
+        "shade rest",
+        "maximum gap",
+        "village inns",
+        "walking body"
+      ],
+      "code": "8FkH66RHkEKU"
     }
   ],
   "rejected": [
     {
-      "file": "courtyard-housing-densification-in-old-delhi-neighbourhoods.json",
+      "file": "floodable-plazas-and-stormwater-design-in-rotterdam-districts.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: courtyard-housing-densification-in-old-delhi-neighbourhoods | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: floodable-plazas-and-stormwater-design-in-rotterdam-districts | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "delivery-rider-labour-and-dark-store-geographies-in-london.json",
+      "file": "industrial-heritage-trails-and-post-coal-identity-in-the-valleys.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: delivery-rider-labour-and-dark-store-geographies-in-london | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: industrial-heritage-trails-and-post-coal-identity-in-the-valleys | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 136474,
+  "batch_inbox_bytes": 174586,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-bX8J3yOKl98u"
+    "Dragonfly-G0jVM0ORvKKK",
+    "Dragonfly-8FkH66RHkEKU"
   ]
 }
