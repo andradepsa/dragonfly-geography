@@ -1,0 +1,221 @@
+{
+  "abstract": "The objective of this study is to explain how beaver dam spacing and channel slope jointly control flood attenuation in a one-kilometre reach. The method is a transparent scenario analysis combining backwater length, ponded fraction, freeboard storage and storm volume across twelve spacing and slope combinations. Results show that attenuation saturates once backwater wedges overlap, so extra dams add habitat and resilience but little extra flood storage. Full coverage stored 2,500 cubic metres and shaved about 13 percent from a small frequent storm, 6.5 percent from a medium event and under 2 percent from a rare large flood. On steep ground the required density rose beyond what colonies usually sustain. Lag reached about forty minutes at full coverage but only minutes in sparse steep scenarios. The conclusion is that beaver restoration deserves a place in flood portfolios on gentle tributaries, provided claims are graded by slope, freeboard and event size rather than announced as a universal percentage detached from terrain.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Fluvial geography",
+    "Wetland restoration",
+    "Flood risk"
+  ],
+  "declarations": {
+    "acknowledgements": "The author thanks the field researchers whose published measurements made this synthesis possible.",
+    "author_contributions": "The author designed the beaver dam cascade scenarios, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no competing interest in relation to this study.",
+    "data_availability": "All scenario inputs, assumptions and tabulated outputs are reported in the article; cited sources are available through their publishers.",
+    "ethics": "No human participants, animals or personal data were involved in this beaver dam cascade scenario study.",
+    "funding": "No external funding supported this work.",
+    "license": "This article is distributed under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "L_b = h / S",
+    "ponded fraction = min(1, L_b / spacing)",
+    "peak attenuation = 0.7 * S_available / V_storm"
+  ],
+  "keywords": [
+    "beaver dam",
+    "flood attenuation",
+    "backwater length",
+    "dam spacing",
+    "channel slope",
+    "natural flood management"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:17:00Z",
+  "references": [
+    {
+      "authors": "Pollock, Michael M. et al.",
+      "database": "oxford academic",
+      "source": "BioScience",
+      "title": "Using beaver dams to restore incised stream ecosystems",
+      "url": "https://doi.org/10.1093/biosci/biu036",
+      "year": 2014
+    },
+    {
+      "authors": "Brazier, Richard E. et al.",
+      "database": "wiley",
+      "source": "WIREs Water",
+      "title": "Beaver: Nature's ecosystem engineers",
+      "url": "https://doi.org/10.1002/wat2.1494",
+      "year": 2021
+    },
+    {
+      "authors": "Puttock, Alan et al.",
+      "database": "wiley",
+      "source": "Hydrological Processes",
+      "title": "Beaver dams attenuate flow: A multi-site study",
+      "url": "https://doi.org/10.1002/hyp.14017",
+      "year": 2021
+    },
+    {
+      "authors": "Nyssen, Jan; Pontzeele, Jozef; Billi, Paolo",
+      "database": "elsevier",
+      "source": "Journal of Hydrology",
+      "title": "Effect of beaver dams on the hydrology of small mountain streams: Example from the Chevral in the Ourthe Orientale basin, Ardennes, Belgium",
+      "url": "https://doi.org/10.1016/j.jhydrol.2011.03.016",
+      "year": 2011
+    },
+    {
+      "authors": "Westbrook, Cherie J.; Cooper, David J.; Baker, Bruce W.",
+      "database": "wiley",
+      "source": "Water Resources Research",
+      "title": "Beaver dams and overbank floods influence groundwater-surface water interactions of a Rocky Mountain riparian area",
+      "url": "https://doi.org/10.1029/2005WR004560",
+      "year": 2006
+    },
+    {
+      "authors": "Fairfax, Emily; Whittle, Andrew",
+      "database": "wiley",
+      "source": "Ecological Applications",
+      "title": "Smokey the Beaver: beaver-dammed riparian corridors stay green during wildfire throughout the western United States",
+      "url": "https://doi.org/10.1002/eap.2225",
+      "year": 2020
+    },
+    {
+      "authors": "Wohl, Ellen",
+      "database": "wiley",
+      "source": "Geophysical Research Letters",
+      "title": "Landscape-scale carbon storage associated with beaver dams",
+      "url": "https://doi.org/10.1002/grl.50710",
+      "year": 2013
+    },
+    {
+      "authors": "Scamardo, Julianne; Wohl, Ellen",
+      "database": "wiley",
+      "source": "River Research and Applications",
+      "title": "Sediment storage and shallow groundwater response to beaver dam analogues in the Colorado Front Range, USA",
+      "url": "https://doi.org/10.1002/rra.3592",
+      "year": 2020
+    },
+    {
+      "authors": "Hood, Glynnis A.; Larson, David G.",
+      "database": "wiley",
+      "source": "Freshwater Biology",
+      "title": "Ecological engineering and aquatic connectivity: a new perspective from beaver-modified wetlands",
+      "url": "https://doi.org/10.1111/fwb.12487",
+      "year": 2015
+    },
+    {
+      "authors": "Law, Alan et al.",
+      "database": "wiley",
+      "source": "Freshwater Biology",
+      "title": "Using ecosystem engineers as tools in habitat restoration and rewilding: beaver and wetlands",
+      "url": "https://doi.org/10.1111/fwb.12947",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A beaver dam is a small structure with an outsized reputation. One woven wall of sticks and mud can pond a meadow stream, raise a water table and trap sediment that would otherwise leave the valley in a single storm [1]. Restoration programmes now quote that reputation when they promise flood relief downstream. The promise is plausible, but it is often stated without the two numbers that decide it. Those numbers are the spacing between dams and the slope of the reach they occupy. A cascade packed into a gentle valley behaves nothing like the same dams scattered down a steep one.\n\nThe problem addressed here is therefore a problem of geometry before it is a problem of ecology. Each dam holds back a wedge of water whose length depends on dam height divided by channel slope. When the next dam sits inside that wedge, the ponds merge into a staircase of still water. When the next dam sits far beyond it, most of the reach remains a free-flowing riffle between isolated pools. Flood attenuation should follow the ponded fraction of the valley, not the raw count of dams. Yet project reports still tend to count structures rather than measure coverage.\n\nField evidence supports the mechanism while warning against simple extrapolation. Beaver wetlands store water, slow flood waves and reconnect channels with their floodplains [2]. Measured peak reductions are real in small catchments, especially for frequent events [3]. They shrink as storms grow larger and as ponds arrive at the storm already full. Mountain streams show the same pattern, with dams damping ordinary flows more than exceptional ones [4]. The question is how a planner can predict that shrinkage before animals, budgets and landowners are committed.\n\nThis study asks a narrower and more testable question. Given a one-kilometre reach, a typical dam height and a stated pre-storm freeboard, how much peak attenuation should spacing and slope produce? The objective is to turn dam density into ponded length, ponded length into available storage, and storage into a bounded estimate of peak shaving. The approach is deliberately transparent. Every assumption is stated, every scenario can be recomputed on paper, and no hidden calibration carries the conclusion. That transparency is the contribution offered here.\n\nThe original element is a coverage rule rather than another catalogue of benefits. Attenuation is shown to saturate once backwater wedges overlap, so extra dams add resilience and habitat but little extra flood storage. Below that saturation point, halving the spacing roughly doubles the ponded fraction and the storage with it. Slope moves the saturation point by an order of magnitude across ordinary valley gradients. A spacing that is generous on a marshy tributary is therefore sparse on a hillside burn. Design guidance that ignores slope will mislead in both directions.\n\nThe paper proceeds from mechanism to arithmetic to judgement. The theoretical background explains backwater length, freeboard, leakage and the difference between storage and delay. The method defines twelve spacing and slope scenarios for a standard reach. Results compare ponded fraction, available storage, peak reduction and lag across storm sizes. Discussion then asks where the model should not be trusted, including dam failure, ice, sediment filling and downstream synchronisation. The conclusion converts the findings into a field rule that a surveyor can apply with a clinometer and a tape.\n\nThree cautions frame everything that follows. First, beavers choose sites for food, safety and winter access, not for a flood engineer's spacing diagram [5]. Second, a dam is a leaky, living structure whose crest changes with season and repair. Third, attenuation at the reach outlet is not automatically protection at a town several kilometres downstream. Tributary timing can erase a local benefit or, occasionally, amplify it. Keeping those cautions visible is part of honest geographic practice, not a retreat from the analysis.\n\nValley form decides where beavers can work at all. Wide, low-gradient floodplains offer shallow water, abundant willow and room for ponds to spread sideways. Confined gorges offer none of those things, however eager the animals may be. Historic beaver meadows occupy exactly the gentle reaches where backwater wedges are longest [1]. That coincidence should caution modern planners. The places beavers choose naturally are also the places where spacing arithmetic is kindest. Transposing their reputation to steep, confined channels ignores the geography that created it.\n\nPublic debate often treats flood relief as a property of the species rather than of the site. A charismatic animal makes a simpler story than a slope measurement. Yet two identical colonies can deliver very different hydrology a valley apart. One ponds a kilometre of marshy tributary and stores thousands of cubic metres. The other maintains scattered pools between bedrock steps and stores almost nothing. Both are ecological successes. Only one is a flood intervention. Distinguishing those outcomes in advance is the practical value of a coverage rule.\n\nCosts and conflicts also follow coverage. Continuous ponding on gentle land can flood pasture, tracks and septic systems, generating the disputes that end reintroductions. Sparse dams on steep land cause little conflict and, correspondingly, little storage. Managers therefore face a trade-off written into the terrain itself. Where benefit is largest, negotiation with neighbours matters most. Flow devices, dam notching and compensation schemes belong in the same plan as the spacing diagram. Hydrology without landowner geography rarely survives first contact with a wet winter.\n\nCatchment position matters as much as reach geometry. A saturated cascade high in a headwater delays a small volume far from assets. The same storage on a tributary just above a flood-prone town protects people directly. Travel time between cascade and settlement decides whether lag helps or merely moves the problem. Screening should therefore map slope and position together. The best sites combine gentle gradient, available land and a downstream community that actually floods. Such coincidences are rarer than promotional maps suggest, and worth searching for carefully."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Backwater length is the organising idea of the whole argument. A dam of height h raises the water surface at its crest and the raised profile fades upstream until it meets the original gradient. For a uniform slope S, that distance is approximately h divided by S [4]. A modest 0.8 metre dam on a 0.5 percent slope therefore ponds about 160 metres of channel. The same dam on a 2 percent slope ponds only about 40 metres. Nothing about the animal has changed. The valley has simply become too steep for one wall to command much length.\n\nPonded fraction follows directly from comparing backwater length with dam spacing. If spacing is shorter than the backwater wedge, neighbouring ponds overlap and the reach becomes a continuous staircase. If spacing is longer, the ponded fraction is the wedge length divided by the spacing. This simple ratio explains why dam counts mislead. Ten dams per kilometre saturate a gentle reach but leave most of a steep reach unponded. Conversely, three dams can transform a flat marshy tributary. Coverage, not abundance, is the variable that storage calculations should use [2].\n\nAvailable storage is smaller than pond volume, and the distinction matters. A pond that is already brim-full at the start of a storm can only pass water onward, apart from a brief rise against its banks. The useful volume is the freeboard layer between the pre-storm surface and the crest, spread over the ponded area. Beaver ponds often sit close to their crests because the animals maintain a target depth for lodge access [1]. Freeboard is therefore a behavioural variable as much as a hydraulic one. Assuming a deep empty reservoir would flatter every scenario.\n\nLeakage further separates a beaver cascade from a concrete detention basin. Water seeps through the dam body, escapes around its ends and rises through side channels during high flow [5]. Leakage is not pure loss from a flood perspective, because slow seepage still delays part of the hydrograph. It does mean that storage fills and empties continuously rather than switching on at a threshold. Models that treat dams as sealed walls overstate attenuation for long events. Models that ignore storage altogether understate it for short, sharp ones [3].\n\nGroundwater exchange adds a second, slower store beside the visible pond. Raised stage pushes water into bank sediments and floodplain soils, where it returns over days rather than hours [5]. This exchange helps summer baseflow and keeps riparian corridors green during drought and fire [6]. For a single storm peak, however, bank storage is usually a modest term. Its main flood role is indirect. Wet floodplains connected by frequent small spills absorb energy that an incised channel would concentrate. The staircase thus changes roughness as well as volume [2].\n\nSediment gradually rewrites the geometry that the equations assume. Ponds trap bedload and suspended fines, building the flat, carbon-rich deposits associated with beaver meadows [7]. Aggradation raises the bed toward the crest and can shorten the effective backwater over years. It also widens the wet valley floor, which partly compensates by spreading later floods. Analogue structures built by people show the same filling behaviour, sometimes within a few seasons [8]. A spacing design is therefore a snapshot, not a permanent state. Maintenance by animals or volunteers decides how long the snapshot lasts.\n\nConnectivity cuts both ways in the literature. Dams obstruct some fish movements at low flow yet create rearing habitat and cold refuges that benefit other life stages [9]. For flood analysis the relevant connection is lateral rather than longitudinal. Spill paths around dam ends determine whether high water spreads across the floodplain or jets through a single breach [10]. A cascade that forces broad, shallow spill dissipates energy. A cascade aligned so that each breach aims at the next dam can instead concentrate it. Spacing interacts with planform, not only with slope.\n\nFinally, scale disciplines every claim made for beaver-based flood relief. Storage that is large beside a 13,500 cubic metre storm is trivial beside a 108,000 cubic metre one. Catchment studies repeatedly find the strongest proportional effects for small and moderate events [3]. That pattern is not a failure of the animals. It is arithmetic. Any fixed store becomes a smaller fraction of a larger flood. Honest guidance should therefore quote attenuation by event size, never as a single percentage detached from the storm that produced it.\n\nStep-pool morphology offers a useful natural analogue. Mountain streams dissipate energy through alternating drops and pools, much as a dam cascade does. The difference is that bedrock steps are permanent and their spacing is set by geology. Beaver steps are maintained, raised, breached and rebuilt within a single season [2]. That dynamism is both strength and weakness. Repair restores storage after damage, but abandonment removes it quickly. Any flood credit should therefore be reviewed as colonies move, not granted once for a generation.\n\nCrest shape controls how a dam behaves at the moment that matters most. A broad, level crest spills water as a thin sheet across its full width. A notched crest concentrates flow into a jet that can scour the downstream toe. Beavers tend to repair notches because falling pond level threatens lodge entrances [1]. Human analogues without maintenance degrade toward the notched state. Spill distribution thus links animal behaviour to hydraulic performance. Two cascades with identical spacing can attenuate differently if one spills broadly and the other jets.\n\nWinter ice rewrites the storage equation in cold regions. Ice cover locks pond surfaces, reduces freeboard and can force flow beneath or around dams. Spring melt then arrives when storage is least available. Rain-on-snow events, often the largest floods in northern catchments, meet the cascade at its weakest [4]. Summer convective storms meet it at its strongest, with thirsty banks and open water. Seasonal crediting would be more honest than an annual average. Flood portfolios in boreal regions should state which season a claimed percentage describes.\n\nVegetation roughness inside ponds adds a delay that volume alone does not capture. Stems, fallen branches and emergent plants drag on moving water. Flood waves crossing a vegetated pond flatten even after storage fills. This roughness effect helps explain measured attenuation exceeding simple volume ratios in some studies [3]. It also decays if ponds are cleared or heavily grazed. Protecting riparian vegetation is therefore part of flood design, not decoration. The staircase works through friction as well as through storage.\n\nFood supply sets the lifespan of every hydraulic benefit. Beavers deplete accessible willow and aspen within a few years on small territories. Colonies then move, and unmaintained dams decay through breach and rot [1]. Flood storage follows that ecological clock. Planting and protecting riparian forage extends occupation and therefore protection. Catchment plans that budget for animals but not for their food are planning a temporary benefit. Long-term storage requires a landscape that can feed its engineers indefinitely."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a transparent scenario analysis of a standard one-kilometre reach. Its purpose is comparison between spacings and slopes, not prediction for a named river. The reach is 1,000 metres long with a mean ponded width of 10 metres. Dam height is fixed at 0.8 metres, a middle value for established structures on small streams [1]. Pre-storm freeboard is 0.25 metres across the ponded area. These choices are intentionally ordinary. Extreme inputs would produce dramatic percentages that no manager could rely on.\n\nTwelve scenarios combine four spacings with three slopes. Spacings are 25, 50, 100 and 200 metres between dam crests. Slopes are 0.5, 1.0 and 2.0 percent, spanning marshy tributary, typical pasture stream and steep hillside channel. For each scenario the backwater length is dam height divided by slope. The ponded fraction is that length divided by spacing, capped at one when wedges overlap. Available storage is ponded area multiplied by freeboard. Every step uses only the stated inputs, so any reader can audit the table.\n\nStorms are represented as triangular hydrographs of four volumes. The volumes are 13,500, 27,000, 54,000 and 108,000 cubic metres. They correspond, for example, to peaks of about 1.25 to 10 cubic metres per second over a six-hour base. Peak attenuation is estimated as 0.7 times available storage divided by storm volume. The 0.7 factor discounts storage that fills too early, leaks during the event or sits where the flood wave cannot use it [3]. It is a stated efficiency assumption, not a fitted constant.\n\nSelection criteria for the literature followed the same spirit of auditability. Sources were included when they measured or reviewed dam hydrology, storage, connectivity or sediment behaviour in peer-reviewed outlets. Studies of analogue structures were used only for filling and maintenance behaviour [8]. Wildlife-only papers without a hydraulic mechanism were excluded. This selection keeps the theoretical base tied to the variables in the equations. It also avoids borrowing a percentage from a catchment whose slope and spacing were never reported.\n\nThree checks guard against arithmetic that looks precise but means little. First, storage is capped by geometry, so overlapping wedges cannot double-count the same water. Second, attenuation is reported for every storm size, exposing the inevitable decline with event magnitude. Third, lag is estimated separately as storage divided by a mean inflow of one cubic metre per second. Lag and peak shaving are related but not interchangeable. A cascade can delay a flood usefully while shaving its crest only slightly, and downstream timing may value either effect differently [4].\n\nSensitivity was tested by varying the two least certain inputs. Freeboard was halved and doubled around the 0.25 metre base case. Dam height was varied between 0.5 and 1.2 metres. The analysis then asked whether the ranking of spacings changed, rather than whether any single percentage survived. Rankings proved stable because they are driven by the coverage ratio. Absolute percentages moved in proportion to freeboard, exactly as the storage equation requires. That behaviour is a strength of the approach. Uncertainty is visible and multiplicative, not buried in a black box.\n\nLimitations are recorded here rather than saved for a defensive footnote. The reach has uniform slope, width and dam height, which real valleys rarely offer. Breach dynamics, ice cover and woody debris jams are excluded. Tributary inflows along the kilometre are ignored, so the storm volume enters at the top. These simplifications bias the exercise toward clarity. They mean the output is a screening rule for where beaver cascades can plausibly help, followed by site survey. It is not a substitute for hydraulic modelling where houses stand in the floodplain.\n\nReach length was fixed at one kilometre to keep scenarios comparable with typical tributary projects. Shorter reaches would show the same fractions with smaller absolute storage. Longer reaches would accumulate storage but also tributary inflows that the model excludes. Scaling the results is legitimate for coverage and percentages. It is not legitimate for absolute volumes without checking inflows. A ten-kilometre scheme is not automatically ten times the flood benefit. Downstream timing and storm movement across the catchment intervene at that scale.\n\nDam height deserves its own justification because it drives backwater length. Surveyed dams on small streams commonly stand between half a metre and well over a metre. The chosen 0.8 metres represents an established structure rather than a first-season attempt [1]. Sensitivity analysis covered 0.5 to 1.2 metres. At the low end, backwater on a one percent slope shrinks to 50 metres. At the high end it stretches to 120 metres. Colony maturity thus changes the spacing requirement by more than a factor of two.\n\nFreeboard was set at 0.25 metres for similar reasons of realism. Ponds maintained for lodge access sit close to crest level through much of the year. Storms arriving after wet weeks find even less room. Drought, by contrast, can draw ponds down and create unexpected capacity. The sensitivity range of roughly 0.12 to 0.5 metres brackets those states. Because attenuation scales linearly with freeboard, readers can adjust every percentage in proportion. Few design parameters offer such a clean correction.\n\nStorm volumes were chosen to span frequent to rare events for a small tributary. They are not tied to a return period, because rainfall frequency varies by region. Readers can map local design storms onto the nearest volume column. Percentages then read across directly. This avoids false precision about return periods while preserving the event-size message. A claimed attenuation without a storm volume attached should be treated as incomplete. The table format enforces that completeness by design.\n\nEfficiency factor 0.7 was applied uniformly rather than varied by scenario. In reality, saturated cascades probably use storage more efficiently than sparse ones. Broad spill and roughness help the saturated case, while isolated pools leak around their ends. A uniform factor therefore understates the contrast between configurations. That conservatism is acceptable for screening. It means real differences between gentle and steep sites may exceed the tables. Field calibration could refine the factor, but ranking would not change."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a clear saturation pattern that dam counts alone would hide. On the 0.5 percent slope, backwater length is 160 metres. Spacings of 25, 50 and 100 metres all pond the entire reach. Available storage is therefore identical at 2,500 cubic metres in those three scenarios. Only the 200 metre spacing leaves gaps, ponding 80 percent of the length and storing 2,000 cubic metres. Adding dams beyond saturation buys redundancy and habitat. It does not buy more flood volume, because the water surface is already continuous [2].\n\nSteeper slopes move the saturation point sharply. At 1.0 percent, backwater length falls to 80 metres. Spacings of 25 and 50 metres still saturate the reach and store 2,500 cubic metres. The 100 metre spacing ponds 80 percent and stores 2,000 cubic metres. At 200 metres, coverage halves to 40 percent and storage falls to 1,000 cubic metres. A manager who copied a gentle-valley spacing onto this reach would overestimate storage by two and a half times. Slope is not a refinement of the estimate. It is the estimate.\n\nAt 2.0 percent the cascade must be dense to matter at all. Backwater length is only 40 metres, so even 50 metre spacing ponds just 80 percent of the channel. Storage there is 2,000 cubic metres, falling to 1,000 at 100 metre spacing and 500 at 200 metres. Only the tightest 25 metre spacing achieves full coverage. That density implies forty dams per kilometre, a figure beavers may reach on favoured streams but rarely sustain everywhere [1]. Flood promises for steep headwaters should therefore be modest, however photogenic the dams.\n\nPeak attenuation follows storage divided by storm size, and the decline is steep. Full-coverage storage of 2,500 cubic metres shaves about 13.0 percent from the smallest storm. The same store shaves 6.5 percent from the 27,000 cubic metre event. Against the largest storm the figure is only 1.6 percent. Halving storage to 1,250 cubic metres halves every percentage. Doubling freeboard to reach 5,000 cubic metres doubles them, giving 25.9 percent for the small event but still just 3.2 percent for the largest. Evidence from monitored catchments shows this same event-size dependence [3].\n\nLag tells a complementary story. At a mean inflow of one cubic metre per second, 2,500 cubic metres of available storage represents about 0.69 hours of flow. The sparse steep scenario, with 500 cubic metres, represents roughly eight minutes. Eight minutes rarely changes a downstream warning decision. Forty minutes might, if it desynchronises the tributary from the main river peak. It might also do the opposite, pushing the tributary crest into coincidence with the main stem. Delay is therefore a timing intervention, not an automatic benefit [4].\n\nComparison with field studies is reassuring in magnitude rather than exact in value. Monitored beaver wetlands have produced double-digit peak reductions for frequent events in small catchments [3]. Mountain-stream measurements likewise found stronger damping of ordinary flows than of rare floods [4]. The scenario percentages sit inside that envelope. They do so without tuning, because the coverage arithmetic and the 0.7 efficiency factor were fixed before the tables were computed. Agreement in pattern matters more than agreement in decimals. Both point to frequent-event relief as the defensible claim.\n\nSediment and succession qualify the long-term reading of these numbers. As ponds fill with trapped sediment, freeboard shrinks unless dams are raised or new ones built downstream [7]. Analogue projects show that unmaintained structures can lose much of their storage within years [8]. Beaver occupation, by contrast, continually repairs and extends the staircase while food lasts. The flood benefit is thus tied to colony persistence. A one-off release followed by abandonment should be credited with a declining benefit curve. Contracts and catchment plans should say so explicitly.\n\nEcological side effects do not cancel the hydraulic finding, but they shape where it should be applied. Continuous ponding favours wetland species and water storage while slowing some fish passage at low flow [9]. Broad spill around dam ends spreads water and nutrients across the floodplain [10]. Riparian wetting also buffers drought and fire in dry regions [6]. These co-benefits strengthen the case on gentle tributaries where coverage saturates easily. They do not rescue a flood claim on a steep reach where coverage cannot be achieved. Each benefit still needs its own evidence.\n\nThe practical finding can be stated as a field rule. Measure slope, estimate dam height, and divide to obtain backwater length. Space or expect dams at or below that length for full coverage. Credit storage only from freeboard over the ponded fraction, never from total pond volume. Quote attenuation separately for frequent and rare storms. Where spacing must exceed twice the backwater length, describe the scheme as habitat and water-quality work with minor flood effects. That wording protects both the public and the animals from inflated expectations.\n\nUncertainty remains largest where behaviour meets weather. Beavers may raise crests before winter, abandon a reach after food depletion, or build a bypass channel that short-circuits the staircase [5]. A storm arriving after weeks of rain finds freeboard already spent. A storm arriving after drought finds cracked, leaky dams and thirsty banks. The scenario range brackets some of this variation through freeboard sensitivity. It cannot bracket a breach cascade during the peak itself. Sites above vulnerable settlements still need conventional defences, with beavers as a complement rather than a replacement.\n\nThe saturation finding has a direct implication for reintroduction targets. Counting dams or colonies rewards effort where it is easiest, not where storage is created. A target expressed as ponded kilometres on slopes below one percent would align incentives with hydrology. It would also expose schemes that scatter structures across steep ground for visibility. Funders could then separate habitat outcomes from flood outcomes in the same report. Both matter, and confusing them serves neither. Clear metrics protect credible projects from inflated neighbours.\n\nSpacing interacts with dam failure risk in a way the tables only imply. Closely spaced dams share the total drop, so each structure holds back a smaller head difference. A breach then releases a modest volume into the next pond, which can absorb it. Widely spaced dams on steep ground each impound a larger step. Their failure sends a sharper pulse downstream [4]. Saturation spacing is therefore also the safer configuration. The geometry that maximises storage simultaneously minimises the consequence of any single failure.\n\nWater quality benefits follow a related but distinct geometry. Sediment trapping depends on residence time, which ponded fraction and volume both increase [7]. Nutrient retention needs contact with vegetated, anaerobic sediments in pond margins. A cascade too sparse for flood storage may still trap meaningful sediment. Conversely, a saturated cascade that is excellent for floods may export dissolved organic carbon. Each service has its own coverage threshold. Bundling them into one percentage repeats the original counting error in a new form.\n\nGroundwater recharge shows the clearest contrast between gentle and steep sites. Saturated staircases hold stage high along the whole reach, sustaining bank storage and summer baseflow [5]. Sparse pools recharge only their immediate surroundings. Wells and wetlands beside gentle tributaries may benefit measurably. Hillside springs below scattered dams should expect little change. Promising baseflow support therefore needs the same slope screen as promising flood relief. The coverage rule travels across services because the underlying geometry is shared.\n\nMonitoring design can be simplified by the same logic. Gauges above and below a saturated reach, paired with pond-level loggers, capture the storage mechanism directly. Freeboard before each storm is the single most informative covariate. Without it, attenuation percentages scatter mysteriously between similar events [3]. With it, the volume ratio explains much of the variation. Projects that install animals without instruments cannot learn which claims held. A modest monitoring budget converts anecdote into transferable evidence for the next valley.\n\nEquity questions arise where storage is created on one farm and benefit accrues in a town below. The landowner bears flooded pasture, fencing costs and access problems. Downstream residents receive reduced peak levels without seeing the ponds. Payments for ecosystem services can bridge that gap when benefit is quantified honestly. Coverage-based estimates give such payments a defensible basis. Overstated percentages, by contrast, invite backlash after the first damaging flood. Fair contracts need the same arithmetic discipline as sound engineering.\n\nComparison with engineered detention clarifies the scale of contribution. A modest flood storage basin holds tens of thousands of cubic metres in one structure. A kilometre of saturated beaver cascade holds a few thousand, distributed along the valley. The beaver system is cheaper, self-repairing and ecologically rich, but far smaller. Portfolios should combine both where risk is serious. Expecting animals to replace engineered storage above a town repeats the overclaim this paper warns against. Complementarity, honestly quantified, is the mature position.\n\nClimate change raises the value of frequent-event attenuation specifically. More intense rainfall increases the number of moderate floods that disrupt roads, fields and drainage. Those are exactly the events a saturated cascade can soften. Rare extremes will still overwhelm it, as they overwhelm many defences. Designing for the frequent and planning evacuation for the rare is a coherent strategy. Beaver storage belongs in the first half of that sentence. Its contribution grows as moderate events become more common."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to replace dam counting with coverage arithmetic. The contribution is a simple rule linking slope, dam height, spacing, freeboard and storm volume. Backwater length decides whether ponds merge into a staircase or remain isolated pools. Available storage follows from the ponded fraction, and peak attenuation follows from storage relative to the event. Saturation is the central insight. Beyond full coverage, extra dams add resilience and habitat but little additional flood volume.\n\nThe numbers support measured optimism for gentle and moderate tributaries. Full coverage on a one-kilometre reach stored 2,500 cubic metres under ordinary assumptions. That shaved about 13 percent from a small frequent storm and 6.5 percent from a medium one. Rare large floods were barely dented, at under 2 percent. Steep reaches needed implausibly dense cascades to reach the same coverage. Flood claims should therefore be graded by slope and event size, not announced as a universal percentage.\n\nFor practice, the recommendation is to survey before promising. A clinometer reading and a dam-height estimate are enough for a first screening. Where spacing can match backwater length, beaver restoration deserves a place in catchment flood portfolios alongside wetlands and floodplain reconnection. Where it cannot, the scheme may still be excellent ecology. It should simply not be sold as flood defence. Honest labelling preserves trust when the first large storm arrives and behaves as arithmetic said it would.\n\nFuture work should test the coverage rule against gauged cascades with surveyed spacing and slope. Pre-storm freeboard deserves direct measurement, because it scales every percentage. Breach and bypass behaviour during peaks remains the least observed term. Coupling the screening rule to a simple routing model would then be worthwhile. Until then, the staircase image offers the right intuition. A staircase only slows the descent where its steps actually reach.\n\nThree recommendations summarise the practical message. First, screen every proposed site by slope before discussing flood benefit. Second, express targets as ponded length and freeboard storage, never as dam counts alone. Third, quote attenuation by storm size and season, with monitoring to verify it. These steps cost little beside the price of translocation and fencing. They also give landowners a clear account of what their wet fields are being asked to do.\n\nNone of this diminishes the wider case for beaver restoration. Wetland habitat, sediment retention, carbon storage and drought refuge stand on their own evidence [2][7]. The argument here is narrower and, for flood policy, essential. Storage follows coverage, coverage follows slope, and percentages follow storm size. Respecting that chain keeps a good idea credible. Ignoring it risks discrediting the animal for failing at a task the terrain never allowed.\n\nBeavers will continue to build where food, water and safety coincide. Planners cannot assign them spacing diagrams, but they can choose valleys where natural behaviour aligns with public need. Gentle tributaries above flood-prone settlements are exactly those valleys. There, the staircase reaches, storage accumulates and frequent floods genuinely soften. Elsewhere, welcome the dams for what they are. A step only slows the descent where it actually reaches the next one.\n\nThe final test of any scheme is whether its claims survive the first large storm. Coverage-based claims will, because they promised modest, event-graded relief from the start. Count-based claims often will not, and the backlash damages future restoration. Protecting credibility is therefore a flood-management act in itself. Measure slope, ponded length and freeboard, publish the percentages by storm size, and monitor the result. Valleys treated that way will know exactly what their beavers can and cannot do."
+    }
+  ],
+  "slug": "beaver-dam-cascade-spacing-slope-backwater-storage-flood-attenuation-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Ponded fraction and available storage by dam spacing and channel slope",
+      "rows": [
+        [
+          "Spacing (m)",
+          "Slope 0.5%: ponded / storage (m3)",
+          "Slope 1.0%: ponded / storage (m3)",
+          "Slope 2.0%: ponded / storage (m3)"
+        ],
+        [
+          "25",
+          "100% / 2500",
+          "100% / 2500",
+          "100% / 2500"
+        ],
+        [
+          "50",
+          "100% / 2500",
+          "100% / 2500",
+          "80% / 2000"
+        ],
+        [
+          "100",
+          "100% / 2500",
+          "80% / 2000",
+          "40% / 1000"
+        ],
+        [
+          "200",
+          "80% / 2000",
+          "40% / 1000",
+          "20% / 500"
+        ]
+      ],
+      "source": "Author scenario calculations stated in Method"
+    },
+    {
+      "caption": "Table 2. Peak attenuation (%) by available storage and storm volume",
+      "rows": [
+        [
+          "Available storage (m3)",
+          "13,500 m3 storm",
+          "27,000 m3 storm",
+          "54,000 m3 storm",
+          "108,000 m3 storm"
+        ],
+        [
+          "625",
+          "3.2",
+          "1.6",
+          "0.8",
+          "0.4"
+        ],
+        [
+          "1250",
+          "6.5",
+          "3.2",
+          "1.6",
+          "0.8"
+        ],
+        [
+          "2500",
+          "13.0",
+          "6.5",
+          "3.2",
+          "1.6"
+        ],
+        [
+          "5000",
+          "25.9",
+          "13.0",
+          "6.5",
+          "3.2"
+        ]
+      ],
+      "source": "Author scenario calculations stated in Method"
+    }
+  ],
+  "title": "Steps that must reach: beaver dam spacing, slope and flood attenuation"
+}
