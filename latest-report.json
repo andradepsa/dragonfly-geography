@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "cashew-pickers-sort-fallen-fruit-under-trees-while-buyers-weigh-nuts-in-tin-measures",
-      "title": "Cashew pickers sort fallen fruit under trees while buyers weigh nuts in tin measures",
+      "slug": "mexico-city-lacustrine-subsidence",
+      "title": "Mexico City on a Drained Lakebed: Subsidence and Water Geography",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:11:00Z",
-      "published_long": "26 December 2026, 01:11 UTC (GMT)",
-      "abstract": "The objective of this review is to examine cashew pickers who sort fallen fruit under trees while buyers weigh nuts in tin measures. The method reviews research on global value chains, commodity trade and measurement politics, then applies a declared coding protocol to composite harvest scenes. The analysis compares tin measures, platform scales, moisture tests and price announcements across harvest peaks, rains and buyer competition. Results show that the tin measure is not a neutral container, because filling, heaping, moisture and conversion to kilograms decide picker income. Evidence also shows that sorting fallen fruit under trees transfers quality control costs to pickers while buyers capture grading premiums downstream. The strongest protections combine transparent conversion, witnessed weighing, moisture rules stated in advance and collective selling by picker groups. Findings further indicate that women pickers and child helpers bear heat, sap burns and price risk that value chain accounts rarely record. The conclusion is that measurement at the tree is value chain governance, deciding who gains from quality, moisture and time. Therefore buyers, cooperatives and regulators should publish tin conversions, calibrate measures publicly and pay for sorting labour explicitly.",
+      "published_at": "2026-12-24T21:05:00Z",
+      "published_long": "24 December 2026, 21:05 UTC (GMT)",
+      "abstract": "This article examines the lacustrine megacity on compressible clays of the Valley of Mexico and the former Lake Texcoco basin, where sinking avenues, deep drainage tunnels and remnants of chinampa wetlands at Xochimilco. Its aim is to assess how water supply for a vast metropolis can persist under the combined pressure of groundwater pumping compacting lake clays and flooding where subsidence reverses drainage gradients, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for chinampa farming heritage and flood storage in remaining wetlands. Formal protection alone is insufficient. Outcomes depend on combining leak reduction and rainwater harvesting with managed aquifer recharge, sustained over ecological timescales and judged by subsidence rates, leakage losses and per-district water continuity. The central tension is that the city drains a lake, pumps its aquifer and floods in the depression it creates. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which differential subsidence cracking buildings and pipes gives way to water shortages in peripheral districts. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "cashew value chain",
-        "tin measures",
-        "smallholder farmers",
-        "commodity trade",
-        "measurement politics"
+        "lacustrine megacity on compressible clays",
+        "the valley of mexico and the former lake texcoco basin",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "subsidence rates, leakage losses"
       ],
-      "code": "06zzTSr6a2am"
+      "code": "n9bhMGZh5Lnf"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49494,
+  "batch_inbox_bytes": 42324,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-06zzTSr6a2am"
+    "Dragonfly-n9bhMGZh5Lnf"
   ]
 }
