@@ -1,0 +1,277 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Geography (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-8xV7TnUKVMFz
+% Published: 26 December 2026, 16:22 UTC (GMT) (2026-12-26T16:22:24Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GEOGRAPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={From Valley Ore to a European Car: A Mass-Balance and Value-Share Audit of Jequitinhonha Lithium},pdfauthor={Dragonfly Journal of Geography},
+  pdfsubject={Dragonfly Journal of Geography},pdfkeywords={lithium, Jequitinhonha Valley, mass balance, global value chains, extractivism, electric vehicles}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GEOGRAPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}From Valley Ore to a European Car: A Mass-Balance and Value-Share Audit of Jequitinhonha Lithium\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 16:22 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS302 · Geography, Economic Geography and Productive Chains\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Lithium leaves a Brazilian valley as grey rock and returns, indirectly, inside a European electric car. The objective of this theoretical study is to audit that journey through mass, water, land, work and value. The method builds a declared invented mine in the Jequitinhonha Valley, mining one million tonnes of ore per year. It follows the ore through concentration, conversion, transport and battery manufacture using stated recovery rates and prices. Results show that the model mine yields about 20,031 tonnes of lithium carbonate equivalent each year. That output supplies roughly 417,319 cars with 60 kilowatt-hour batteries under the stated intensity assumption. Each car therefore carries about 2.40 tonnes of mined ore behind it. It also carries 9.23 tonnes of waste rock and tailings, plus 1.80 cubic metres of net process water. A declared local payment of two percent of gross lithium value equals only about fourteen dollars per car. The conclusion is that clean transport abroad can rest on concentrated burdens and thin local returns at home. Therefore, lithium projects should publish a per-car mass balance and a per-car local benefit figure before approval.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} lithium, Jequitinhonha Valley, mass balance, global value chains, extractivism, electric vehicles}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-8xV7TnUKVMFz} (\url{https://andradepsa.github.io/dragonfly-geography/articles/jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography/})\\[3pt]
+\textbf{Published:} 26 December 2026, 16:22 UTC (GMT)\\[3pt]
+\textbf{How to cite:} From Valley Ore to a European Car: A Mass-Balance and Value-Share Audit of Jequitinhonha Lithium. Dragonfly Journal of Geography. Published 26 December 2026, 16:22 UTC (GMT). \texttt{Dragonfly-8xV7TnUKVMFz}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A European driver plugs in a new electric car at night. The dashboard promises quiet streets and no exhaust pipe. Far away, in the Jequitinhonha Valley of Minas Gerais, trucks climb out of an open pit. Their loads contain spodumene, a pale mineral that carries lithium. Between the pit and the plug sits a long chain of places. Each place takes something, adds something and passes the rest onward. Geography asks where the gains settle and where the burdens remain.
+
+This article examines that chain as a problem of accounting. The central question is deliberately concrete. How much rock, water, land and local payment stand behind one imported battery? Public debate often answers with tonnes of lithium carbonate alone. Tonnes hide the ore that had to be moved first. They also hide the waste that never leaves the valley. A mass balance restores those hidden quantities to view.
+
+The Jequitinhonha Valley is a real region with a long mining history. It is also a region marked by drought, small farming and low incomes. Lithium discoveries there have attracted companies, officials and hope. Promises usually speak of jobs, royalties and a green future. Critics answer with water, dust, land pressure and unequal bargaining power. Both sides can quote true numbers and still talk past each other. The missing step is a shared ledger with declared assumptions.
+
+The mine in this article is invented, and it is declared as such. No real company, pit, municipality or resident was studied. The model mine produces one million tonnes of ore per year. Its ore grade, recovery rates, water use and prices are stated inputs. Readers may replace any input and recalculate every result. That openness is the point of the exercise. An audit that cannot be recalculated is only an opinion with decimals.
+
+Three questions organise the audit that follows. First, how much material must move for each finished car? Second, how much value stays near the mine compared with value created later? Third, which design changes improve the local balance most cheaply? These questions join physical geography to economic geography. Rock and water obey physical rules that no contract can repeal. Prices and payments obey institutions that people can renegotiate. Keeping both ledgers together prevents a common category error.
+
+That error appears whenever a battery is called clean without a boundary. Clean at the tailpipe does not mean clean at the pit. The reverse error also occurs in mining regions. A pit is condemned as dirty without counting the emissions it may displace. This article refuses both shortcuts. It counts burdens per car, then asks who receives compensation for them. Displacement benefits belong in climate policy, not in local consent.
+
+The contribution here is a small, transferable audit format. It converts mine-scale tonnes into car-scale burdens and benefits. It also converts car-scale prices back into valley-scale payments. That two-way conversion is rare in promotional material. Companies report production, governments report royalties and carmakers report range. Nobody reports dollars of local payment per finished vehicle. The figure turns out to be small enough to change the conversation.
+
+The article proceeds in four steps after this introduction. The theoretical background links value chains, extractivism and critical minerals research. The approach defines the invented mine and every calculation rule. The development section tests recovery, water, transport and payment alternatives. The conclusion states a disclosure rule for lithium projects. Throughout, invented figures are labelled as model inputs or derived results. Real literature supplies concepts and context, never disguised field data.
+
+Demand forecasts explain why such valleys face sudden pressure. Value chain governance transmits that pressure from carmakers to pits \cite{ref1}\cite{ref2}. Each forecast becomes a map of future pits somewhere. Companies read those maps as investment signals. Residents read them as threats or promises, depending on experience. The same tonne of demand looks different from each end. That difference in viewpoint is exactly what this audit measures. It refuses to let global necessity silence local arithmetic.
+
+The new framework proposed here is deliberately modest in scope. It does not model groundwater flow or price forecasting. It does not replace environmental impact assessment or community consultation. Its novelty lies in joining mass, money and vehicle counts. Existing reports usually keep those ledgers in separate documents. Joining them exposes transfers that separate documents conceal. A novel combination of familiar numbers can still change decisions. That is the contribution this article claims, no more.
+
+\section{Theoretical Background}
+Global value chain research follows a product across firms and borders. Gereffi, Humphrey and Sturgeon explain how lead firms govern such chains \cite{ref1}. Governance means deciding standards, prices, volumes and acceptable suppliers. A carmaker rarely owns the mine that feeds its batteries. Yet its purchasing rules still shape what the mine must do. Power therefore travels along the chain without formal ownership. The valley negotiates with a buyer whose real customer sits overseas.
+
+Gavin Bridge applied production network thinking to extractive industries \cite{ref2}. His argument warns against treating resources as fixed natural gifts. A lithium deposit becomes a resource only through technology, prices and law. Pegmatite rock was worthless to battery makers a generation ago. Demand for rechargeable batteries turned it into a strategic asset. That transformation can also reverse when chemistries change. Sodium-ion batteries, for example, need no lithium at all. A valley that reorganises around one mineral carries that reversal risk.
+
+Critical minerals literature stresses how fast clean energy demand can grow. Sovacool and co-authors argue that low-carbon transitions need sustainable mineral supply \cite{ref3}. Their warning joins speed with social and environmental safeguards. A rapid transition built on careless mining merely moves harm. The World Bank likewise projects large mineral demand from clean technologies \cite{ref4}. Its scenarios make lithium one of the fastest growing inputs. Growth of that kind rewards early movers and punishes slow regulators. Permits issued in haste can lock in decades of local cost.
+
+The International Energy Agency tracks the same demand from the energy side \cite{ref5}. Its critical minerals outlook compares announced supply with climate pledges. Gaps in that comparison become arguments for new mines everywhere. Each gap, however, is a global total with no local address. Somebody's valley, aquifer or grazing land must fill it. Geography's task is to give the global total a local address. Only then can consent mean anything more than applause.
+
+Geological literature separates lithium sources by deposit type. Kesler and co-authors compare pegmatite, brine and other deposits \cite{ref6}. Hard-rock pegmatites, like those in Minas Gerais, need crushing and concentration. Brines need pumping and evaporation over long periods. Each route has a different water, land and waste signature. Comparing lithium projects without naming the deposit type misleads. A tonne from brine and a tonne from spodumene are not twins. Their local burdens differ even when the final salt matches.
+
+Grosjean and co-authors assessed world lithium resources and their limits \cite{ref7}. Their work shows how reserves depend on price and technology assumptions. A reserve is an economic statement wearing geological clothing. When prices fall, marginal deposits quietly leave the reserve table. When prices rise, farmland and hillsides enter it again. Communities therefore face a moving frontier, not a fixed map. Planning must assume expansion pressure during every price boom.
+
+Environmental reviews catalogue the harms that accompany lithium extraction. Flexer and co-authors review lithium recovery and its environmental questions \cite{ref8}. Kaunda examines potential environmental impacts of lithium mining directly \cite{ref9}. Water use, waste storage and land disturbance recur across both reviews. None of these harms is automatic at a fixed size. Design choices move them up or down by large factors. That is why an audit compares alternatives instead of issuing verdicts.
+
+Latin American scholarship adds the politics of development promises. Barandiaran studies lithium imaginaries in Chile, Argentina and Bolivia \cite{ref10}. Governments there promised industrialisation, sovereignty and shared prosperity. Outcomes depended on institutions more than on geology. Riofrancos examines lithium onshoring and security framing in the Global North \cite{ref11}. Rich countries now call supply chains strategic and urgent. Urgency can weaken the bargaining position of producing regions. A seller told that the planet is in a hurry rarely sets the price.
+
+Extractivism names the pattern in which raw materials leave with little processing. The valley exports concentrate while conversion happens near ports or abroad. Each later stage adds wages, skills, taxes and industrial learning. Exporting rock therefore exports the learning as well. Local content rules try to pull some stages back home. Their success depends on energy, water, skills and honest enforcement. A conversion plant without those inputs becomes a subsidised monument.
+
+Territory and scale complete the theoretical frame. Doreen Massey argued that space is produced through relations over time \cite{ref12}. A mine is one such relation between valley, port, factory and driver. Changing any link changes the meaning of the others. Scale matters because benefits are counted globally while costs stay local. Climate gains spread across the planet and across generations. Dust, truck traffic and water competition stop at the valley fence. An honest ledger must keep both scales visible at once.
+
+Justice language helps name what the ledger should protect. Distributional justice asks who receives benefits and who bears costs. Procedural justice asks who decides, with what information and what veto. Recognition justice asks whose knowledge counts as evidence. A mass balance serves the first two directly. It gives residents numbers they can challenge before signing anything. It also exposes when consultation happens after the real decisions. Numbers alone cannot deliver justice, but secrecy reliably prevents it.
+
+Geography also studies how distance is organised, not merely measured. Eight hundred kilometres of road separate pit from port. That distance is shortened for concentrate by trucks and highways. It remains long for residents seeking specialist hospitals or universities. Infrastructure built for export rarely serves local journeys equally. A haul road may bypass the very villages it disturbs. Connectivity for commodities can coexist with isolation for people. Value chain maps should therefore draw resident journeys too. Otherwise the map shows flow where locals experience blockage.
+
+Resource nationalism adds another layer to the same map. States may demand processing plants, equity shares or export taxes. Such demands can raise national returns from lithium. They do not automatically raise valley returns. Capital cities capture much of the new industrial employment. The producing municipality may keep only dust and traffic. Scale of benefit must be specified in every policy claim. National, regional and municipal gains are different quantities. Confusing them is the oldest trick in extractive politics.
+
+Time is the final theoretical dimension worth naming. Mines operate for decades, while battery chemistries change faster. A valley may inherit waste long after lithium demand peaks. Intergenerational justice therefore belongs inside the audit frame. Closure costs and water legacies fall on unborn residents. Discount rates quietly decide how much their interests count. High discount rates make future harm nearly invisible today. The per-car ledger resists that invisibility by counting tonnes. Tonnes of tailings do not discount themselves away.
+
+\section{Approach}
+The approach is a declared model, not a field study. Every input below is invented for teaching and audit purposes. Inputs were chosen to be round, plausible and easy to replace. Round numbers let any reader check the arithmetic by hand. Plausibility keeps the exercise near real spodumene operations. Replaceability matters most, because real projects must insert real data. The format, not the specific mine, is the proposed contribution.
+
+The model mine sits in an unnamed Jequitinhonha Valley municipality. It mines 1,000,000 tonnes of spodumene ore per year. Ore grade is 1.2 percent lithium oxide, written as Li2O. The strip ratio is three tonnes of waste rock per tonne of ore. Concentration recovers 75 percent of the lithium oxide. The concentrate grades six percent Li2O, a common shipping specification. Conversion then recovers 90 percent of the contained lithium. These five inputs drive every physical result that follows.
+
+Chemistry converts lithium oxide into lithium carbonate equivalent. The conversion factor is 2.473, from the ratio of molar masses. Lithium carbonate weighs about 73.89 grams per mole. Lithium oxide weighs about 29.88 grams per mole. Dividing the first figure by the second gives the factor. Industry reports lithium carbonate equivalent precisely to compare unlike products. Concentrate, carbonate and hydroxide can then share one ledger. Without that common unit, companies can hide behind product names.
+
+The battery assumption is equally explicit. Each car carries a 60 kilowatt-hour battery pack. Lithium intensity is 0.8 kilograms of carbonate equivalent per kilowatt-hour. One car therefore embodies 48 kilograms of carbonate equivalent. Real packs vary with chemistry, range and manufacturer choices. A smaller car would need proportionally less lithium. The audit can be rerun for any pack size in seconds. What matters is stating the intensity instead of burying it.
+
+Water enters the model as gross process demand. The plant uses 2.5 cubic metres per tonne of ore. Gross demand therefore reaches 2,500,000 cubic metres per year. Recycling returns 70 percent of that water to the circuit. Net consumption is the remaining 30 percent. Net use equals 750,000 cubic metres per year in the base case. In a semi-arid valley, timing matters as much as totals. Dry-season withdrawals compete with farms and household supply.
+
+Land and work complete the local picture. Pit, plant, waste dumps and roads occupy 600 hectares. Direct employment is 800 jobs at full operation. Local residents hold 55 percent of those jobs in the model. The host municipality has 40,000 invented residents. These figures let benefits be expressed per resident and per car. They also expose how small a mine workforce is. Four hundred thousand cars rest on eight hundred direct jobs.
+
+Transport links the valley to the coast by road. Concentrate travels 800 invented kilometres to a port. Trucks carry 30 tonnes per loaded trip. The emission factor is 0.09 kilograms of carbon dioxide equivalent per tonne-kilometre. That factor covers loaded haulage only, as declared here. Empty returns, shipping and conversion energy sit outside this boundary. Naming the boundary prevents false claims of a full footprint. A fuller study would widen the boundary and say so.
+
+Money enters through three declared prices. Lithium carbonate equivalent sells for 15,000 dollars per tonne. The battery pack costs 120 dollars per kilowatt-hour. The finished car sells for 40,000 dollars in Europe. A local payment equals two percent of gross lithium value. That payment stands in for royalties and municipal shares combined. It is a model rule, not a statement of Brazilian law. Readers must insert the real fiscal rule for real projects.
+
+Four alternatives test whether the balance can improve. Recovery rises from 75 to 85 percent through better concentration. Water recycling rises from 70 to 85 percent. Rail replaces trucks on the port corridor. The local payment rises from two to five percent of gross value. Each alternative changes one input while holding others constant. Single-input tests show which lever moves which result. Combined packages can then be assembled from proven levers.
+
+Three checks guard the arithmetic throughout. Mass must balance at every stage of the chain. Units must cancel correctly in every division. Per-car figures must multiply back to annual totals. A result failing any check was recalculated before inclusion. Rounding is declared wherever it could mislead. Cars are reported as whole vehicles, never as fractions. Money is reported to the nearest dollar or cent as appropriate.
+
+The procedure follows five explicit steps in sequence. Step one fixes the model inputs in a single table. Step two converts ore into concentrate and carbonate equivalent. Step three converts annual output into cars supplied. Step four divides burdens and payments by that car count. Step five repeats the analysis for each alternative. This protocol keeps every result traceable to one input change. A reader can audit the audit, which is the intention.
+
+Selection criteria for inputs favoured transparency over realism claims. Each source value had to be round and publicly replaceable. Deposit type follows pegmatite descriptions in the geological literature \cite{ref6}\cite{ref7}. Inclusion required a clear unit and a stated boundary. Exclusion removed anything needing proprietary company data. Search of the literature supplied concepts, not model numbers. Data invented for teaching are labelled as invented throughout. Compare that honesty with promotional studies hiding assumptions entirely.
+
+Sensitivity checks bound the main uncertainties in the model. Halving ore grade doubles ore needed per car. Doubling battery size doubles lithium needed per car. Halving lithium price halves payment per car. These linear responses follow directly from the equations. Non-linear effects, such as water scarcity thresholds, need local study. The model flags where such study becomes indispensable. It never pretends that linearity describes a real valley. Method honesty includes naming what the method cannot see.
+
+\section{Development and Discussion}
+The base case begins with one million tonnes of ore. At 1.2 percent grade, that ore contains 12,000 tonnes of Li2O. Concentration recovers 75 percent, capturing 9,000 tonnes of Li2O. At six percent grade, concentrate output reaches 150,000 tonnes per year. The remaining 850,000 tonnes become tailings near the plant. Waste rock adds another 3,000,000 tonnes from the pit. Before any car exists, the valley already stores 3,850,000 tonnes yearly. That stored mass is the audit's first uncomfortable figure.
+
+Conversion turns captured oxide into saleable lithium salt. Multiplying 9,000 tonnes by 2.473 gives 22,257 tonnes of carbonate equivalent. Applying 90 percent conversion recovery leaves 20,031 tonnes. Each car needs 48 kilograms under the stated intensity. Dividing annual output by that intensity gives about 417,319 cars. One modest mine thus supplies a large European car fleet. Scale asymmetry is the chain's defining feature. Local disturbance is concentrated while final use is dispersed.
+
+Per-car burdens make that asymmetry legible. Ore per car equals 1,000,000 tonnes divided by 417,319 cars. The result is about 2.40 tonnes of ore per vehicle. Waste rock and tailings add about 9.23 tonnes per car. Concentrate shipped per car is about 359 kilograms. Net process water reaches about 1.80 cubic metres per car. Land occupation equals about 1.44 hectares per thousand cars. A buyer reading those figures sees the valley inside the vehicle.
+
+Water deserves separate attention in a drought-prone region. Gross demand of 2,500,000 cubic metres sounds enormous in isolation. Net demand of 750,000 cubic metres is the fairer figure. Recycling already does heavy work in the base case. Raising recycling to 85 percent cuts net use to 375,000 cubic metres. The saving equals another 375,000 cubic metres every year. Per car, net water falls from 1.80 to about 0.90 cubic metres. Few single investments halve a headline burden so cleanly.
+
+Recovery improvement works on the mass side instead. At 85 percent recovery, captured Li2O rises to 10,200 tonnes. Concentrate output rises to 170,000 tonnes per year. Carbonate equivalent output reaches about 22,702 tonnes. Cars supplied rise to roughly 472,961 vehicles. Ore per car falls because the same pit feeds more cars. Tailings shrink slightly as more mass leaves in concentrate. Better recovery is therefore both an economic and environmental lever.
+
+Recovery gains carry a warning, however. Producing more cars from one pit can justify a bigger pit. Efficiency per car improves while total disturbance grows. Regulators should cap total footprint, not only intensity ratios. Otherwise every efficiency gain becomes an expansion argument. The same rebound logic haunts energy policy everywhere. Intensity targets need absolute ceilings beside them. The audit therefore reports totals and per-car figures together.
+
+Transport emissions look small beside the stored rock. Hauling 150,000 tonnes over 800 kilometres gives 120 million tonne-kilometres. At the declared factor, emissions reach 10,800 tonnes of carbon dioxide equivalent. Per car, road haulage contributes about 25.9 kilograms. Rail at 0.02 kilograms per tonne-kilometre cuts that to 2,400 tonnes. The saving is 8,400 tonnes per year. Per car, rail haulage falls to about 5.8 kilograms. Mode shift helps climate accounting more than valley accounting.
+
+Truck numbers tell a more local story than emissions. Five thousand loaded trips leave the plant each year. Empty trucks return along the same road. Residents experience roughly ten thousand heavy passages annually. Dust, noise, road wear and accident risk follow those passages. A rail siding would remove most passages from village streets. Its benefit is therefore social before it is climatic. Audits that count only carbon miss that benefit entirely.
+
+Value shares reveal the sharpest imbalance in the chain. Gross lithium value equals 20,031 tonnes times 15,000 dollars. Annual gross value is therefore about 300,469,500 dollars. Lithium cost per car is 48 kilograms times fifteen dollars. That cost equals 720 dollars inside a 7,200 dollar pack. Lithium is thus ten percent of pack cost. It is only 1.8 percent of the 40,000 dollar car price. The mineral that moves a valley barely moves the showroom price.
+
+Local payment under the two percent rule is about 6,009,390 dollars yearly. Spread over 40,000 residents, that is about 150 dollars per resident. Spread over 417,319 cars, it is about 14.40 dollars per car. Fourteen dollars is less than a tank of fuel once cost. It is roughly the price of a modest lunch in Europe. That comparison is rhetorical, but the arithmetic is exact. Thin local returns are a design choice, not a geological fate.
+
+Raising the local payment to five percent changes the picture materially. Annual payment rises to about 15,023,475 dollars. Per resident, the figure becomes about 376 dollars. Per car, it becomes exactly 36 dollars under model inputs. The car price would rise by 21.60 dollars if fully passed through. That is about five hundredths of one percent of car price. Buyers would never notice the difference at purchase. The valley would notice it in every budget year.
+
+Employment shows a similar scale mismatch. Eight hundred direct jobs support about 417,319 cars yearly. That is roughly 1.92 jobs per thousand cars produced. Local residents hold 440 of the 800 jobs. Indirect jobs would raise the total, as companies rightly note. Even tripling employment leaves the ratio modest. Mining is capital intensive by nature, not by conspiracy. Promises of mass employment should therefore be treated sceptically. Training and supplier contracts matter more than headline job counts.
+
+Land occupation concentrates the longest lasting burden. Six hundred hectares host pit, plant, dumps and roads. Waste landforms remain after the last truck leaves. Rehabilitation can soften slopes and restore vegetation cover. It cannot unmix tailings or refill the pit void cheaply. Closure bonds must therefore be sized before extraction begins. A bond set during profitable years protects the public later. A promise made at closure protects nobody at all.
+
+Price volatility cuts across every figure in this audit. At 30,000 dollars per tonne, gross value doubles. Local payment per car doubles under a percentage rule. At 7,500 dollars, payment halves while burdens stay fixed. Rock, water and land do not follow the lithium price down. Percentage royalties share upside and downside asymmetrically. A floor payment per tonne would stabilise local income. Stabilisation funds can smooth the remaining swings across years.
+
+Local conversion is the largest structural alternative. Converting concentrate inside Brazil keeps wages and learning at home. It also brings chemical plant water, energy and waste burdens. The valley might trade truck traffic for reagent traffic. National benefit and local benefit are not identical. A plant at the coast helps Brazil while bypassing the valley. Policy must say which scale it intends to reward. Otherwise industrialisation rhetoric hides another extractive geography.
+
+The alternatives together suggest a ranking of levers. Water recycling halves net water use with proven technology. Recovery improvement cuts ore per car and raises revenue. Rail removes truck passages and most haulage emissions. A five percent local payment triples municipal benefit cheaply. None of these levers requires new science. All require negotiation before licences become irreversible. Timing, not knowledge, is the scarce resource in mining governance.
+
+Opponents of any mine will read this audit differently. They may argue that 9.23 tonnes of stored waste per car settles the matter. Supporters may answer that displaced petrol emissions settle it oppositely. The audit cannot choose between those value judgements. It can prevent either side from inventing convenient numbers. Shared arithmetic narrows disagreement to honest questions. How much burden is acceptable, decided by whom, compensated how? Those are political questions wearing technical clothing.
+
+A final comparison guards against lithium exceptionalism. Iron ore, bauxite and copper chains show similar asymmetries. Valleys everywhere store waste while distant consumers enjoy products. Lithium differs mainly in its green marketing. That marketing raises the standard the industry must meet. A mineral sold as climate salvation invites stricter accounting. Meeting that standard is possible with the levers above. Refusing the accounting is what corrodes public trust.
+
+Comparison with brine production sharpens the deposit-type lesson. Brine operations pump salty water and evaporate it in ponds \cite{ref8}. Their waste rock burden is far smaller than hard-rock mining. Their water and land burdens follow a different pattern. Pegmatite mining instead crushes rock and stores tailings \cite{ref6}\cite{ref9}. Neither route is impact free, as reviews consistently show \cite{ref8}\cite{ref9}. Buyers comparing suppliers should demand route-specific ledgers. A single lithium footprint number hides the decisive differences.
+
+Water results also need seasonal interpretation before policy use. Annual net use of 750,000 cubic metres averages about 2,055 daily. Dry-season streams may carry far less than that amount. Storage dams can shift withdrawals toward wet months. Recycling targets matter most exactly when streams run low. Monitoring should therefore report monthly, not only annual, withdrawals. Residents experience water scarcity by the week, not by the year. Annual averages can certify comfort that nobody actually feels.
+
+Development promises in lithium regions follow a familiar script \cite{ref10}\cite{ref11}. Officials announce jobs, schools and a place in the green future. Companies announce investment totals with many zeros. Neither announcement states payment per car or waste per car. The script survives because audiences lack a common denominator. Vehicle counts supply that denominator in this audit. Once supplied, debate can move from adjectives to quantities. Quantities can be negotiated, monitored and enforced in contracts.
+
+A worked negotiation example shows the audit in action. Suppose residents demand net water below one cubic metre per car. The recycling alternative already achieves about 0.90 cubic metres. Suppose they also demand thirty dollars of local payment per car. The five percent rule delivers thirty-six dollars per car. Suppose truck passages must fall below one thousand yearly. Rail delivery satisfies that demand almost completely. Three demands, three proven levers, one enforceable package.
+
+\section{Conclusion}
+One invented mine can supply about 417,319 electric cars yearly. Behind each car stand 2.40 tonnes of mined ore. Behind it also stand 9.23 tonnes of waste rock and tailings. Net process water adds about 1.80 cubic metres per car. Local payment adds only about 14.40 dollars per car. Those five figures summarise the whole chain honestly. They fit on one page and survive recalculation. Every lithium project should be required to publish their equivalents.
+
+The audit's main finding is asymmetry, not villainy. Burdens concentrate in one valley and persist for decades. Benefits disperse across hundreds of thousands of distant drivers. Value concentrates in manufacturing stages far from the pit. None of that follows from geology alone. Recovery rates, recycling, transport mode and payment rules are choices. Choices can be renegotiated before extraction begins. Afterward, bargaining power drains away with the concentrate.
+
+Practical reforms follow directly from the alternatives tested. Recycling targets should reach 85 percent in water-stressed regions. Recovery standards should reward capturing more lithium per tonne. Rail or conveyor links should replace village truck routes. Local payments should include a floor plus a percentage share. Closure bonds should be funded during profitable production years. Each reform maps to a number in this audit. That mapping keeps negotiation concrete and verifiable.
+
+Disclosure is the cheapest reform of all. Companies already know ore tonnage, grade and recovery. They know water withdrawals, land area and payment totals. Carmakers know battery size and lithium intensity. Publishing per-car burdens requires division, not new research. Refusal to publish therefore signals a political choice. Citizens should read that refusal as information. A chain confident in its fairness shows its ledger.
+
+The Jequitinhonha Valley deserves that ledger before any promise. Its residents carry drought memory and mining history together. They can judge trade-offs when numbers are stated plainly. Fourteen dollars per car might still be accepted locally. Thirty-six dollars might change the answer entirely. Either answer belongs to the valley, informed and unhurried. Geography's contribution is making the choice visible. A clean car should not require an invisible valley.
+
+This article offers a new model for that visibility. Its contribution is the joined ledger, not any single figure. Mass, water, land, jobs and payment share one denominator. That denominator, the finished car, travels to the final consumer. Consumers can then ask what their vehicle required elsewhere. Producers can answer with numbers instead of slogans. Regulators can set thresholds in the same units. The framework extends easily to copper, nickel or graphite.
+
+Limits of the exercise must be stated plainly. The mine is invented and its inputs are round numbers. Real valleys have specific aquifers, species, histories and rights. No ledger replaces listening to the people who live there. Numbers discipline debate; they do not settle values. Used humbly, however, they prevent the worst deceptions. A valley that can recalculate every claim negotiates differently. That difference is worth the arithmetic.
+
+Future work should test the ledger on a real, consenting community. Real inputs would replace every invented figure used here. Groundwater monitoring, household surveys and fiscal records would enter. The per-car figures would then carry local authority. Until then, this theoretical audit stands as a template. Templates matter because negotiations start before data collection ends. A ready format lets residents demand the right numbers early. Early numbers are the ones that can still change outcomes.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented lithium mine: model inputs. Source: Declared model inputs in this article; no real mine was observed.}\begin{tabularx}{\linewidth}{>{\hsize=0.832\hsize\raggedright\arraybackslash}X>{\hsize=1.168\hsize\raggedright\arraybackslash}X}\toprule Item & Model value \\ Ore mined & 1,000,000 tonnes per year \\ Ore grade & 1.2 percent Li2O \\ Strip ratio & 3 tonnes waste rock per tonne ore \\ Concentration recovery and grade & 75 percent; 6 percent Li2O concentrate \\ Conversion recovery & 90 percent \\ Battery and lithium intensity & 60 kWh; 0.8 kg carbonate equivalent per kWh \\ Water & 2.5 cubic metres per tonne ore; 70 percent recycled \\ Land, jobs, residents & 600 hectares; 800 jobs; 40,000 residents \\ Prices and local payment & 15,000 dollars per tonne; two percent of gross value \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Base case and four alternatives under identical audit criteria. Source: Derived in this article from the declared model inputs.}\begin{tabularx}{\linewidth}{>{\hsize=1.159\hsize\raggedright\arraybackslash}X>{\hsize=0.948\hsize\raggedright\arraybackslash}X>{\hsize=0.948\hsize\raggedright\arraybackslash}X>{\hsize=0.948\hsize\raggedright\arraybackslash}X>{\hsize=0.998\hsize\raggedright\arraybackslash}X}\toprule Case & Cars supplied & Net water m3/year & Haulage CO2e tonnes & Local payment per car \\ Base case & 417,319 & 750,000 & 10,800 & 14.40 dollars \\ Recovery 85 percent & 472,961 & 750,000 & 12,240 & 14.40 dollars \\ Water recycling 85 percent & 417,319 & 375,000 & 10,800 & 14.40 dollars \\ Rail instead of trucks & 417,319 & 750,000 & 2,400 & 14.40 dollars \\ Local payment five percent & 417,319 & 750,000 & 10,800 & 36 dollars \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Li2O in ore: 1,000,000 x 0.012 = 12,000 tonnes\end{equation}
+\begin{equation}Li2O captured: 12,000 x 0.75 = 9,000 tonnes\end{equation}
+\begin{equation}Concentrate output: 9,000 / 0.06 = 150,000 tonnes per year\end{equation}
+\begin{equation}Tailings: 1,000,000 - 150,000 = 850,000 tonnes per year\end{equation}
+\begin{equation}Waste rock: 3 x 1,000,000 = 3,000,000 tonnes per year\end{equation}
+\begin{equation}Carbonate equivalent before conversion loss: 9,000 x 2.473 = 22,257 tonnes\end{equation}
+\begin{equation}Carbonate equivalent produced: 22,257 x 0.90 = 20,031 tonnes (rounded)\end{equation}
+\begin{equation}Lithium per car: 60 x 0.8 = 48 kilograms of carbonate equivalent\end{equation}
+\begin{equation}Cars supplied: 20,031,300 / 48 = about 417,319 cars\end{equation}
+\begin{equation}Ore per car: 1,000,000 / 417,319 = about 2.40 tonnes\end{equation}
+\begin{equation}Waste rock and tailings per car: 3,850,000 / 417,319 = about 9.23 tonnes\end{equation}
+\begin{equation}Net water: 2,500,000 x 0.30 = 750,000 cubic metres per year\end{equation}
+\begin{equation}Net water per car: 750,000 / 417,319 = about 1.80 cubic metres\end{equation}
+\begin{equation}Truck loads: 150,000 / 30 = 5,000 loaded trips per year\end{equation}
+\begin{equation}Haulage emissions: 150,000 x 800 x 0.09 / 1,000 = 10,800 tonnes CO2e\end{equation}
+\begin{equation}Gross lithium value: 20,031 x 15,000 = about 300,469,500 dollars\end{equation}
+\begin{equation}Local payment at two percent: 300,469,500 x 0.02 = 6,009,390 dollars\end{equation}
+\begin{equation}Local payment per car: 6,009,390 / 417,319 = about 14.40 dollars\end{equation}
+\begin{equation}Local payment at five percent per car: 300,469,500 x 0.05 / 417,319 = 36 dollars\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; the mine, municipality, residents, jobs, prices and payment rule are invented teaching constructions declared as such in the text, and no real company or community was studied.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the invented mine model and every calculation are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Gereffi, G.; Humphrey, J.; Sturgeon, T. (2005). The governance of global value chains. \textit{Review of International Political Economy}. \url{https://www.tandfonline.com/}
+\bibitem{ref2} Bridge, G. (2008). Global production networks and the extractive sector: governing resource-based development. \textit{Journal of Economic Geography}. \url{https://academic.oup.com/}
+\bibitem{ref3} Sovacool, B. K. et al. (2020). Sustainable minerals and metals for a low-carbon future. \textit{Science}. \url{https://www.science.org/}
+\bibitem{ref4} Hund, K. et al. (2020). Minerals for Climate Action: The Mineral Intensity of the Clean Energy Transition. \textit{World Bank}. \url{https://www.worldbank.org/}
+\bibitem{ref5} International Energy Agency (2024). Global Critical Minerals Outlook 2024. \textit{International Energy Agency}. \url{https://www.iea.org/}
+\bibitem{ref6} Kesler, S. E. et al. (2012). Global lithium resources: Relative importance of pegmatite, brine and other deposits. \textit{Ore Geology Reviews}. \url{https://www.sciencedirect.com/}
+\bibitem{ref7} Grosjean, C. et al. (2012). Assessment of world lithium resources and consequences of their geographic distribution on the expected development of the electric vehicle industry. \textit{Natural Resources Research}. \url{https://link.springer.com/}
+\bibitem{ref8} Flexer, V. et al. (2018). Lithium recovery from brines: A vital raw material for green energies with a potential environmental impact in its mining and processing. \textit{Science of the Total Environment}. \url{https://www.sciencedirect.com/}
+\bibitem{ref9} Kaunda, R. B. (2020). Potential environmental impacts of lithium mining. \textit{Journal of Energy and Natural Resources Law}. \url{https://www.tandfonline.com/}
+\bibitem{ref10} Barandiaran, J. (2019). Lithium and development imaginaries in Chile, Argentina and Bolivia. \textit{World Development}. \url{https://www.sciencedirect.com/}
+\bibitem{ref11} Riofrancos, T. (2023). The security-sustainability nexus: lithium onshoring in the Global North. \textit{Global Environmental Politics}. \url{https://direct.mit.edu/}
+\bibitem{ref12} Massey, D. (2005). For Space. \textit{SAGE Publications}. \url{https://journals.sagepub.com/}
+\end{thebibliography}
+\end{document}
