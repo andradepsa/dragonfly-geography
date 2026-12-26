@@ -1,45 +1,88 @@
 {
   "approved": [
     {
-      "slug": "rapa-nui-erosion-heritage-landscape",
-      "title": "Rapa Nui Erosion, Heritage and a Remote Island Landscape",
+      "slug": "accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography",
+      "title": "Resting Landings on a Switchback Trail: Reading a Topographic Profile for an Accessible Viewpoint",
+      "discipline": "Geography",
+      "bncc": "EM13CHS106",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:02:12Z",
+      "published_long": "26 December 2026, 13:02 UTC (GMT)",
+      "abstract": "Resting landings on a switchback trail decide whether a topographic profile supports an accessible viewpoint or merely advertises one. The objective of this theoretical study is to audit a stated claim that an invented mountain trail is gentle throughout. The approach reads six profile segments by run, rise and gradient, then tests resting intervals against a stated maximum spacing. Evidence shows a 1900 metre route gaining 200 metres, so the whole-route average gradient is about 10.5 percent. Three steep segments occupy 840 metres, or 44.2 percent of the route, and carry 64 percent of the total climb. Only two segments match the advertised five percent, while existing resting places leave gaps as long as 420 metres. A switchback redesign lengthens the three steep pitches and lowers their gradients to between 7.5 and 8.0 percent. That repair extends the route to 2740 metres and requires more land, drainage care and maintenance than the sign admits. The conclusion is that an accessible viewpoint needs segment evidence, frequent level landings and honest distance information. A profile average alone hides the pitches where effort, fear and exclusion actually concentrate for many visitors.",
+      "keywords": [
+        "accessible viewpoint",
+        "switchback trail",
+        "topographic profile",
+        "resting landings",
+        "gradient audit",
+        "cartographic language"
+      ],
+      "code": "UJ8bODLfbfBr"
+    },
+    {
+      "slug": "rwenzori-glacier-valley-farming",
+      "title": "Rwenzori Glaciers and Valley Farming in the Mountains of the Moon",
       "discipline": "Geography",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:45:19Z",
       "published_long": "24 December 2026, 21:45 UTC (GMT)",
-      "abstract": "This article examines the remote volcanic island with monumental heritage of Rapa Nui (Easter Island) in the southeastern Pacific, where moai platforms, crater lakes and grasslands over eroded volcanic soils. Its aim is to assess how world heritage fabric can persist under the combined pressure of tourism pressure on fragile sites and invasive plants and grazing, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for Rapa Nui cultural revival and island food security. Formal protection alone is insufficient. Outcomes depend on combining community-led site management with reforestation of crater slopes, sustained over ecological timescales and judged by erosion rates, visitor numbers and well salinity. The central tension is that protecting the statues requires protecting the soil beneath them. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which gully erosion exposing burials gives way to freshwater lens salinisation. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "abstract": "This article examines the equatorial alpine mountain range of the Rwenzori Mountains, Uganda and DR Congo, where glacier-capped peaks, bogs of giant groundsel and steep valley farms. Its aim is to assess how headwater streams for two basins can persist under the combined pressure of glacier retreat and population growth on valley slopes, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for Afroalpine biodiversity and smallholder farming. Formal protection alone is insufficient. Outcomes depend on combining watershed restoration with landslide hazard mapping, sustained over ecological timescales and judged by glacier extent and landslide frequency. The central tension is that equatorial ice feeds farms that crowd its valleys. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which flood and landslide damage gives way to forest clearing for fuel. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
       "keywords": [
-        "remote volcanic island with monumental heritage",
-        "rapa nui (easter island) in the southeastern pacific",
+        "equatorial alpine mountain range",
+        "the rwenzori mountains",
         "urban geography",
         "environmental hazards",
         "ecosystem services",
-        "erosion rates, visitor numbers"
+        "glacier extent"
       ],
-      "code": "BY94chMWxTmL"
+      "code": "6oed91p9vuBa"
+    },
+    {
+      "slug": "sahara-dust-atlantic-nutrient-transport",
+      "title": "Saharan Dust across the Atlantic: Nutrients, Health and Climate",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:45:19Z",
+      "published_long": "24 December 2026, 21:45 UTC (GMT)",
+      "abstract": "This article examines the continental dust transport system of the Sahara source regions and the tropical Atlantic crossing, where dust plumes from dry lake beds fertilising ocean and Amazon soils. Its aim is to assess how iron fertilisation of ocean phytoplankton can persist under the combined pressure of land degradation expanding dust sources and changing winds, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for phosphorus for Amazon forests and climate cooling effects. Formal protection alone is insufficient. Outcomes depend on combining land restoration at dust hotspots with dust forecasting for health, sustained over ecological timescales and judged by aerosol optical depth and deposition rates. The central tension is that one continent's soil loss is another's fertiliser. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which respiratory illness during dust events gives way to coral stress from pathogens. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
+      "keywords": [
+        "continental dust transport system",
+        "the sahara source regions and the tropical atlantic crossing",
+        "urban geography",
+        "environmental hazards",
+        "ecosystem services",
+        "aerosol optical depth"
+      ],
+      "code": "V7in98QwX3tb"
     }
   ],
   "rejected": [
     {
-      "file": "pantanal-flood-pulse-cattle-wetlands.json",
+      "file": "sahel-great-green-wall-restoration.json",
       "reasons": [
-        "title too similar to published 'pantanal-wetland-fire-drought-cycles' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'pantanal', 'wetland']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone' (title word overlap 62%/42%, must be under 50%; shared words: ['and', 'cattle', 'flood', 'pantanal', 'pulse']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'sahel-farmer-managed-natural-regeneration-dryland-restoration' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'dryland', 'restoration', 'sahel']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pantanal-flood-pulse-cattle-wetlands | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pantanal-wetland-fire-drought-cycles' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'pantanal', 'wetland']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone' (title word overlap 62%/42%, must be under 50%; shared words: ['and', 'cattle', 'flood', 'pantanal', 'pulse']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sahel-great-green-wall-restoration | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sahel-farmer-managed-natural-regeneration-dryland-restoration' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'dryland', 'restoration', 'sahel']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85240,
+  "batch_inbox_bytes": 171471,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-BY94chMWxTmL"
+    "Dragonfly-UJ8bODLfbfBr",
+    "Dragonfly-6oed91p9vuBa",
+    "Dragonfly-V7in98QwX3tb"
   ]
 }
