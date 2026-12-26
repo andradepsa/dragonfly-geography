@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes",
-      "title": "Ferry ticket clerks log island schoolchildren crossing to mainland classes",
+      "slug": "tide-gauge-readers-chalk-harbour-water-levels-on-a-painted-board-each-morning",
+      "title": "Tide gauge readers chalk harbour water levels on a painted board each morning",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:22:00Z",
-      "published_long": "26 December 2026, 02:22 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how ferry ticket clerks log island schoolchildren crossing to mainland classes. The method reviews research on mobilities, education access and island geographies, then reads declared composite ferry terminal scenes across one school week. The result shows that a simple logbook does far more than count passengers. Evidence shows that clerks record weather delays, missing children, fare exemptions and boat capacity, turning a daily crossing into a system of care and accountability. The conclusion is that population flow is produced by timetables, trust and paperwork as much as by water and distance. Therefore the article contributes a novel reading of the ferry log as geographical infrastructure linking island homes, mainland schools and public responsibility. It concludes that when routes are cut or logs digitised carelessly, the children most dependent on the crossing become invisible first. The review also compares school ferries, rural school buses and mountain cable cars, showing why each system distributes risk, cost and belonging differently across dispersed communities.",
+      "published_at": "2026-12-26T02:26:00Z",
+      "published_long": "26 December 2026, 02:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how tide gauge readers chalk harbour water levels on a painted board each morning. The method reviews research on cartography, environmental monitoring and local knowledge, then reads declared composite harbour scenes across one tidal month. The result shows that a chalk board is a map, a warning system and a public archive at once. Evidence shows that readers record height, time, wind and anomalies in handwriting that fishers, ferry crews and residents learn to trust or question. The conclusion is that cartographic language includes numbers, marks and routines displayed where decisions are made, not only printed maps. Therefore the article contributes a novel reading of the harbour board as geographical inscription linking instrument, body, weather and public safety. It concludes that when sensors replace readers without preserving local interpretation, harbours may gain data while losing accountable judgement. The review also compares chalk boards, river gauges and rainfall charts, showing why each inscription distributes trust, access and warning differently across exposed communities.",
       "keywords": [
-        "school ferry",
-        "island children",
-        "population flows",
-        "mobilities",
-        "education access"
+        "tide gauge",
+        "harbour board",
+        "cartographic language",
+        "environmental monitoring",
+        "local knowledge"
       ],
-      "code": "N3XAy5J8hvW6"
-    },
-    {
-      "slug": "rope-makers-twist-sisal-fibres-along-a-village-football-touchline",
-      "title": "Rope makers twist sisal fibres along a village football touchline",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:24:00Z",
-      "published_long": "26 December 2026, 02:24 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how rope makers twist sisal fibres along a village football touchline. The method reviews research on global value chains, rural livelihoods and natural fibres, then reads declared composite village scenes across one working week. The result shows that the touchline is a workshop, a market and a social boundary at once. Evidence shows that fibre quality, hand skill, buyer prices, land access and football schedules shape whether rope making sustains households or traps them in low paid piece work. The conclusion is that productive chains begin in ordinary village spaces long before export statistics record them. Therefore the article contributes a novel reading of sisal rope making as geographical production linking plant ecology, bodily skill and distant demand. It concludes that when buyers, officials or researchers overlook touchline workshops, they misunderstand both rural income and the true cost of natural fibre goods. The review also compares sisal rope, cotton weaving and palm basketry, showing why each chain distributes risk, seasonality and bargaining power differently across producing communities.",
-      "keywords": [
-        "sisal rope",
-        "value chains",
-        "rural livelihoods",
-        "natural fibres",
-        "village production"
-      ],
-      "code": "PblJAqbrCUzg"
+      "code": "NvlMpdq3grfX"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94926,
+  "batch_inbox_bytes": 47730,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-N3XAy5J8hvW6",
-    "Dragonfly-PblJAqbrCUzg"
+    "Dragonfly-NvlMpdq3grfX"
   ]
 }
