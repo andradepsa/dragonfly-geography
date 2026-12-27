@@ -1,12 +1,66 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "energy-cartogram-small-state-tile-grid-label-legibility-threshold-audit-geography",
+      "title": "Small States, Vanishing Names: Label Legibility Thresholds in Energy Cartograms",
+      "discipline": "Geography",
+      "bncc": "EM13CHS106",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T03:21:38Z",
+      "published_long": "27 December 2026, 03:21 UTC (GMT)",
+      "abstract": "An energy cartogram can be arithmetically correct and still erase small states. The objective of this theoretical study is to audit label legibility thresholds in such maps. It asks when proportional area leaves too little room for a readable name. The method builds a declared composite world of sixty invented states. Their total energy use equals six hundred units on one printed page. The usable map area measures two hundred and forty by one hundred and sixty millimetres. Each energy unit therefore receives exactly sixty-four square millimetres. A full name needs at least one hundred and twenty-eight square millimetres. A short code needs at least thirty-two, and a visible shape needs sixteen. Results show that only thirty-nine states can carry a full internal name. Fifty-five can carry a short code, and fifty-eight remain visibly present. Two states fall below even the visibility threshold at true scale. A minimum-area floor rescues every label but inflates the smallest state tenfold. Equal tile grids restore every name while destroying energy proportionality completely. The conclusion is that legibility is a data decision, not decoration. Cartograms should publish their label threshold, floor, and excluded names beside the map.",
+      "keywords": [
+        "energy cartogram",
+        "label legibility",
+        "small states",
+        "tile grid",
+        "minimum-area floor",
+        "cartographic uncertainty"
+      ],
+      "code": "yASC5ZiJ4z72"
+    },
+    {
+      "slug": "tributary-confluence-junction-angle-momentum-ratio-scour-geography",
+      "title": "Junction angle and momentum ratio in tributary confluence scour potential",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:31:00Z",
+      "published_long": "26 December 2026, 23:31 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how junction angle and momentum ratio jointly control relative scour potential at a tributary river confluence. The method is a transparent scenario analysis combining a bounded momentum share with a sine-based angle factor across sixteen combinations. Angles range from 30 to 120 degrees, while momentum ratio ranges from 0.25 to 2.0 against an equal-momentum right-angle reference. Results show scour potential rising from 0.57 at 30 degrees to 1.00 at 90 degrees under equal momentum. Momentum effects saturate as tributary dominance grows, and a dominant gentle tributary can outrank a weak sharp junction. Separation width also expands with angle and momentum, squeezing the fast core beside the corner eddy. The conclusion is that screening should rank flood scenarios, not map geometry alone. This novel framework supports triage for bathymetry, bank inspection and monitoring design. Worked examples translate the grid into survey priority for gentle, right-angle and obtuse junctions. Sensitivity checks show that the ranking survives plausible changes to the angle exponent. The framework therefore separates map geometry from flood timing in a way that field teams can test after major events.",
+      "keywords": [
+        "river confluence",
+        "junction angle",
+        "momentum ratio",
+        "scour potential",
+        "flow separation",
+        "fluvial geomorphology"
+      ],
+      "code": "GG62CpYhzDVL"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "saharan-mineral-dust-transatlantic-transport-amazon-phosphorus-fertilisation.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: saharan-mineral-dust-transatlantic-transport-amazon-phosphorus-fertilisation | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 139949,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-yASC5ZiJ4z72",
+    "Dragonfly-GG62CpYhzDVL"
+  ]
 }
