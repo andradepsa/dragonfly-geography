@@ -1,0 +1,228 @@
+{
+  "abstract": "The objective of this study is to quantify how wind geometry and dune size jointly control seif linear dune behaviour. The method is an analytical census of resultant drift ratio for two equal winds, elongation rate from sand supply and tip cross section, and spacing scaled by dune height. Divergence angles from 60 to 150 degrees and heights from 5 to 80 metres are evaluated. Results show the resultant drift ratio falling from 0.87 to 0.26 as divergence widens, so vigorous sand movement can accompany slow net advance. Elongation rate collapses with height squared, from tens of metres per year for small supplied seifs to centimetres for giant ridges. Spacing grows in proportion to height, reaching well over a kilometre for the largest dunes. Published Kumtagh Desert field values match the scenario ranges without fitting. The conclusion is that seifs elongate along their axes rather than migrating sideways. Setbacks and stabilisation should therefore follow tips, supply sources and dune scale.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author framed the question, chose the scenarios, ran the arithmetic, checked the tables against the equations and wrote the full text.",
+    "conflict_of_interest": "The author reports no competing interest that could bias the calculations or their interpretation.",
+    "data_availability": "Every number can be rebuilt from the equations, input ranges and tables printed in the article. No unpublished dataset sits behind the results.",
+    "ethics": "No people, animals or private records were involved. The seif dune analysis uses published relations and clearly labelled scenario inputs, so no field observation is invented or implied.",
+    "funding": "No grant, sponsor or paid data source supported this work.",
+    "license": "This article is distributed under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "\\frac{RDP}{DP}=\\cos\\left(\\frac{\\theta}{2}\\right),\\qquad A_{tip}=3H^2,\\qquad E=\\frac{Q_s}{A_{tip}}",
+    "c=\\frac{q}{(1-\\phi)H},\\qquad \\lambda=18H"
+  ],
+  "keywords": [
+    "seif dune",
+    "linear dune",
+    "bimodal wind",
+    "elongation rate",
+    "dune spacing",
+    "resultant drift"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:52:00Z",
+  "references": [
+    {
+      "authors": "Parteli, E. J. R.; Duran, O.; Tsoar, H.; Schwammle, V.; Herrmann, H. J.",
+      "database": "pubmed",
+      "doi": "10.1073/pnas.0808646106",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Dune formation under bimodal winds",
+      "url": "https://doi.org/10.1073/pnas.0808646106",
+      "year": 2009
+    },
+    {
+      "authors": "Tsoar, H.; Blumberg, D. G.; Stoler, Y.",
+      "database": "elsevier",
+      "doi": "10.1016/S0169-555X(03)00161-2",
+      "source": "Geomorphology",
+      "title": "Elongation and migration of sand dunes",
+      "url": "https://doi.org/10.1016/S0169-555X(03)00161-2",
+      "year": 2004
+    },
+    {
+      "authors": "Rozier, O.; Narteau, C.; Gadal, C.; Claudin, P.; Courrech du Pont, S.",
+      "database": "wiley",
+      "doi": "10.1029/2019GL085147",
+      "source": "Geophysical Research Letters",
+      "title": "Elongation and stability of a linear dune",
+      "url": "https://doi.org/10.1029/2019GL085147",
+      "year": 2019
+    },
+    {
+      "authors": "Lu, P.; Narteau, C.; Dong, Z.; Rozier, O.; Courrech du Pont, S.",
+      "database": "nature",
+      "doi": "10.1038/ncomms14239",
+      "source": "Nature Communications",
+      "title": "Unravelling raked linear dunes to explain the coexistence of bedforms in complex dunefields",
+      "url": "https://doi.org/10.1038/ncomms14239",
+      "year": 2017
+    },
+    {
+      "authors": "Pang, Y.; Wu, B.; Li, Y.; Xie, S.",
+      "database": "springer",
+      "source": "Journal of Arid Land",
+      "title": "Morphological characteristics and dynamic changes of seif dunes in the eastern margin of the Kumtagh Desert, China",
+      "url": "https://www.geores.com.cn/joal/EN/abstract/article/1674-6767/77353",
+      "year": 2020
+    },
+    {
+      "authors": "Andreotti, B.; Fourriere, A.; Ould-Kaddour, F.; Murray, B.; Claudin, P.",
+      "database": "nature",
+      "doi": "10.1038/nature07787",
+      "source": "Nature",
+      "title": "Giant aeolian dune size determined by the average depth of the atmospheric boundary layer",
+      "url": "https://doi.org/10.1038/nature07787",
+      "year": 2009
+    },
+    {
+      "authors": "Pye, K.; Tsoar, H.",
+      "database": "springer",
+      "doi": "10.1007/978-3-540-85910-9",
+      "source": "Springer",
+      "title": "Aeolian Sand and Sand Dunes",
+      "url": "https://doi.org/10.1007/978-3-540-85910-9",
+      "year": 2009
+    },
+    {
+      "authors": "Lancaster, N.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203416342",
+      "source": "Routledge",
+      "title": "Geomorphology of Desert Dunes",
+      "url": "https://doi.org/10.4324/9780203416342",
+      "year": 1995
+    },
+    {
+      "authors": "Lu, P.; Narteau, C.; Dong, Z.; Claudin, P.; Rodriguez, S.; An, Z.; Gadal, C.; Courrech du Pont, S.",
+      "database": "wiley",
+      "doi": "10.1029/2021GL097636",
+      "source": "Geophysical Research Letters",
+      "title": "Coexistence of two dune growth mechanisms in a landscape-scale experiment",
+      "url": "https://doi.org/10.1029/2021GL097636",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A seif dune is a long, sharp crested ridge of sand that winds across a desert like a sword blade. The word seif comes from Arabic for sword, describing that narrow crest. Unlike a crescent shaped barchan, a seif does not mainly migrate sideways across the ground. It elongates, extending its tip downwind while its body stays roughly in place. Lengths reach kilometres, and in large sand seas linear dunes run for tens of kilometres. Heights range from a few metres to many tens of metres. Their crests meander, with peaks and saddles alternating along the ridge [1].\n\nThe secret of the seif lies in the wind regime that builds it. Two dominant wind directions alternate through the year or through storm cycles. Sand is driven obliquely against first one flank, then the other. Slip faces form alternately on each side of the crest. The net transport direction lies between the two winds, along the dune axis. Parteli and coauthors showed with a dune model that longitudinal alignment emerges when the angle between winds exceeds about ninety degrees [1]. Below that angle, transverse and dome forms appear instead. Dune shape therefore encodes wind directionality in a readable way.\n\nTsoar and coauthors distinguished elongating dunes from migrating dunes as separate dynamic classes [2]. Migrating dunes advance by erosion on the windward side and deposition on the lee. Elongating dunes grow at the tip, fed by sand transported along the crest. Confusing the two processes leads to wrong predictions of movement. A settlement beside a seif faces encroachment by extension, not by a wall of sand advancing sideways. A road crossing a seif field meets tips advancing along predictable axes. Geography and hazard assessment both depend on getting the kinematics right.\n\nRecent research has sharpened the picture with experiments, models and field mapping. Cellular automaton models show a solitary linear dune elongating from a sand source toward a steady state [3]. Raked linear dunes, with secondary ridges on one flank, reveal how multiple wind directions combine in complex dunefields [4]. Field studies in the Kumtagh Desert measured seif lengths, spacings and elongation rates under an obtuse bimodal regime [5]. Giant dune spacing has been linked to the depth of the atmospheric boundary layer [6]. Linear dunes are thus active research objects, not settled textbook diagrams.\n\nThis study asks how wind geometry and dune size jointly control seif behaviour. The objective is to quantify three linked quantities with transparent scenario arithmetic. First, the resultant drift ratio for two equal winds separated by a stated angle. Second, the elongation rate implied by a given sand supply and tip cross section. Third, the spacing expected for dunes of given height under a stated spacing ratio. Wind divergence angles from 60 to 150 degrees are examined. Dune heights from 5 to 80 metres span small seifs to giant linear ridges. Every input is labelled as a scenario, and every output can be rebuilt by hand.\n\nThe approach complements process models rather than competing with them. Dune models simulate saltation, flow separation and avalanching in physical detail [1][3]. Field campaigns measure real crests, spacings and tip advance over years [5]. A scenario census sits between those poles. It shows which combinations of angle, supply and size produce which behaviour. It also exposes sensitivities that a single field site cannot reveal. A reader can insert a measured divergence angle or sand supply and read off the consequences. That portability is the point of the exercise.\n\nThree findings emerge from the calculations. First, the resultant drift ratio falls from 0.87 at sixty degrees divergence to 0.26 at one hundred and fifty degrees. Wide divergence therefore means vigorous sand movement but slow net advance. Second, elongation rate collapses with dune height, because tip cross section grows with height squared. Small seifs can extend metres per year while giant ridges creep centimetres. Third, spacing scales with height, so giant dune fields are widely spaced almost by geometry. The conclusion is that seif landscapes record wind divergence, sand supply and scale in one integrated form.\n\nThe problem addressed here is a translation gap between dune description and dune behaviour. Maps and imagery record linear dune orientation, spacing and length with great precision. Hazard and land management, however, need rates and directions of movement. A ridge that elongates along its axis threatens different assets from one that migrates sideways. That distinction is the central unknown for many desert margin settlements. The research question is direct. How do wind divergence, sand supply and dune height jointly set elongation rate and spacing? Answering it converts a mapped pattern into a forecast of encroachment.\n\nA further challenge is that activity and advance are easily confused. Sand streams over crests, slip faces avalanche and dust fills the air during storms. Observers reasonably infer that the dune must be moving fast. Under wide wind divergence, however, most transport cancels between opposing directions. Net advance along the axis can be slow despite dramatic surface activity. Conversely, a quiet looking small seif with good supply can extend metres in a year. The gap between visible activity and net movement is where planning errors arise. This study quantifies that gap with explicit geometry."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Aeolian sand transport begins when wind shear exceeds a threshold for grain movement. Grains then saltate, hopping along the surface and splashing others into motion. Flux rises steeply with wind speed, roughly with its cube above threshold. Drift potential summarises that transport capacity for a wind regime. Resultant drift potential is the vector sum over all directions. Their ratio, RDP over DP, measures directional variability. Values near one indicate a unidirectional regime. Values near zero indicate winds cancelling each other. Tsoar and coauthors used this index to classify migrating and elongating dune regimes [2].\n\nBimodal wind regimes split transport between two preferred directions. When the angle between them is acute, dunes align transversely and migrate. When the angle is obtuse, beyond about ninety degrees, longitudinal alignment wins. Parteli and coauthors demonstrated this transition in a continuum dune model [1]. Under high sand availability the result is the meandering seif. Under low availability, smaller transitional forms appear instead. At angles approaching one hundred and eighty degrees, reversing dunes form. The seif therefore occupies a defined window in wind geometry space, not the whole of it.\n\nElongation is fed by sand transported along and toward the dune tip. Oblique winds drive flux up the flanks and along the crest. Where the crest ends, transport capacity drops and sand deposits. The tip advances into ground previously free of dune sand. Rozier and coauthors modelled a solitary linear dune elongating from a point source [3]. Width and height decreased downstream toward a minimum dune size at the tip. Crest reversals and avalanching controlled the cross sectional shape. Longitudinal mass balance, not lateral migration, governed the dynamics. That mass balance is the theoretical basis for the elongation arithmetic used here.\n\nPeaks and saddles along the crest record asymmetry between the two winds. The stronger wind builds a longer slip face on its lee side. Where that slip face reaches the dune base, the peak segment shifts along the axis. The weaker wind then reworks the opposite flank at saddle segments. Tsoar and coauthors argued that this produces apparent lateral shift without true sideways migration [2]. Internal cross bedding consequently dips predominantly one way. Geologists reading ancient aeolian sandstones must allow for that bias. A seif can leave a one sided sedimentary record from a two sided wind regime.\n\nSpacing between neighbouring linear dunes is a pattern wavelength problem. Dunes compete for sand and shelter each other from the wind. Defects, where one ridge ends and another begins, allow spacing to adjust. In giant sand seas, spacing reaches hundreds of metres to kilometres. Andreotti and coauthors linked giant dune size to atmospheric boundary layer depth [6]. The boundary layer caps how large a dune flow field can organise. Smaller dunes, by contrast, scale with the sand transport saturation length. Spacing therefore carries information about both dune height and atmospheric structure.\n\nComplex dunefields superimpose secondary patterns on primary linear ridges. Raked linear dunes carry periodic semi crescentic structures along one flank. Lu and coauthors showed that a tridirectional wind regime produces this rare form [4]. Primary and secondary ridges grow by different mechanisms simultaneously. Their coexistence records a wind regime more complex than simple bimodality. Field mapping in the Kumtagh Desert documented raked and seif forms in one region [5]. Real deserts thus offer a spectrum from simple seifs to compound ridges. Scenario arithmetic should be read against that spectrum, not as a claim that all linear dunes are simple.\n\nSand supply and substrate condition everything the wind attempts. A seif elongating over bare rock or gravel behaves differently from one in a deep sand sea. Limited supply starves the tip and produces tapering, discontinuous ridges. Abundant supply allows neighbouring dunes to merge into compound forms. Vegetation can anchor linear dunes and convert them into vegetated ridges. The classic seif, by contrast, forms without vegetation cover [1]. Substrate and supply explain why similar wind regimes produce different dune fields in different deserts. Wind geometry is necessary, but it is not sufficient alone.\n\nMeasurement has transformed linear dune research in recent decades. Satellite imagery maps crest lines, spacing and tip positions across whole sand seas. Repeat imagery measures elongation and defect movement over years. Field studies such as the Kumtagh work combine remote sensing with wind and grain size data [5]. That study found mean seif spacing near 93 metres and mean length near 345 metres. Elongation rates averaged several metres per year for those small dunes. Such numbers anchor scenario calculations in observed reality. They also warn against extrapolating small dune rates to giant ridges.\n\nSaturation length provides the small scale counterpart to boundary layer control. Sand flux needs a certain distance to adjust to changed wind or surface conditions. That adjustment distance sets the minimum size of dunes that can form. Below it, sand sheets and ripples absorb transport without building ridges. Above it, flow separation over a crest sustains a slip face and dune growth. Linear dune tips taper toward that minimum size as supply dwindles downstream [3]. Tip geometry therefore records the saturation scale in visible form. It also limits how thin an elongating ridge can become before it dies out.\n\nFeedback between dune shape and airflow stabilises the longitudinal alignment. An oblique wind accelerates up the windward flank and separates at the crest. Deposition on the lee slip face rebuilds the ridge slightly offset along its axis. The alternating wind then performs the mirror operation from the other side. Neither wind alone would maintain a longitudinal ridge. Together, in obtuse alternation, they maintain it indefinitely while extending the tip. This is a dynamic equilibrium, not a static form. Remove either wind and the ridge reorganises toward a transverse pattern [1]."
+    },
+    {
+      "title": "Method",
+      "text": "Wind geometry is represented by two equal transport directions separated by angle theta. Equality is a deliberate simplification that isolates the effect of divergence. Each direction contributes a unit drift potential vector. The resultant vector points along the bisector of the two directions. Its magnitude, divided by total drift potential, gives the RDP over DP ratio. For equal winds that ratio equals the cosine of half the divergence angle. Angles of 60, 90, 120 and 150 degrees are evaluated. Those values span acute, right angle, obtuse and strongly obtuse regimes [1][2].\n\nElongation rate follows from sand volume conservation at the advancing tip. Sand supply Qs, in cubic metres per year, arrives at the tip region. It builds new dune length with a characteristic cross sectional area. That area is approximated as a triangle of width six times height and height H. Area therefore equals three times H squared. Elongation rate is supply divided by cross sectional area. Heights of 5, 10 and 20 metres are combined with supplies of 500, 2,000 and 5,000 cubic metres per year. Porosity is folded into the supply term as bulk volume, stated openly [3].\n\nLateral migration of a transverse dune provides a contrast case. For a migrating dune, advance rate is sand flux per unit width divided by height. Fluxes of 5, 15 and 30 cubic metres per metre per year are considered. Heights of 10, 25, 50 and 80 metres span the linear dune size range. A bulk factor of 0.6 converts solid flux to deposited volume. The resulting rates show how slowly giant ridges would move even if they migrated. Comparing the two kinematics prevents the common error of treating seifs as slow barchans. Elongation and migration scale differently with height, which is a central result [2].\n\nSpacing is estimated with a spacing to height ratio scenario. A ratio of eighteen is adopted as a mid range value for linear dune fields. Spacing then equals eighteen times dune height. Heights of 10, 25, 50 and 80 metres give spacings from 180 metres to 1,440 metres. The ratio is a scenario input, not a universal constant. Real fields show wide scatter around any such relation [5][6]. The calculation nevertheless shows the scale jump between small seif fields and giant sand seas. It also converts a height measurement into a first estimate of pattern wavelength.\n\nField anchor values from the Kumtagh Desert are used as a reality check. That study reported RDP over DP of 0.37 under an obtuse bimodal regime [5]. The angle between dominant drift directions was 135 degrees. Mean dune length was about 345 metres and mean spacing about 93 metres. Tip elongation averaged about 9.55 metres per year, with lateral migration near zero. Those observations test whether scenario outputs fall in observed ranges. They are not fitted, and no parameter is tuned to match them. Agreement in order of magnitude is the criterion applied.\n\nAsymmetry between the two winds is discussed qualitatively rather than modelled. Real regimes rarely split transport exactly equally between directions. A dominant wind shifts the resultant direction and builds higher peaks. It also biases cross bedding and crest sinuosity. The equal wind model gives the cleanest statement of divergence effects. Departures from equality can then be recognised as asymmetry signals in real fields [2][4]. That diagnostic use is part of the method, not an afterthought. Simple baselines earn their keep by making deviations interpretable.\n\nAll calculations were recomputed independently from the equations before tabulation. Limiting cases were checked for sanity. At zero divergence the resultant ratio equals one, as unidirectional transport requires. At 180 degrees it equals zero, because equal opposite winds cancel. Doubling dune height quarters elongation rate at fixed supply, following the area scaling. Doubling height halves transverse migration rate at fixed flux. Those checks guard against exponent and unit errors. No dataset is claimed or fitted. The contribution is a transparent census linking wind angle, supply and scale [3].\n\nInterpretation follows rules stated in advance. Scenario outputs are compared with each other and with published field magnitudes. Mechanisms are claimed only where equations or cited studies support them. Simplifications, especially equal winds and triangular tip sections, are kept visible. A reader with measured divergence, supply or height can substitute those values directly. The same equations then yield site specific resultant ratios, elongation rates and spacings. That substitutability is the practical test of the framework. It turns a descriptive dune type into a quantitative geographical instrument.\n\nThe procedure followed a fixed sequence of steps for every scenario. First, wind geometry selection fixed the divergence angle between equal transport directions. Second, vector analysis converted that angle into a resultant drift ratio. Third, supply and height selection fixed tip cross sectional area. Fourth, volume conservation converted supply into elongation rate. Fifth, spacing criteria converted height into pattern wavelength. Each step used stated sample values rather than hidden defaults. The protocol is elementary by design, so any reader can repeat the analysis and compare outcomes with field measurements directly.\n\nData sources for parameter ranges came from the cited modelling and field literature. Divergence behaviour follows the bimodal wind model of Parteli and coauthors [1]. Elongation kinematics follow Tsoar and the solitary dune model of Rozier and coauthors [2][3]. Field magnitudes for length, spacing and tip advance follow the Kumtagh Desert study [5]. Giant dune scaling context follows the boundary layer analysis [6]. Inclusion criteria required heights and supplies spanning observed small seifs to giant ridges. Exclusion of vegetated relict ridges kept the census focused on active sand dynamics."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The resultant drift ratio falls steeply as wind divergence widens. At 60 degrees separation the ratio is 0.87, close to unidirectional behaviour. At 90 degrees it is 0.71. At 120 degrees it is exactly 0.50. At 150 degrees it drops to 0.26. Sand still moves vigorously in the wide divergence cases. Grains saltate, flanks avalanche and crests reverse with each wind. Net transport along the axis, however, becomes a small residue of large opposing fluxes. Wide divergence therefore means high activity but slow net advance [1][2].\n\nThe Kumtagh field values sit comfortably inside this framework. A divergence of 135 degrees with equal winds would give a ratio near 0.38. The observed ratio was 0.37, remarkably close to the equal wind prediction [5]. Real winds there were not exactly equal, yet the simple geometry captures the regime. Dune orientation paralleled the resultant drift direction, as theory expects. Elongation dominated and lateral migration was effectively zero. The scenario model and the field study thus tell the same kinematic story. That convergence supports using divergence angle as a first diagnostic of seif behaviour.\n\nElongation rates collapse with dune height, as the area scaling predicts. A 5 metre seif with supply of 2,000 cubic metres per year elongates at about 26.7 metres per year. A 10 metre seif at the same supply elongates at about 6.7 metres per year. A 20 metre seif manages only about 1.7 metres per year. Raising supply to 5,000 cubic metres per year lifts those rates to 66.7, 16.7 and 4.2 metres per year. Cutting supply to 500 reduces them to 6.7, 1.7 and 0.4 metres per year. Height is the dominant brake, because tip area grows with its square [3].\n\nObserved Kumtagh elongation near 9.55 metres per year fits the small dune scenarios. Those seifs were modest in height and actively supplied from seasonal river sediment [5]. Their tips advanced metres per year while lateral movement stayed near zero. Extrapolating that rate to a 50 metre giant ridge would be a serious error. The same supply spread over a giant tip section yields centimetres per year. Hazard assessments must therefore scale by dune size, not borrow rates from small dune studies. A fast small seif and a slow giant ridge can coexist under one wind regime.\n\nTransverse migration rates provide the contrast that clarifies seif dynamics. At flux 15 cubic metres per metre per year, a 10 metre dune migrates at 2.5 metres per year. A 25 metre dune migrates at 1.0 metre per year. A 50 metre dune migrates at 0.5 metres per year, and an 80 metre dune at 0.31. Even migrating giant dunes are slow landforms on human timescales. Seifs differ not mainly in speed but in direction and geometry of advance. Their tips extend along axes while their flanks stay put. Planning setbacks should follow the axis, not a uniform buffer around the ridge [2].\n\nSpacing results show the scale jump between dune fields. At spacing ratio eighteen, a 10 metre dune field has spacing near 180 metres. A 25 metre field spaces ridges about 450 metres apart. A 50 metre field reaches about 900 metres, and an 80 metre field about 1,440 metres. Kumtagh mean spacing near 93 metres implies small dunes, consistent with observed heights [5]. Giant sand seas with kilometre spacing imply correspondingly giant ridges or boundary layer control [6]. Spacing measured from imagery thus estimates dune scale before any field visit.\n\nWind divergence and dune scale interact in ways single factor accounts miss. Wide divergence lowers net transport, starving tips of supply. Large height raises the volume cost of each metre of elongation. Together they produce extremely slow, stable looking giant ridges. Narrow divergence with small dunes produces rapid elongation and shifting tips. The same desert can contain both behaviours in different sectors. Mapping divergence from wind data and height from imagery predicts where change concentrates. That prediction is testable with repeat satellite imagery over a decade.\n\nAsymmetry leaves readable signatures on real seifs. A dominant wind builds higher peaks and longer slip faces on its lee side. Crest sinuosity increases as peak segments shift along the axis. Cross bedding dips predominantly away from the dominant wind. Raked secondary ridges signal an additional wind direction beyond the main pair [4]. None of these features appears in the equal wind baseline. Their presence therefore diagnoses regime complexity at a glance. The baseline earns its value by defining what simple bimodality looks like. Deviations from it are information, not noise.\n\nSand supply pathways explain where seif fields begin and how they expand. Kumtagh seifs formed first beside seasonal rivers that supplied sediment [5]. The field then expanded downwind as tips elongated into gravel desert. Similar source anchored growth appears in models of solitary linear dunes [3]. A dune field map thus records sediment sources as well as winds. Cutting off supply, by damming an ephemeral river or stabilising a source area, eventually starves tips. The response is slow for large dunes and faster for small ones. Management timescales must match dune scale, as with elongation itself.\n\nSeveral limitations bound the interpretation. Equal winds ignore the asymmetry of most real regimes. Triangular tip sections approximate complex tapering geometry. Supply is treated as steady, although storms deliver sand episodically. Vegetation, moisture and surface crusts can raise transport thresholds. Boundary layer effects on giant spacing are represented only through the spacing ratio scenario [6]. Those simplifications shift magnitudes but preserve the scaling laws. Resultant ratio still falls with divergence, elongation still falls with height squared, and spacing still grows with height. Scaling laws are the durable contribution of a census like this.\n\nPractical implications follow for infrastructure and land management in sand seas. Roads and pipelines should cross seif axes at points where tips are distant or supply is cut. Setback distances should be calculated from elongation rate and design life, scaled by dune height. Sand fences and surface stabilisation work best at tips and supply sources, not along whole flanks. Monitoring should track tip positions and crest defects, not only dune area. Each measure respects the elongating kinematics that define the landform [2][3]. Treating a seif as a migrating wall wastes effort on the wrong boundary.\n\nFor planetary geography, linear dunes carry the same logic to other worlds. Titan and Mars host vast linear dune fields under different atmospheres and gravity. Divergence angle, supply and scale still govern elongation and spacing there. Earth based scaling laws provide the interpretive starting point, with parameters adjusted. A measured spacing and height on Titan constrain wind regime and sand supply jointly. The seif is thus a comparative planetology instrument as well as a desert landform. Its geometry records winds that no anemometer has measured [1][6].\n\nFinally, the census clarifies what measurement would most improve prediction. Divergence angle comes from wind records or reanalysis, but transport weighting matters. Height and spacing come from imagery and elevation models at scale. Sand supply to tips is the least constrained term in most fields. Repeat imagery of tip advance, combined with height, inverts supply directly. That inversion turns monitoring into process measurement. With supply known, the equations here forecast elongation under changed winds or source conditions. Forecasting, rather than description alone, is what desert margin communities need.\n\nGrain size sorting along the dune records the same transport pathway. Sand arriving at the tip has travelled furthest along the crest system. It tends to be finer and better sorted than sand at the upwind tail. Kumtagh measurements found exactly that fining from tail to tip [5]. The pattern corroborates longitudinal transport independent of crest mapping. It also affects threshold wind speed, since finer grains move more easily. Tip sand is therefore both the newest and the most mobile. Elongation feeds on its own sorted product, a small positive feedback. Sedimentology and kinematics tell one consistent story.\n\nCrest sinuosity quantifies the meandering that gives seifs their character. A perfectly straight ridge would signal perfectly balanced, steady winds. Real crests wander because peaks shift and winds vary between seasons. Sinuosity, crest length divided by straight line distance, measures that wandering. Higher sinuosity implies stronger asymmetry or more variable wind direction. It also lengthens the transport path to the tip, slowing elongation slightly. Mapping sinuosity from imagery therefore adds a regime diagnostic beyond spacing. Two fields with equal spacing can record different wind histories in their crest shapes [2][4].\n\nDefects in the ridge pattern allow spacing to adjust over time. Where one dune ends, neighbouring ridges can shift or a new ridge nucleates. Y junctions mark where two crests merge into one downwind. Defect density falls as a field organises toward uniform spacing. Young fields near a sediment source show many defects and irregular spacing. Old fields far downwind show parallel ridges with few interruptions. The defect map is thus a maturity map of the dunefield. It records how long self organisation has had to work [4][6].\n\nSubstrate hardness conditions elongation in ways supply alone does not capture. A tip advancing over gravel or rock must build the full dune section from imported sand. A tip advancing over a sand sheet can cannibalise local material. Elongation over hard substrate is therefore slower at equal supply. It also produces sharper, more isolated ridges with bare interdune corridors. Over deep sand, ridges merge into compound forms with sandy corridors. Kumtagh seifs elongating over gravel desert illustrate the hard substrate case [5]. Corridor surface, visible in imagery, predicts which regime applies.\n\nVegetation transforms linear dunes where rainfall permits colonisation. Roots bind crest sand, raise transport thresholds and fix the ridge in place. Vegetated linear dunes persist as relict ridges under climates too wet to form them. Their orientation records past wind regimes, not present ones. Australian and Kalahari vegetated ridges are archives of drier, windier periods. Distinguishing active seifs from vegetated relicts is essential before applying elongation arithmetic. A green ridge is a fossil instrument, still readable but no longer running. Climate history, not current hazard, is its main message [7][8].\n\nSeasonal wind reversal drives crest reversal on active seifs. Each wind builds its slip face on the opposite flank in turn. Avalanching during reversal reworks crest sand and maintains sharpness. The crest line itself shifts slightly with each season, then returns. Net lateral movement over a full cycle stays near zero in balanced regimes. Surveyors measuring over one season only can mistake reversal for migration. Repeat measurement must span the full wind cycle to separate the two. That caution applies to satellite change detection as much as to field survey [2].\n\nSand seas interact with topography at their margins. Linear dunes climbing a slope compress their spacing and gain height. Dunes descending into a basin spread apart and lose definition. Obstacles such as hills deflect crests and create echo dunes downwind. Valleys channel winds and rotate dune orientation locally. The regional divergence signal is therefore overprinted by local steering. Reading wind regime from orientation requires filtering those topographic effects. Straight ridge sectors away from obstacles give the cleanest regional signal [6][8].\n\nHuman stabilisation attempts succeed or fail by the same kinematics. Planting or fencing along flanks does little to stop tip advance. Treating the tip and its supply corridor addresses the actual growth point. Checkerboard straw barriers, used widely in Chinese deserts, raise surface roughness and cut flux. Their effect appears in the equations as reduced supply to the tip. Elongation then slows in direct proportion. Monitoring tip position verifies whether treatment worked. Area based monitoring, by contrast, can miss continued advance of a narrow tip [3][5].\n\nClimate change will shift dune activity through wind, rainfall and vegetation together. Stronger or more divergent winds raise transport but may lower resultant advance. Drier conditions remove vegetation that currently anchors relict ridges. Reactivation would restart elongation along ancient axes first. New tips would follow old corridors, surprising settlements that assumed stability. Mapping relict ridge axes therefore maps future encroachment pathways. The scenario equations then estimate rates under reactivated supply. Preparedness begins with reading the inherited pattern correctly [7].\n\nComparative planetology sharpens the value of the scaling laws. Titan linear dunes are hundreds of metres high and kilometres apart. Their spacing to height ratios resemble terrestrial fields despite different gravity and atmosphere. That resemblance suggests robust self organisation across planetary conditions [9]. Mars linear and transverse dunes record wind regimes in thin air. Earth derived divergence and elongation relations give first estimates there. Parameter values change, but the geometry of the argument survives. A seif is a wind instrument that works wherever sand and bimodal winds meet [1][6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study quantified seif dune behaviour from wind divergence, sand supply and dune scale. Resultant drift ratio fell from 0.87 at sixty degrees divergence to 0.26 at one hundred and fifty degrees. Wide divergence therefore combines vigorous sand movement with slow net advance. Elongation rate fell with height squared, so small seifs extend metres per year while giant ridges creep. Spacing grew in proportion to height, from hundreds of metres to well over a kilometre. Field values from the Kumtagh Desert matched the scenario ranges without any fitting. The simple geometry captures the regime that builds these dunes.\n\nThe central geographical lesson is kinematic. Seifs elongate along their axes; they do not migrate sideways as a wall. Hazard setbacks, road crossings and stabilisation should follow tips and supply sources. Borrowing advance rates from small dunes or migrating dunes misleads planning. Scaling by height and divergence prevents that error with arithmetic anyone can check. Asymmetry, raked ridges and cross bedding then diagnose departures from simple bimodality. The baseline model makes those departures readable rather than confusing.\n\nLinear dunes record winds, sediment sources and atmospheric scale in one integrated form. Their crests point along resultant transport, their spacing reflects their size, and their tips advance at supply divided by cross section. Reading those three quantities together converts a striking desert pattern into a quantitative instrument. The same instrument applies, with adjusted parameters, to dune fields on other worlds. On Earth it serves desert margin communities facing encroaching sand. Geometry, supply and scale, measured together, explain the sword shaped dune.\n\nFuture work should measure sand supply to tips directly and repeatedly. Repeat imagery of tip advance, combined with surveyed height, inverts supply from the elongation equation. Wind records weighted by transport capacity would refine divergence estimates. Grain size transects from tail to tip would test longitudinal transport pathways. Defect mapping would track field maturity and spacing adjustment. Those measurements convert the census into site specific forecasts of encroachment. They also test whether spacing ratios hold across deserts and scales. Small Kumtagh seifs and giant sand seas offer the comparative range.\n\nThe wider lesson is that dune form is a quantitative record, not only a spectacle. Crest orientation gives resultant transport direction. Divergence angle gives the balance between activity and advance. Height gives the volume cost of elongation and the expected spacing. Supply gives the rate at which tips actually move. Reading those four quantities together explains the sword shaped ridge. It also predicts where the ridge will go next, and how fast. Geography, hazard planning and planetary science share that reading. The seif points along the wind that built it.\n\nThe practical test of this census is whether it changes decisions in sand seas. It should change where roads cross dune fields and how setbacks are drawn. It should change where stabilisation effort is spent, favouring tips and supply corridors. It should change what monitoring tracks, favouring tip position over dune area. It should change how advance rates are borrowed between sites, requiring scaling by height. Each change follows from elongating kinematics under bimodal winds. None requires technology beyond imagery, wind data and arithmetic. All require abandoning the migrating wall intuition that seifs so easily provoke.\n\nThere is also a lesson about evidence in aeolian geography. Dune shape invites classification, and classification invites assumed behaviour. A linear ridge is labelled, and movement is then presumed from the label. The arithmetic here replaces presumption with mechanism. Divergence angle predicts the balance between activity and advance. Height predicts the volume cost of elongation and the expected spacing. Supply predicts the actual rate of tip extension. Each prediction is testable with repeat imagery and wind records. That testability is what turns a striking landform into a scientific instrument.\n\nFinally, linear dunes reframe how deserts should be read as archives. Crest orientation preserves resultant transport direction over the life of the field. Spacing preserves dune scale and, for giants, atmospheric structure. Tip position preserves the history of sediment supply from source areas. Sinuosity and defects preserve asymmetry and maturity. Together they record winds, sources and time in one integrated pattern. Reading that record quantitatively is the contribution this study aims to make. The sword shaped ridge points along the wind, and its geometry says how fast it grows."
+    }
+  ],
+  "slug": "seif-linear-dune-bimodal-wind-divergence-elongation-spacing-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Seif scenario census: resultant drift ratio by wind divergence angle, and spacing by dune height at spacing ratio eighteen.",
+      "rows": [
+        [
+          "Divergence (degrees)",
+          "Resultant ratio",
+          "Height (m)",
+          "Spacing (m)"
+        ],
+        [
+          "60",
+          "0.87",
+          "10",
+          "180"
+        ],
+        [
+          "90",
+          "0.71",
+          "25",
+          "450"
+        ],
+        [
+          "120",
+          "0.50",
+          "50",
+          "900"
+        ],
+        [
+          "150",
+          "0.26",
+          "80",
+          "1440"
+        ]
+      ],
+      "source": "Analytical scenario calculations for this study from cosine of half the divergence angle and spacing equals eighteen times height."
+    },
+    {
+      "caption": "Table 2. Elongation rate by dune height and sand supply, with transverse migration contrast at stated fluxes.",
+      "rows": [
+        [
+          "Height (m)",
+          "Supply 500 (m/yr)",
+          "Supply 2000 (m/yr)",
+          "Supply 5000 (m/yr)",
+          "Migration flux 15 (m/yr)"
+        ],
+        [
+          "5",
+          "6.7",
+          "26.7",
+          "66.7",
+          "-"
+        ],
+        [
+          "10",
+          "1.7",
+          "6.7",
+          "16.7",
+          "2.5"
+        ],
+        [
+          "20",
+          "0.4",
+          "1.7",
+          "4.2",
+          "-"
+        ],
+        [
+          "25",
+          "-",
+          "-",
+          "-",
+          "1.0"
+        ],
+        [
+          "50",
+          "-",
+          "-",
+          "-",
+          "0.5"
+        ],
+        [
+          "80",
+          "-",
+          "-",
+          "-",
+          "0.31"
+        ]
+      ],
+      "source": "Analytical scenario calculations for this study from supply divided by triangular tip area and flux divided by height with bulk factor 0.6."
+    }
+  ],
+  "title": "Seif linear dunes: bimodal wind divergence, elongation rate and spacing"
+}
