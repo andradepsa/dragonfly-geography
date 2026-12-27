@@ -1,51 +1,58 @@
 {
   "approved": [
     {
-      "slug": "satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography",
-      "title": "Satellite Revisit, Cloud Cover and Detection Lag in Fishbone Deforestation Alerts",
+      "slug": "andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent",
+      "title": "Andean rain shadow formation through orographic lifting, moisture depletion and leeward descent",
       "discipline": "Geography",
-      "bncc": "EM13CHS106",
-      "article_type": "theoretical",
+      "bncc": "",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T03:06:29Z",
-      "published_long": "27 December 2026, 03:06 UTC (GMT)",
-      "abstract": "Satellite alerts can make fishbone deforestation look precisely dated when the forest was only intermittently visible. The objective of this theoretical study is to audit detection lag along a side road in Amazonia. It asks how revisit interval, cloud cover and minimum patch size distort reported clearing dates and areas. The method builds a declared composite fishbone block and compares four invented observing systems. Optical passes every sixteen or five days, daily coarse imagery and radar are modelled with explicit clear-view probabilities. Results show expected lags from about two days to thirty-eight days under one baseline cloud regime. Wet-season cloud stretches the slowest optical lag beyond ninety-eight days in the composite calculation. During that blind interval, a clearing front can grow from three hectares to more than eighty hectares. Assigning the detection date as the clearing date therefore shifts events across months and policy periods. The conclusion is that alerts should carry an interval between the last clear forest view and the first clear clearing view. Reports should also state observable area, cloud season and the smallest patch each sensor can credibly detect. This original contribution offers a new framework for reading satellite deforestation evidence without confusing visibility with occurrence.",
+      "published_at": "2026-12-27T00:33:14Z",
+      "published_long": "27 December 2026, 00:33 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how the Andean rain shadow forms through orographic lifting, moisture depletion and leeward descent. The method is a structured analysis of atmospheric dynamics, Andean climate research and hyper-aridity evidence across contrasting latitudinal sectors. Results show that the Andes do not create one uniform dry zone. In the central Andes, Pacific subsidence, cold ocean water and the cordillera combine to produce Atacama hyper-aridity. Further south, westerly storms strike the Chilean slope and leave Argentine Patagonia dry. In the tropics, easterly Amazon moisture feeds the eastern slopes while western valleys remain arid. Evidence indicates that barrier height, wind direction, atmospheric stability and moisture source jointly determine rainfall contrast. The conclusion is that rain shadow strength is a conditional geographic outcome, not a fixed mountain property. Therefore, water planning on both slopes should track circulation regime and snow storage rather than elevation alone. This contribution connects mountain meteorology with settlement, agriculture and transboundary water dependence across South America.",
       "keywords": [
-        "fishbone deforestation",
-        "detection lag",
-        "satellite revisit",
-        "cloud cover",
-        "remote sensing alerts",
-        "Amazon frontier"
+        "Andes",
+        "rain shadow",
+        "orographic precipitation",
+        "Atacama hyper-aridity",
+        "Patagonia",
+        "snow storage"
       ],
-      "code": "OByIQ06N4Z77"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "coastal-defence-borneo-island-wind-farms.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coastal-defence-borneo-island-wind-farms | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "jgMujR16EjGD"
     },
     {
-      "file": "coastal-defence-great-britain-island-air-quality-regulation.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      "slug": "birch-pollen-trap-height-rooftop-ground-distance-exposure-geography",
+      "title": "Birch pollen at rooftop and ground level: trap height, tree distance and everyday exposure",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:16:57Z",
+      "published_long": "27 December 2026, 00:16 UTC (GMT)",
+      "abstract": "The objective of this study is to explain why birch pollen measured at rooftop trap height can misstate everyday exposure at ground level. The method is a transparent scenario model combining settling velocity, vertical concentration ratio and distance decay from local trees. It compares a 1.5 metre breathing-level receiver with a 15 metre rooftop trap and source distances up to 200 metres. The results show that height alone usually creates a modest ratio, about 1.3 to 2.0 in plausible near-ground profiles. Distance from birch trees creates the larger contrast. With a 30 metre decay length, local contribution falls to about 44 percent at 25 metres and 4 percent at 100 metres. The conclusion is that rooftop monitoring remains valuable for regional background and season timing. Therefore, exposure advice for schools, hospitals and homes also needs local tree distance, street layout and ground-level checks during peak flowering. Careful placement can preserve shade, habitat and urban canopy while reducing avoidable peaks for sensitive people.",
+      "keywords": [
+        "birch pollen",
+        "trap height",
+        "rooftop monitoring",
+        "ground exposure",
+        "tree distance",
+        "aerobiology"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coastal-defence-great-britain-island-air-quality-regulation | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "Rbw1zyha9epK"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 145799,
+  "batch_inbox_bytes": 90499,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OByIQ06N4Z77"
+    "Dragonfly-jgMujR16EjGD",
+    "Dragonfly-Rbw1zyha9epK"
   ]
 }
