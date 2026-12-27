@@ -1,74 +1,58 @@
 {
   "approved": [
     {
-      "slug": "noise-barrier-height-receiver-distance-fresnel-insertion-loss-geography",
-      "title": "Noise barrier height and receiver distance: Fresnel number, frequency and the geography of quiet",
+      "slug": "contour-bund-spacing-slope-segments-rainfall-threshold-maintenance-labour-audit-geography",
+      "title": "Contour Bund Spacing by Slope Segment: Rainfall Thresholds, Soil Erosion Protection and Maintenance Labour",
       "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
+      "bncc": "EM13CHS206",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:16:57Z",
-      "published_long": "27 December 2026, 00:16 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how noise barrier height and receiver distance shape insertion loss beside a road. The method is a transparent diffraction scenario model based on path difference and Fresnel number. It compares barrier heights from 2 to 6 metres, receiver distances behind the barrier, and frequencies from 125 to 1,000 hertz. The results show that height dominates distance once the receiver sits in the acoustic shadow. Raising a barrier from 3 to 4 metres gains about 3 decibels at 500 hertz for a receiver 30 metres behind it. Moving that receiver from 10 to 60 metres changes the diffraction component by less than 1 decibel, although ordinary distance attenuation still helps. Low-frequency sound remains hardest to screen. The conclusion is that barrier design should start with source height, crest height and frequency spectrum. Therefore, a well-placed barrier near the road, without gaps and with absorptive treatment where reflections matter, protects nearby homes more reliably than height alone at a poor location.",
+      "published_at": "2026-12-27T03:00:56Z",
+      "published_long": "27 December 2026, 03:00 UTC (GMT)",
+      "abstract": "Contour bunds are often praised as a simple answer to hillside soil erosion. The objective of this theoretical study is to audit that praise by slope segment. It asks whether one uniform bund spacing protects a whole slope equally. The method uses a declared composite hillside invented for teaching. No real farm, field, farmer or rainfall station was measured. Three slope segments receive uniform spacing and slope-adjusted spacing in turn. Ponding storage, rainfall threshold, land occupied and maintenance labour are calculated openly. Results show that total storage can look reassuring while protection is badly distributed. Uniform ten-metre spacing stores about thirty-nine millimetres of runoff upslope. The same spacing stores only about fourteen millimetres on the steep lower segment. Slope-adjusted spacing holds roughly twenty-six to twenty-eight millimetres in every segment. That equality costs more bund length, more occupied land and more labour. The conclusion is that contour design should equalise thresholds across slope segments. It should not merely maximise total storage or minimise construction effort. Maintenance that preserves ponding depth matters as much as initial layout. A bund system neglected after storms quietly loses the threshold it promised.",
       "keywords": [
-        "noise barrier",
-        "insertion loss",
-        "Fresnel number",
-        "receiver distance",
-        "traffic noise",
-        "acoustic shadow"
+        "contour bunds",
+        "slope segments",
+        "rainfall threshold",
+        "soil erosion",
+        "maintenance labour",
+        "hillside farming"
       ],
-      "code": "HsQGCakCtSwJ"
-    },
-    {
-      "slug": "road-deicing-salt-spread-rate-meltwater-chloride-stream-dilution-geography",
-      "title": "Road deicing salt, meltwater volume and stream dilution: when spread rate becomes a chloride pulse",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:16:57Z",
-      "published_long": "27 December 2026, 00:16 UTC (GMT)",
-      "abstract": "The objective of this study is to explain when road deicing salt spread rate becomes a damaging chloride pulse in a receiving stream. The method is a transparent mass-balance scenario model for one kilometre of two-lane road. It links spread rate, meltwater volume, wash-off fraction and stream dilution in reproducible equations. The results show that concentration is governed less by annual salt totals than by the pairing of dose and water volume. At 20 grams per square metre, modelled runoff chloride reaches about 4,249 milligrams per litre in 2 millimetres of melt, but 850 in 10 millimetres. A small stream flowing at 20 litres per second then rises to about 104 milligrams per litre, while a 1,000 litre-per-second river barely changes. The conclusion is that winter maintenance should be judged event by event. Spread rate, residual salt, melt timing and receiving-water flow together determine risk. Therefore, lower effective doses, anti-icing before bonding, and protection of small headwater crossings offer the largest geographic gains.",
-      "keywords": [
-        "road deicing salt",
-        "chloride runoff",
-        "meltwater dilution",
-        "spread rate",
-        "stream salinisation",
-        "winter maintenance"
-      ],
-      "code": "2ujAsT0YGqBh"
+      "code": "Z0N8mX53vlVO"
     }
   ],
   "rejected": [
     {
-      "file": "candomble-terreiro-annual-festival-street-hours-sound-radius-access-audit-geography.json",
+      "file": "grocery-cooperative-siting-and-member-capital-in-minneapolis.json",
       "reasons": [
-        "theme already published or too similar to published 'candomble-terreiro-sacred-territory-peripheral-neighbourhood-review' title 'A Candomblé Terreiro Marking Sacred Territory in a Peripheral Neighbourhood' (title word overlap 43%/18%, must be under 40%; shared words: ['candomble', 'sacred', 'terreiro']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: candomble-terreiro-annual-festival-street-hours-sound-radius-access-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'candomble-terreiro-sacred-territory-peripheral-neighbourhood-review' title 'A Candomblé Terreiro Marking Sacred Territory in a Peripheral Neighbourhood' (title word overlap 43%/18%, must be under 40%; shared words: ['candomble', 'sacred', 'terreiro']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grocery-cooperative-siting-and-member-capital-in-minneapolis | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "reservoir-delta-progradation-trap-efficiency-sediment-yield-geography.json",
+      "file": "hot-spring-silica-aprons-and-boardwalk-routing-in-rotorua.json",
       "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)",
-        "theme already published or too similar to published 'reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography' title 'The delta is coming for the intake: reservoir sedimentation, trap efficiency and time to encroachment' (title word overlap 44%/24%, must be under 40%; shared words: ['delta', 'efficiency', 'reservoir', 'trap']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: reservoir-delta-progradation-trap-efficiency-sediment-yield-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n2. theme already published or too similar to published 'reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography' title 'The delta is coming for the intake: reservoir sedimentation, trap efficiency and time to encroachment' (title word overlap 44%/24%, must be under 40%; shared words: ['delta', 'efficiency', 'reservoir', 'trap']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hot-spring-silica-aprons-and-boardwalk-routing-in-rotorua | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "lagoon-inlet-migration-in-the-ria-formosa.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lagoon-inlet-migration-in-the-ria-formosa | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 173347,
+  "batch_inbox_bytes": 182614,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HsQGCakCtSwJ",
-    "Dragonfly-2ujAsT0YGqBh"
+    "Dragonfly-Z0N8mX53vlVO"
   ]
 }
