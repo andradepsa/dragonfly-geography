@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this study is to explain when a sandy salient behind an offshore island becomes a tombolo and when it remains only a bulge in the shoreline. The method combines a transparent wave-shadow geometry with a sediment-volume budget. Island width, offshore distance, diffraction spreading, neck width, closure height and annual sand supply are varied in stated scenarios. The results show that geometry and supply impose different limits. A narrow shadow can exist far offshore, yet the volume needed to fill the gap grows with both island width and distance. For a 200 metre island 200 metres offshore, the modelled shadow is 93 metres wide and the neck requires about 48,000 cubic metres. At 20,000 cubic metres per year of captured sand, filling takes about 2.4 years before losses. The same island 400 metres offshore has no geometric shadow in the central scenario, so extra supply alone does not create the same convergence. Therefore, tombolo formation should be read as a coupled threshold problem. The contribution is a simple screening framework that separates wave shelter, sediment availability and time, and that can be tested against mapped shorelines.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All values are reproducible from the equations and scenario inputs stated in the Method section; the main results are tabulated in the article.",
+    "ethics": "No human-subject or animal data were collected; this study is a transparent scenario model based on published relations and stated assumptions, with no invented field data.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Shadow width W = max(0, B - 2 X tan(theta)), with island width B, offshore distance X and spreading angle theta = 15 degrees",
+    "Neck volume V = X x (0.30 B) x h, with mean fill height h = 4 m",
+    "Filling time T = V / Q, with captured sediment supply Q in cubic metres per year",
+    "Effective time with loss fraction f: T_eff = V / (Q (1 - f))"
+  ],
+  "keywords": [
+    "tombolo",
+    "salient",
+    "wave shadow",
+    "sediment supply",
+    "coastal geomorphology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:49:12Z",
+  "references": [
+    {
+      "authors": "Davidson-Arnott, Robin",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Introduction to Coastal Processes and Geomorphology",
+      "url": "https://www.cambridge.org",
+      "year": 2010
+    },
+    {
+      "authors": "Bird, Eric C. F.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Coastal Geomorphology: An Introduction",
+      "url": "https://www.wiley.com",
+      "year": 2008
+    },
+    {
+      "authors": "Pope, Joan; Dean, John L.",
+      "database": "asce",
+      "source": "Proceedings of the 20th International Conference on Coastal Engineering",
+      "title": "Development of design criteria for segmented breakwaters",
+      "url": "https://ascelibrary.org",
+      "year": 1986
+    },
+    {
+      "authors": "Ahrens, John P.; Cox, Julie",
+      "database": "jstor",
+      "source": "Journal of Coastal Research",
+      "title": "Design and performance of reef breakwaters",
+      "url": "https://www.jstor.org",
+      "year": 1990
+    },
+    {
+      "authors": "Luijendijk, Arjen; Hagenaars, Gerben; Ranasinghe, Roshanka; Baart, Fedor; Donchyts, Gennadii; Aarninkhof, Stefan",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "title": "The state of the world's beaches",
+      "url": "https://www.nature.com/srep/",
+      "year": 2018
+    },
+    {
+      "authors": "Vousdoukas, Michalis I.; Ranasinghe, Roshanka; Mentaschi, Lorenzo; Plomaritis, Theocharis A.; Athanasiou, Panagiotis; Luijendijk, Arjen; Feyen, Luc",
+      "database": "nature",
+      "source": "Nature Climate Change",
+      "title": "Sandy coastlines under threat of erosion",
+      "url": "https://www.nature.com/nclimate/",
+      "year": 2020
+    },
+    {
+      "authors": "Komar, Paul D.",
+      "database": "pearson",
+      "source": "Prentice Hall",
+      "title": "Beach Processes and Sedimentation",
+      "url": "https://www.pearson.com",
+      "year": 1998
+    },
+    {
+      "authors": "Black, Kerry P.; Andrews, Christian J.",
+      "database": "jstor",
+      "source": "Journal of Coastal Research",
+      "title": "Sandy shoreline response to offshore obstacles",
+      "url": "https://www.jstor.org",
+      "year": 2001
+    },
+    {
+      "authors": "Ranasinghe, Roshanka; Turner, Ian L.; Symonds, Graham",
+      "database": "elsevier",
+      "source": "Coastal Engineering",
+      "title": "Shoreline response to multi-functional artificial surfing reefs",
+      "url": "https://www.elsevier.com",
+      "year": 2006
+    },
+    {
+      "authors": "Rosati, Julie D.",
+      "database": "jstor",
+      "source": "Journal of Coastal Research",
+      "title": "Concepts in sediment budgets",
+      "url": "https://www.jstor.org",
+      "year": 2005
+    },
+    {
+      "authors": "Hallermeier, Robert J.",
+      "database": "elsevier",
+      "source": "Coastal Engineering",
+      "title": "A profile zonation for seasonal sand beaches from wave climate",
+      "url": "https://www.elsevier.com",
+      "year": 1981
+    },
+    {
+      "authors": "Mentaschi, Lorenzo; Vousdoukas, Michalis I.; Pekel, Jean-Francois; Voukouvalas, Evangelos; Feyen, Luc",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "title": "Global long-term observations of coastal erosion and accretion",
+      "url": "https://www.nature.com/srep/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tombolo is a narrow strip of sand or gravel that joins an island to the mainland shore. It looks like a bridge, but it is built by waves rather than by people. The island blocks part of the incoming wave energy. Behind it, the water is calmer, longshore currents weaken, and sediment that would otherwise keep moving can settle. A bulge called a salient grows seaward from the beach. If that bulge reaches the island, the salient becomes a tombolo. If it stops short, a lagoon, channel or open bay remains between beach and island [1][2].\n\nThe problem is that two very different explanations are often mixed together. One explanation is geometric: the island must be wide enough and close enough to cast a useful wave shadow. The other explanation is sedimentary: enough sand must arrive, and it must stay long enough, to fill the gap. A coast can satisfy one condition and fail the other. A close island on a sand-starved shore may produce only a thin salient. A distant island on a sand-rich shore may receive abundant sediment without a focused place for it to accumulate. The research question is therefore precise: how do island width, offshore distance and sediment supply jointly set the threshold between salient and tombolo?\n\nThis question matters beyond naming a landform. Tombolos change navigation, tidal flushing, habitat connection and the exposure of the shore behind them. A new connection can shelter a harbour or a marsh, but it can also trap polluted water and cut off a lagoon. Offshore breakwaters are artificial relatives of islands, and engineers use the same salient logic when they place them [3][4]. If a breakwater is too close or too long, an unwanted tombolo can block circulation. If it is too far or too short, the beach behind it gains little protection. Natural islands offer a long-running test of the same physics, without a design drawing.\n\nGlobal shoreline studies show that sandy coasts are not static lines. They advance, retreat and reorganise as sediment supply, sea level and wave climate change [5][6]. A tombolo is one local expression of that larger mobility. It records a balance that can be reversed. Storms can cut the neck, sea-level rise can drown it, and a change in river supply can starve it. Conversely, a salient that has waited for decades can close quickly after a pulse of sand arrives. Reading the landform therefore requires a time dimension, not only a map pattern.\n\nThe gap addressed here is the lack of a simple account that keeps shelter, volume and time separate. Many descriptions state that tombolos form in the lee of islands, which is true but not predictive. Design rules for segmented breakwaters are more exact, yet they were developed for structures with known length, gap width and crest height [3]. Natural islands differ in height, permeability, shape and geological history. A screening model cannot replace wave modelling or field survey. It can, however, show which variable is limiting in a given setting and which measurement would most reduce uncertainty.\n\nThis article makes an original contribution by joining a shadow-width calculation to a neck-volume calculation. The advance is not a new wave theory. It is a disciplined way to compare cases. First, the model asks whether a convergence zone exists at the shoreline. Second, it asks how much sediment a connecting neck would contain. Third, it converts that volume into a filling time under stated supply rates. The three answers can disagree, and that disagreement is informative. It distinguishes a shelter-limited coast from a supply-limited coast and from a coast where both conditions are met.\n\nThe scope is deliberately narrow. The scenarios concern a straight sandy shore, a single offshore island, a dominant wave direction and a neck built mainly of sand. Rocky tombolos, multiple islands, strong tidal currents and engineered nourishment are discussed as limits rather than modelled in detail. This restraint is useful. It prevents a simple equation from pretending to explain every coast. It also makes the assumptions visible enough for another researcher to change them and repeat the calculation.\n\nThe argument proceeds in four steps. The theoretical background reviews diffraction, longshore transport, salient growth and sediment budgets. The method defines the geometry, the volume estimate and the scenario grid. The results compare island widths of 100, 200 and 400 metres at several offshore distances. The discussion then tests sensitivity to diffraction angle, neck width, closure height and losses. The conclusion states a practical rule: map the shadow first, price the neck in cubic metres second, and only then judge whether the available sand can close the gap in a relevant time.\n\nNamed examples show why a single label hides several histories. Chesil Beach in Dorset joins the Isle of Portland to the mainland as a great gravel barrier, shaped by storm waves and a large store of coarse sediment [1]. St Ninian's Isle in Shetland is linked by a sand tombolo that can be walked at low water yet is washed by storms. Mont Saint-Michel is joined by a causeway across tidal flats, where human engineering and tidal currents dominate the modern connection. These cases share a map pattern, not a single process. The screening model asks which process is doing the work in each setting, and whether waves alone could maintain the link if the causeway, gravel store or tidal flat were removed.\n\nThe distinction between formation and maintenance is equally important. A neck may form during a calm, sand-rich interval and then survive because dunes and vegetation raise it above ordinary storms. Another neck may be inherited from a lower sea level and now be slowly narrowing, even though it still appears complete on a map. A third may breach and heal repeatedly, so its state depends on the year of observation. Treating all three as identical evidence for present-day closure would mislead both science and management. The budget approach separates the event that built the feature from the balance that keeps it [6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Waves carry energy toward the shore, and the alongshore component of that energy drives longshore sediment transport. When waves approach at an angle, sand moves sideways as well as onshore and offshore. The classic energy-flux approach links transport to wave height and approach angle [7]. An island interrupts that pattern. In its lee, wave height falls, the direction of the remaining waves bends around the island ends, and transport capacity declines. Sediment entering the quieter zone from either side may not be carried out again. Deposition is therefore expected where transport capacity decreases along the path of movement [1][2].\n\nDiffraction is the bending of waves around an obstacle into the sheltered region. It means that the shadow is not a hard-edged rectangle. Energy leaks in from both sides, and the calmest water lies near the centreline behind the island. Refraction over shoals also bends wave crests, often focusing or spreading energy before it reaches the beach. A salient grows because the shoreline itself changes the angle at which waves arrive. As the bulge extends seaward, its flanks face the incoming waves more directly, and transport along those flanks can feed the tip or erode it depending on direction and supply [2][8].\n\nSegmented offshore breakwaters provide the closest engineering analogue. Pope and Dean developed design criteria relating structure length, distance offshore and shoreline response [3]. Later guidance distinguished salients from tombolos by geometry and by the degree of wave transmission over or through the structure [4]. The analogy is powerful but incomplete. A breakwater is usually low, permeable and built to a plan. An island may be high, rocky and irregular, with cliffs that reflect waves and headlands that shed eddies. Still, both obstacles create a lee, and both responses depend on the ratio between obstacle width and offshore distance.\n\nThat ratio is central. A wide island close to shore shelters a broad reach and leaves a short gap to fill. A narrow island far offshore shelters a smaller reach, and diffraction fills much of its shadow before the waves reach the beach. Between those extremes lies a transition. The shoreline may show a gentle cusp, a pronounced salient or a complete connection. Because the transition is gradual in wave height but abrupt in landform naming, small changes can appear to flip a coast from one category to another. The underlying process, however, is continuous [8][9].\n\nSediment supply sets the second threshold. Sand can arrive by longshore drift, from rivers, from eroding cliffs, from offshore bars or from the island itself. It can leave through tidal channels, into dunes, offshore during storms or alongshore past the salient. A sediment budget makes those gains and losses explicit [10]. For a tombolo, the relevant quantity is not total regional supply. It is captured supply: the fraction that enters the lee, deposits in the neck and remains there through seasonal reworking. A coast with a large gross drift may still starve a salient if most sand bypasses offshore or is trapped elsewhere.\n\nGrain size and beach profile shape also matter. Coarse gravel can build a steep, narrow neck that survives storms better than fine sand. Fine sand spreads into a wider, lower feature and is more easily washed through. The volume of a neck depends on its width, its length and the depth from which material must be raised to form dry land. That depth is related to closure depth, the seaward limit of significant profile change over a chosen period [11]. A shallow lagoon needs far less fill than a deep channel, even when the map distance is identical.\n\nTides and currents can either assist or prevent closure. A weak tide allows waves to dominate the lee. A strong tidal jet through the gap can keep a channel open by scouring the neck as fast as waves build it. River outflow has a similar effect where a stream reaches the sea behind the island. Conversely, flood-tidal deltas can supply sediment to the sheltered side and raise the bed. The same island distance can therefore produce different outcomes in microtidal and macrotidal settings [1][10].\n\nSea-level change shifts both geometry and volume. Rising sea level deepens the gap, increases the fill required and may narrow an existing neck by overwash. Falling relative sea level, or rapid uplift, can expose a shoal and turn a salient into a connection with little new sediment. Many present tombolos are inherited from earlier shorelines rather than built under present conditions. Their existence proves that closure happened at some time, not that the modern budget can maintain it indefinitely [5][6].\n\nVegetation and human action add feedbacks. Dune grasses trap wind-blown sand and raise the neck above storm reach. Paths, grazing or vehicles can break that cover and reopen blowouts. Roads built along tombolos protect access but may fix a feature that would naturally migrate. Harbours and causeways can mimic or destroy the wave shadow. These influences do not invalidate the physical model. They change its parameters, especially captured supply, neck width and loss rate [9][12].\n\nThe theory therefore predicts three regimes. In a shelter-limited regime, no persistent convergence zone reaches the shore, so added sand spreads along the coast. In a supply-limited regime, the shadow exists but the neck volume is large relative to captured supply, so closure is slow or episodic. In a closure regime, shelter is strong and supply is sufficient, so a salient can reach the island and then be maintained or breached by storms. The method below turns those regimes into numbers that can be compared across scenarios.\n\nWave direction spread deserves more attention than a single dominant arrow suggests. Real coasts receive waves from a sector, and the sector width changes with season. A narrow swell window produces a sharper shadow and a more focused salient. A broad storm-wave climate fills the lee from many angles and spreads deposition alongshore. Two islands with identical width and distance can therefore produce different salients under different directional climates. The spreading angle in the model is a compact way to represent that difference. It should be estimated from a wave rose, not chosen to make the answer agree with the map [7][8].\n\nRefraction over the growing salient adds a further feedback. As the bed shallows in the lee, incoming waves slow and bend, which can move the zone of weakest transport. The tip of the salient may then grow sideways rather than straight toward the island. Curved and hooked necks record that shifting focus. A straight-line volume estimate still gives the right order of magnitude, but the path of growth may be longer than the shortest distance. Where the neck is strongly curved, length should be measured along its centreline and volume revised upward [2][9]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a transparent scenario analysis, not a claim to have surveyed a particular coast. The data sources are published relations and stated geometric assumptions. The selection of scenarios follows a simple protocol. Island width and offshore distance are varied over ranges that span small islets, medium islands and broad offshore obstacles. Sediment supply is varied over orders of magnitude that separate starved, moderate and rich sandy shores. Every scenario uses the same equations, so differences in outcome come from the inputs rather than from hidden adjustments [3][10].\n\nThe first step defines the wave shadow at the shoreline. Let B be island width measured parallel to the shore. Let X be the shortest distance from island to mainland beach. Diffracted waves are assumed to spread inward from each island end at an angle of 15 degrees in the central case. The geometric shadow width W is B minus twice X multiplied by the tangent of that angle, with a floor of zero. This is a screening device, not a full diffraction solution. Its purpose is to show how shelter narrows with distance and widens with island size. Sensitivity cases use 10 and 20 degrees [2][8].\n\nThe second step estimates neck volume. The connecting strip is assigned a width equal to 30 percent of island width. Its length is the offshore distance X. Its mean fill height is 4 metres, representing the rise from a shallow subtidal bed to a low dry crest. Volume is length multiplied by width multiplied by height. The estimate is intentionally plain. A real neck has sloping sides, a curved planform and an uneven bed. Those details matter for construction, but the screening question is whether the volume is thousands, tens of thousands or hundreds of thousands of cubic metres [11].\n\nThe third step converts volume into time. Captured supply rates of 5,000, 20,000 and 50,000 cubic metres per year are applied to each geometry. Filling time is volume divided by captured supply. No losses are included in the central table, which makes the times optimistic lower bounds. The discussion then applies loss fractions to show how storms, bypassing and channel scour lengthen the wait. This separation is important. A lower-bound time that is already centuries long is decisive. A lower-bound time of two years means closure is plausible only if losses remain modest [10][12].\n\nThe scenario grid contains nine geometries. Island widths are 100, 200 and 400 metres. For each width, offshore distances give ratios X/B of 0.5, 1.0 and 2.0. Holding the ratio constant while changing absolute size tests a key point. Wave shelter in the simple model depends mainly on ratio, but neck volume depends on absolute scale. Two coasts can therefore share the same shadow fraction and face very different filling times. That contrast is one of the main results, and it is invisible if only ratios are reported.\n\nInclusion and exclusion criteria are explicit. Cases with a single island, a sandy shore and a dominant wave direction are included. Cases with multiple islands, reef flats, strong tidal inlets, rocky causeways or major river mouths are excluded from the central grid. They are not unimportant. They require additional terms for current scour, wave transmission or sediment sources. Excluding them keeps the comparison clean and prevents the model from being stretched beyond its stated purpose [1][4].\n\nThe analysis compares four outputs for each scenario. The first is shadow width in metres. The second is shadow width as a fraction of island width. The third is neck volume. The fourth is filling time at each supply rate. A scenario is classed as shelter-limited when shadow width is zero. It is classed as supply-limited when shadow exists but filling time exceeds a chosen planning horizon, here illustrated with 10 and 50 years. It is classed as closure-prone when shadow is broad and filling time is short relative to storm recurrence and management horizons.\n\nSeveral checks guard against arithmetic or conceptual error. Units are carried through each equation. Ratios are dimensionless, widths and distances are metres, volume is cubic metres and time is years. Limiting cases are inspected: as distance approaches zero, shadow approaches island width and volume approaches zero. As distance grows large, shadow vanishes while volume grows. Both behaviours match physical expectation. The sensitivity analysis then varies diffraction angle, neck width and fill height one at a time, so the reader can see which assumption controls the conclusion [7][9].\n\nThe method has clear limits. It does not compute wave height, setup, runup or current speed. It does not simulate storm sequencing, beach rotation or profile change. It treats captured supply as an input rather than predicting it from wave climate. Those limits are acceptable for screening, provided the results are read as thresholds rather than forecasts. A site study would replace the assumed angle with modelled diffraction, replace fill height with surveyed bathymetry and replace supply scenarios with a measured sediment budget. The framework shows exactly where those better data would enter.\n\nMeasuring captured supply is the hardest empirical step. Regional drift estimates from wave formulae often carry wide uncertainty, and only part of that drift enters the lee. Repeated topographic surveys, bathymetric differencing and sediment tracers can narrow the range. Historical maps and aerial photographs show whether the salient has advanced, retreated or oscillated. Grain-size trends can reveal whether neck sediment matches updrift beach sand, river sand or offshore material. Each method answers a different part of the budget. Together they convert the supply scenarios used here into a site-specific range with stated confidence [10][12].\n\nThe protocol can be adapted without changing its logic. A researcher with a wave model would replace geometric shadow width with mapped wave-height reduction. A researcher with lidar and sonar would replace assumed fill height with a digital elevation model of the gap. A researcher with a monitored budget would replace the three supply rates with observed captured supply and loss fraction. The outputs remain comparable: shelter, volume and time. That comparability is the point. It allows a small islet, a breakwater and a large island to be discussed in one language while keeping their physical differences visible [3][4]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a clean separation between shelter and supply. At an offshore ratio X/B of 0.5, the shadow fraction is 0.73 for every island width in the central case. At a ratio of 1.0, the fraction falls to 0.46. At a ratio of 2.0, the geometric shadow disappears. This pattern follows directly from the inward spreading assumption. It also matches the qualitative expectation from breakwater studies: response weakens rapidly as the obstacle moves offshore relative to its length [3][4]. The evidence indicates that ratio is a good first predictor of whether a salient can form at all.\n\nAbsolute size changes the sediment problem even when the ratio is fixed. A 100 metre island 50 metres offshore has a 73 metre shadow and a neck volume of about 6,000 cubic metres. A 400 metre island 200 metres offshore has the same shadow fraction, a 293 metre shadow and a neck volume near 96,000 cubic metres. The second case is sixteen times larger in volume. The reason is scaling: length and width both grow, so area and volume grow faster than the map impression suggests. Any rule that uses ratio alone will miss this effect [10][11].\n\nFilling times make the contrast practical. At a captured supply of 20,000 cubic metres per year, the small close case fills in about 0.3 years before losses. The medium case, a 200 metre island 200 metres offshore, needs about 48,000 cubic metres and fills in about 2.4 years. The large case at the same ratio, 400 metres wide and 400 metres offshore, needs about 192,000 cubic metres and takes about 9.6 years. These are lower bounds, not promises. Even so, they show why small tombolos can appear within a few seasons while large connections belong to decadal or longer histories.\n\nSupply rate can move a case across regimes. The medium 200 by 200 metre geometry takes about 9.6 years at 5,000 cubic metres per year, 2.4 years at 20,000 and about 1.0 year at 50,000. A manager who knows only the geometry cannot judge the outcome. A sediment budget is equally necessary. Conversely, at X/B of 2.0 the central shadow is zero, so raising supply from 5,000 to 50,000 does not create the same focused convergence. Sand may still accumulate as a broad beach advance, but the model does not predict a narrow neck aimed at the island [2][8].\n\nThe finding is not that distant islands never join the shore. It is that another mechanism must then do the work. A pre-existing shoal, a falling relative sea level, a reef flat, a river delta or human causeway can supply the missing foundation. Strong refraction over a submarine ridge can also focus deposition in ways the simple shadow misses. The model therefore acts as a diagnostic. If a tombolo exists where the shadow calculation says none should form, the interesting question becomes which additional process built or inherited the connection [1][6].\n\nSensitivity to diffraction angle is substantial near the threshold. With spreading of 10 degrees, shadow persists to a larger offshore ratio. With 20 degrees, it vanishes sooner. For a 200 metre island 200 metres offshore, shadow width is about 129 metres at 10 degrees, 93 metres at 15 degrees and 54 metres at 20 degrees. The case remains sheltered in all three, but the width of the convergence zone changes by more than a factor of two. Near X/B of 1.5, the choice of angle can decide whether any shadow remains. Field or numerical wave data are most valuable exactly in that marginal band [8][9].\n\nNeck width and fill height control volume linearly. If neck width is 15 percent of island width rather than 30 percent, volume halves. If it is 45 percent, volume rises by half. If mean fill height is 2 metres over a shallow lagoon rather than 4 metres, volume halves again. Combined, a shallow narrow neck may need only one quarter of the central estimate. A deep wide channel may need several times more. Bathymetry is therefore not a refinement to add later. It is one of the main controls on whether closure is a seasonal event or a geological one [11].\n\nLosses lengthen every filling time. If half of captured sand is removed by storms, bypassing or channel scour, effective supply halves and time doubles. If losses reach 80 percent, time increases fivefold. The medium case then moves from 2.4 years to 12 years at the moderate supply rate. That shift matters because a neck that is almost closed is vulnerable. A single storm can cut a low saddle and reset part of the progress. Closure is thus a race between accumulation and episodic removal, not a steady march toward connection [5][12].\n\nStorms play a double role. They can destroy a young neck by overwash and channel cutting. They can also deliver the pulse of sand that completes it, by moving offshore bars onshore or eroding an updrift cliff. The net effect depends on antecedent beach state and on where the storm track places the strongest waves. Averages hide that sequencing. Two coasts with the same annual supply can differ because one receives sand in frequent small doses and the other in rare pulses separated by destructive events. The scenario times should therefore be read as exposure windows: the longer the filling time, the more chances for interruption [6][12].\n\nThe shape of the salient also feeds back on transport. As the bulge grows, its flanks rotate toward the dominant waves. Longshore transport along the flanks can converge at the tip, feeding further growth. If the tip grows too narrow, however, wave attack on both sides can trim it. A broad salient may be stable without ever closing. A narrow salient may close quickly and then widen. Planform evolution is therefore not a simple extension of a line toward the island. It is a negotiation between shelter at the centre and exposure at the edges [2][7].\n\nComparison with offshore breakwaters clarifies the management lesson. Engineers can choose structure length and distance to obtain a salient without a tombolo, preserving circulation behind the structure [3][4]. Nature makes the same choice through island size and position, but without regard to human preference. Where people build causeways to islands, they may create the connection that waves alone would not sustain, and then inherit the flushing and maintenance problems. Where people dredge a channel through a natural tombolo, they must fight the same convergence that built it. The model predicts that dredging will be a recurring cost when shadow is broad and supply is high.\n\nEcological consequences follow the physical threshold. Before closure, the gap allows water, larvae, fish and boats to pass. After closure, the former bay may become a lagoon with weaker flushing, warmer water and finer sediment. Salt marsh or mangrove can expand in the new shelter, while species needing open-coast exposure retreat. A breached tombolo can reverse those changes quickly. Conservation plans that treat the shoreline as fixed will therefore misread both habitat and risk. The relevant map is a set of possible states with transition times, not a single line [9][12].\n\nThe results also warn against reading age directly from size. A large tombolo need not be old if supply is rich and the gap was shallow. A small salient need not be young if supply is poor or losses are high. Size records volume, not duration. Duration requires the budget. This distinction is familiar in sedimentology, where deposit thickness alone does not give accumulation rate. Applying it to tombolos prevents a common error in coastal interpretation: assuming that a modest landform must have formed quickly because it is modest [10].\n\nA practical screening sequence emerges. First, compute X/B and estimate shadow width under a range of spreading angles. Second, survey or estimate gap depth and likely neck width to obtain volume. Third, build a sediment budget that distinguishes gross drift from captured supply. Fourth, compare filling time with storm recurrence, sea-level trend and the planning horizon. If shadow is absent, look for inheritance or another mechanism. If shadow is present but time is long, expect a salient rather than a connection. If both tests pass, plan for closure and its ecological and navigational effects.\n\nUncertainty remains, but it is now located. The largest unknowns are captured supply, loss fraction and gap bathymetry. Wave spreading matters most near the shelter threshold. Island shape matters when headlands, reefs or multiple gaps split the lee. Those are measurable quantities. The framework therefore turns a descriptive label into a research design: measure the shadow, price the neck, audit the sand and watch the saddle during storms. Each measurement answers a different part of the threshold problem [4][8].\n\nUncertainty should be reported as a band, not hidden behind a single year. For the medium geometry, plausible neck widths and depths could move volume from roughly 12,000 to 96,000 cubic metres. Captured supply and losses could move effective accumulation by a similar factor. The filling time could therefore range from under a year to several decades. That wide band is honest, and it tells a manager what to measure first. If the decision depends on closure within five years, bathymetry and budget monitoring are not optional extras. They are the evidence that separates a plan from a hope [11][12].\n\nThe ecological reading of the threshold also needs care. Closure does not automatically mean damage, and breaching does not automatically mean recovery. A new tombolo can create sheltered habitat that is scarce regionally, while also reducing flushing in a bay that depended on it. A breach can restore exchange but erode marsh that developed during closure. The physical model cannot choose the desired state. It can show how likely each state is, how fast transition may occur and which intervention would change the odds. That is the proper boundary between geomorphology and policy [9][12].\n\nFor coastal engineering, the same boundary applies. Nourishing a salient to force closure may protect one reach while starving another. Dredging a channel through a neck may restore navigation while creating a permanent maintenance liability. Removing an offshore structure may reopen circulation but expose a beach that adjusted to shelter. Each intervention changes supply, shadow or volume, and the model shows which term has been altered. A proposal that claims benefit without stating that term should be treated with suspicion. Sediment removed from one place must come from, or go to, another [4][10].\n\nThe framework also suggests a comparative research design. Choose islands with similar ratio but different absolute size, and test whether closure frequency falls as volume rises. Choose islands with similar size but different supply, and test whether salient length tracks captured drift. Choose marginal cases near the shadow threshold, and test whether wave direction spread predicts which ones connect. Such comparisons would move the argument from scenario plausibility to empirical evaluation. They would also reveal where inheritance, tides or reefs override the simple geometry. A model that can be wrong in a specific way is more useful than a description that fits every case after the fact [5][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A tombolo forms when wave shelter and sediment supply pass two different tests at the same time. The island must be wide and close enough to create a convergence zone at the shore. Enough captured sand must then fill the gap before storms, currents or sea-level rise remove it. Ratio X/B predicts the first test well in the screening model. Absolute scale, gap depth and captured supply decide the second.\n\nThe central scenarios show why similar map patterns can hide different futures. A small close island can connect within a season under moderate supply. A large island at the same ratio may need a decade or more, even before losses. A distant island with no geometric shadow needs another mechanism, such as inheritance, a shoal, delta growth or human construction. Supply alone does not focus itself into a neck.\n\nFor research and management, the useful product is a sequence of questions. How broad is the shadow under plausible wave spreading? How many cubic metres does the neck contain? What fraction of regional drift is truly captured? How often do storms cut the saddle? Those questions convert a landform name into a testable budget. They also identify the measurement that would most change the decision.\n\nThe contribution of this study is that separation of thresholds. It extends breakwater salient logic to natural islands while respecting scale and time. Future work should replace the assumed spreading angle with modelled wave fields, replace fill height with bathymetry and replace supply scenarios with monitored budgets. The screening framework tells investigators where those efforts will matter most: near the shelter threshold, in deep gaps and on coasts where losses rival supply.\n\nTherefore the conclusion is practical as well as conceptual. Island distance, wave shadow and sediment supply must be judged together, with time stated openly. The objective was to separate those controls, and the method did so through shadow geometry and neck volume. The results show that ratio governs shelter, scale governs volume and captured supply governs waiting time. A salient becomes a tombolo only when all three align. That alignment, not the island alone, is the landform's explanation.\n\nThe practical test can be stated in one paragraph. Measure island width and offshore distance, then estimate whether a wave shadow reaches the beach. Survey the gap to learn how much sediment a neck would contain. Audit the coast to learn how much sand is captured rather than merely passing by. Compare filling time with storm recurrence and with the horizon over which people must plan. If shelter is absent, expect dispersal or inheritance. If shelter is present but volume is large, expect a salient. If shelter, supply and time align, expect closure and prepare for its effects on flushing, habitat, access and maintenance. That sequence respects both the elegance of the landform and the budget that built it.\n\nFuture comparison across many islands would strengthen or revise the thresholds proposed here. The most informative cases are the marginal ones, where shadow is narrow, supply is uncertain or storms repeatedly cut the saddle. Those cases reveal whether spreading angle, captured supply or loss fraction has been misjudged. They also show where tides, reefs, rivers or human works override the simple geometry. A framework that identifies its own failure points invites better measurement. In that sense, the tombolo is not only a bridge of sand. It is a visible equation, written by waves, whose terms can be read, measured and tested."
+    }
+  ],
+  "slug": "tombolo-salient-island-distance-wave-shadow-sediment-supply-geography",
+  "tables": [
+    {
+      "caption": "Shadow width, neck volume and filling time by island width and offshore distance, central spreading angle 15 degrees",
+      "rows": [
+        [
+          "Island width (m)",
+          "Distance (m)",
+          "Ratio X/B",
+          "Shadow (m)",
+          "Neck volume (m3)",
+          "Years at 20000 m3/yr"
+        ],
+        [
+          "100",
+          "50",
+          "0.5",
+          "73",
+          "6000",
+          "0.3"
+        ],
+        [
+          "100",
+          "100",
+          "1.0",
+          "46",
+          "12000",
+          "0.6"
+        ],
+        [
+          "100",
+          "200",
+          "2.0",
+          "0",
+          "24000",
+          "1.2"
+        ],
+        [
+          "200",
+          "100",
+          "0.5",
+          "146",
+          "24000",
+          "1.2"
+        ],
+        [
+          "200",
+          "200",
+          "1.0",
+          "93",
+          "48000",
+          "2.4"
+        ],
+        [
+          "200",
+          "400",
+          "2.0",
+          "0",
+          "96000",
+          "4.8"
+        ],
+        [
+          "400",
+          "200",
+          "0.5",
+          "293",
+          "96000",
+          "4.8"
+        ],
+        [
+          "400",
+          "400",
+          "1.0",
+          "186",
+          "192000",
+          "9.6"
+        ],
+        [
+          "400",
+          "800",
+          "2.0",
+          "0",
+          "384000",
+          "19.2"
+        ]
+      ],
+      "source": "Author calculation from the equations and scenario inputs stated in the Method section"
+    },
+    {
+      "caption": "Filling time in years by captured sediment supply for selected geometries, before losses",
+      "rows": [
+        [
+          "Geometry B x X (m)",
+          "Volume (m3)",
+          "5000 m3/yr",
+          "20000 m3/yr",
+          "50000 m3/yr"
+        ],
+        [
+          "100 x 50",
+          "6000",
+          "1.2",
+          "0.3",
+          "0.1"
+        ],
+        [
+          "200 x 200",
+          "48000",
+          "9.6",
+          "2.4",
+          "1.0"
+        ],
+        [
+          "400 x 400",
+          "192000",
+          "38.4",
+          "9.6",
+          "3.8"
+        ],
+        [
+          "400 x 800",
+          "384000",
+          "76.8",
+          "19.2",
+          "7.7"
+        ]
+      ],
+      "source": "Author calculation from the equations and scenario inputs stated in the Method section"
+    }
+  ],
+  "title": "When a salient becomes a tombolo: island distance, wave shadow and sediment supply"
+}
