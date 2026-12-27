@@ -1,0 +1,288 @@
+{
+  "title": "Beds Near the Shrine: Pilgrim Inn Occupancy, Price Gradients and Distance to the Sanctuary",
+  "slug": "pilgrim-inn-bed-occupancy-price-gradient-distance-sanctuary-audit-geography",
+  "discipline": "Geography",
+  "bncc": "EM13CHS201",
+  "journal": "Dragonfly Journal of Geography",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:28:37Z",
+  "article_type": "theoretical",
+  "abstract": "Pilgrim beds become scarcer and dearer as a walking route approaches its shrine, yet distance alone does not explain who captures that value. The objective of this theoretical study is to audit how pilgrim inn occupancy, bed prices and distance to the sanctuary combine along a three hundred kilometre route. The method builds one declared composite corridor with forty-eight inns in four distance bands. Each band receives stated bed capacity, peak and ordinary occupancy, nightly prices, fixed costs and variable costs. Results show a convex price gradient, rising slowly far from the shrine and steeply in the final sixty kilometres. Peak revenue per inn near the sanctuary reaches about thirteen times the far-band value. Only part of that gap comes from price, because larger capacity and higher occupancy multiply the same advantage. A twelve-night walker pays one thousand one hundred and ten reais for beds in the base case. The conclusion is that shrine proximity creates a compound rent, not a simple distance premium. The novel contribution is a transparent decomposition that planners, innkeepers and pilgrim associations can test with local registers. Therefore, support for small route villages should target occupancy stability and capacity, not price alone.",
+  "keywords": [
+    "pilgrimage route",
+    "inn occupancy",
+    "price gradient",
+    "sanctuary distance",
+    "seasonality",
+    "bed-night economy"
+  ],
+  "classification": [
+    "Geography"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pilgrim who walks for twelve days sleeps in a different economy every few nights. Far from the destination, a bed may be one spare room above a family shop. Near the shrine, the same night can mean a purpose-built inn with dozens of beds, a reception desk and a queue at the door. The road is continuous, but the market for rest is not. Each overnight stop converts fatigue, devotion, weather and remaining distance into a price. Geography begins where that conversion becomes uneven across space.\n\nThe problem addressed here is simple to state and hard to measure well. Pilgrimage research often describes routes, rituals, heritage and motivation with great care [1]. Tourism geography also explains how religious journeys create services along corridors and around sacred centres [2]. Yet a village innkeeper faces a narrower question each evening. How many beds exist nearby, how many are filled, what price can be charged, and what remains after laundry, food, wages and repairs? A full house can still lose money when the season is short. An expensive bed can still be cheap for the walker if it prevents a missed final stage.\n\nThis article therefore asks three linked questions. First, how steep is the price gradient as distance to the sanctuary falls? Second, how much of the revenue gap between distant and near inns comes from price, capacity and occupancy respectively? Third, what does the whole corridor cost one walker who must buy every night in sequence? These questions matter because the walker cannot skip the expensive end of the route. The last bed is not interchangeable with a bed two hundred kilometres behind. Location becomes compulsory at the very moment when alternatives disappear.\n\nThe setting is a declared composite corridor, not a survey of a real town. It is modelled on long Brazilian pilgrim walks toward a major Marian sanctuary, including the familiar three hundred kilometre scale. No real inn, village, price list or pilgrim was measured for this study. Every input is stated openly so that readers can replace it with local evidence. That honesty is central to the exercise. A composite model cannot prove what any named place charges tonight. It can, however, reveal the arithmetic structure that any honest local audit must confront.\n\nThe contribution claimed here is deliberately modest and practical. This article offers a new approach for separating a shrine-proximity premium into three multiplicative parts. Price is only the visible part of that premium. Capacity decides how many pilgrims can pay it on the same night. Occupancy decides how often the capacity is actually sold across peak and ordinary weeks. When those three parts move together, small differences near the shrine compound into a large territorial inequality. The analysis extends route geography by following the bed-night, rather than only the pilgrim, through space.\n\nFour distance bands organise the corridor. The far band lies between two hundred and ten and three hundred kilometres from the sanctuary. The middle band lies between one hundred and ten and two hundred kilometres. The near band lies between twenty and one hundred kilometres. The sanctuary band covers the final ten kilometres and the destination town itself. Twelve composite inns stand in each band, giving forty-eight inns in total. Their average sizes rise toward the shrine, from eighteen beds far away to sixty beds at the destination.\n\nTwo seasons animate the model. Peak nights represent festival weeks, school holidays and organised group arrivals. Ordinary nights represent the quieter weeks when individual walkers still pass, but in smaller numbers. The contrast matters because fixed costs continue through both seasons. A roof, a loan payment and a caretaker do not disappear when the corridor empties. Seasonal demand is therefore not background colour in this audit. It is one of the mechanisms that decides whether a route village keeps its inn open at all.\n\nThe argument proceeds in five steps. The theoretical background connects pilgrimage, sacred place, bid-rent reasoning and tourism seasonality. The approach then states every composite input and every formula used. Development and discussion reports the gradient, the revenue decomposition, the walker budget and several sensitivity tests. The conclusion returns to policy for route villages and to the limits of composite evidence. Readers who distrust any single assumption can change it and rerun the same arithmetic by hand.\n\nOne further distinction guides the whole audit. A bed-night is perishable in a strict economic sense. A room left empty on Tuesday cannot be sold twice on Wednesday to recover the loss. Pilgrim demand arrives in pulses shaped by weekends, feast calendars, weather windows and organised departures. Innkeepers therefore sell time as much as space. Their calendar, not only their floor plan, decides whether the business survives. That is why occupancy receives equal billing with price in the title of this article.\n\nThe corridor also redistributes income between town and countryside. Walkers carry money earned in distant cities and release it gradually along rural roads. Each overnight stop captures a small share of that flow through beds, meals, laundry and local transport. Where stops are missing, the flow jumps over villages and lands in larger towns. Route planning thus shapes rural income geography in a direct, countable way. Protecting a modest far inn may protect the spending of every walker who needs that stage.\n\nConsider the same corridor through the eyes of a mayor in a far village. The mayor cannot move the sanctuary, shorten the road or command pilgrims to stop. Practical tools are humbler: a signposted water point, a safe crossing, a maintained footpath and a booking page that actually answers. Each tool raises the chance that a tired walker chooses the village before dark. None appears in a price list, yet each protects occupancy. Territorial policy on a pilgrimage route is built from such small, cumulative advantages. The audit that follows gives those advantages a measurable place beside rent and revenue."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Pilgrimage is movement with a destination that reorganises the meaning of every intermediate place. Collins-Kreiner describes pilgrimage research as a field moving between continuity and transformation, ritual obligation and modern tourism [1]. That duality is visible in the inn. A bed serves the body, yet its value rises because the body is travelling toward a sacred goal. Timothy and Olsen likewise treat religious journeys as experiences supported by transport, lodging, food, guiding and retail services [2]. The corridor is thus both a spiritual path and a service economy. Neither description cancels the other.\n\nSacred centres concentrate demand in a way that ordinary attractions rarely match. The destination cannot move to meet the pilgrim halfway. Its shrine, relic, image or festival date fixes the endpoint in space and time. Olsen warns that heritage and religion can be commodified when sacred value is packaged for visitors [3]. Digance adds that contested sacred sites attract overlapping claims from devotees, managers, residents and commercial actors [4]. An inn near the gate sells proximity to that fixed point. Its competitors cannot manufacture more land beside the sanctuary steps.\n\nClassical location theory helps explain why proximity becomes rent. Alonso modelled urban land users bidding more for accessible central locations, because access saves travel cost [5]. A pilgrim inn reverses part of that logic. The guest, not the firm, has already travelled most of the way. What the near inn sells is certainty at the end of effort. The walker arrives tired, often without a reservation, and faces a fixed ceremony time next morning. Willingness to pay rises because searching further has a physical and spiritual cost.\n\nCentral place reasoning adds a second layer to the corridor. Larger service centres support specialised functions that small villages cannot sustain. Fujita and Thisse explain agglomeration through market size, shared inputs and the advantages of thick demand [6]. Sanctuary towns gather pharmacies, bus terminals, restaurants, souvenir shops and medical care beside the shrine. Those services raise the value of sleeping nearby. A far village may offer silence and hospitality, but it cannot offer a dawn mass, a replacement boot and a bus home in one walkable cluster. Agglomeration therefore steepens the final part of the price gradient.\n\nSeasonality supplies the third mechanism. Butler argued that tourism seasonality creates problems of capacity, employment, investment and service quality [7]. Koenig-Lewis and Bischoff reviewed how demand concentration leaves facilities underused for much of the year [8]. Pilgrim corridors intensify that pattern through feast days. A single festival weekend can fill every bed within walking distance of the shrine. Three weeks later, the same innkeeper may sweep empty corridors. Annual survival depends on the ratio between crowded nights and quiet nights, not on the best night alone.\n\nRoute-based pilgrimage also differs from destination tourism in one crucial respect. The walker consumes lodging sequentially, one stage at a time. Lois-González and Santos show that tourists and pilgrims on the way to Santiago mix motives, speeds and service expectations along the route [9]. Nilsson and Tesfahuney describe how walking practices themselves perform meaning, rather than merely delivering travellers to a shrine [10]. Each overnight stop is therefore part of the pilgrimage, not a pause outside it. A village that hosts walkers well becomes part of the remembered journey.\n\nThat sequential consumption creates a chain of local monopolies. On any given evening, the relevant market is not the whole corridor. It is the set of beds reachable before dark, injury or exhaustion stops the walker. A far inn competes with the next village, perhaps fifteen kilometres ahead. A sanctuary inn competes with many neighbours, but all of them face the same surge of arrivals. Competition and scarcity can coexist in the final band. Many sellers do not guarantee low prices when every seller is nearly full.\n\nThe literature on religious tourism management stresses this tension between welcome and extraction. Kim, Kim and King review a field expanding from pilgrimage description toward management, sustainability and visitor experience [11]. Host communities are asked to receive strangers generously while also paying for water, waste, security and road wear. If near-shrine businesses capture most revenue, distant villages may subsidise the route with hospitality but receive little income. That imbalance can weaken the very chain of stops that makes the long walk possible. Territorial fairness is therefore a practical route-management issue, not only a moral preference.\n\nThree expectations follow from this background. First, bed prices should rise toward the sanctuary, but not in a straight line. The rise should accelerate where agglomeration, ceremony timing and arrival surges coincide. Second, revenue differences should exceed price differences, because larger inns and higher occupancy multiply the price effect. Third, annual surplus should be even more concentrated than nightly revenue, since fixed costs punish small, seasonally empty properties. The composite audit tests whether those expectations survive explicit arithmetic. It also identifies which lever, price, capacity or occupancy, changes the result most.\n\nA final theoretical point concerns trust and information along the route. Walkers often choose beds through recommendations from earlier pilgrims, parish notices or messaging groups. Reputation travels faster than the walker and can fill a kind village inn before arrival. Conversely, one report of dirty water or a locked door can empty a house for weeks. Information therefore modifies the distance gradient in practice. A trusted far inn may outperform a nearer but poorly regarded competitor on ordinary nights. Social networks soften, without abolishing, the rent of proximity.\n\nHospitality norms add another counterweight to pure market logic. Many pilgrimage traditions honour the stranger, the poor walker and the guest who arrives after dark. Free or donation-based beds express that ethic in built form. Their presence changes nearby commercial prices and occupancy in ways a simple market model misses. This audit excludes those beds by design, yet names the exclusion clearly. Any empirical successor should map them, because generosity is also infrastructure. A corridor held together partly by gifts cannot be understood through invoices alone."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with four distance bands and twelve inns per band. Step one defines the corridor geography and the band boundaries. Step two assigns bed capacity, prices and occupancy rates to each band. Step three computes nightly revenue, annual revenue, costs and surplus for one representative inn. Step four follows one walker through twelve paid nights. Step five repeats the calculations under changed prices, occupancy and capacity. Every step uses only the inputs stated in this section and in the tables.\n\nSelection of the band structure follows the logic of a twelve-stage walk. A walker covering about twenty-five kilometres per day needs roughly twelve overnight stops. The far band contains the first four nights of that journey. The middle band contains the next four nights. The near band contains three nights as the destination approaches. The sanctuary band contains the final night before or after the main ceremony. This allocation is a modelling choice, not a claim about every pilgrim. Some walkers rest extra days, use support vehicles or join the route closer to the shrine.\n\nCapacity inputs rise toward the destination. Far inns average eighteen beds, middle inns twenty-four, near inns thirty-six and sanctuary inns sixty. Twelve inns per band therefore provide two hundred and sixteen far beds, two hundred and eighty-eight middle beds, four hundred and thirty-two near beds and seven hundred and twenty sanctuary beds. The corridor total is one thousand six hundred and fifty-six beds. Equal inn counts per band are intentional. They isolate the effect of size from the effect of simply having more businesses near the shrine.\n\nPrice inputs are stated in reais per occupied bed-night. Far beds cost seventy reais, middle beds eighty-five, near beds one hundred and ten and sanctuary beds one hundred and sixty. These are composite teaching prices, chosen to create a clear gradient. They are not quotations from any real establishment. Breakfast is treated as included in the bed price. Food bought during the walking day enters the walker budget separately. The same nightly price is used in peak and ordinary seasons in the base case. A later sensitivity test changes the sanctuary price to examine a cap or a surge.\n\nOccupancy inputs separate twenty peak nights from one hundred and eighty ordinary operating nights. Peak occupancy reaches fifty-five percent in the far band, sixty-eight percent in the middle band, eighty-two percent in the near band and ninety-four percent in the sanctuary band. Ordinary occupancy falls to twenty-eight, thirty-four, forty-one and fifty-two percent respectively. The remaining nights of the year are treated as closed or outside the pilgrim season. This protocol avoids pretending that a route inn sells pilgrim beds every calendar night. It also makes seasonality visible in annual results.\n\nCost inputs distinguish fixed annual costs from variable cost per occupied bed-night. Fixed costs are forty-eight thousand reais for a far inn, eighty-four thousand for a middle inn, one hundred and eighty thousand for a near inn and five hundred and forty thousand for a sanctuary inn. Variable cost is twenty-two reais per occupied bed-night in every band. That variable amount represents laundry, cleaning, breakfast ingredients, water, energy and consumables. Family labour is not priced separately in the base case. That exclusion is declared openly, because unpaid household work can hide the true fragility of small inns.\n\nThe analysis uses five core formulas. Nightly revenue equals beds multiplied by occupancy multiplied by price. Annual revenue equals twenty peak nights plus one hundred and eighty ordinary nights at their respective revenues. Occupied bed-nights follow the same seasonal weighting without price. Annual cost equals fixed cost plus twenty-two reais multiplied by occupied bed-nights. Surplus equals annual revenue minus annual cost. The walker budget sums four far nights, four middle nights, three near nights and one sanctuary night, then adds food and return transport.\n\nComparison criteria are stated before results are discussed. A price gradient is called convex when the price rise per kilometre is larger near the sanctuary than far away. Revenue concentration is measured by ratios between sanctuary and far representative inns. Decomposition multiplies the price ratio, capacity ratio and occupancy ratio to check the revenue ratio. Sensitivity tests change one input at a time, so cause and effect remain traceable. Inclusion covers only paid beds in composite inns. Exclusion covers camping, parish halls, free hospitality, hotels above the inn scale and informal room rental.\n\nData sources for the framework are the cited pilgrimage, location and seasonality literature [1] [5] [7]. No field sample was collected, and no register was consulted for prices. That limitation is a feature of the declared design, not an oversight to hide. The model is a transparent calculator awaiting local evidence. A municipality could replace each composite input with surveyed medians and repeat the procedure. A pilgrim association could collect occupancy diaries from volunteer innkeepers. Either source would turn this theoretical audit into an empirical one without changing its structure.\n\nRounding follows a simple protocol throughout the calculations. Money values are reported to the nearest real in tables and equations. Occupied beds are described as approximate whenever a percentage produces a fraction. Ratios are given to one decimal place, because composite inputs do not justify false precision. Small differences between hand calculation and reported values therefore reflect rounding, not hidden assumptions. Readers replicating the audit should keep full precision until the final step. That procedure reproduces every headline ratio within the stated tolerance.\n\nA validation check guards the internal consistency of the model. Band bed totals sum to the corridor total of one thousand six hundred and fifty-six beds. Peak occupied beds sum to about eighty-one percent of that capacity. The three decomposition ratios multiply back to the peak revenue ratio. Walker bed spending equals the sum of the four band payments. Annual surplus equals annual revenue minus both cost components in every band. These checks do not prove realism, but they prove that the arithmetic closes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a convex price gradient along the corridor. Bed prices rise from seventy reais in the far band to eighty-five in the middle band. They then reach one hundred and ten reais near the sanctuary and one hundred and sixty at the destination. Using band midpoints, the far-to-middle rise is about fifteen reais over one hundred kilometres. The near-to-sanctuary rise is fifty reais over roughly fifty-five kilometres. The implied increase grows from about zero point one five reais per kilometre to about zero point nine one reais per kilometre. Distance becomes much more expensive as the shrine approaches.\n\nThat convexity matches the theoretical expectation of agglomeration at a fixed sacred centre [3] [6]. Far villages sell rest, food and safety for the next stage. Sanctuary inns sell those services plus immediate access to ceremony, transport and urban facilities. The final kilometres also carry deadline pressure. A walker who sleeps far away on the last night risks missing the feast, the group photograph or the bus home. Price therefore responds to time certainty as much as to floor space. A map of prices would show a gentle slope becoming a wall near the gate.\n\nOccupied beds reveal the same concentration in physical terms. On a peak night, the far band fills about one hundred and nineteen of its two hundred and sixteen beds. The middle band fills about one hundred and ninety-six of two hundred and eighty-eight beds. The near band fills about three hundred and fifty-four of four hundred and thirty-two beds. The sanctuary band fills about six hundred and seventy-seven of seven hundred and twenty beds. Total peak occupancy reaches about one thousand three hundred and forty-six beds, or eighty-one percent of corridor capacity. Scarcity is local, however, because empty far beds cannot help a walker already at the shrine.\n\nOrdinary nights reverse the picture without removing the gradient. Far occupancy falls to about sixty-one occupied beds across twelve inns. Middle occupancy falls to about ninety-eight beds, near occupancy to about one hundred and seventy-seven, and sanctuary occupancy to about three hundred and seventy-four. The corridor sells roughly seven hundred and ten bed-nights, about forty-three percent of capacity. Even in the quiet season, the sanctuary band sells more beds than the far and middle bands combined. Demand does not spread evenly when it shrinks. It retreats toward the destination and leaves distant villages emptier first.\n\nNightly revenue per representative inn shows how the mechanisms multiply. A far inn earns six hundred and ninety-three reais on a peak night. A middle inn earns about one thousand three hundred and eighty-seven reais. A near inn earns about three thousand two hundred and forty-seven reais. A sanctuary inn earns nine thousand and twenty-four reais. The sanctuary-to-far revenue ratio is therefore about thirteen to one. The price ratio alone is only about two point three to one. Capacity contributes a ratio of three point three to one, and peak occupancy contributes about one point seven to one.\n\nMultiplying those three ratios reproduces the revenue gap almost exactly. Two point two nine multiplied by three point three three multiplied by one point seven one equals about thirteen point zero. This decomposition is the central finding of the audit. Public debate often focuses on whether near-shrine prices are fair. Fairness matters, but price is the smallest of the three multipliers in this composite case. A policy that only caps sanctuary prices leaves capacity and occupancy concentration untouched. A policy that helps far villages fill more ordinary nights attacks a different part of the compound rent.\n\nAnnual results widen the gap further. Over twenty peak and one hundred and eighty ordinary nights, a far inn receives seventy-seven thousand three hundred and sixty-four reais. A middle inn receives one hundred and fifty-two thousand five hundred and ninety-two reais. A near inn receives three hundred and fifty-seven thousand one hundred and ninety-two reais. A sanctuary inn receives one million seventy-nine thousand and forty reais. The annual revenue ratio between sanctuary and far inns is about fourteen to one. Seasonality does not soften concentration, because ordinary occupancy also favours the destination.\n\nCosts then decide whether revenue becomes survival. The far inn sells about one thousand one hundred and five occupied bed-nights per year. Variable costs reach about twenty-four thousand three hundred and fourteen reais, and fixed costs add forty-eight thousand. Total cost is about seventy-two thousand three hundred and fourteen reais, leaving a surplus near five thousand and fifty reais. That margin is only about six point five percent of revenue. One roof repair, one broken boiler or one month of illness in the family could erase it. The far inn is viable in arithmetic and fragile in life.\n\nMiddle and near inns stand on firmer ground. The middle inn keeps about twenty-nine thousand and ninety-eight reais after costs. The near inn keeps about one hundred and five thousand seven hundred and fifty-four reais. The sanctuary inn keeps about three hundred and ninety thousand six hundred and seventy-two reais, despite fixed costs above half a million reais. Surplus concentration is therefore far sharper than price concentration. The sanctuary surplus is roughly seventy-seven times the far surplus in this model. Small absolute differences in occupancy become large differences in resilience once fixed costs are paid.\n\nThe walker experiences the corridor from the opposite direction. Four far nights cost two hundred and eighty reais. Four middle nights cost three hundred and forty reais. Three near nights cost three hundred and thirty reais. The final sanctuary night costs one hundred and sixty reais. Total bed spending equals one thousand one hundred and ten reais across twelve nights. Food at fifty-five reais per day adds six hundred and sixty reais, and return transport adds one hundred and eighty. The full composite journey therefore costs one thousand nine hundred and fifty reais before equipment, medicine or donations.\n\nThat budget shows why the last night attracts disproportionate attention. The sanctuary bed is fourteen percent of total bed spending, although it is only one of twelve nights. If its price doubles during a festival surge, bed spending rises to one thousand two hundred and seventy reais. The whole journey rises to two thousand one hundred and ten reais, an increase of about eight percent. For a wealthy pilgrim, that surge is an annoyance. For a poor walker who saved for a year, it can mean skipping meals or borrowing at the destination. Price fairness at the gate has a distributional meaning beyond average revenue.\n\nSensitivity tests clarify which interventions matter most. Capping the sanctuary bed price at one hundred and twenty reais cuts annual sanctuary revenue to about eight hundred and nine thousand reais. Surplus remains near one hundred and twenty-one thousand reais, still far above every other band. The cap transfers value to pilgrims without destroying the representative sanctuary inn in this model. Yet it does nothing directly for far villages. Their problem is not that sanctuary beds are dear. Their problem is that too few ordinary nights are sold at any price.\n\nRaising far ordinary occupancy has a stronger village effect. If far ordinary occupancy rises from twenty-eight to thirty-eight percent, the representative far inn sells three hundred and twenty-four extra bed-nights. Extra revenue equals twenty-two thousand six hundred and eighty reais. Extra variable cost equals seven thousand one hundred and twenty-eight reais. Surplus therefore rises by fifteen thousand five hundred and fifty-two reais, roughly quadrupling the base margin. A modest calendar of school walks, cycling groups, birdwatching weekends or parish retreats could matter more than a small price increase. Occupancy stability is the far village lever.\n\nCapacity expansion is riskier than occupancy improvement. Adding ten beds to a far inn raises peak capacity, but ordinary demand may not fill them. Fixed costs would rise through construction, cleaning space and maintenance. The model warns against copying sanctuary scale in places without sanctuary demand. Butler's seasonality problem appears here as stranded capacity [7] [8]. A village inn should grow only when booked group demand proves that extra beds will sell outside festival peaks. Otherwise, bigger premises convert a fragile surplus into a larger fixed-cost burden.\n\nSeveral limits must accompany these findings. Composite prices cannot describe any real corridor, and equal inn counts per band simplify a messier geography. Family labour, land ownership, debt age and informal hospitality are excluded or compressed. Pilgrims also differ by income, health, group support and willingness to camp. A richer empirical study would survey prices weekly, record occupancy diaries and interview walkers about skipped stops. It would also map parish halls and free beds, which can soften market scarcity. The present results indicate structure, not local fact, and should be quoted only with that qualification.\n\nRoute management literature suggests practical tools for softening this concentration without flattening local character. Olsen and Trono examine how pilgrimage routes and trails can link sustainable development with the communities that host walkers [12]. Shared booking calendars, luggage transfer, water points and clear stage information all spread demand more evenly. A far village that appears reliably in route guides captures walkers who might otherwise push onward. Information design is therefore a territorial policy, not mere marketing. Small improvements in visibility can move ordinary-night occupancy where it matters most."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to audit how pilgrim inn occupancy, bed prices and distance to the sanctuary combine along a three hundred kilometre route. The objective was not to accuse near-shrine innkeepers or to romanticise distant villages. It was to separate a compound territorial rent into parts that can be measured and debated. The method used forty-eight declared composite inns in four distance bands. Peak and ordinary seasons, capacity, prices and costs were all stated before calculation. That transparency allows any reader to challenge an input and rerun the audit.\n\nThe main result is a convex price gradient with a much larger revenue gradient behind it. Prices rise slowly far from the shrine and steeply in the final approach. Peak revenue per sanctuary inn reaches about thirteen times the far-band value. Price explains only part of that difference. Larger capacity and higher occupancy multiply the advantage, and fixed costs then concentrate annual surplus even more sharply. The twelve-night walker pays one thousand one hundred and ten reais for beds in the base case. The final night is therefore both a spiritual threshold and a budget shock.\n\nThe conclusion for route policy is practical. Capping an extreme sanctuary price can protect poor pilgrims while leaving a representative destination inn solvent. Such a cap does not, by itself, save distant villages. Far inns need steadier ordinary occupancy, shared booking systems, group calendars and maintenance support. Near inns need crowd management, water planning and honest price display during surges. Sanctuary towns need to recognise that their rent depends on a chain of earlier stops. If far villages close, the long walk becomes harder, and eventually fewer pilgrims arrive at the gate.\n\nThe contribution of this article is a reusable decomposition for pilgrimage geography. It follows the bed-night through price, capacity, occupancy, seasonality and cost in one accounting chain. Future empirical work should replace composite inputs with surveyed medians and occupancy diaries. It should also count free hospitality, parish halls and camping, which the present model excludes. With those data, the same framework could compare routes, festivals and policy interventions. Distance to the sanctuary will still matter, but it will no longer hide the mechanisms that turn proximity into unequal survival.\n\nThree audiences can use this framework immediately. Municipal planners can map beds by distance band before approving new lodging near a shrine. Innkeeper associations can compare occupancy diaries and negotiate group calendars for quiet weeks. Pilgrim organisations can publish honest stage budgets, so poor walkers are not surprised by the final night. Each audience needs the same decomposition, although each will act on a different lever. Price, capacity and occupancy should never again be debated as if only one of them existed.\n\nThe geography of a pilgrim bed is finally a geography of arrival. Every stage promises rest, but only the last stage promises the sanctuary itself. That promise concentrates money, buildings and hope at the destination. It also creates a duty of care toward the villages that made arrival possible. A route that rewards only its endpoint consumes its own foundations. A route that shares occupancy, information and income along the way can keep walking for generations."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared composite pilgrim inn inputs and peak-night outcomes by distance band from the sanctuary.",
+      "source": "Declared composite model computed in this article; no real inn, village or sanctuary town was measured.",
+      "rows": [
+        [
+          "Indicator",
+          "Far 210-300 km",
+          "Middle 110-200 km",
+          "Near 20-100 km",
+          "Sanctuary 0-10 km"
+        ],
+        [
+          "Inns per band",
+          "12",
+          "12",
+          "12",
+          "12"
+        ],
+        [
+          "Average beds per inn",
+          "18",
+          "24",
+          "36",
+          "60"
+        ],
+        [
+          "Bed price (reais per night)",
+          "70",
+          "85",
+          "110",
+          "160"
+        ],
+        [
+          "Peak occupancy (percent)",
+          "55",
+          "68",
+          "82",
+          "94"
+        ],
+        [
+          "Ordinary occupancy (percent)",
+          "28",
+          "34",
+          "41",
+          "52"
+        ],
+        [
+          "Peak revenue per inn (reais)",
+          "693",
+          "1387",
+          "3247",
+          "9024"
+        ]
+      ]
+    },
+    {
+      "caption": "Declared composite annual revenue, cost and surplus for one representative inn in each band.",
+      "source": "Declared composite model computed in this article; twenty peak nights and one hundred and eighty ordinary nights.",
+      "rows": [
+        [
+          "Indicator",
+          "Far inn",
+          "Middle inn",
+          "Near inn",
+          "Sanctuary inn"
+        ],
+        [
+          "Annual revenue (reais)",
+          "77364",
+          "152592",
+          "357192",
+          "1079040"
+        ],
+        [
+          "Occupied bed-nights per year",
+          "1105",
+          "1795",
+          "3247",
+          "6744"
+        ],
+        [
+          "Fixed annual cost (reais)",
+          "48000",
+          "84000",
+          "180000",
+          "540000"
+        ],
+        [
+          "Variable cost at 22 reais (reais)",
+          "24314",
+          "39494",
+          "71438",
+          "148368"
+        ],
+        [
+          "Annual surplus (reais)",
+          "5050",
+          "29098",
+          "105754",
+          "390672"
+        ],
+        [
+          "Walker bed spending, 12 nights (reais)",
+          "280 for 4 nights",
+          "340 for 4 nights",
+          "330 for 3 nights",
+          "160 for 1 night"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Peak revenue per inn = beds x peak occupancy x bed price",
+    "Far peak revenue = 18 x 0.55 x 70 = 693 reais",
+    "Sanctuary peak revenue = 60 x 0.94 x 160 = 9024 reais",
+    "Revenue ratio = 2.29 x 3.33 x 1.71 = 13.0 approximately",
+    "Annual revenue = 20 x peak nightly revenue + 180 x ordinary nightly revenue",
+    "Annual surplus = annual revenue - fixed cost - 22 x occupied bed-nights",
+    "Walker bed spending = 4 x 70 + 4 x 85 + 3 x 110 + 160 = 1110 reais",
+    "Walker journey cost = 1110 + 12 x 55 + 180 = 1950 reais",
+    "Far occupancy gain = 324 x (70 - 22) = 15552 reais"
+  ],
+  "references": [
+    {
+      "authors": "Collins-Kreiner, N.",
+      "year": 2010,
+      "title": "Researching pilgrimage: continuity and transformations",
+      "source": "Annals of Tourism Research",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Timothy, D. J. and Olsen, D. H.",
+      "year": 2006,
+      "title": "Tourism, Religion and Spiritual Journeys",
+      "source": "Routledge",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Olsen, D. H.",
+      "year": 2003,
+      "title": "Heritage, tourism, and the commodification of religion",
+      "source": "Tourism Recreation Research",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Digance, J.",
+      "year": 2003,
+      "title": "Pilgrimage at contested sites",
+      "source": "Annals of Tourism Research",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Alonso, W.",
+      "year": 1964,
+      "title": "Location and Land Use: Toward a General Theory of Land Rent",
+      "source": "Harvard University Press",
+      "url": "https://www.hup.harvard.edu/",
+      "database": "harvard university press",
+      "source_site": "https://www.hup.harvard.edu/"
+    },
+    {
+      "authors": "Fujita, M. and Thisse, J.-F.",
+      "year": 2013,
+      "title": "Economics of Agglomeration: Cities, Industrial Location, and Globalization",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Butler, R. W.",
+      "year": 2001,
+      "title": "Seasonality in tourism: issues and implications",
+      "source": "Seasonality in Tourism",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Koenig-Lewis, N. and Bischoff, E. E.",
+      "year": 2005,
+      "title": "Seasonality research: the state of the art",
+      "source": "International Journal of Tourism Research",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Lois-González, R. C. and Santos, X. M.",
+      "year": 2015,
+      "title": "Tourists and pilgrims on their way to Santiago: motives, places and representations",
+      "source": "Journal of Tourism and Cultural Change",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Nilsson, M. and Tesfahuney, M.",
+      "year": 2016,
+      "title": "Performing the post-secular in Santiago de Compostela",
+      "source": "Annals of Tourism Research",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Kim, B., Kim, S. and King, B.",
+      "year": 2020,
+      "title": "Religious tourism studies: evolution, progress, and future prospects",
+      "source": "Tourism Recreation Research",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Olsen, D. H. and Trono, A. (eds)",
+      "year": 2018,
+      "title": "Religious Pilgrimage Routes and Trails: Sustainable Development and Management",
+      "source": "CABI Publishing",
+      "url": "https://www.cabi.org/",
+      "database": "cabi",
+      "source_site": "https://www.cabi.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants or personal data were involved in this article; the corridor, villages, inns, prices and walker are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
