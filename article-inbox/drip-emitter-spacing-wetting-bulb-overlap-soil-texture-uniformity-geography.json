@@ -1,0 +1,238 @@
+{
+  "abstract": "The objective of this study is to explain how drip emitter spacing should change across soil textures under one stated irrigation regime. The method is a transparent scenario analysis comparing wetting bulb overlap, dry-gap width, emitter density and application depth for sand, sandy loam, loam and clay loam at spacings from 30 to 80 centimetres. Results show that spacing near two-thirds of bulb diameter keeps overlap in a suitable band for every texture, from roughly 33 centimetres in sand to 73 centimetres in clay loam. Emitter density falls from about 33,333 to 12,500 per hectare across that range. A four-hour set in sand exceeded shallow root-zone storage, warning of deep drainage beside dry midpoints. Sandy loam suited about 50 centimetres and loam about 60 centimetres under the same regime. Layering, slope, salinity and clogging shifted the optimum by roughly one commercial spacing step. The conclusion is that fixed spacing copied between fields fails in both directions, and hardware must follow soil texture, discharge and set duration together.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Agricultural geography",
+    "Irrigation design",
+    "Soil water"
+  ],
+  "declarations": {
+    "acknowledgements": "The author thanks the field researchers whose published measurements made this synthesis possible.",
+    "author_contributions": "The author designed the drip emitter spacing scenarios, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no competing interest in relation to this study.",
+    "data_availability": "All scenario inputs, assumptions and tabulated outputs are reported in the article; cited sources are available through their publishers.",
+    "ethics": "No human participants, animals or personal data were involved in this drip emitter spacing scenario study.",
+    "funding": "No external funding supported this work.",
+    "license": "This article is distributed under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "overlap = (2r - spacing) / (2r)",
+    "emitters per hectare = 10000 / (spacing * lateral spacing)",
+    "application depth = emitter volume / (pi * r^2)"
+  ],
+  "keywords": [
+    "drip irrigation",
+    "emitter spacing",
+    "wetting bulb",
+    "soil texture",
+    "overlap",
+    "application uniformity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:17:00Z",
+  "references": [
+    {
+      "authors": "Bajpai, Arpna; Kaushal, Arun",
+      "database": "iwap publishing",
+      "source": "Water Supply",
+      "title": "Soil moisture distribution under trickle irrigation: a review",
+      "url": "https://doi.org/10.2166/ws.2020.005",
+      "year": 2020
+    },
+    {
+      "authors": "Kandelous, Maziar M.; Simunek, Jiri",
+      "database": "wiley",
+      "source": "Vadose Zone Journal",
+      "title": "Comparison of numerical, analytical, and empirical models to estimate wetting patterns for surface and subsurface drip irrigation",
+      "url": "https://doi.org/10.2136/vzj2009.0103",
+      "year": 2010
+    },
+    {
+      "authors": "Provenzano, Giuseppe",
+      "database": "asce",
+      "source": "Journal of Irrigation and Drainage Engineering",
+      "title": "Using HYDRUS-2D simulation model to evaluate wetted soil volume in subsurface drip irrigation systems",
+      "url": "https://doi.org/10.1061/(ASCE)0733-9437(2007)133:4(342)",
+      "year": 2007
+    },
+    {
+      "authors": "Lazarovitch, Naftali et al.",
+      "database": "wiley",
+      "source": "Soil Science Society of America Journal",
+      "title": "Subsurface water distribution from drip irrigation described by moment analyses",
+      "url": "https://doi.org/10.2136/sssaj2006.0040",
+      "year": 2007
+    },
+    {
+      "authors": "Schmitz, Guido H.; Sourell, Heinz; Lopmeier, Franz-Josef",
+      "database": "springer",
+      "source": "Irrigation Science",
+      "title": "Suitability of different strategies in drip irrigation",
+      "url": "https://doi.org/10.1007/s00271-002-0060-1",
+      "year": 2002
+    },
+    {
+      "authors": "Cook, F. J. et al.",
+      "database": "springer",
+      "source": "Irrigation Science",
+      "title": "The uniform wetting front: a simple technique to characterize drip irrigation systems",
+      "url": "https://doi.org/10.1007/s00271-003-0076-1",
+      "year": 2003
+    },
+    {
+      "authors": "Kang, Shaozhong; Zhang, Jianhua",
+      "database": "elsevier",
+      "source": "Field Crops Research",
+      "title": "Controlled alternate partial root-zone irrigation: its physiological consequences and impact on water use efficiency",
+      "url": "https://doi.org/10.1016/j.fcr.2004.02.008",
+      "year": 2004
+    },
+    {
+      "authors": "Solat, Fatemeh et al.",
+      "database": "elsevier",
+      "source": "Journal of Hydrology",
+      "title": "Modeling moisture bulb distribution on sloping lands: Numerical and regression-based approaches",
+      "url": "https://doi.org/10.1016/j.jhydrol.2021.126835",
+      "year": 2021
+    },
+    {
+      "authors": "Capra, Attilio; Scicolone, Baldassare",
+      "database": "elsevier",
+      "source": "Journal of Agricultural Engineering Research",
+      "title": "Water quality and distribution uniformity in drip/trickle irrigation systems",
+      "url": "https://doi.org/10.1006/jaer.1998.0293",
+      "year": 1998
+    },
+    {
+      "authors": "Skaggs, Todd H. et al.",
+      "database": "wiley",
+      "source": "Vadose Zone Journal",
+      "title": "Comparison of HYDRUS-2D simulations of drip irrigation with experimental observations",
+      "url": "https://doi.org/10.2136/vzj2004.1200",
+      "year": 2004
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A drip emitter delivers water to a point, but a crop drinks from a volume. Between those two facts lies the whole design problem of emitter spacing. Place emitters too far apart and dry wedges persist between wetting bulbs, starving roots that were promised water. Place them too close and the grower pays for extra laterals, extra fittings and extra clogging points without wetting any new soil. The correct spacing is therefore written by the soil, not by the catalogue. Texture decides how far water spreads sideways before gravity pulls it down.\n\nThe problem is sharpest where one spacing is copied across contrasting fields. Sand forms a narrow, deep bulb because large pores drain freely and capillarity is weak. Clay loam forms a broad, shallow bulb because fine pores pull water sideways and resist vertical flow. A 60 centimetre spacing that overlaps generously in clay loam can leave a 10 centimetre dry gap in sand. Reviews of wetting patterns confirm that texture, discharge and spacing interact rather than acting alone [1]. Treating spacing as a fixed product choice ignores that interaction.\n\nDesigners nevertheless need a number before planting, and field trials for every soil are expensive. Numerical models such as HYDRUS-2D reproduce wetting fronts well when hydraulic properties are known [2]. Analytical and empirical models offer faster estimates with more assumptions [3]. Both routes still require the user to ask the right question. That question is not how wide a bulb can grow given unlimited time. It is how much bulbs overlap at the end of a normal irrigation set, and what that overlap costs in emitters per hectare.\n\nThis study asks how emitter spacing should change across four soil textures under one stated irrigation regime. The objective is to compare overlap, dry-gap width, emitter density and application depth for spacings from 30 to 80 centimetres. The method is a transparent scenario analysis using representative wetting radii. Its contribution is a spacing rule tied to bulb diameter rather than to habit. The rule is original in its presentation here, though the soil physics beneath it is well established [4].\n\nThree findings are previewed so the reader can judge the argument early. First, the spacing that gives about one-third overlap ranges from roughly 33 centimetres in sand to 73 centimetres in clay loam. Second, emitter density more than doubles across that range, with direct cost consequences. Third, narrow spacing in fine soil can push application depth beyond root-zone storage, wasting water downward. Uniformity and efficiency therefore pull in opposite directions. The optimum sits where overlap is sufficient, not maximal.\n\nThe paper moves from soil physics to arithmetic to field judgement. Theoretical background explains capillary spread, gravity drainage, discharge effects and redistribution after the valve closes. Method defines the soils, radii, spacings and storage checks. Results compare overlap and density, then test application depth against root-zone capacity. Discussion covers layering, slope, salinity, clogging and crop rooting patterns. The conclusion states a practical rule and the measurements needed to adapt it to a real field.\n\nA geographic caution belongs at the start. Soil texture varies within fields as well as between them, often over tens of metres. Old river channels, compacted headlands and filled ditches all distort bulbs. A spacing chosen for the average texture will under-water the sandiest patches. Those patches often show stress first and set the yield map. Design should therefore start from the coarsest significant soil unit, or zone the field. Uniform hardware on non-uniform ground is a compromise, not a solution.\n\nWater scarcity gives spacing decisions a second edge. In arid regions every emitter represents capital, filtration and maintenance carried for years. Over-spacing wastes yield through dry soil that roots cannot exploit. Under-spacing wastes money and can waste water through deep drainage. The balance shifts with crop value, energy price and water price. A spacing rule grounded in bulb geometry lets those economics enter explicitly. Without it, growers copy neighbours whose soil may differ completely from their own.\n\nClimate change tightens the same calculation. Hotter seasons raise evaporative demand and shorten the window in which roots can wait for redistribution. More intense rainfall, paradoxically, can mask spacing errors in wet years and expose them in dry ones. Systems designed in a wet decade may fail their first serious drought. Conservative overlap is insurance purchased in plastic and labour. Whether that insurance is worth its premium depends on texture. In clay loam it is cheap, because wide spacing already overlaps. In sand it is expensive and necessary.\n\nSmallholder contexts sharpen the point further. Low-cost drip kits often arrive with fixed emitter spacing chosen far from the farm. A kit suited to loam vegetable beds may be sold into sandy plots where bulbs never meet. Yields disappoint, and drip technology itself is blamed. The failure is geographic, not technological. Matching kit spacing to local texture, or offering two spacing options, would prevent many abandoned systems. Extension advice should start with a handful of soil and a simple wetting test.\n\nGroundwater dependence raises the stakes of getting spacing right. Where aquifers are falling, every litre drained below roots is mined from storage. Uniform application is then a resource policy, not only an agronomic preference. Drip systems installed to save water can waste it through deep percolation in sand. The saving appears on the pump meter while the loss hides underground. Spacing and scheduling together decide whether the technology delivers its promise. Auditing both should accompany any subsidy for drip conversion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Wetting bulb shape reflects a contest between capillarity and gravity. Capillary suction draws water from wet pores toward dry ones in every direction. Gravity adds a downward pull that grows with the height of the wet column. In coarse sand, large pores empty at low suction, so lateral pull is feeble and drainage is rapid [4]. In clay loam, fine pores sustain strong suction and slow vertical flow. The bulb consequently spreads sideways into a flattened disc. Texture sets the aspect ratio before any emitter is chosen.\n\nDischarge rate modifies that basic shape. A faster emitter overwhelms the soil intake near the outlet and ponds on the surface. Ponding widens the source area and can broaden the bulb, but it also invites runoff on slopes. A slower emitter lets capillarity keep pace, producing a more spherical pattern for the same volume [5]. Reviews report greater radial spread at lower application rates and greater vertical spread at higher rates [1]. Spacing cannot therefore be specified without stating discharge. The same hardware behaves differently at one and four litres per hour.\n\nTime matters as much as rate. Early in an irrigation set the bulb is small and roughly hemispherical. Later, the vertical front accelerates once a continuous wet path forms downward. After shut-off, redistribution continues for hours, smoothing moisture contrasts between bulbs [6]. Judging overlap at the moment the valve closes understates final uniformity. Judging it a day later overstates the water available during peak demand. A standard set duration must be declared before radii mean anything. This study uses a four-hour set for that reason.\n\nOverlap is the design variable that links physics to plant experience. When spacing equals bulb diameter, bulbs just touch at one point and the midpoint soil stays comparatively dry. Modest overlap, around one-quarter to two-fifths of diameter, wets the midpoint without duplicating the whole volume. Excess overlap means neighbouring emitters irrigate the same soil twice. Studies of moisture distribution find emitter distance more influential than lateral distance for uniformity along the row [1]. The midpoint between emitters is thus the honest test point for any spacing claim.\n\nRoot architecture decides how much dry soil a crop tolerates. Fibrous-rooted vegetables exploit the top 40 centimetres densely and suffer quickly from dry wedges. Deep-rooted orchard trees forage widely and can bridge gaps that would check lettuce. Partial root-zone drying research shows some crops tolerate, and even benefit from, a dry fraction [7]. That tolerance should not be confused with accidental dryness. Deliberate deficit is scheduled and monitored. A spacing error is permanent for the life of the lateral. Perennial plantings deserve the more conservative choice.\n\nLayered soils break the smooth bulb altogether. A clay layer over sand perches water and spreads it laterally above the interface. Sand over clay funnels water down until the fine layer throttles it, then spreads a saturated lens. Laboratory work on layered profiles shows wetting advancing faster vertically in one sequence and horizontally in the other. Real fields commonly contain such contrasts from tillage pans and buried horizons. A single-texture radius is then an approximation. Spacing based on the most restrictive layer is safer than spacing based on the topsoil alone.\n\nSlope adds a further distortion that flat-field tables ignore. Water from an emitter on sloping land migrates downhill within the soil as well as on the surface. Numerical modelling of moisture bulbs on slopes shows the pattern shifting and stretching downslope [8]. Emitters on contour laterals partly compensate, because each bulb still feeds the row below. Emitters running straight downhill compound the shift. Geographic setting therefore enters spacing through gradient and lateral orientation. Hillside orchards need closer spacing or lower discharge than the same soil on flat land.\n\nSalinity and clogging complete the theoretical picture. Drip irrigation pushes salts toward the bulb margin, exactly where a dry wedge would leave them concentrated. Adequate overlap keeps the leaching front beyond the densest roots. Clogging, meanwhile, silently widens effective spacing when individual emitters fail [9]. A design with generous overlap tolerates scattered failures better than a minimal one. Reliability is thus an argument for some redundancy. It is not an argument for doubling emitter numbers without a uniformity gain.\n\nSoil structure modifies texture in ways laboratory particle analysis misses. Aggregated clay with cracks and root channels conducts water rapidly along macropores. Compacted loam behaves like a much finer material at the surface. Organic matter improves aggregation and lateral spread in sandy soils. Two fields with identical texture percentages can therefore grow different bulbs [2]. This is why measured wetting radius beats textbook radius. The scenario values here are starting points for that measurement, not replacements for it.\n\nEmitter discharge interacts with spacing through the wetted surface spot. High discharge enlarges the ponded circle, from which infiltration proceeds like a small basin. That enlargement broadens the bulb but risks runoff and surface evaporation. Low discharge keeps the spot small and lets capillarity shape the pattern [5]. Manufacturers sometimes compensate for wide spacing with higher discharge. The compensation is partial and texture-dependent. In sand, extra discharge mainly deepens the bulb. In clay, it mainly ponds. Neither reliably closes a dry midpoint gap.\n\nRedistribution after shut-off is the designer's quiet ally. Moisture gradients relax for hours, wetting midpoints that looked dry during irrigation [6]. Frequent short sets exploit this smoothing repeatedly. Infrequent long sets let midpoints dry between events despite adequate overlap on paper. Scheduling and spacing are therefore substitutes within limits. A grower who cannot change installed spacing can often improve uniformity by irrigating more often. The reverse also holds. Generous overlap forgives scheduling lapses during heatwaves and equipment breakdowns.\n\nNutrient placement follows the same geometry as water. Fertigation delivers dissolved fertiliser wherever the bulb reaches. Dry wedges become nutrient deserts, while overlap zones receive double doses. Nitrate, being mobile, can be pushed below roots in narrow sandy bulbs [10]. Phosphorus stays near the emitter and may never reach midpoint roots. Spacing errors thus become fertility patterns visible in crop colour. Correcting them with extra fertiliser treats the symptom expensively. The underlying map is drawn by water movement.\n\nInitial soil moisture changes bulb growth from set to set. Dry soil exerts strong suction and spreads water widely at first. Wet soil conducts water downward quickly along established paths. The same emitter therefore grows different bulbs in spring and midsummer [4]. Designs based on a single test in dry soil may overestimate overlap later. Testing after a normal irrigation cycle gives the conservative radius. That radius, not the most flattering one, should set spacing for the season."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a scenario analysis built for comparison, not a substitute for soil testing. Four textures represent the practical range: sand, sandy loam, loam and clay loam. Each is assigned a wetting radius after a four-hour set at two litres per hour. The radii are 0.25, 0.35, 0.45 and 0.55 metres respectively. These values sit within ranges reported by modelling and review studies for comparable regimes [2][3]. Declaring them openly lets any reader substitute local measurements and rerun the arithmetic.\n\nFive spacings are tested against every soil: 30, 40, 50, 60 and 80 centimetres. Overlap is calculated as twice the radius minus spacing, divided by twice the radius. Negative overlap is reported as a dry gap equal to spacing minus twice the radius. Emitter density assumes laterals one metre apart, so emitters per hectare equal 10,000 divided by spacing in metres. That lateral spacing suits row crops and young orchards. Wider tree rows would scale densities down proportionally without changing overlap along the lateral.\n\nApplication depth provides the efficiency check. Each emitter delivers eight litres in the four-hour set. Dividing that volume by bulb surface area gives a mean depth over the wetted circle. The result is compared with root-zone storage in the top 40 centimetres. Available water capacity is taken as 90 millimetres per metre for sand, 160 for loam and 180 for clay loam. Storage in 40 centimetres is therefore 36, 64 and 72 millimetres. Depths approaching storage warn of deep percolation, especially when sets repeat daily.\n\nLiterature selection followed explicit criteria. Sources were included when they measured, modelled or reviewed wetting patterns, spacing or moisture distribution under drip irrigation. Preference went to peer-reviewed journals and established modelling studies [2][10]. Manufacturer spacing charts were excluded as evidence, though they motivated the question. This selection keeps the radii anchored in soil physics rather than marketing. It also exposes where evidence is thin, notably for very coarse sands under high discharge.\n\nThree analysis steps structure the comparison. First, overlap and dry gap are tabulated for all twenty soil and spacing combinations. Second, emitter density converts geometry into hardware quantity and relative cost. Third, application depth is checked against storage to flag wasteful combinations. A spacing is judged suitable when overlap lies roughly between 20 and 45 percent. Below that band, midpoint dryness risks stress. Above it, extra emitters buy little new wetted soil. The band is a stated design criterion, open to challenge.\n\nSensitivity checks vary the inputs most likely to be wrong. Radii were shifted by plus and minus 20 percent to mimic texture misclassification. Discharge was considered at one and four litres per hour using the directional effects reported in reviews [1]. Set duration was halved and doubled in qualitative terms. The ranking of soils never changed, because radius ordering is robust. The exact recommended spacing moved by about one commercial step. That movement is the honest precision of the method. Centimetre-level certainty would be false.\n\nLimitations are plain. Bulbs are treated as circles, though real patterns are teardrops distorted by layering and slope [8]. Roots are represented by a uniform 40 centimetre zone. Evaporation from the wet surface spot is ignored. Clogging is discussed but not simulated as random failures. These simplifications suit a screening rule. Final design for a high-value planting still warrants a field wetting test, digging a trench across the lateral after a normal set. Soil in the hand corrects tables faster than any model.\n\nLateral spacing was fixed at one metre to isolate the emitter-spacing effect. Orchard systems often use wider rows with two laterals per tree row. Vegetable beds may use several laterals at 40 centimetre intervals. Those layouts change emitter density but not overlap along each lateral. Readers can rescale density by dividing by their own lateral spacing in metres. Overlap percentages and dry gaps transfer unchanged. Keeping one variable fixed is what makes the comparison legible.\n\nThe suitable overlap band of 20 to 45 percent reflects a judgement, stated openly. Below 20 percent, midpoint moisture lags enough to risk stress in fibrous-rooted crops. Above 45 percent, each added emitter wets mostly soil already served by neighbours. Deep-rooted or drought-tolerant crops can accept the lower edge. High-value shallow-rooted crops justify the upper edge. The band is a design criterion, not a physical constant. Its transparency lets agronomists argue with it productively.\n\nRoot-zone depth of 40 centimetres represents vegetables and young plantings. Mature orchards root far deeper and store correspondingly more water. Their storage check would rarely bind, even in sand. Shallow-rooted salads in sand face the opposite extreme. Set duration must shrink accordingly, whatever the spacing. The method therefore separates two decisions that are often merged. Spacing is set by bulb diameter. Scheduling is set by storage. Confusing them produces systems that are uniform but wasteful, or efficient but patchy.\n\nCommercial spacing steps were used rather than continuous optimisation. Manufacturers offer emitters at standard intervals, commonly 20 to 60 centimetres. The tested range extends to 80 centimetres for fine soils and orchard laterals. Recommending an unavailable spacing would be useless guidance. Nearest commercial values to the two-thirds rule are therefore reported. Small deviations from the ideal ratio matter less than texture misclassification. Choosing the right step beats calculating the perfect centimetre.\n\nCosts were represented by emitter density rather than currency. Prices vary by country, brand and subsidy regime. Density ratios, by contrast, transfer everywhere. Halving emitter count roughly halves fitting and failure-point numbers regardless of currency. Labour for flushing and repair follows the same ratio. Readers can multiply by local prices to obtain budgets. Keeping money out of the tables avoids dating the analysis. Geometry ages more slowly than price lists."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show spacing requirements diverging sharply by texture. In sand, with a bulb diameter of 50 centimetres, 30 centimetre spacing gives 40 percent overlap. At 40 centimetres overlap falls to 20 percent, still within the suitable band. At 50 centimetres bulbs merely touch, and wider spacings open dry gaps of 10 centimetres at 60 and 30 centimetres at 80. A sand field planted on 60 centimetre emitters therefore carries a permanent dry wedge between every pair. No irrigation scheduling can fully compensate for soil that water never reaches.\n\nSandy loam relaxes the constraint by one step. Its 70 centimetre bulb diameter yields 57 percent overlap at 30 centimetre spacing and 43 percent at 40. Spacing of 50 centimetres gives 29 percent, near the middle of the suitable band. Even 60 centimetres retains 14 percent overlap, though midpoint moisture will lag. Only the 80 centimetre spacing opens a dry gap, of 10 centimetres. For this texture the economical choice is usually 50 centimetres. Closer spacing mainly duplicates wetted volume.\n\nLoam shifts the optimum wider still. With a 90 centimetre diameter, overlap is 67 percent at 30 centimetres and 56 percent at 40. Both values exceed the suitable band and signal wasted emitters. Spacing of 50 centimetres gives 44 percent, and 60 centimetres gives 33 percent. Even 80 centimetres keeps 11 percent overlap. A loam grower copying a sand-based 30 centimetre layout would install roughly twice the necessary emitters. The extra hardware also doubles potential clogging points [9].\n\nClay loam carries the logic to its conclusion. Its bulb diameter of 110 centimetres produces 73 percent overlap at 30 centimetre spacing. Overlap remains 55 percent at 50 centimetres and 45 percent at 60. The 80 centimetre spacing still overlaps by 27 percent, inside the suitable band. Wide spacing is therefore not a compromise in fine soil. It is the correct reading of capillary spread [4]. The binding constraint in clay loam is instead surface ponding at high discharge, which argues for slower emitters rather than closer ones [5].\n\nEmitter density converts these percentages into money. At one-metre lateral spacing, 30 centimetre emitters mean about 33,333 emitters per hectare. The 50 centimetre spacing needs 20,000, and 80 centimetres needs 12,500. Moving from a sand-appropriate layout to a clay-appropriate one thus cuts emitter count by well over half. Lateral pipe length stays constant, but fittings, flushing labour and failure points fall with density. Over-spacing in sand saves the same money while sacrificing uniformity. The saving is only real when the soil can spread water to fill the gap.\n\nApplication depth exposes the opposite error in coarse soil. Eight litres spread over the sand bulb area of about 0.20 square metres equals roughly 40.7 millimetres. Root-zone storage in the top 40 centimetres of sand is only about 36 millimetres. A single four-hour set can therefore push water below shallow roots, even before the next irrigation. Shorter, more frequent sets suit sand better than long ones. In loam the same volume over 0.64 square metres gives about 12.6 millimetres, well inside 64 millimetres of storage. Clay loam receives about 8.4 millimetres against 72 millimetres of storage.\n\nThese depth figures explain a familiar field paradox. Sandy fields under drip can show both dry midpoints and deep drainage at the same time. Water races down beneath each emitter while soil between emitters stays dry. Widening spacing worsens the dryness without fixing the drainage. Narrowing spacing and shortening sets attacks both faults together. In fine soil the paradox reverses. Long sets are safe from drainage but risk surface ponding and anaerobic roots near the emitter. Texture thus dictates scheduling as firmly as spacing [6].\n\nComparison with published modelling supports the pattern. HYDRUS-based studies reproduce narrow deep bulbs in coarse media and broad shallow bulbs in fine media [2]. Empirical models reach similar radii when discharge and duration are matched [3]. Reviews conclude that closer spacing improves uniformity and yield where bulbs would otherwise separate [1]. The present tables add the missing denominator: how many emitters that improvement costs in each texture. Uniformity without cost is only half a design criterion. Cost without uniformity is false economy.\n\nLayering and slope qualify the table values in predictable directions. A restricting layer spreads water sideways, effectively enlarging radius and allowing wider spacing. A coarse layer beneath topsoil shrinks the useful bulb and demands closer spacing [6]. Downslope migration shifts moisture away from the emitter line, arguing for contour laterals on hillsides [8]. None of these effects reverses the texture ranking. They move a field one spacing step in either direction. Digging one inspection trench after a set reveals which way a particular field leans.\n\nThe practical rule emerging from the results is simple to state. Choose spacing near two-thirds of bulb diameter for the coarsest significant soil unit. That gives roughly 33 centimetres in sand, 47 in sandy loam, 60 in loam and 73 in clay loam. Commercial spacings nearest those values are 30 to 40, 50, 60 and 80 centimetres respectively. Then check set duration against root-zone storage, especially in sand. Finally, allow modest extra overlap where clogging risk or salinity is high [9]. Spacing, scheduling and maintenance form one decision, not three.\n\nCost analysis strengthens the case for texture-specific spacing. Emitters themselves are cheap, but laterals, fittings, filtration capacity and flushing labour scale with density. A loam field installed at sand spacing carries roughly twice the necessary failure points. Each clogged emitter then creates a dry spot in an otherwise over-watered row [9]. Maintenance crews spend time chasing faults that wider spacing would have prevented. Capital and labour budgets both reward reading the soil correctly. The saving is available before a single crop is planted.\n\nYield patterns in the field often reveal spacing errors before instruments do. Striped growth along the lateral, with vigorous plants near emitters and stunted plants between, is diagnostic. In sand the stripes are sharp because bulbs are narrow. In clay loam the same spacing error produces gentle undulation rather than stripes. Aerial imagery now maps these patterns cheaply across whole fields. Growers can therefore audit installed spacing against texture zones. Retrofitting closer laterals in sandy patches is cheaper than replanting the whole block.\n\nSalinity management depends on overlap more than is usually acknowledged. Salts accumulate at bulb margins, forming a ring of concentrated soil solution. Where bulbs overlap adequately, that ring sits beyond the densest roots. Where dry wedges persist, the ring coincides with the midpoint root zone. Rain then dissolves the accumulated salt into exactly the soil plants are struggling to use. Leaching fractions calculated for the field average miss this local concentration. Spacing is thus part of salt management, not merely water delivery.\n\nEnergy use follows emitter density through system flow rate. More emitters per hectare demand larger mains, bigger pumps and higher filtration throughput. Pressure losses rise, and with them electricity or diesel consumption. Wide spacing in fine soil therefore saves energy every irrigation, season after season. Narrow spacing in sand spends that energy to achieve uniformity that roots require. Both choices are rational in their texture. Copying either choice into the wrong soil converts a saving into a loss. Geography, again, decides which economy is real.\n\nAutomation changes the scheduling side of the trade-off. Soil moisture sensors placed at midpoints can trigger short, frequent sets that exploit redistribution. That capability relaxes spacing requirements modestly, especially in sandy loam. Sensors placed only beside emitters do the opposite, reporting comfort while midpoints dry. Sensor position should therefore follow the geometry in these tables. The midpoint between emitters is the honest monitoring point. Systems that measure there rarely need emergency irrigation to rescue stressed plants.\n\nPerennial plantings deserve special caution because spacing is locked in for decades. Young trees use a fraction of the eventual root volume, tempting wide initial spacing. As canopies close, dry wedges appear precisely when water demand peaks. Retrofitting additional laterals through established roots is disruptive and expensive. Designing for the mature root system from the start is cheaper. Where uncertainty is high, the closer of two candidate spacings is the prudent perennial choice. Annual crops can correct mistakes next season; orchards cannot.\n\nWater productivity ties the geometry to farm income. Yield per cubic metre rises when uniformity improves without extra application. In sand, closer spacing with shorter sets achieves exactly that combination. In clay loam, wider spacing achieves it by cutting hardware and energy. Both routes raise productivity, through opposite spacing moves. A single national spacing recommendation would block one of them. Policy should subsidise texture-matched design, not a universal layout. Extension services can deliver that matching with simple field tests.\n\nSoil health effects accumulate quietly over seasons. Adequate overlap keeps a larger root volume moist and biologically active. Dry wedges cycle between dust and sudden wetting, stressing microbes and roots alike. Salt rings at bulb margins can sterilise narrow bands of soil. Over years those bands appear as persistent yield stripes. Correct spacing prevents the pattern forming. Remediating established salt stripes needs leaching water that scarcity rarely permits. Prevention through geometry is again the cheaper instrument.\n\nDesign audits should become routine after installation. Digging one trench across a lateral costs an hour and settles arguments. Photographing the wetting pattern after a normal set creates a baseline record. Repeating the check after clogging seasons shows effective spacing drift. These habits turn spacing from a purchase decision into managed infrastructure. Systems audited this way maintain uniformity far longer. The tables here tell auditors what pattern to expect in each texture.\n\nRegional adaptation shows the rule working at landscape scale. Sandy coastal plains need dense emitters and short sets as standard practice. Clay-rich inland basins can space widely and irrigate longer with confidence. Loam river terraces sit between those poles. Extension maps coloured by texture class could carry spacing guidance district by district. Such maps already exist for fertiliser advice in many regions. Adding emitter spacing to them costs almost nothing. Geography, once mapped, becomes practical instruction for every farm gate."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study asked how emitter spacing should follow soil texture. The contribution is a transparent comparison of overlap, dry gaps, emitter density and application depth across four soils. Bulb diameter proved to be the governing variable. Spacing near two-thirds of that diameter kept overlap in a suitable band for every texture. Fixed spacing copied between fields failed in both directions, starving sand and over-equipping clay loam.\n\nThe numbers give growers a defensible starting point. Sand needs roughly 30 to 40 centimetre spacing and short sets to avoid deep drainage. Sandy loam suits about 50 centimetres, loam about 60, and clay loam can use 80. Emitter counts fall from about 33,333 to 12,500 per hectare across that range. Those differences are large enough to matter in budgets, labour and reliability. They are also large enough to punish guesswork.\n\nField verification remains essential before committing perennial plantings. A single trench dug across a lateral after a normal set shows the true bulb. Adjusting one commercial spacing step from that evidence is cheap insurance. Zoning laterals by soil unit is better still where texture changes across a field. The rule offered here tells the designer where to start. The soil itself, opened and inspected, has the final word.\n\nFuture work should couple spacing choice with clogging failure rates and salt accumulation at bulb margins. Both effects reward modest redundancy in ways the present geometry only notes. Sensor-guided scheduling could also adapt set duration to the storage limits identified here. Until then, the central lesson stands. Water spreads sideways according to texture, and emitter spacing must respect that spread. Hardware follows soil, never the reverse.\n\nThree recommendations follow for designers and growers. First, measure or estimate bulb diameter in the coarsest significant soil unit. Second, choose spacing near two-thirds of that diameter, then check set duration against root-zone storage. Third, monitor moisture at emitter midpoints, where spacing errors announce themselves first. These steps require a trench, a tape and one irrigation set. They are cheaper than a season of striped growth or a hectare of unnecessary emitters.\n\nManufacturers and extension services share responsibility for matching hardware to place. Offering spacing options by texture class would prevent many predictable failures. Kit labels could state the soils each spacing suits, in plain language. Such honesty would expand drip adoption where water saving matters most. Technology transfer fails when geometry is treated as universal. It succeeds when local soil is allowed to set the dimensions.\n\nThe wetting bulb is invisible, but its consequences are written across every field. Yield stripes, salt rings, drainage losses and energy bills all trace its diameter. Respecting that diameter costs little and returns uniformity, efficiency and reliability together. Spacing follows the bulb. Fields designed on that principle ask soil and hardware to cooperate, rather than forcing one to imitate the other.\n\nThe enduring lesson is that invisible geometry governs visible performance. Bulb diameter, overlap and storage decide yield stripes, salt rings, drainage and energy bills. Measuring that geometry is neither difficult nor expensive. A trench, a tape and a timed irrigation set suffice. Growers who make that measurement design with the soil rather than against it. Their spacing choices then need no luck. Water goes where roots can use it, and nowhere else.\n\nAdopting texture-matched spacing is a small decision with compounding returns. Uniformity improves, energy falls where soil allows, and drainage losses shrink where soil demands care. The investment is one soil inspection and an honest look underground. Few irrigation decisions repay so quickly. Let the bulb set the spacing, and the field will show the difference within a single season."
+    }
+  ],
+  "slug": "drip-emitter-spacing-wetting-bulb-overlap-soil-texture-uniformity-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Wetting bulb overlap (%) by soil texture and emitter spacing",
+      "rows": [
+        [
+          "Soil (bulb diameter)",
+          "30 cm",
+          "40 cm",
+          "50 cm",
+          "60 cm",
+          "80 cm"
+        ],
+        [
+          "Sand (50 cm)",
+          "40",
+          "20",
+          "0",
+          "dry gap 10 cm",
+          "dry gap 30 cm"
+        ],
+        [
+          "Sandy loam (70 cm)",
+          "57",
+          "43",
+          "29",
+          "14",
+          "dry gap 10 cm"
+        ],
+        [
+          "Loam (90 cm)",
+          "67",
+          "56",
+          "44",
+          "33",
+          "11"
+        ],
+        [
+          "Clay loam (110 cm)",
+          "73",
+          "64",
+          "55",
+          "45",
+          "27"
+        ]
+      ],
+      "source": "Author scenario calculations stated in Method"
+    },
+    {
+      "caption": "Table 2. Emitter density and application depth checks",
+      "rows": [
+        [
+          "Case",
+          "Emitters per hectare",
+          "Application depth (mm)",
+          "Root-zone storage 0-40 cm (mm)"
+        ],
+        [
+          "30 cm spacing, 1 m laterals",
+          "33333",
+          "-",
+          "-"
+        ],
+        [
+          "50 cm spacing, 1 m laterals",
+          "20000",
+          "-",
+          "-"
+        ],
+        [
+          "80 cm spacing, 1 m laterals",
+          "12500",
+          "-",
+          "-"
+        ],
+        [
+          "Sand bulb, 8 L per emitter",
+          "-",
+          "40.7",
+          "36"
+        ],
+        [
+          "Loam bulb, 8 L per emitter",
+          "-",
+          "12.6",
+          "64"
+        ],
+        [
+          "Clay loam bulb, 8 L per emitter",
+          "-",
+          "8.4",
+          "72"
+        ]
+      ],
+      "source": "Author scenario calculations stated in Method"
+    }
+  ],
+  "title": "Spacing follows the bulb: drip emitter overlap across soil textures"
+}
