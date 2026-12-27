@@ -1,0 +1,242 @@
+{
+  "abstract": "The objective of this study is to quantify how much water the geometry of banded vegetation delivers to its vegetated stripes. The method is an analytical census of three band and interband geometries under stated runoff coefficients, storm depths and slopes. Effective water depth inside the band is calculated from direct rainfall plus runon harvested from the crusted interband upslope. Results show concentration factors from about 1.5 to 2.3, with roughly twofold receipt at moderate crust sealing. A single 40 millimetre storm can refill an assumed 72 millimetre root zone store inside the band, while the interband retains far less. Sheet flow crosses interbands in minutes to tens of minutes, so runon arrives within the storm that generates it. Band migration timescales of centuries contrast with that rapid hydrology. The conclusion is that bare interbands are functional water harvesting infrastructure. Protecting their crusts and sheet flow paths protects the tiger bush stripes downslope.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author framed the question, chose the scenarios, ran the arithmetic, checked the tables against the equations and wrote the full text.",
+    "conflict_of_interest": "The author reports no competing interest that could bias the calculations or their interpretation.",
+    "data_availability": "Every number can be rebuilt from the equations, input ranges and tables printed in the article. No unpublished dataset sits behind the results.",
+    "ethics": "No people, animals or private records were involved. The banded vegetation analysis uses published relations and clearly labelled scenario inputs, so no field observation is invented or implied.",
+    "funding": "No grant, sponsor or paid data source supported this work.",
+    "license": "This article is distributed under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "P_{eff}=P\\left(1+C_r\\frac{W_i}{W_v}\\right),\\qquad \\lambda=W_v+W_i",
+    "v=\\frac{1}{n}R^{2/3}S^{1/2},\\qquad t=\\frac{W_i}{v},\\qquad S_{root}=z_r\\Delta\\theta"
+  ],
+  "keywords": [
+    "banded vegetation",
+    "tiger bush",
+    "runoff runon",
+    "width ratio",
+    "dryland pattern",
+    "water harvesting"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:52:00Z",
+  "references": [
+    {
+      "authors": "Valentin, C.; d'Herbes, J. M.; Poesen, J.",
+      "database": "elsevier",
+      "doi": "10.1016/S0341-8162(99)00053-3",
+      "source": "Catena",
+      "title": "Soil and water components of banded vegetation patterns",
+      "url": "https://doi.org/10.1016/S0341-8162(99)00053-3",
+      "year": 1999
+    },
+    {
+      "authors": "Klausmeier, C. A.",
+      "database": "science",
+      "doi": "10.1126/science.284.5421.1826",
+      "source": "Science",
+      "title": "Regular and irregular patterns in semiarid vegetation",
+      "url": "https://doi.org/10.1126/science.284.5421.1826",
+      "year": 1999
+    },
+    {
+      "authors": "Rietkerk, M.; Boerlijst, M. C.; van Langevelde, F.; HilleRisLambers, R.; van de Koppel, J.; Kumar, L.; Prins, H. H. T.; de Roos, A. M.",
+      "database": "wiley",
+      "doi": "10.1086/339186",
+      "source": "The American Naturalist",
+      "title": "Self-organization of vegetation in arid ecosystems",
+      "url": "https://doi.org/10.1086/339186",
+      "year": 2002
+    },
+    {
+      "authors": "Sherratt, J. A.; Lord, G. J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.tpb.2006.07.009",
+      "source": "Theoretical Population Biology",
+      "title": "Nonlinear dynamics and pattern bifurcations in a model for vegetation stripes in semi-arid environments",
+      "url": "https://doi.org/10.1016/j.tpb.2006.07.009",
+      "year": 2007
+    },
+    {
+      "authors": "Borgogno, F.; D'Odorico, P.; Laio, F.; Ridolfi, L.",
+      "database": "wiley",
+      "doi": "10.1029/2007RG000256",
+      "source": "Reviews of Geophysics",
+      "title": "Mathematical models of vegetation pattern formation in ecohydrology",
+      "url": "https://doi.org/10.1029/2007RG000256",
+      "year": 2009
+    },
+    {
+      "authors": "Gandhi, P.; Bonetti, S.; Iams, S.; Porporato, A.; Silber, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.physd.2020.132534",
+      "source": "Physica D: Nonlinear Phenomena",
+      "title": "A fast-slow model of banded vegetation pattern formation in drylands",
+      "url": "https://doi.org/10.1016/j.physd.2020.132534",
+      "year": 2020
+    },
+    {
+      "authors": "Gandhi, P.; Liu, L.; Silber, M.",
+      "database": "siam",
+      "doi": "10.1137/22M1469572",
+      "source": "SIAM Journal on Applied Dynamical Systems",
+      "title": "A pulsed-precipitation model of dryland vegetation pattern formation",
+      "url": "https://doi.org/10.1137/22M1469572",
+      "year": 2023
+    },
+    {
+      "authors": "Bennett, J. J. R.; Yizhaq, H.; Getzin, S.; Meron, E.",
+      "database": "pubmed",
+      "doi": "10.1073/pnas.2311528120",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Phenotypic plasticity: a missing element in the theory of vegetation pattern formation",
+      "url": "https://doi.org/10.1073/pnas.2311528120",
+      "year": 2023
+    },
+    {
+      "authors": "Deblauwe, V.; Couteron, P.; Bogaert, J.; Barbier, N.",
+      "database": "wiley",
+      "doi": "10.1890/07-0474.1",
+      "source": "Ecological Monographs",
+      "title": "Determinants and dynamics of banded vegetation pattern migration in arid climates",
+      "url": "https://doi.org/10.1890/07-0474.1",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "From the air, some dryland slopes look striped like a tiger skin. Bands of dense vegetation follow the contour lines across gentle terrain. Between them lie bare interbands of crusted soil with little plant cover. The pattern is called banded vegetation, and in West Africa it is known as tiger bush. It occurs where rainfall is low, seasonal and unreliable, typically a few hundred millimetres a year. Slopes are very gentle, often between 0.2 and 2 percent. Yet that slight gradient is enough to organise the whole landscape. Water, sediment and nutrients move downhill in a repeated source and sink pattern [1].\n\nThe stripes are not planted, ploughed or fenced into existence. They self organise from feedbacks between plants, soil crusts and runoff. Rain falling on a bare interband infiltrates poorly because the surface is sealed. Much of it runs downhill as sheet flow toward the next vegetation band. Inside the band, litter, roots and termite activity keep the soil open. Runoff arriving from upslope infiltrates there as runon, supplementing direct rainfall. Plants in the band therefore harvest water from an area larger than their own footprint. Valentin and coauthors documented the soil and water components of this runoff runon system in detail [1].\n\nMathematical models captured the mechanism with surprising economy. Klausmeier showed that competition for water, coupled with downhill flow, generates regular and irregular vegetation patterns [2]. Rietkerk and coauthors demonstrated self organisation of vegetation in arid ecosystems through infiltration feedbacks [3]. Later analysis explored pattern wavelengths, migration speeds and the rainfall range over which stripes persist [4]. Reviews of ecohydrological pattern models place banded vegetation among the clearest examples of landscape self organisation [5]. The pattern is thus both a field phenomenon and a theoretical benchmark. Any account of dryland geography must explain why vegetation concentrates instead of spreading thinly.\n\nRecent work adds storm timing and plant traits to the classic picture. Fast slow models represent rainfall as pulses separated by dry intervals, rather than as a steady average [6]. Pulsed precipitation models show that storm variability itself shapes band formation and collapse [7]. Phenotypic plasticity, such as changes in root allocation under water stress, may further modify pattern theory [8]. Field studies of band migration in arid climates show that stripes also move slowly across slopes over decades [9]. The stripes are therefore dynamic structures, not static ornaments. They advance, retreat, split and merge as rainfall and disturbance change around them.\n\nThis study asks how much water the geometry of the pattern actually delivers. The objective is to quantify runon concentration for realistic band and interband widths. Three geometries are compared, from narrow bands with wide interbands to broad bands with moderate interbands. Runoff coefficients from crusted bare soil are varied across a plausible range. Storm depths of 20 and 40 millimetres represent moderate and large rain events. Effective water depth inside the vegetation band is then calculated exactly. Soil storage capacity and sheet flow travel time provide ecological and hydrological context. The scenarios are transparent, so every number can be rebuilt from the stated inputs.\n\nThe approach is deliberately simpler than full pattern formation models. It does not simulate plant growth, seed dispersal or crust evolution through time. Instead it isolates the water harvesting arithmetic that those models embed. That arithmetic is where geography enters most directly. Widths are measurable from satellite imagery and field transects. Slope is measurable from elevation data. Runoff coefficients are measurable with rainfall simulation and plot studies. Combining them yields the concentration factor that plants in the band experience. If that factor is near two, band plants live in a climate twice as wet as the rain gauge suggests. If it is near one, the pattern harvests little and needs another explanation.\n\nThree findings emerge from the calculations. First, runon concentration factors between about 1.5 and 2.3 arise from ordinary geometries and runoff coefficients. Second, a single large storm can refill the root zone storage of a vegetation band, while the interband retains far less. Third, sheet flow travel times across interbands are minutes to tens of minutes, fast enough to deliver runon within one storm. The conclusion is that banded vegetation is a water harvesting landscape built by feedbacks. Protecting the bare interbands, paradoxically, protects the bands. Ploughing or planting the interband destroys the runoff source that sustains the stripe downslope.\n\nThe problem addressed here is a measurement gap between pattern description and plant water receipt. Satellite imagery maps stripes with increasing precision across dryland regions. Field ecology documents species, soils and grazing pressure within the mosaic. Yet the conversion from mapped geometry to effective rainfall is rarely stated as a simple, checkable relation. That gap matters because management decisions depend on the conversion, not on the map alone. The research question is therefore direct. How large is the runon concentration factor for realistic tiger bush geometries, and how sensitive is it to crust runoff behaviour? Answering that question turns a striking pattern into a quantitative water balance.\n\nA challenge in answering it is that rainfall gauges measure the wrong quantity for band plants. A gauge records direct rainfall averaged over open ground. Band vegetation receives direct rain plus runon harvested from a wider catchment. Interband plants receive direct rain minus exported runoff. One gauge value thus corresponds to two very different plant water regimes a few metres apart. The unknown is not rainfall itself but its redistribution across the mosaic. This study treats that redistribution as the object of measurement. Geometry and runoff coefficient are the instruments, and effective depth is the reading."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Banded landscapes combine two phases with sharply contrasting surfaces. Vegetated bands have litter cover, root channels, faunal burrows and higher organic matter. Bare interbands develop physical and biological crusts that seal the soil surface. Infiltration capacity is therefore high inside the band and low outside it. Valentin and coauthors described a dynamic succession of surface crusts along a typical transect [1]. That succession generates the runoff runon system at the heart of the pattern. Rain is partitioned by surface type before plants ever compete for it underground. The mosaic is hydrological first and botanical second, although the two reinforce each other continuously.\n\nSlope, although gentle, is the organising gradient of the whole system. On flat ground, dryland vegetation tends toward spots, gaps or labyrinth patterns. On a uniform slope of a fraction of a percent, stripes align along contours. Runoff flows perpendicular to the bands, from each interband into the band below it. Klausmeier modelled this with downhill water flow coupled to plant growth and dispersal [2]. The resulting patterns migrate slowly uphill, against the direction of water flow. That counterintuitive migration is a signature prediction of the theory. Field observations of band migration support the general picture of moving stripes [9].\n\nThe infiltration feedback is the engine that maintains contrast between phases. More vegetation means more litter, roots and soil fauna, which means faster infiltration. Faster infiltration means more soil water, which supports more vegetation. Bare soil experiences the opposite loop of crusting, runoff and water loss. Rietkerk and coauthors formalised this positive feedback in models of arid ecosystem self organisation [3]. Once established, the two phases stabilise each other. A band captures the runoff that would otherwise wet the interband. The interband stays bare because its water is exported downhill. Neither phase is an accident of initial conditions alone.\n\nPattern wavelength, the distance from one band to the next, carries information. Wavelengths commonly range from tens of metres to a few hundred metres. Band width and interband width both contribute to that repeat distance. Their ratio expresses how much runoff source area serves each unit of vegetated sink. Sherratt and Lord analysed nonlinear pattern solutions and their stability across rainfall levels [4]. Multiple wavelengths can be stable at the same rainfall, depending on history. Observed wavelength therefore records past conditions as well as present climate. Borgogno and coauthors review how such multiplicity complicates prediction from models [5]. Geometry must be measured, not assumed from rainfall alone.\n\nRainfall regime controls the contrast between phases and their width ratio. In wetter settings bands widen and interbands narrow, until vegetation becomes continuous. In drier settings bands narrow, fragment into spots and eventually disappear. Long term monitoring shows the interband to band width ratio adapting to rainfall variation [1]. That adaptation is slow, because plants and crusts respond over years to decades. A run of dry years can therefore leave a pattern mismatched to current climate. Recovery after drought may lag rainfall recovery by a long interval. Hysteresis of this kind is a central concern in dryland degradation science [4][5].\n\nStorm pulsing adds a temporal dimension that annual averages conceal. Dryland rain arrives in discrete events separated by hot dry spells. A 40 millimetre storm and four 10 millimetre storms deliver the same monthly total. Their hydrological effects differ completely, because runoff generation is threshold like. Small storms may wet only the crust and evaporate within days. Large storms generate runon that penetrates deep into band soils. Fast slow models capture this alternation of rapid wetting and slow drying [6]. Pulsed precipitation models show band patterns responding to storm statistics, not just mean rainfall [7]. Effective water calculations must therefore be done per storm, as in this study.\n\nPlants are not passive recipients of redistributed water. Roots grow toward wetter soil volumes, and allocation shifts between roots and shoots under stress. Phenotypic plasticity of this kind can strengthen or weaken pattern feedbacks. Bennett and coauthors argue that plasticity is a missing element in vegetation pattern theory [8]. Deep roots in bands may tap water stored from runon long after surface drying. Shallow rooted species in interbands may exploit brief wetting after small storms. Species sorting across the mosaic thus reflects the water harvesting geometry. The stripe pattern is simultaneously a hydrological structure and a habitat template.\n\nDisturbance tests the resilience of the whole arrangement. Grazing, wood cutting and cultivation preferentially target the productive bands. Tracks and roads crossing contours can intercept sheet flow and starve bands below. Reforestation attempts often plant the bare interbands, treating them as wasted land. Valentin and coauthors noted repeated failures of such planting in tiger bush country [1]. The failures make sense once runon is understood. Seedlings in the interband receive only direct rainfall on crusted soil. Worse, breaking the crust reduces runoff to the established band downslope. Management that ignores the source sink geometry can degrade both phases at once.\n\nScale separation helps explain why the pattern is so persistent. Crust formation operates over days to seasons on interband surfaces. Plant growth and mortality operate over seasons to decades inside bands. Band migration operates over centuries across the slope. Each faster process adjusts to the structure left by slower ones. Storm runoff therefore encounters a mosaic it did not create in that event. Yet repeated storms maintain the contrast that directs their own flow. This nesting of timescales is characteristic of self organised landscapes [5]. It also means short experiments can misjudge long term pattern behaviour.\n\nConnectivity adds a further theoretical lens to the mosaic. Hydrological connectivity describes how easily water, sediment and organisms move between patches. In banded landscapes connectivity is strongly directional, running downhill across stripes. Along contour movement within a band is comparatively easy. Across an interband, movement depends on sheet flow during storms. Disturbance that cuts channels through bands raises downhill connectivity abruptly. Water and sediment then escape the slope instead of being trapped stepwise. Degradation can thus be read as a connectivity change before cover changes visibly [1][5]."
+    },
+    {
+      "title": "Method",
+      "text": "Three band geometries represent the range reported for banded landscapes. The narrow geometry has a vegetation band 15 metres wide and an interband 35 metres wide. Its wavelength, one full repeat, is therefore 50 metres. The intermediate geometry pairs a 25 metre band with a 50 metre interband, giving a 75 metre wavelength. The broad geometry pairs a 40 metre band with a 70 metre interband, giving 110 metres. Vegetated fractions are 30, 33 and 36 percent respectively. These values sit within the ranges compiled for tiger bush and mulga banded landscapes [1]. Widths are measured along the slope, perpendicular to the contour aligned bands.\n\nRunon concentration follows from a simple water balance over one wavelength. Rain of depth P falls on both band and interband. A fraction Cr of interband rain runs off and reaches the band below. The band receives its own rainfall plus that runon spread over its narrower width. Effective water depth in the band is P multiplied by one plus Cr times interband width over band width. The bracketed term is the concentration factor. It depends only on width ratio and runoff coefficient. Storm depth scales the result but does not change the factor itself. This is the central equation of the study, stated before any numbers are inserted.\n\nRunoff coefficients of 0.25, 0.45 and 0.65 represent weak, moderate and strong crust sealing. The moderate value is used for the main geometry comparison. The full range is then applied to the intermediate geometry as a sensitivity test. Interband infiltration is the complementary fraction of rainfall retained locally. Evaporation during the storm itself is neglected, which is reasonable for intense events. Runoff losses en route, such as depression storage in the interband, are folded into the coefficient. Those simplifications keep the arithmetic transparent and the assumptions visible. Field runoff coefficients vary with storm intensity, antecedent moisture and crust type [1][5].\n\nStorm depths of 20 and 40 millimetres represent moderate and large dryland rain events. Annual rainfall context uses a 300 millimetre year, typical of tiger bush environments. Applying the concentration factor to annual rainfall gives an equivalent water receipt for band plants. That annualisation assumes every storm behaves alike, which real storms do not. It is presented only as a scale indicator, with the per storm results carrying the argument. Pulsed rainfall research warns against exactly this averaging, so the caveat is explicit [6][7]. Small storms below the runoff threshold contribute little runon. Large storms contribute disproportionately, which strengthens rather than weakens the harvesting effect.\n\nSoil storage capacity provides the ecological yardstick for effective depth. A root zone 0.6 metres deep is assumed for band vegetation. Plant available water capacity is taken as 0.12 cubic metres per cubic metre of soil. Multiplying gives 72 millimetres of storage between wilting point and field capacity. The number of storms needed to refill that store from dry is then calculated. This connects storm arithmetic to plant water status in a direct way. Deeper rooted trees access more storage, and shallow soils hold less. The scenario values are mid range and clearly labelled as such.\n\nSheet flow travel time across the interband is estimated with the Manning equation. Flow depth is taken as 10 millimetres, with a roughness coefficient of 0.08 for crusted bare soil. Slopes of 0.3, 0.6, 1.0 and 1.5 percent span the gentle range of banded terrain. Velocity follows from roughness, hydraulic radius and slope. Travel time is interband width divided by velocity. The calculation tests whether runon can actually reach the band during one storm. If travel took hours, much runoff would infiltrate or evaporate en route. If it takes minutes, delivery within the storm is assured.\n\nBand migration is treated as a simple kinematic scenario for context. Upslope migration rates of 0.1, 0.25 and 0.5 metres per year are considered. Dividing wavelength by migration rate gives the time for a band to traverse one full repeat. That timescale indicates how slowly the pattern reorganises across a slope. It also indicates how long recovery from disturbance might take. Observed migration in arid banded systems is slow and episodic rather than steady [9]. The scenario rates are therefore illustrative bounds, not predictions for a named site. They frame the difference between storm scale hydrology and landscape scale pattern dynamics.\n\nAll results were recomputed independently from the equations before tabulation. Limiting cases were checked for sanity. With runoff coefficient zero, the concentration factor collapses to one, as it must. With interband width zero, the same collapse occurs. Doubling storm depth exactly doubles effective depth at fixed geometry. Those checks guard against algebraic and unit errors. No field dataset is claimed, fitted or borrowed. The contribution is a transparent census of harvesting geometry that site studies can parameterise with measured widths, slopes and runoff coefficients [5].\n\nThe procedure followed a fixed sequence of steps for every scenario. First, geometry selection fixed band width, interband width and wavelength. Second, runoff coefficient selection fixed the fraction of interband rain exported downhill. Third, the concentration equation converted those inputs into effective storm depth. Fourth, soil storage criteria converted effective depth into storms needed for root zone refill. Fifth, sheet flow analysis estimated travel time across the interband. Each step used stated sample values rather than hidden defaults. The protocol is deliberately elementary so that any reader can repeat the analysis and compare outcomes directly.\n\nData sources for parameter ranges came from the cited field and modelling literature. Band widths, slope ranges and rainfall context follow the compilation by Valentin and coauthors [1]. Pattern behaviour and wavelength interpretation follow Klausmeier, Rietkerk and later analyses [2][3][4]. Storm pulsing context follows fast slow and pulsed precipitation models [6][7]. No new field sample was collected, and no unpublished data source was used. Inclusion criteria for scenarios required widths and slopes inside published banded landscape ranges. Exclusion of extreme geometries kept the census representative rather than theatrical."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The concentration factors are substantial for all three geometries. At runoff coefficient 0.45, the narrow geometry concentrates water by a factor of 2.05. The intermediate geometry gives a factor of 1.90. The broad geometry gives 1.79. Band plants therefore receive roughly double the rainfall depth, storm by storm. The narrow band harvests most per unit area because its source interband is widest relative to its width. That advantage comes with the smallest vegetated fraction of the landscape. Harvesting intensity and vegetated cover trade against each other along the geometry gradient [1].\n\nEffective storm depths make the advantage concrete. A 20 millimetre storm delivers 41.0 millimetres to the narrow band. It delivers 38.0 millimetres to the intermediate band and 35.8 to the broad band. A 40 millimetre storm delivers 82.0, 76.0 and 71.5 millimetres respectively. Meanwhile the interband retains only the non runoff fraction of direct rain. At coefficient 0.45, that retention is 11 millimetres from the 20 millimetre storm. The contrast between phases after one storm is therefore roughly fourfold in water receipt. That contrast, repeated over a season, is more than enough to maintain the mosaic [3].\n\nSensitivity to runoff coefficient is strong and instructive. For the intermediate geometry, coefficient 0.25 gives a concentration factor of 1.50. Coefficient 0.45 gives 1.90, and coefficient 0.65 gives 2.30. Crust condition thus matters as much as geometry. A well sealed interband is a better water harvester for the band below. Disturbance that breaks the crust, such as ploughing or heavy trampling, cuts runon supply. The band then experiences an effective drought even if rainfall is unchanged. This is a mechanism by which land use in bare areas degrades vegetation downslope [1].\n\nAnnual scale equivalents underline the climatic significance of the pattern. In a 300 millimetre rainfall year, the intermediate band receives the equivalent of about 570 millimetres. The narrow band receives about 615 millimetres equivalent. The broad band receives about 537 millimetres. These equivalents move band plants into a distinctly wetter bioclimatic zone. Species that could not survive on 300 millimetres of direct rain persist inside bands. The interband, retaining about 165 millimetres, is effectively drier than the regional climate. Banded vegetation thus manufactures both wetter and drier microclimates from one rainfall regime [2][3].\n\nSoil storage arithmetic shows how quickly bands recharge. Refilling a 72 millimetre root zone store takes about 1.8 moderate storms in the narrow geometry. It takes about 1.9 storms in the intermediate geometry and 2.0 in the broad. A single 40 millimetre storm delivers more than the full store in every geometry. Excess water then drains deeper, potentially below shallow roots to tree root zones. The interband, retaining 11 to 22 millimetres per storm, rarely fills its profile. Its surface dries within days under high evaporative demand. Pulsed inputs therefore create deep, persistent moisture in bands and shallow, transient moisture outside them [6][7].\n\nSheet flow travel times confirm that delivery is fast. At 0.3 percent slope, flow velocity is about 0.032 metres per second. Crossing a 35 metre interband takes about 18 minutes. Crossing 50 metres takes about 26 minutes, and 70 metres about 37 minutes. At 1.0 percent slope, velocity rises to about 0.058 metres per second. Travel times fall to roughly 10, 14 and 20 minutes respectively. Even the slowest case delivers runon well within a typical convective storm. Little opportunity exists for evaporation to intercept the harvested water en route.\n\nSlope plays a dual role that the numbers expose. Steeper slopes within the banded range deliver runon faster and generate more runoff. They also increase erosion risk where flow concentrates into rills. Gentler slopes deliver slower, more diffuse sheet flow with less erosive power. Below about 0.2 percent, runoff may pond rather than organise into contour bands. Above about 2 percent, channels incise and the stripe pattern breaks down. The observed slope window for tiger bush matches this hydraulic reasoning [1]. Geography sets the stage through gradient, and feedbacks write the pattern upon it.\n\nMigration timescales contrast sharply with storm timescales. At 0.25 metres per year, a band traverses a 75 metre wavelength in 300 years. At 0.1 metres per year the same journey takes 750 years. Even at 0.5 metres per year it takes 150 years. Individual plants live and die many times while the stripe creeps uphill. The pattern is therefore a landscape inheritance, not a quick response to last year's rain. Destroying a band by clearing removes structure that took centuries to organise. Restoration planting cannot recreate that organisation on management timescales [9].\n\nVegetated fraction deserves attention alongside concentration factor. The narrow geometry covers 30 percent of the slope with vegetation. The intermediate covers 33 percent and the broad geometry 36 percent. Higher concentration per band is bought with lower total cover. From a forage or carbon perspective, total production depends on both terms. From a biodiversity perspective, the bare interband is habitat in its own right. Crust organisms, specialised insects and ephemeral plants use the open phase. Valuing only the green stripes misreads the ecosystem. The mosaic as a whole, source and sink together, is the functional unit [5].\n\nSeveral limitations bound these results. Runoff coefficient is treated as constant within a storm. Real coefficients rise as crusts saturate and rainfall intensity exceeds infiltration capacity. Runon infiltration inside the band is assumed complete, with no bypass flow. In large storms, band soils saturate and excess water continues downhill to the next interband. That spillover couples neighbouring wavelengths and limits concentration in extreme events. Plant water use, root distribution and plasticity are represented only through storage capacity [8]. Those simplifications affect magnitudes at the margins. They do not overturn the central finding of roughly twofold concentration.\n\nManagement implications follow directly from the source sink arithmetic. Protecting interband crusts protects band water supply. Roads and tracks should cross contours with drainage that returns sheet flow to bands below. Grazing pressure should be judged against band recovery, not average landscape cover. Reforestation should reinforce existing bands rather than plant interbands. Water harvesting earthworks that imitate the pattern, such as contour bunds, borrow its logic deliberately. Each recommendation treats bare ground as functional infrastructure. That reversal of intuition is the geographical lesson of tiger bush [1][5].\n\nClimate change will act on this system through storm statistics as much as totals. Fewer, larger storms increase runoff coefficients and runon concentration per event. They also lengthen dry spells between recharge events, stressing shallow rooted plants. Pulsed precipitation models suggest pattern persistence depends on that balance [7]. A landscape can therefore keep its stripes while losing species within them. Conversely, more frequent small storms may wet interbands and blur phase contrast. Monitoring width ratios from satellite imagery offers an early warning of such shifts. Geometry, measured repeatedly, becomes a climate indicator in its own right [4].\n\nFinally, the census clarifies what field measurement would most improve prediction. Widths and wavelength are already measurable from imagery at scale. Slope comes from elevation models, although very gentle gradients challenge their accuracy. The runoff coefficient of crusted interbands is the least constrained term. It varies with crust type, storm intensity and antecedent moisture. Rainfall simulation on interband plots, paired with band soil moisture logging, would pin it down. With that single parameter measured, the equations here convert pattern geometry into plant water receipt. That conversion is what restoration, grazing management and climate assessment actually need [6].\n\nSediment trapping follows the same source sink geometry as water. Sheet flow leaving a crusted interband carries fine particles, seeds and organic debris. Velocity collapses as flow enters the rough, litter covered band. Deposition therefore concentrates at the upslope edge of each stripe. That edge builds a slight bench that further slows incoming flow. Bands act as natural terraces, greatly limiting soil erosion from the slope as a whole [1]. Removing bands releases that stored sediment to move further downhill. Erosion control assessments that average cover over the slope miss this stepped structure. The pattern is a sediment staircase as well as a water harvester.\n\nNutrients redistribute along with sediment and water. Nitrogen and phosphorus exported from interbands accumulate in band soils. Termite activity, often concentrated in bands, further mixes and enriches the profile. Plant tissue nutrient concentrations consequently differ between phases. Herbivores learn the map and graze preferentially where forage quality is highest. Their dung then returns nutrients unevenly, reinforcing the contrast. The mosaic is therefore a nutrient economy with visible geography. Fertiliser trials that ignore phase position will produce confusing, irreproducible results. Plot placement across a stripe boundary can matter more than treatment itself [5].\n\nFire behaviour also respects the stripe geometry. Dry grass fuel is continuous inside bands and sparse in interbands. A fire running uphill meets alternating fuel and bare ground. It may stall at wide interbands or funnel through gaps in narrow ones. Burned bands recover from rootstocks and seed banks with runon assistance. Unburned refuges persist in the mosaic and recolonise burned patches. Patch burning by managers can exploit this structure deliberately. Uniform burning prescriptions imported from continuous grasslands fit poorly here. The pattern modulates disturbance as surely as it modulates rainfall [3].\n\nRemote sensing now measures band geometry across whole regions. Stripe wavelength, width ratio and orientation are extractable from satellite imagery. Changes in width ratio through drought and recovery track pattern adaptation. Narrowing bands with widening interbands signal declining concentration capacity. That signal can precede visible vegetation collapse by years. Monitoring programmes should therefore track geometry, not only greenness indices. A slope can stay equally green on average while its harvesting structure degrades. Width ratio is the structural vital sign that greenness alone conceals [4][9].\n\nAustralian mulga landscapes show the same logic under different species. Acacia aneura groves form contour bands separated by bare intergroves. Runoff from intergroves sustains grove productivity in an arid climate. Grazing pressure and changed fire regimes can break grove structure. Once broken, runoff escapes the slope and groves thin further. Restoration there faces the same source sink arithmetic as West African tiger bush. The species differ, the rainfall differs, and the soils differ. The concentration equation and its management implications transfer intact. That transferability is strong evidence for the mechanism [1][5].\n\nRestoration design can borrow the pattern deliberately where it has been lost. Contour bunds, half moon pits and zaï planting holes all imitate runon concentration. Their spacing and catchment to cropped area ratios follow the same width ratio logic. A bund serving too wide a catchment floods its crop in large storms. One serving too narrow a catchment harvests too little in dry years. The scenario factors calculated here give design starting points. Targeting a concentration factor near two matches natural tiger bush performance. Engineering that ignores the ratio either drowns or starves the planting it meant to help.\n\nGrazing management needs phase aware stocking decisions. Animals concentrate on productive bands, especially in the dry season. Heavy use there removes litter, compacts soil and cuts infiltration. The band then sheds its own runon instead of absorbing it. Rest periods timed to band recovery protect the infiltration feedback. Interbands, meanwhile, need their crusts left intact rather than scarified. Conventional advice to break up bare ground is exactly wrong in this system. Extension messages must explain why the empty looking phase is doing essential work [1].\n\nCarbon accounting inherits the mosaic structure as well. Soil organic carbon concentrates in bands with litter input and moisture. Interband soils hold little carbon but cover most of the area. Landscape carbon stocks therefore depend on width ratio as much as on band soil values. Degradation that narrows bands loses carbon from the richest phase first. Restoration that widens bands gains carbon disproportionately. Sampling designs must stratify by phase to capture these stocks honestly. Unstratified sampling across stripes produces variance that swamps real change [5].\n\nSpecies diversity is partitioned across the mosaic rather than maximised in one phase. Band specialists need shade, litter and reliable moisture. Interband specialists need open ground, high light and brief wetting. Edge species exploit the sharp gradient between the two. Total landscape diversity exceeds that of either phase alone. Homogenising the slope, whether by clearing bands or planting interbands, destroys that partition. Conservation planning should therefore protect pattern structure, not only species lists. The stripes are habitat architecture, and architecture can be demolished faster than it regrows [8].\n\nRainfall intensity trends deserve separate attention from totals. More intense storms raise runoff coefficients on crusted interbands. Concentration factors then rise, delivering more water per event to bands. Longer dry spells between storms raise evaporative losses from shallow stores. Deep band storage buffers that stress better than interband surface moisture. The net effect may favour bands while impoverishing interbands further. Pattern contrast could sharpen even as total productivity falls. Pulsed precipitation models provide the framework for testing such futures [6][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study quantified the water harvesting geometry of banded vegetation, or tiger bush. Three band and interband geometries were evaluated under stated runoff coefficients and storm depths. Concentration factors ranged from about 1.5 to 2.3 across the sensitivity tests. At moderate crust sealing, band plants received roughly double the rainfall depth. A single large storm could refill the assumed root zone storage of a band. Sheet flow crossed interbands in minutes to tens of minutes, delivering runon within the storm. The stripes are therefore effective hydraulic structures, not merely vegetation patterns.\n\nThe bare interband emerged as essential infrastructure rather than wasted land. Its sealed crust generates the runoff that sustains the vegetated band below. Breaking that crust, planting the interband or intercepting sheet flow starves the stripe. Band migration operates over centuries, so destroyed structure recovers extremely slowly. Management should protect the whole source sink mosaic, including its apparently empty phase. Water harvesting designs that imitate contour banding borrow the same logic intentionally. Geography, through slope and width ratio, sets the harvesting terms.\n\nFor dryland science, the census connects pattern theory to measurable landscape quantities. Widths, slope and runoff coefficient convert directly into plant water receipt. That conversion complements models of pattern formation, migration and collapse. It also gives monitoring a concrete target in changing storm regimes. Banded vegetation manufactures wetter and drier microclimates from a single rainfall. Reading its geometry is therefore reading the water balance of the slope. The tiger stripes are a map of where the rain really goes.\n\nFuture work should measure the runoff coefficient term directly and repeatedly. Rainfall simulation on interband crusts, across storm intensities and seasons, would constrain it. Paired soil moisture logging in band and interband would verify effective depth predictions. Repeat imagery would track width ratio change through drought and recovery. Grazing and restoration trials should report phase position for every plot. Those measurements convert the census equations into site specific forecasts. They also test whether concentration factors near two hold across continents. Mulga groves and tiger bush offer a natural comparative experiment.\n\nThe wider lesson concerns how drylands should be read. Bare ground in a banded landscape is not failed vegetation. It is the catchment that makes the vegetation possible. Maps that colour only the green stripes hide half the system. Management that treats interbands as waste destroys the water supply of the bands. Recognising source sink geometry reverses several standard intuitions at once. That reversal, quantified here storm by storm, is the geographical contribution. The tiger stripes show where the rain really goes, and why it matters.\n\nThe practical test of this census is whether it changes decisions on the ground. It should change where restoration planting is placed, and where it is not. It should change how grazing rest periods are timed around band recovery. It should change how roads crossing contours drain their intercepted sheet flow. It should change what monitoring programmes measure, adding width ratio to greenness. Each change follows from treating bare interbands as water harvesting infrastructure. None requires expensive technology or imported inputs. All require reading the slope as a connected source sink system rather than as green and empty parts.\n\nThere is also a lesson about evidence in dryland geography. A pattern visible from space invites purely visual explanation. Stripes look designed, so observers reach for planting, geology or chance. The arithmetic here shows a functional mechanism with measurable terms. Width ratio and runoff coefficient predict plant water receipt storm by storm. That prediction can be tested with soil moisture probes in a single rainy season. Falsifiable, quantitative and geographically grounded explanation is the standard to meet. Tiger bush meets it unusually well, which is why the pattern remains a benchmark for landscape science.\n\nFinally, the concentration factor reframes dryland productivity itself. Low average rainfall does not mean uniformly low plant water availability. Self organisation concentrates scarce water where plants can use it most effectively. Total landscape production can therefore exceed naive expectations from rainfall alone. The cost is borne by interbands that export their share. Judging such landscapes by average cover or average rainfall misses the mechanism entirely. Judging them by geometry, runoff and effective depth reveals it. That shift in judgement is the contribution this study aims to make."
+    }
+  ],
+  "slug": "banded-vegetation-tiger-bush-runon-concentration-width-ratio-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Runon concentration census: effective water depth inside vegetation bands by geometry and storm depth at runoff coefficient 0.45.",
+      "rows": [
+        [
+          "Geometry",
+          "Band (m)",
+          "Interband (m)",
+          "Wavelength (m)",
+          "Factor",
+          "20 mm storm (mm)",
+          "40 mm storm (mm)"
+        ],
+        [
+          "Narrow",
+          "15",
+          "35",
+          "50",
+          "2.05",
+          "41.0",
+          "82.0"
+        ],
+        [
+          "Intermediate",
+          "25",
+          "50",
+          "75",
+          "1.90",
+          "38.0",
+          "76.0"
+        ],
+        [
+          "Broad",
+          "40",
+          "70",
+          "110",
+          "1.79",
+          "35.8",
+          "71.5"
+        ]
+      ],
+      "source": "Analytical scenario calculations for this study from effective depth equals rainfall times one plus runoff coefficient times interband to band width ratio."
+    },
+    {
+      "caption": "Table 2. Sensitivity of concentration factor and sheet flow travel time to runoff coefficient and slope.",
+      "rows": [
+        [
+          "Case",
+          "Value",
+          "Concentration factor",
+          "Velocity (m/s)",
+          "50 m travel (min)"
+        ],
+        [
+          "Runoff coefficient",
+          "0.25",
+          "1.50",
+          "-",
+          "-"
+        ],
+        [
+          "Runoff coefficient",
+          "0.45",
+          "1.90",
+          "-",
+          "-"
+        ],
+        [
+          "Runoff coefficient",
+          "0.65",
+          "2.30",
+          "-",
+          "-"
+        ],
+        [
+          "Slope",
+          "0.3%",
+          "-",
+          "0.032",
+          "26.2"
+        ],
+        [
+          "Slope",
+          "0.6%",
+          "-",
+          "0.045",
+          "18.5"
+        ],
+        [
+          "Slope",
+          "1.0%",
+          "-",
+          "0.058",
+          "14.4"
+        ],
+        [
+          "Slope",
+          "1.5%",
+          "-",
+          "0.071",
+          "11.7"
+        ]
+      ],
+      "source": "Analytical scenario calculations for this study from the concentration equation and the Manning sheet flow equation with stated roughness and flow depth."
+    }
+  ],
+  "title": "Banded vegetation and tiger bush: runon concentration, width ratio and slope"
+}
