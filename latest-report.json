@@ -1,29 +1,50 @@
 {
   "approved": [
     {
-      "slug": "cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography",
-      "title": "The buried arch: cover thickness, void span and sinkhole collapse",
+      "slug": "fishbone-lot-depth-road-spacing-cleared-fraction-audit-geography",
+      "title": "How Deep Is the Fishbone? Lot Depth, Road Spacing and the Cleared Fraction",
+      "discipline": "Geography",
+      "bncc": "EM13CHS106",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:14:08Z",
+      "published_long": "27 December 2026, 00:14 UTC (GMT)",
+      "abstract": "A satellite image of fishbone deforestation shows cleared lots spreading from side roads into Amazonian forest. The objective of this theoretical study is to audit how lot depth and road spacing determine the cleared fraction. The method builds one declared composite window of twenty thousand hectares with parallel roads and rectangular lots. Clearing depth, road spacing and edge penetration are varied in exact geometric scenarios. The results show that cleared fraction equals twice clearing depth divided by road spacing. One kilometre of clearing exhausts two kilometre spacing, halves four kilometre spacing and clears forty percent at five kilometre spacing. Core forest disappears before clearing is complete, while the remaining strip narrows at twice the clearing rate. Staggered lots multiply edge length and can remove all core forest at half clearing. A one pixel boundary error changes early cleared area by twelve percent at thirty metre resolution. The conclusion is that percentages need spacing, depth, strip width and uncertainty beside them. This contribution gives students and analysts a replicable protocol for reading fishbone satellite images.",
+      "keywords": [
+        "fishbone deforestation",
+        "satellite image",
+        "road spacing",
+        "lot depth",
+        "core forest",
+        "Amazonia"
+      ],
+      "code": "p5p3ytVT9tx5"
+    },
+    {
+      "slug": "mountain-summit-trap-elevational-shift-area-shrinkage-climate-velocity-geography",
+      "title": "The Summit Trap: Elevational Shift, Area Shrinkage and Climate Velocity on Mountains",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:17:00Z",
-      "published_long": "26 December 2026, 21:17 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how cover thickness and void span jointly govern cover-collapse sinkhole susceptibility in karst terrain. The method is a transparent scenario analysis comparing twelve combinations of cover thickness from 3 to 15 metres and void diameter from 2 to 8 metres, using arching load, thickness-to-span ratio and collapse volume. Results show that thin cover over wide voids is the most collapse-prone geometry, while thick cover protects against narrow voids but stores the largest consequence beneath wide ones. Groundwater decline and concentrated drainage moved marginal ground toward failure. Ratios below about 0.75 indicated collapse-prone ground, while ratios above 2.0 generally allowed effective arching for ordinary spans. Collapse volume ranged from about 9 to 754 cubic metres across the scenarios. The conclusion is that planners should map probability and consequence separately, investigate ratios between 0.75 and 1.5, and treat water management as a genuine mitigation lever.",
+      "published_at": "2026-12-26T21:36:32Z",
+      "published_long": "26 December 2026, 21:36 UTC (GMT)",
+      "abstract": "The objective of this study is to quantify the summit trap that warming creates on mountains through elevational shift, area shrinkage and climate velocity. The method is a transparent scenario analysis for a cone shaped mountain with a three thousand metre summit, using a lapse rate of 5.5 degrees per kilometre. Results show that warming of one, two and three degrees requires upslope shifts of about 182, 364 and 545 metres. A species band beginning at 2200 metres retains about sixty percent of its area after one degree and only ten percent after three degrees. A band beginning at 2700 metres retains about sixteen percent after one degree and disappears after two degrees. Climate velocity reaches about fifty-five vertical metres per decade at three tenths of a degree warming per decade. The conclusion is that summit species face a geometric trap, because mountains narrow as suitable climate climbs. This novel calculation offers an original contribution for ranking mountains by the speed at which their summit habitat vanishes.",
       "keywords": [
-        "cover-collapse sinkhole",
-        "karst",
-        "soil arching",
-        "thickness-to-span ratio",
-        "groundwater decline",
-        "geohazard screening"
+        "summit trap",
+        "elevational shift",
+        "area shrinkage",
+        "climate velocity",
+        "mountain geography",
+        "species range"
       ],
-      "code": "xDZQmizZjvDl"
+      "code": "MUOWYvOjLaB2"
     },
     {
-      "slug": "supraglacial-lake-volume-hydrofracture-crack-storage-ice-thickness-geography",
-      "title": "When a Supraglacial Lake Can Split the Ice: Lake Volume, Crack Storage and Ice Thickness",
+      "slug": "street-canyon-aspect-ratio-ventilation-pollutant-residence-sky-view-geography",
+      "title": "How Street Canyon Aspect Ratio Governs Ventilation, Pollutant Residence and Sky View",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "research",
@@ -31,57 +52,73 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T21:37:28Z",
       "published_long": "26 December 2026, 21:37 UTC (GMT)",
-      "abstract": "The objective of this study is to determine when a supraglacial lake can split the ice beneath it. The method is a transparent scenario analysis that compares lake volume with crack storage across ice thickness, crack length and mean crack aperture. Results show that a filled crack is driven downward by a pressure advantage of about nine percent, because water is denser than ice. That advantage grows with ice thickness, reaching roughly 0.81 megapascals at one thousand metres. Yet thickness also raises the volume needed to keep the crack full during propagation. A lake of one million cubic metres can fill a one kilometre crack through one thousand metres of ice at one metre mean aperture. The same lake fills only one third of the storage demanded by fifteen hundred metres of ice at two metres aperture. Small shallow lakes therefore tend to stall, leak sideways or refreeze, while large deep lakes can drain rapidly to the bed. The conclusion is that drainage forecasts should report a volume ratio, not lake area alone. This novel ratio offers an original contribution for screening lakes that threaten ice shelves and outlet glaciers.",
+      "abstract": "The objective of this study is to explain how street canyon aspect ratio governs ventilation, pollutant residence and sky view in a built-up street. The method is a transparent scenario analysis for a twenty metre building height, varying street width so that aspect ratio spans 0.3 to 3.0. Results show that exchange velocity falls from about 0.89 to 0.20 metres per second across that range under a three metre per second roof wind. Pollutant residence time rises from roughly twenty-two seconds to ninety-nine seconds. Sky view factor at street centre falls from 0.86 to 0.16, so deep canyons trap both air and radiant heat. Steady concentration in the scenario rises more than fortyfold, because narrower streets combine weaker exchange with smaller flushing width. The conclusion is that aspect ratio should be treated as an air quality variable, not only as an urban design preference. This novel synthesis offers an original contribution by linking ventilation, residence, concentration and sky view in one auditable calculation.",
       "keywords": [
-        "supraglacial lake",
-        "hydrofracture",
-        "ice thickness",
-        "crack storage",
-        "lake drainage",
-        "Greenland ice sheet"
+        "street canyon",
+        "aspect ratio",
+        "ventilation",
+        "pollutant residence",
+        "sky view factor",
+        "urban air quality"
       ],
-      "code": "3gbcIP95ZEgO"
+      "code": "SxiN3QdxdU3o"
+    },
+    {
+      "slug": "volcanic-ash-roof-load-rainfall-retention-pitch-span-geography",
+      "title": "Rainfall Retention, Roof Pitch and Span in Volcanic Ash Collapse Risk",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:51:08Z",
+      "published_long": "26 December 2026, 21:51 UTC (GMT)",
+      "abstract": "Volcanic ash thickness alone is a poor guide to roof collapse risk because density, rainfall retention, roof pitch, and span transform a mapped deposit into very different structural loads. The objective of this study is to quantify those interactions for district-level screening in volcanic settlements. The method crosses ash thickness, dry density, storm rainfall, retention efficiency, pitch, span, and four roof resistance classes in 1,152 scenarios. Retained mass is converted into pressure, a bending-demand index, and lognormal fragility probabilities. Results show that rainfall is most decisive at intermediate thickness, where retained water raises load by about one fifth and moves weak and ordinary roofs across action thresholds. Dense wet ash can load a roof as heavily as a much thicker light deposit, pitch protects only when sliding and drainage are safe, and doubling span quadruples bending demand. Evidence also indicates that clearing before rain prevents more damage than equal effort after saturation. The conclusion is that warnings should use load-based triggers combining ash mass, forecast rain, pitch, span, occupancy, and building class rather than thickness alone.",
+      "keywords": [
+        "volcanic ash",
+        "roof collapse",
+        "rainfall retention",
+        "fragility",
+        "hazard geography"
+      ],
+      "code": "NTunJs3q4MPf"
     }
   ],
   "rejected": [
     {
-      "file": "carbon-offsets-amur-basin-relocation-pilots.json",
+      "file": "geography-agriculture-density-museums-comparison-and-synthesis-236.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "repeated series theme: title starts with 'agriculture and' like 2 already published in this discipline ['geography-agriculture-migration-university-classrooms-evidence-and-practice-4', 'geography-agriculture-landscape-vocational-training-theory-and-application-91']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carbon-offsets-amur-basin-relocation-pilots | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-agriculture-density-museums-comparison-and-synthesis-236 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'agriculture and' like 2 already published in this discipline ['geography-agriculture-migration-university-classrooms-evidence-and-practice-4', 'geography-agriculture-landscape-vocational-training-theory-and-application-91']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "carbon-offsets-borneo-island-mechanisation-markets.json",
+      "file": "geography-industry-density-family-learning-comparison-and-synthesis-237.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carbon-offsets-borneo-island-mechanisation-markets | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-industry-density-family-learning-comparison-and-synthesis-237 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "drip-emitter-spacing-wetting-bulb-overlap-soil-texture-uniformity-geography.json",
+      "file": "geography-transport-density-science-fairs-comparison-and-synthesis-238.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: drip-emitter-spacing-wetting-bulb-overlap-soil-texture-uniformity-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "friendship-bridge-dawn-vendor-crossing-time-margin-queue-audit-geography.json",
-      "reasons": [
-        "placeholder 'lorem' in output (page/JSON, article.tex); replace with real content"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: friendship-bridge-dawn-vendor-crossing-time-margin-queue-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. placeholder 'lorem' in output (page/JSON, article.tex); replace with real content\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-transport-density-science-fairs-comparison-and-synthesis-238 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 273895,
+  "batch_inbox_bytes": 321820,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xDZQmizZjvDl",
-    "Dragonfly-3gbcIP95ZEgO"
+    "Dragonfly-p5p3ytVT9tx5",
+    "Dragonfly-MUOWYvOjLaB2",
+    "Dragonfly-SxiN3QdxdU3o",
+    "Dragonfly-NTunJs3q4MPf"
   ]
 }
