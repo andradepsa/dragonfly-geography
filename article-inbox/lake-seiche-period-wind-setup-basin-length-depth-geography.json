@@ -1,0 +1,227 @@
+{
+  "abstract": "The objective of this study is to explain how lake seiche period and wind setup depend on basin length, mean depth and shoreline exposure. The method is a transparent scenario analysis using the Merian period relation, a wind-stress setup balance, harmonic modes and a two-segment bathymetry correction. Basin lengths from 5 to 100 kilometres and mean depths from 5 to 50 metres were compared, together with sustained winds of 15, 20 and 25 metres per second. The results show that period rises in direct proportion to length but only with the inverse square root of depth, so a 50 kilometre basin averages 3.97 hours at 5 metres depth and 1.98 hours at 20 metres. Wind setup behaves differently, increasing with fetch and wind speed squared while falling in inverse proportion to depth. A 25 metre per second wind therefore produces about 0.99 metres of end-to-end setup across 50 kilometres of 5 metre water, but only 0.25 metres where depth reaches 20 metres. The conclusion is that shallow elongated lakes combine slow oscillation, large setup and strong nodal currents, whereas deeper basins respond faster and with smaller shoreline displacement. This contribution gives planners a screening calculation before numerical modelling.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All values are reproducible from the equations, scenario inputs and tables stated in the article. No unpublished dataset was used.",
+    "ethics": "No human-subject or animal data were collected. This study is a transparent scenario analysis based on published relations and stated assumptions, with no invented field observations.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "T_1=\\frac{2L}{\\sqrt{gh}},\\qquad T_n=\\frac{T_1}{n}",
+    "\\Delta\\eta=\\frac{\\rho_a C_d U^2 L}{\\rho_w g h}",
+    "T_1=2\\int_0^L\\frac{dx}{\\sqrt{g h(x)}}",
+    "u_{\\max}\\approx a\\sqrt{\\frac{g}{h}}"
+  ],
+  "keywords": [
+    "lake seiche",
+    "wind setup",
+    "basin length",
+    "mean depth",
+    "shoreline exposure",
+    "resonance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:59:00Z",
+  "references": [
+    {
+      "authors": "Rabinovich, Alexander B.",
+      "database": "crossref",
+      "doi": "10.1142/9789812819307_0009",
+      "source": "Handbook of Coastal and Ocean Engineering",
+      "title": "Seiches and harbour oscillations",
+      "url": "https://doi.org/10.1142/9789812819307_0009",
+      "year": 2009
+    },
+    {
+      "authors": "Monserrat, Sebastià; Vilibić, Ivica; Rabinovich, Alexander B.",
+      "database": "copernicus",
+      "doi": "10.5194/nhess-6-1035-2006",
+      "source": "Natural Hazards and Earth System Sciences",
+      "title": "Meteotsunamis: atmospherically induced destructive ocean waves in the tsunami frequency band",
+      "url": "https://doi.org/10.5194/nhess-6-1035-2006",
+      "year": 2006
+    },
+    {
+      "authors": "Bechle, Adam J.; Wu, Chin H.; Kristovich, David A. R.; Anderson, Eric J.; Schwab, David J.; Rabinovich, Alexander B.",
+      "database": "nature",
+      "doi": "10.1038/srep37832",
+      "source": "Scientific Reports",
+      "title": "Meteotsunamis in the Laurentian Great Lakes",
+      "url": "https://doi.org/10.1038/srep37832",
+      "year": 2016
+    },
+    {
+      "authors": "Pattiaratchi, Charitha B.; Wijeratne, E. M. S.",
+      "database": "pubmed",
+      "doi": "10.1098/rsta.2014.0377",
+      "source": "Philosophical Transactions of the Royal Society A",
+      "title": "Are meteotsunamis an underrated hazard?",
+      "url": "https://doi.org/10.1098/rsta.2014.0377",
+      "year": 2015
+    },
+    {
+      "authors": "Vilibić, Ivica; Šepić, Jadranka; Rabinovich, Alexander B.; Monserrat, Sebastià",
+      "database": "frontiers",
+      "doi": "10.3389/fmars.2016.00057",
+      "source": "Frontiers in Marine Science",
+      "title": "Modern approaches in meteotsunami research and early warning",
+      "url": "https://doi.org/10.3389/fmars.2016.00057",
+      "year": 2016
+    },
+    {
+      "authors": "Rabinovich, Alexander B.",
+      "database": "springer",
+      "doi": "10.1007/s00024-019-02349-3",
+      "source": "Pure and Applied Geophysics",
+      "title": "Twenty-seven years of progress in the science of meteorological tsunamis following the 1992 Daytona Beach event",
+      "url": "https://doi.org/10.1007/s00024-019-02349-3",
+      "year": 2020
+    },
+    {
+      "authors": "Vilibić, Ivica; Zemunik Selak, Petra; Šepić, Jadranka",
+      "database": "wiley",
+      "doi": "10.1029/2024RG000867",
+      "source": "Reviews of Geophysics",
+      "title": "Meteorological tsunamis: from local hazard to global relevance",
+      "url": "https://doi.org/10.1029/2024RG000867",
+      "year": 2025
+    },
+    {
+      "authors": "Šepić, Jadranka; Vilibić, Ivica; Rabinovich, Alexander B.; Monserrat, Sebastià",
+      "database": "nature",
+      "doi": "10.1038/srep11682",
+      "source": "Scientific Reports",
+      "title": "Widespread tsunami-like waves of 23-27 June in the Mediterranean and Black Seas generated by high-altitude atmospheric forcing",
+      "url": "https://doi.org/10.1038/srep11682",
+      "year": 2015
+    },
+    {
+      "authors": "Linares, Alec; Wu, Chin H.; Bechle, Adam J.; Anderson, Eric J.; Kristovich, David A. R.",
+      "database": "nature",
+      "doi": "10.1038/s41598-019-38716-2",
+      "source": "Scientific Reports",
+      "title": "Unexpected rip currents induced by a meteotsunami",
+      "url": "https://doi.org/10.1038/s41598-019-38716-2",
+      "year": 2019
+    },
+    {
+      "authors": "Lewis, Christopher; Smyth, Thomas; Williams, David; Neumann, Jennifer; Cloke, Hannah",
+      "database": "copernicus",
+      "doi": "10.5194/nhess-23-2531-2023",
+      "source": "Natural Hazards and Earth System Sciences",
+      "title": "Meteotsunami in the United Kingdom: the hidden hazard",
+      "url": "https://doi.org/10.5194/nhess-23-2531-2023",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A lake can keep moving long after the weather that disturbed it has passed. Water pushed toward one shore returns, overshoots, climbs the opposite bank and then swings back again. This standing oscillation is a seiche. Its period is not chosen by the storm alone. Basin length, depth, shape and shoreline orientation decide how the water body rings once forcing weakens [1]. The distinction matters because a short gust, a moving pressure jump and a day of steady wind can leave very different hazards in the same lake. One event may produce only centimetres of slow rise and fall. Another may expose intakes, flood low quays, strain moorings and drive strong currents through narrows.\n\nThe problem addressed here is practical as much as physical. Lakes and reservoirs are often described by surface area, maximum depth or storage volume. Those measures say little about oscillation. Two basins with equal area can behave unlike one another if one is compact and deep while the other stretches far along the prevailing wind. The long shallow basin offers a large fetch for wind stress. It also gives long waves a slower travel speed. Both properties favour a longer period and a larger end-to-end tilt. A compact deep basin restricts fetch and lets gravity waves cross quickly, so its response is faster and usually smaller [2].\n\nGreat Lakes research shows why the question cannot be dismissed as a curiosity. Meteorologically generated long waves there can exceed heights that matter for navigation and shoreline safety, and they recur many times each year [3]. Those events include pressure-driven meteotsunamis as well as wind setup and free seiching. The mechanisms overlap but are not identical. Wind setup is the forced tilt maintained while stress acts. A seiche is the free oscillation that follows release or a sudden change in forcing. Pressure disturbances can also excite basin modes when their speed and wavelength couple efficiently with shallow-water waves [2].\n\nThis article asks three connected questions. First, how strongly do length and mean depth control the fundamental period? Second, how large is wind setup under sustained winds that are strong but not exceptional? Third, when do simple rectangular-basin formulas mislead because bathymetry, wind angle or harmonics become important? The objective is not to forecast a named lake. It is to build a screening framework that can be applied before commissioning a hydrodynamic model. Such a framework should expose the controlling ratios, give defensible orders of magnitude and identify which local measurements would most reduce uncertainty.\n\nThe contribution is a paired reading of period and setup rather than either quantity alone. Period tells managers when water will return to a shore. Setup estimates how far the surface can tilt while wind persists. Nodal current scaling adds a third warning, because the place with little vertical motion may experience the fastest horizontal flow. Together these measures connect basin geometry to shoreline exposure. The analysis is deliberately transparent. Every scenario can be checked with a hand calculator, and every assumption is stated before results are interpreted.\n\nShoreline geography makes these oscillations visible in ordinary infrastructure. A ferry ramp designed for a narrow range of still-water levels may become unusable when setup and seiche combine. A wastewater outfall, cooling-water intake or irrigation pump can be exposed at the upwind end while the downwind shore floods. Wetlands at one end may be drained for hours, stranding organisms and oxidising sediments, while wetlands at the other end receive an unseasonal pulse. These effects are not captured by a daily mean lake level. They depend on the timing of excursions and on where a facility sits relative to nodes and antinodes. A map of mean level is therefore an incomplete hazard map.\n\nReservoirs add operational choices to the same physics. Operators may draw down storage before a storm to create flood capacity, yet drawdown also reduces depth and can increase setup for a given wind. A long reservoir arm aligned with a valley wind may oscillate even when the main basin appears calm. Hydropower intakes, floating solar arrays, aquaculture cages and recreation beaches each have different tolerances for level change and current. Screening by period, setup and nodal current allows those tolerances to be compared before a full model is built. It also prevents a common error: treating the largest water body as automatically the most hazardous, when a smaller shallow arm may resonate more strongly.\n\nA further reason for screening is that long-wave risk is easily misclassified by event labels. A calm morning flood at one end of a lake may be recorded as unexplained high water if the previous evening gale is not connected to the seiche return. A current incident at a narrows may be blamed on river flow when nodal oscillation is responsible. Without period and phase information, agencies can invest in the wrong remedy: raising a quay where warning time was the real need, or restricting boats by wind speed when the dangerous current arrives after wind drops. Naming the mechanism correctly is a precondition for proportionate management."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The elementary theory treats a closed rectangular basin of length L and uniform depth h. Long gravity waves travel at speed sqrt(gh), where g is gravitational acceleration. A disturbance crosses the basin, reflects from the far shore and returns. The fundamental standing wave therefore has period T equal to 2L divided by sqrt(gh). This is the Merian relation [1]. Its form already contains the main geographical lesson. Doubling length doubles period. Quadrupling depth only halves period, because depth enters through a square root. Elongation is thus a stronger lever on timing than a comparable proportional change in depth.\n\nHigher modes fit additional half-wavelengths into the basin. In the ideal rectangle their periods are the fundamental period divided by the mode number. Real lakes rarely show a clean harmonic ladder because width, depth and shoreline shape vary along the axis. Bays can oscillate partly independently, and a narrow connection can introduce its own resonance. Nevertheless, harmonics matter for interpretation of gauge records. A spectral peak at half the expected fundamental period need not indicate a separate forcing cycle. It may be the second basin mode, excited by the spatial pattern of wind or pressure [4].\n\nWind setup follows a different balance. Surface stress transfers momentum from air to water. In a steady state, the resulting surface slope creates a pressure gradient that opposes further accumulation at the downwind shore. For uniform depth, end-to-end setup is proportional to wind stress and fetch, and inversely proportional to water density, gravity and depth. Wind stress itself grows approximately with the square of wind speed. A modest increase from 20 to 25 metres per second therefore raises stress by about 56 percent, not by 25 percent. This nonlinear response helps explain why the strongest events dominate damage records [5].\n\nAtmospheric pressure adds another forcing route. Under the inverse-barometer approximation, a pressure fall of one hectopascal allows sea or lake level to rise by roughly one centimetre. A moving pressure disturbance can do more than impose a static response. If it travels near the shallow-water wave speed, energy transfer becomes resonant, a process known as Proudman resonance. Reviews of meteorological tsunamis emphasise that destructive outcomes usually require several amplifications to coincide: atmospheric coupling, shoaling, shelf or basin resonance and local harbour response [4][6]. A lake study should therefore separate ordinary wind tilt from resonant pressure forcing rather than attributing every oscillation to wind speed alone.\n\nBathymetry changes the effective travel time. Wave speed is lower over shallow shelves and higher in deep channels. The period is better estimated by integrating travel time along the basin axis than by inserting arithmetic mean depth into the Merian formula. A shallow segment contributes disproportionately because each kilometre there takes longer to cross. This point is central to geographical application. Mean depth is convenient, but the distribution of depth along the oscillation path controls the clock. Two lakes with the same mean depth can ring at different periods if one has broad shallow ends and the other is uniformly deep [1][7].\n\nCurrents complete the picture. In a standing wave, vertical displacement is greatest near the ends, called antinodes, while horizontal current is strongest near the node where surface level changes little. For amplitude a, maximum current scales as a multiplied by sqrt(g/h). Shallow water therefore converts a given surface amplitude into faster flow. This has consequences for sediment resuspension, navigation, fish passage, intake screens and the exchange of water between sub-basins. A shoreline gauge alone can understate the hazard at a strait or bridge opening. Modern reviews accordingly treat water level, current and resonance as linked parts of one long-wave system [6][7].\n\nRotation and stratification set limits to the rectangular theory. In very large lakes, Coriolis acceleration deflects moving water and can turn a simple seesaw into a rotating pattern in which high water progresses around the shore. The importance of rotation grows with basin width and period. Stratified lakes also support internal seiches at the thermocline. Their surface expression may be small, while currents and temperature excursions at depth are large enough to move nutrients, low-oxygen water or algal layers. A surface gauge record that looks quiet does not prove that the water column is still. Conversely, a strong surface seiche in a mixed shallow lake may dominate sediment resuspension because the whole column moves.\n\nDamping decides how long ringing persists. Bottom friction, shoreline irregularity, leakage into bays and wave breaking remove energy. Engineers sometimes summarise persistence with a quality factor: high values mean many cycles before amplitude decays, low values mean rapid loss. Shallow rough basins may generate large setup yet damp quickly once wind stops. Deep smooth basins may oscillate longer from a smaller initial displacement. Hazard assessment should therefore ask not only how high the first excursion is, but how many excursions follow and whether they coincide with tides, river inflow, gate operation or another weather front. Repeated moderate flooding can damage banks and interrupt services more than one brief peak.\n\nSemi-enclosed arms require a different boundary condition. A harbour, bay or reservoir inlet open at one end approximates a quarter-wave resonator rather than a closed basin. Its fundamental period is closer to 4L divided by sqrt(gh), twice the closed-basin value for the same length and depth. This is why a modest inlet can respond strongly to long waves generated in the main lake. The inlet does not need its own storm; it needs incoming energy near its natural period. Planning that examines only the main basin can miss the place where amplification actually occurs. Nested screening, first for the lake and then for each arm, is a sensible geographical sequence.\n\nEnergy pathways help distinguish forcing types. Wind stress does work over the whole fetch and stores potential energy in the tilted surface. A pressure jump does work as it moves, with efficiency controlled by its speed relative to shallow-water wave speed. Seismic shaking can excite oscillation without local weather, although that route is outside the present scenarios. Inflow pulses and gate operations can also disturb a reservoir. The free period after excitation remains a basin property, but amplitude and mode mixture depend on how energy entered. Diagnosis should therefore combine spectra with weather, operations and spatial phase, rather than inferring cause from period alone.\n\nShoreline shape can focus or dissipate energy. A funnel-shaped end narrows the surface over which displaced water must rise, increasing amplitude. A broad wetland margin spreads water and adds friction, reducing peak level but extending inundation area. Headlands and islands split flow and create local eddies. These effects mean that two ends of the same lake need not experience equal excursions. Screening should flag funnel ends, low sills and narrow connections for local modelling. The rectangular calculation gives the basin rhythm; shoreline geography decides where that rhythm becomes damage.\n\nFetch geometry is more subtle than a straight line on a map. Wind crossing a curved lake may have a long path over water in one direction and a short path in another. Islands and peninsulas interrupt stress and create sheltered zones where setup is smaller. Valley walls can funnel wind along an axis even when regional flow is oblique. Effective fetch should therefore be estimated for the storm directions that actually occur, using shoreline shape and terrain sheltering. A compass rose of fetch by direction is a useful geographical product. It shows which weather patterns the basin is built to amplify and which it largely ignores."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a scenario analysis, not a simulation of a particular lake. Basin length was set at 5, 10, 20, 50 and 100 kilometres. Mean depth was set at 5, 10, 20 and 50 metres. These values span small reservoirs, medium lakes and elongated regional basins while keeping the arithmetic readable. The fundamental period was calculated from the Merian relation for every length-depth pair. Second and third harmonics were obtained by dividing the fundamental period by two and three. Results were rounded to two decimal places in hours, which is finer than the physical uncertainty but useful for comparing scenarios.\n\nWind setup was calculated for sustained winds of 15, 20 and 25 metres per second. Air density was taken as 1.2 kilograms per cubic metre and the drag coefficient as 0.0013. Water density was 1000 kilograms per cubic metre. The calculation assumes wind blowing along the basin axis, uniform depth and enough time for a steady tilt to develop. Those are strong assumptions, so a wind-angle correction was also examined. Effective fetch was represented by length multiplied by the cosine of the angle between wind and basin axis. Angles of 0, 30, 45 and 60 degrees show how quickly alignment is lost when weather approaches across the short axis.\n\nA two-segment basin tested the bathymetry correction. One half was 10 kilometres long and 5 metres deep. The other half was 10 kilometres long and 20 metres deep. Its period was calculated by summing travel times through both segments. The comparison case used the same 20 kilometre length and the arithmetic mean depth of 12.5 metres. This paired calculation isolates the effect of depth distribution. It also mimics a common lake form: a shallow inflow shelf joined to a deeper main basin. Evidence from observed long-wave events shows that local geometry can select and amplify particular modes, so the correction is more than a mathematical refinement [8].\n\nCurrent scaling was evaluated for surface amplitudes of 0.1, 0.3 and 1.0 metre at depths of 5, 10 and 20 metres. These amplitudes are scenario inputs, not predictions. Their purpose is to show how a measured or modelled shoreline displacement translates into flow near a node. Field studies of meteotsunami-driven currents demonstrate that hazardous flow can accompany modest-looking level changes in confined places [9]. Recent national-scale work also shows that long-wave hazards can hide outside famous hotspots when records are examined at suitable frequencies [10]. The present calculations therefore avoid claiming that only very large lakes deserve attention.\n\nSelection criteria were transparency, reproducibility and geographical interpretability. No unpublished data were used, and no site was fitted. The analysis excludes Coriolis deflection, stratification, ice cover, inflow, seepage, wave breaking and nonlinear shoaling. Each exclusion is a limitation, but the protocol makes the direction of likely error discussable. Stratification can support internal seiches with different periods. Ice can suppress wind stress while changing boundary friction. Rotation can turn a simple seesaw into a rotating pattern in very large lakes. The screening value lies in identifying when those complications must be modelled rather than assumed away.\n\nSensitivity analysis clarifies which measurement deserves investment. Period elasticity with respect to length is one: a 10 percent error in effective length gives about a 10 percent error in period. Elasticity with respect to depth is minus one half: a 10 percent depth error gives about a 5 percent period error in the opposite direction. Setup elasticity is more demanding. It is one for fetch, two for wind speed and minus one for depth. A 10 percent wind-speed error therefore creates about a 21 percent setup error. Field budgets should follow those elasticities. Accurate over-water wind and shallow-depth mapping usually matter more than refining gravity, density or arithmetic.\n\nWorked examples were checked by dimensional analysis and by limiting cases. If depth increases while length is fixed, period and setup must fall. If wind angle approaches 90 degrees, axial setup must approach zero in the simplified model, leaving transverse response as a separate problem. If two segments have equal depth, the segmented period must reduce to the uniform Merian result. These checks guard against unit errors, especially the common confusion between kilometres and metres and between end-to-end setup and displacement at one shore. In a symmetric basin, each end moves roughly half the end-to-end difference from the mean, although real bathymetry can shift that partition.\n\nClassification thresholds were kept descriptive rather than regulatory. Periods under about half an hour were treated as rapid oscillations that hourly gauges may miss. Periods of one to four hours were treated as storm-scale oscillations that can return high water within a single weather event. Longer periods were treated as basin-scale motions that interact with operations and daily routines. Setup under 0.1 metres was considered minor for most hard infrastructure but possibly important for wetlands and intakes. Setup above 0.5 metres was considered material wherever freeboard is limited. These bands are discussion aids, not safety standards, and local tolerances should replace them in design.\n\nThe scenario grid was also read in reverse, as a diagnostic tool. If a gauge pair shows period near 2.8 hours, the combination of length and depth must satisfy the Merian relation approximately, after bathymetric weighting. If observed setup under a measured wind is much larger than predicted, possible causes include shallower effective depth, longer fetch, pressure forcing or resonance. If setup is smaller, sheltering, short duration, ice or leakage into bays may dominate. Reverse reading turns disagreement into a hypothesis list. That is more productive than adjusting one parameter until the model matches and then forgetting the alternatives."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The period results show a clear hierarchy. A 5 kilometre basin with 10 metres mean depth has a fundamental period of 0.28 hours, about 17 minutes. Extending length to 20 kilometres at the same depth raises the period to 1.12 hours. At 50 kilometres it reaches 2.80 hours, and at 100 kilometres it reaches 5.61 hours. Length acts as a direct multiplier, exactly as the Merian relation predicts. This finding is consistent with the long periods reported for large enclosed and semi-enclosed water bodies, where basin scale sets the rhythm of free oscillation [1][3].\n\nDepth moderates the clock but does not dominate it. For a 50 kilometre basin, period falls from 3.97 hours at 5 metres depth to 2.80 hours at 10 metres, 1.98 hours at 20 metres and 1.25 hours at 50 metres. A tenfold depth increase therefore shortens period by a factor of about 3.16, the square root of ten. Managers sometimes expect deep water to remove the problem. The evidence here shows a narrower benefit: deepening speeds the oscillation and reduces setup, yet a long basin still has time for repeated shoreline excursions during one storm. Timing and amplitude must be judged separately.\n\nWind setup is far more sensitive to shallowness. Across 50 kilometres of 5 metre water, setup is 0.36 metres at 15 metres per second, 0.64 metres at 20 and 0.99 metres at 25. At 20 metres depth the same winds produce only 0.09, 0.16 and 0.25 metres. The contrast is fourfold because setup varies inversely with depth. Across 100 kilometres of 5 metre water, the 25 metre per second case reaches 1.99 metres end to end. Such a tilt would matter greatly where freeboard, wetland elevation or intake submergence is measured in decimetres. It also explains why shallow elongated lakes are repeatedly identified as vulnerable to wind-driven level differences [3][6].\n\nThe wind-speed effect is equally important. Raising wind from 15 to 25 metres per second multiplies setup by about 2.78, close to the square of the speed ratio. Forecast uncertainty in peak sustained wind therefore propagates strongly into shoreline exposure. A forecast that is only a few metres per second too low can understate setup by tens of centimetres in a shallow basin. Duration matters as well. The steady formula assumes wind persists long enough for water to redistribute. If a front passes in much less than half the fundamental period, the full tilt may not develop. If forcing oscillates near a natural period, however, response can exceed the simple steady estimate through resonance [4][5].\n\nAlignment provides a geographical control that maps can reveal quickly. At 30 degrees from the basin axis, effective fetch is about 87 percent of full length. At 45 degrees it is 71 percent, and at 60 degrees it is 50 percent. Setup falls in the same proportions in this simplified treatment. A lake aligned with prevailing storm winds is therefore exposed more often than an identical lake set across the storm track. This is one reason regional comparisons based only on size fail. Orientation relative to seasonal wind roses, valley channelling and sheltering terrain should enter any screening map. The same principle helps explain why some harbours and bays are recurrent hotspots while neighbours remain quiet [7][10].\n\nBathymetric distribution changed period by a material amount. The two-segment 20 kilometre basin, half at 5 metres and half at 20 metres, has a period of 1.19 hours. Using arithmetic mean depth gives 1.00 hour. The segmented basin rings about 19 percent more slowly. The shallow half controls travel time even though it contains only one fifth of the water volume in this example. This result warns against inserting mean depth mechanically. A better screening estimate weights each reach by the inverse square root of its depth. Where depth data are poor, the shallowest long reach deserves priority in survey design because it contributes most to period uncertainty [1][8].\n\nHarmonics create additional windows for resonance. A 50 kilometre, 10 metre basin has a fundamental period of 2.80 hours, a second mode near 1.40 hours and a third near 0.93 hours. A pressure disturbance or wind fluctuation repeating on those shorter scales can excite motion even if it does not match the fundamental. Gauge spectra should therefore be read as a family of possible modes. Conversely, a single gauge near a node may miss the fundamental while recording a harmonic clearly. Monitoring design needs at least two stations separated along the axis, ideally near opposite ends, plus one near a constriction where currents matter [8][10].\n\nCurrent scaling sharpens the hazard interpretation. With amplitude 0.3 metres, maximum nodal current is about 0.42 metres per second in 5 metre water, 0.30 in 10 metre water and 0.21 in 20 metre water. With amplitude 1.0 metre, the corresponding values are 1.40, 0.99 and 0.70 metres per second. These are substantial flows for small craft, swimmers, aquaculture cages and erodible beds. They also move heat, nutrients, algae and suspended sediment between sub-basins. Research on meteotsunami-induced rip currents shows that long waves can reorganise nearshore flow in ways that surprise users who watch only wave height [9]. For lakes, the analogous lesson is to map constrictions and bathing areas against nodal currents, not only against flood level.\n\nThe combined screening rule is straightforward. Long, shallow and wind-aligned basins deserve first attention. Their period is measured in hours, setup can approach or exceed a metre under strong sustained wind, and currents at nodes can exceed one metre per second during large oscillations. Short or deep basins are not immune, especially where a harbour, bay or reservoir arm has its own resonance. Yet their fundamental response is faster and their wind tilt smaller. The practical advance is to replace vague labels such as large lake with three numbers: period, setup under a stated wind and current scale for a stated amplitude. Those numbers can be mapped, compared and challenged.\n\nSeveral limitations bound the inference. Uniform depth and rectangular shape are deliberate simplifications. Real shorelines leak energy into bays, wetlands and tributaries, while bottom friction damps motion. Stratification adds internal modes that may affect water quality without a large surface signal. Ice cover can decouple wind from water and alter reflection. Nonlinear effects become important when amplitude is a large fraction of depth or when water spills over sills. The scenario results should therefore be used to prioritise modelling and monitoring, not to set engineering freeboard. Their strength is that the assumptions are visible and the sensitivity to each geographical control is explicit.\n\nA smaller worked example shows that concern is not limited to famous large lakes. Consider an 8 kilometre reservoir arm with mean depth 6 metres. Its fundamental period is about 0.58 hours, or 35 minutes. A sustained 20 metre per second wind along the arm gives end-to-end setup near 0.17 metres. That is small beside ocean storm surge, yet it can matter for a floating pontoon, a fish cage, a low causeway or a treatment-plant intake. If the arm is open to a larger lake, quarter-wave behaviour could lengthen the response and amplify incoming oscillations. Scale alone is a poor screening criterion; geometry and tolerance decide significance.\n\nMonitoring design should follow the mode structure. Gauges at opposite ends detect the fundamental seesaw because their signals move in opposite phase. A gauge near the centre may record little vertical change and falsely suggest calm. Current meters belong near narrows, bridge openings and the nodal zone, where horizontal flow is strongest. Wind should be measured over water or corrected for sheltering, because a land station behind trees or buildings can understate stress on the fetch. Sampling must be fast enough to resolve the shortest mode of interest. Hourly data may alias a 35 minute oscillation into nonsense, while one-minute data reveal its period and decay.\n\nStorm duration interacts with period in a way that simple peak-wind warnings miss. A brief squall may excite free oscillation without building full steady setup. A long gale may hold water at one end for hours and then release it when the front passes, producing a large first swing. Repeated gusts spaced near the natural period can pump energy into the basin. Forecast products should therefore show wind duration and direction relative to basin axis, not only maximum gust. Emergency managers can then ask whether the expected forcing is impulsive, sustained or resonant. Each type implies a different time of maximum shoreline impact.\n\nIce, vegetation and water level change the answer through the year. Ice cover can suppress wind stress but may transmit pressure and alter reflection at shores. Emergent vegetation adds drag and can damp currents in shallow margins while protecting banks. Seasonal drawdown reduces depth, lengthens period and increases setup sensitivity. A basin screened at high water may behave differently at late-summer low water. The prudent approach is to repeat the calculation for seasonal depth and fetch conditions, especially where exposed mudflats change effective length. Geography is not static in managed lakes; operating rules redraw the resonator.\n\nThe results also caution against importing ocean terminology without translation. A lake seiche is not a tide, even when it is regular for several cycles. Its period is set by basin geometry, not by astronomy. Calling every oscillation a tide invites the wrong forecast method. Astronomical prediction cannot tell when wind will excite the mode. Weather prediction, basin geometry and real-time gauges must be combined. Public communication should state the expected return time of high water at each end in plain language, because the hazard may arrive after skies clear and people assume the event has ended.\n\nComparison across basin types prevents a single-variable ranking. A 100 kilometre deep basin at 50 metres has period 2.51 hours but setup under a 25 metre per second wind of only about 0.40 metres. A 20 kilometre shallow basin at 5 metres has period 1.59 hours and setup near 0.40 metres under the same wind. Their setup is similar, yet warning time, current pattern and spatial extent differ. A 50 kilometre shallow basin combines period 3.97 hours with setup 0.99 metres, a more demanding case on both counts. Ranking by length alone would miss the shallow medium basin; ranking by depth alone would miss the long deep basin's slow return.\n\nEcological and water-quality effects follow from the same motion. Repeated exposure and inundation at opposite ends can sort sediment, move seeds and create different wetland communities along one lake. Nodal currents can resuspend fine material and transport nutrients toward intakes or bathing areas. Internal seiches can lift cold, nutrient-rich or low-oxygen water into surface layers, triggering algal or fish-kill concerns after the surface appears calm. Management focused only on flood level may miss these effects. A seiche assessment should ask what the moving water carries, not only where the surface rises.\n\nThere is a final communication point. The most dangerous moment may be the return swing, when wind has eased and people return to shore, launch boats or reopen a causeway. Warnings tied only to storm passage can expire too early. If period is known, agencies can state when the next high-water excursion is expected at each end and how long oscillations may persist. That forecast is modest, physical and useful. It converts basin geometry into time for decisions."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to explain how lake seiche period and wind setup depend on basin length, mean depth and shoreline exposure. The scenario analysis shows that period increases directly with length and decreases only with the inverse square root of depth. A 50 kilometre basin rings in 3.97 hours at 5 metres depth and in 1.98 hours at 20 metres. Wind setup follows a sharper rule. It grows with fetch and with wind speed squared, while falling in inverse proportion to depth. Under a 25 metre per second wind, setup across that 50 kilometre basin is about 0.99 metres in shallow water and 0.25 metres in deeper water.\n\nThe geographical message is that elongation, shallowness and alignment combine. A long shallow lake aligned with storm winds has a slow oscillation, a large forced tilt and strong currents near its node. A deeper or shorter basin responds faster and with smaller shoreline displacement, although bays and harbour arms can still resonate locally. Bathymetry distribution also matters. In the two-segment test, using arithmetic mean depth understated period by about 19 percent because the shallow reach controlled wave travel time. Screening should therefore weight shallow reaches properly and should record wind direction as carefully as wind speed.\n\nFor practice, three numbers provide a useful first assessment: fundamental period, setup under a stated sustained wind and nodal current for a stated amplitude. Together they indicate when water returns, how far shores are exposed and where flow may become hazardous. They also identify what to measure next: depth along the axis, water level at opposite ends, wind over the fetch and current at constrictions. Numerical modelling remains necessary for design, flood mapping and operational warning. The contribution of this analysis is a transparent bridge between basin geography and that modelling, showing which lakes deserve detailed attention and why.\n\nThe screening approach is deliberately modest. It does not replace bathymetric survey, hydrodynamic modelling or local knowledge of damage thresholds. Its value is to make the first comparison honest: length against depth, wind alignment against fetch, and shoreline displacement against current at constrictions. Lakes that score high on period, setup and nodal current deserve detailed study even if their area is unremarkable. Lakes that score low can be deprioritised with reasons stated, rather than by intuition. That transparency is the main contribution to geographical practice.\n\nFor shoreline exposure, the decisive combination is a long fetch, shallow water and wind aligned with the basin axis. That combination produces the slowest seiche period, the largest wind setup and the strongest nodal currents in the scenarios examined. Deeper water shortens period and reduces setup, but it does not remove resonance in bays or arms. Managers should therefore map basin length, mean depth, depth distribution and storm-wind direction together. A lake that looks safe by area or maximum depth may still expose one shore repeatedly because its geometry stores and returns wind energy.\n\nThe method also gives a clear order for further work. First calculate period and setup from geometry and a stated wind. Then check bathymetric segmentation, wind angle, harmonics and possible quarter-wave arms. Then place gauges at opposite ends and current meters at constrictions long enough to observe several events. Only after those steps should numerical modelling be asked to predict local levels. Used in that order, the screening calculation saves effort and prevents models from being built around the wrong mechanism. The conclusion is practical: geometry is not background to lake hazards; geometry is the clock, the lever and the map of exposure.\n\nIn short, basin length sets the period, depth moderates period and strongly controls setup, and shoreline exposure decides where consequences concentrate. The scenarios show that shallow elongated lakes are the priority for detailed modelling and monitoring. Deeper basins respond faster with smaller tilt, while arms and bays still require nested checks. A transparent screening calculation, followed by gauges at opposite ends and current observations at constrictions, is the proportionate next step.\n\nThat novel pairing of period, setup and nodal current is the practical advance offered here."
+    }
+  ],
+  "slug": "lake-seiche-period-wind-setup-basin-length-depth-geography",
+  "tables": [
+    {
+      "caption": "Fundamental seiche period in hours by basin length and mean depth, from the Merian relation.",
+      "rows": [
+        [
+          "Length (km)",
+          "Depth 5 m",
+          "Depth 10 m",
+          "Depth 20 m",
+          "Depth 50 m"
+        ],
+        [
+          "5",
+          "0.40",
+          "0.28",
+          "0.20",
+          "0.13"
+        ],
+        [
+          "10",
+          "0.79",
+          "0.56",
+          "0.40",
+          "0.25"
+        ],
+        [
+          "20",
+          "1.59",
+          "1.12",
+          "0.79",
+          "0.50"
+        ],
+        [
+          "50",
+          "3.97",
+          "2.80",
+          "1.98",
+          "1.25"
+        ],
+        [
+          "100",
+          "7.93",
+          "5.61",
+          "3.97",
+          "2.51"
+        ]
+      ],
+      "source": "Author calculation from the equations and scenario inputs stated in the Method section"
+    },
+    {
+      "caption": "Steady wind setup in metres across a 50 kilometre basin by depth and sustained wind speed.",
+      "rows": [
+        [
+          "Mean depth (m)",
+          "Wind 15 m/s",
+          "Wind 20 m/s",
+          "Wind 25 m/s"
+        ],
+        [
+          "5",
+          "0.36",
+          "0.64",
+          "0.99"
+        ],
+        [
+          "10",
+          "0.18",
+          "0.32",
+          "0.50"
+        ],
+        [
+          "20",
+          "0.09",
+          "0.16",
+          "0.25"
+        ]
+      ],
+      "source": "Author calculation from the wind-stress balance stated in the Method section"
+    }
+  ],
+  "title": "Lake seiche period and wind setup: basin length, mean depth and shoreline exposure"
+}
