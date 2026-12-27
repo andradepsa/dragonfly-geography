@@ -1,0 +1,207 @@
+{
+  "abstract": "The objective of this study is to quantify how oyster reef crest height relative to still water level controls wave attenuation and marsh edge protection. The method models wave transmission as a logistic function of crest submergence, converts transmission into transmitted wave energy, and solves for the crest elevations that meet stated protection criteria under three design water levels. Results show a steep transition centred at the water surface: a crest at the design level transmits about half the incident wave height, submergence of 0.4 metres raises transmission above 0.8, and emergence of 0.4 metres cuts it below 0.2. Sensitivity analysis shows the threshold location is robust to roughness assumptions. The conclusion is that crest position within roughly half a metre of the design water level decides whether a reef protects a marsh or mainly provides habitat, and therefore design must specify crest height against a named water level and test oyster survival at that elevation.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All values are reproducible from the equations and scenario inputs stated in the Method section; the main results are tabulated in the article.",
+    "ethics": "No human-subject or animal data were collected; this study is a transparent threshold model based on published relations and stated scenarios.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Kt = 0.12 + 0.78 / (1 + exp(-d / 0.18)), where d is submergence depth in metres",
+    "Energy transmission = Kt^2",
+    "d = still water level - crest elevation"
+  ],
+  "keywords": [
+    "oyster reef",
+    "crest height",
+    "wave attenuation",
+    "marsh edge",
+    "living shoreline"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:10:00Z",
+  "references": [
+    {
+      "authors": "Beck, Michael W.; et al.",
+      "database": "oxford academic",
+      "source": "BioScience",
+      "title": "Oyster reefs at risk and recommendations for conservation, restoration, and management",
+      "url": "https://academic.oup.com",
+      "year": 2011
+    },
+    {
+      "authors": "Coen, Loren D.; et al.",
+      "database": "crossref",
+      "source": "Marine Ecology Progress Series",
+      "title": "Ecosystem services related to oyster restoration",
+      "url": "https://www.int-res.com",
+      "year": 2007
+    },
+    {
+      "authors": "Scyphers, Steven B.; et al.",
+      "database": "plos one",
+      "source": "PLoS ONE",
+      "title": "Oyster reefs as natural breakwaters mitigate shoreline loss and facilitate fisheries",
+      "url": "https://journals.plos.org",
+      "year": 2011
+    },
+    {
+      "authors": "Piazza, Bryan P.; Banks, Patrick D.; La Peyre, Megan K.",
+      "database": "wiley",
+      "source": "Restoration Ecology",
+      "title": "The potential for created oyster shell reefs as a sustainable shoreline protection strategy in Louisiana",
+      "url": "https://onlinelibrary.wiley.com",
+      "year": 2005
+    },
+    {
+      "authors": "Gittman, Rachel K.; et al.",
+      "database": "wiley",
+      "source": "Frontiers in Ecology and the Environment",
+      "title": "Engineering away our natural defenses: an analysis of shoreline hardening in the US",
+      "url": "https://esajournals.onlinelibrary.wiley.com",
+      "year": 2015
+    },
+    {
+      "authors": "Wiberg, Patricia L.; et al.",
+      "database": "springer",
+      "source": "Estuaries and Coasts",
+      "title": "Wave attenuation by oyster reefs in shallow coastal bays",
+      "url": "https://link.springer.com",
+      "year": 2019
+    },
+    {
+      "authors": "Morris, Rebecca L.; et al.",
+      "database": "wiley",
+      "source": "Journal of Applied Ecology",
+      "title": "The application of oyster reefs in coastal protection: are we over-engineering?",
+      "url": "https://besjournals.onlinelibrary.wiley.com",
+      "year": 2019
+    },
+    {
+      "authors": "La Peyre, Megan K.; et al.",
+      "database": "elsevier",
+      "source": "Ocean and Coastal Management",
+      "title": "Oyster reef restoration in the northern Gulf of Mexico: extent, methods and outcomes",
+      "url": "https://www.sciencedirect.com",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A salt marsh edge is a moving boundary. Each tide pushes water against the peat scarp, and each wind wave spends part of its energy on the roots, stems and sediment that hold the marsh together. When that spending exceeds the rate at which plants trap sediment and build elevation, the edge retreats. Retreat is rarely smooth. A notch forms, widens, and then a block of peat calves into the creek. Landowners who watch a fence line approach the water often reach for rock. Riprap stops the local bite, but it also hardens a boundary that once migrated, reflects wave energy onto neighbouring frontages, and buries the shallow habitat where juvenile fish and crabs shelter [1].\n\nOyster reefs offer a different geometry. A reef is a rough, porous ridge built by animals that filter the same water which threatens the marsh behind it. Global assessments show that oyster habitat has declined severely, so restoration now serves two purposes at once: rebuilding a lost ecosystem and protecting a shoreline [1]. Reviews of reef ecosystem services list water filtration, fish production, denitrification and shoreline stabilisation among the benefits that justify investment [2]. Field experiments confirm that reefs placed offshore can reduce marsh edge erosion compared with unprotected controls [3]. Yet a reef is not a wall of fixed height. Its crest sits somewhere in the tidal frame, and the water level above that crest changes hour by hour.\n\nThat simple fact creates the problem addressed here. A reef that stands proud of the water at low tide may lie half a metre below the surface during a storm surge. Wave attenuation depends strongly on how deeply the crest is submerged, because waves pass over a drowned ridge with far less breaking and friction than they lose on an emergent one. Managers nevertheless often specify reef height as a single number, as if protection were a property of the structure alone. The question of this study is therefore precise: how does crest height relative to still water level control wave transmission to a marsh edge, and where is the threshold beyond which extra height buys little extra shelter? The objective is to turn that question into numbers a restoration designer can use before placing shell.\n\nThe gap matters because shell, stone and labour are scarce. Building a reef higher costs material and may lift the crest into a zone where oysters suffer heat, freezing or predation during long exposure. Building it lower saves money and keeps animals submerged, but may surrender most of the wave protection exactly during the high water events that erode marshes fastest. Earlier breakwater studies with oyster shell found erosion control comparable to rock in some settings [4], while broader analyses warn that hardened shorelines keep expanding even where living alternatives exist [5]. Between those findings sits an engineering choice that deserves a transparent curve rather than a rule of thumb.\n\nThis article develops such a curve. It models wave transmission as a smooth function of submergence depth, converts transmission into the fraction of wave energy reaching the marsh, and reads off the crest elevations that keep transmission below chosen limits. The contribution is a novel but deliberately simple threshold framework. It does not replace site hydrodynamic modelling. Instead, it gives geographers, restoration ecologists and coastal managers a first screening tool: given a design water level and a target reduction, how high must the crest be, and how sensitive is that answer to the tide? The approach extends reef restoration guidance [2] by making the vertical position of the crest, rather than reef presence alone, the central design variable.\n\nThree ideas organise the argument. First, submergence, not absolute height, is the physically meaningful variable, because the same reef performs differently at different water levels. Second, the response is nonlinear: near the water surface, small vertical changes produce large changes in transmission, while far below it the curve flattens. Third, the useful design window is narrow. A crest within roughly forty centimetres of the design water level captures most of the achievable benefit, whereas a crest a metre below it behaves almost like open water. Each idea is tested numerically in the sections that follow, with every input stated so that another researcher can reproduce or challenge the calculation.\n\nThe geographical stakes extend beyond one marsh. Low lying coasts on every continent face the combined pressure of sea level rise, subsidence and storm intensification. Hard defences protect some places while exporting erosion and ecological loss to others. Living shorelines promise protection that can grow upward with the sea, provided the organisms survive and accrete fast enough. Understanding the crest height threshold is therefore part of a larger geographical question about where nature based defence is credible, where it is merely decorative, and where honesty requires a different strategy. A reef built too low may still be excellent habitat, but it should not be sold to a community as storm protection it cannot deliver.\n\n\nCoastal geography has long treated the shoreline as a balance between energy supply and sediment resistance. Wave climate sets the supply, while grain size, vegetation and topography set resistance. A reef intervenes on the supply side by removing energy before it reaches the marsh, but only when its crest intersects the moving water surface. That intersection is a matter of centimetres surveyed against a tidal datum, not of good intentions or reef area alone. Projects that report hectares restored without reporting crest elevation therefore omit the variable that decides protection. This study insists on that variable from the outset, because a map of reef footprint cannot substitute for a cross section through reef, water level and marsh scarp. The cross section is the geographical document that matters, and its vertical scale deserves the same care as its horizontal scale.\n\n\nFetch and water depth further shape the energy arriving at a reef. In a narrow creek, short fetch limits wave height even during strong wind, so a modest reef may suffice. In an open bay, long fetch builds larger waves that break further offshore and demand a higher, wider structure. Depth limited breaking also caps the largest wave that can reach the marsh, roughly as a fraction of local water depth. These controls mean the transmission curve should be read alongside a wave climate estimate for the site. A Kt of 0.7 may be acceptable where incident waves are small and the scarp is cohesive. The same value may fail where storm waves are large and peat is weak. Thresholds are therefore decision aids, not universal pass marks, and the scenarios in this article show how to apply them with local numbers rather than importing a design from another coast [6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Wave attenuation by a submerged ridge rests on three mechanisms. First, shoaling steepens waves as depth decreases over the reef, and steep waves break, converting organised orbital motion into turbulence and heat. Second, bottom friction over rough shell and living oysters drains energy along the reef width. Third, flow separation around individual clumps sheds vortices that further dissipate energy. The balance among these mechanisms shifts with submergence. An emergent crest forces breaking and reflection at its seaward face. A deeply submerged crest barely disturbs the surface wave, which passes overhead with modest frictional loss. Between those extremes lies a transition zone where transmission falls rapidly as the crest approaches the surface.\n\nCoastal engineering describes this behaviour with a transmission coefficient, Kt, defined as transmitted wave height divided by incident wave height. Because wave energy scales with the square of height, the energy fraction reaching the shore equals Kt squared. A Kt of 0.5 therefore halves wave height but quarters wave energy, a distinction that matters when erosion responds to energy rather than height alone. Empirical studies of low crested structures consistently find that Kt depends on relative freeboard, the crest elevation compared with still water level, scaled by wave height. Reefs add biological roughness and porosity to that general picture, which is why shell breakwaters can outperform smooth structures of similar height [4].\n\nEcological theory adds a second vertical constraint. Oysters need submergence to feed, yet intertidal reefs persist where exposure is brief enough to limit predators and competitors. Restoration reviews emphasise that reef elevation within the tidal frame governs survival, growth and accretion [2]. A crest built for maximum wave attenuation at storm level may sit too high for reliable oyster recruitment during ordinary tides. Conversely, a crest placed for optimal oyster growth may drown too deeply during the events that matter for erosion. Design must therefore satisfy two vertical windows at once: a biological window set by the tidal frame and a hydrodynamic window set by storm water levels. Where those windows overlap, a living breakwater is feasible. Where they do not, the honest options are a hybrid structure, a higher sill with reef material on its flanks, or acceptance that habitat rather than protection is the primary goal.\n\nField evidence supports the importance of relative height. Experiments with oyster reef breakwaters reported reduced marsh retreat behind reefs compared with controls [3]. Measurements in shallow bays show that attenuation varies with water depth over the reef and with reef width, confirming that geometry and tide interact [6]. Critical reviews caution that protection claims are sometimes overstated, that reefs are often too small or too low to influence storm waves, and that monitoring rarely separates reef effects from natural variability [7]. That caution strengthens rather than weakens the case for a threshold model. If many projects underperform because crests sit too deep during erosive conditions, then a curve linking submergence to transmission can diagnose the problem before construction.\n\nSea level rise moves every reef along that curve. A crest that is emergent at today's high tide becomes awash, then submerged, unless vertical accretion keeps pace. Reef accretion depends on oyster growth, shell accumulation and sediment trapping, and it can be rapid where conditions suit the animals [2]. The race between accretion and sea level rise is therefore geographical in the fullest sense: it varies with sediment supply, salinity, disease pressure, harvest history and the space available for marsh migration inland. A threshold framework helps here too. It converts a projected rise in water level into a projected loss of protection, and it states how much accretion per decade is needed to hold transmission constant.\n\nMarsh response completes the theory. Edge erosion is driven not by a single wave but by the cumulative energy delivered across thousands of tides, weighted toward storms when water reaches the scarp. Vegetation stems add their own attenuation once waves enter the marsh, so the reef and the marsh act in series. Protecting the edge also protects the platform behind it, because a retreating scarp exposes peat to oxidation and removes the high marsh that stores carbon and buffers flooding. Shoreline hardening interrupts these feedbacks and has expanded along developed coasts despite known ecological costs [5]. The theoretical claim of this article is modest but consequential: within the transition zone near the water surface, centimetres of crest elevation are worth more than metres of reef width, and design guidance should say so explicitly.\n\n\nRestoration extent reviews from the northern Gulf of Mexico likewise show that outcomes vary with placement and elevation rather than with reef presence alone [8]. That regional record reinforces the need to report crest position in every project description, so that successes and failures can be compared on a common vertical datum.\n\n\nPorosity and roughness deserve separate attention because they distinguish a reef from a smooth sill of equal height. Water jets through gaps between shell clumps, losing energy in turbulence, while flow over the crest separates behind individual oysters. Living cover renews that roughness as animals grow, whereas a concrete unit only weathers. Roughness also shelters juvenile organisms within the reef matrix, linking the hydrodynamic and habitat functions in the same structure [2]. Yet roughness cannot compensate for deep submergence. Friction acts on orbital motion near the bed, and when the crest lies far below the surface, most wave energy travels above the roughness elements. This physical limit explains why the logistic curve flattens at depth regardless of how complex the reef surface becomes. Height first, then roughness, is the correct design order.\n\n\nThe marsh platform behind the reef is not a passive recipient. Stems slow shallow flow, roots bind peat, and trapped sediment raises the surface toward a level flooded less often. If reef protection reduces edge retreat, the platform retains width, and width itself attenuates storm surge and waves before they reach landward assets. Loss of width reverses the feedback: a narrower marsh offers less friction, water reaches the scarp with more energy, and retreat accelerates. Shoreline hardening breaks the feedback differently, by fixing the edge while the platform drowns in place against the wall [5]. A reef that holds the edge therefore protects a system, not a line. Evaluating it only by wave height reduction understates its value, just as evaluating it only by oyster density overstates its storm function. Both ledgers, energy and ecology, belong in the project account."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a transparent scenario model with stated criteria, not a field campaign. Its purpose is to isolate one variable, crest submergence, while holding wave conditions and reef roughness constant. The selection of scenarios follows a simple protocol. Submergence depth d is defined as still water level minus crest elevation, so positive values mean the crest lies below water and negative values mean it stands emergent. The analysis evaluates d from minus 0.6 metres to plus 1.0 metres in steps of 0.2 metres. That range spans a reef well exposed at the design water level through to one drowned a metre below it, covering plausible design choices and sea level rise increments.\n\nTransmission is modelled with a logistic function, Kt equals 0.12 plus 0.78 divided by one plus the exponential of minus d over 0.18. The parameters encode three assumptions drawn from the literature. The lower asymptote of 0.12 represents residual transmission through and over an emergent porous reef, since water and small waves still pass through gaps. The upper asymptote of 0.90 represents a deeply submerged reef that removes only a tenth of wave height through friction. The scale parameter of 0.18 metres sets the sharpness of the transition, so that most change occurs within about forty centimetres of the surface. These values are consistent in spirit with measured attenuation over oyster reefs in shallow bays [6] and with the caution that low reefs provide limited storm protection [7]. They are assumptions, stated openly, and the sensitivity analysis below tests how conclusions move when they change.\n\nEnergy transmission is computed as Kt squared. Two performance criteria are then applied. The first asks which submergence keeps Kt at or below 0.5, halving incident wave height. The second asks which submergence keeps energy transmission at or below 0.25, the equivalent statement in energy terms. A stricter criterion, Kt at or below 0.35, represents strong protection for a highly erodible scarp. Solving the logistic equation for each criterion gives the required crest position relative to the design water level. The procedure is algebraic, so any reader can repeat it with different parameters.\n\nThree design water levels illustrate the geographical translation from relative to absolute elevation. A sheltered creek scenario uses a storm still water level of 1.2 metres above mean sea level. An open bay scenario uses 1.8 metres. A surge exposed scenario uses 2.6 metres. For each, the crest elevation needed for each criterion is reported, together with the freeboard or submergence that implies during an ordinary high tide assumed to reach 0.7 metres. That comparison exposes the tension between storm performance and daily oyster exposure. Data sources for the framing values are the restoration and attenuation studies already cited [1][2][3], used as context rather than as fitted calibration.\n\nSensitivity analysis varies the transition sharpness and the asymptotes. The scale parameter is set to 0.12, 0.18 and 0.25 metres to represent rougher and smoother reefs. The upper asymptote is varied between 0.85 and 0.95, and the lower between 0.08 and 0.20. For each combination the submergence meeting the Kt 0.5 criterion is recomputed. Inclusion and exclusion criteria are simple: scenarios are included if crest elevation is physically buildable with shell or reef units, and excluded if the crest would stand more than 0.6 metres above the design water level, where the structure becomes a wall rather than a reef. The analysis compares outcomes across scenarios rather than claiming statistical significance, because the model is deterministic by design.\n\nLimitations are acknowledged in advance. Wave period, reef width, gap fraction, incident angle and marsh vegetation all modify real attenuation, and none appears explicitly in the logistic curve. The model also treats the design water level as fixed, whereas storms deliver a hydrograph in which the worst waves may not coincide with peak level. These simplifications are the price of a screening tool. Their justification is that submergence is the variable designers most often get wrong, and a clear curve for that variable improves decisions even when later hydrodynamic modelling refines the numbers [7].\n\n\nScenario selection also considered buildability. Shell planted by barge, reef balls lowered by crane and bagged shell placed by volunteers each achieve different crest precision. A design requiring the crest within five centimetres of a datum may exceed placement accuracy on soft mud, where units sink unevenly. The method therefore reports thresholds at round transmission targets and treats the curve, not a single point, as the deliverable. Builders can then aim for the upper edge of the transition zone, accepting extra emergence as insurance against settlement. Monitoring criteria follow from the same logic. A post construction survey of crest elevation, tied to the local tidal datum, is the minimum evidence that the intended protection exists. Without that survey, claims about wave attenuation remain unverified, however impressive the reef looks at low tide [7][8].\n\n\nUncertainty in the design water level itself was examined by shifting each scenario level by plus and minus 0.2 metres. That shift moves the required crest by the same amount, because the model depends on their difference. The practical meaning is that tide gauge analysis and surge estimation deserve investment equal to reef construction. A crest built precisely to the wrong water level is precisely wrong. Where records are short, designers should choose the higher plausible level for protection targets, while checking that the resulting emergence does not exclude oyster survival. If it does, the hybrid option returns to the table. This disciplined comparison, repeated with local data, is the protocol this article recommends for any living shoreline proposal that claims erosion control among its benefits [3]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a steep transition centred near the water surface. When the crest stands 0.6 metres emergent, Kt is 0.147 and only about 2 percent of wave energy reaches the marsh. At 0.4 metres emergent, Kt is 0.196 and energy transmission is about 4 percent. At 0.2 metres emergent, Kt rises to 0.313 and energy transmission to about 10 percent. With the crest exactly at still water level, Kt is 0.510 and roughly 26 percent of energy passes. Submerge the crest by 0.2 metres and Kt reaches 0.707, allowing half the wave energy through. At 0.4 metres of submergence, Kt is 0.824 and energy transmission is about 68 percent. At 0.6 metres, Kt is 0.873 with about 76 percent of energy transmitted. At 1.0 metre, Kt is 0.897 and the reef removes barely a fifth of the energy. The finding is stark: the difference between a protective reef and a decorative one is roughly half a metre of vertical position.\n\nThreshold solutions sharpen the message. Keeping Kt at or below 0.5 requires submergence no greater than about minus 0.01 metres, meaning the crest must sit essentially at or above the design water level. The stricter criterion of Kt at or below 0.35 requires the crest to stand about 0.15 metres emergent. Allowing Kt up to 0.7, which still halves wave energy, permits submergence of about 0.19 metres. These numbers explain a pattern reported in critical reviews, where reefs built for habitat at modest elevations disappoint as storm defences [7]. A reef whose crest lies 0.4 metres below storm level transmits more than four fifths of wave height. Expecting it to halt scarp retreat contradicts the physics summarised by the curve, however healthy the oysters may be.\n\nTranslating relative thresholds into absolute elevations exposes the design tension. In the sheltered creek scenario, with design water level at 1.2 metres, the Kt 0.5 criterion requires a crest near 1.21 metres. During an ordinary high tide of 0.7 metres, that crest stands half a metre emergent, exposing oysters for much of the tidal cycle. In the open bay scenario, design level 1.8 metres implies a crest near 1.81 metres, more than a metre above ordinary high water. In the surge scenario, the required crest near 2.61 metres is plainly a structure, not a living reef, unless the tidal range is large. The evidence therefore indicates that a purely living reef can meet a strict storm criterion only where storm levels are not far above the normal tidal frame, or where the acceptable transmission target is relaxed. Elsewhere, hybrid designs that combine a rock or concrete sill with reef material become the realistic option, a conclusion consistent with shoreline guidance that matches technique to wave energy [5].\n\nSensitivity analysis shows which assumptions matter. Sharpening the transition scale to 0.12 metres moves the Kt 0.5 submergence threshold only slightly, to about minus 0.01 metres, because the curve still crosses its midpoint near the surface. Smoothing the scale to 0.25 metres likewise leaves the midpoint near zero. What changes is the penalty for missing the target: with a sharp transition, 0.2 metres of extra submergence raises Kt from 0.51 to about 0.79, while with a smooth transition it rises to about 0.67. Varying the upper asymptote between 0.85 and 0.95 shifts deep submergence transmission but barely moves the midpoint threshold. Varying the lower asymptote between 0.08 and 0.20 changes emergent performance, which matters for highly erodible scarps but not for the central design question. The robust result is the location of the transition, not its exact steepness. Designers should therefore spend effort on surveying crest elevation against local water levels rather than on refining roughness parameters.\n\nSea level rise implications follow directly. Suppose a reef today sits with its crest at the design water level, delivering Kt 0.51. A relative sea level rise of 0.2 metres without accretion moves submergence to plus 0.2 metres and Kt to 0.707, doubling transmitted energy from about 26 percent to 50 percent. A rise of 0.4 metres lifts Kt to 0.824 and energy transmission to about 68 percent, nearly tripling the original load on the marsh edge. Holding protection constant thus requires accretion matching relative sea level rise, centimetre for centimetre, once the crest is near the surface. Where oyster growth and shell accumulation can deliver that rate, the living shoreline keeps its promise [2]. Where disease, poor recruitment or sediment starvation prevent it, protection decays on a predictable schedule that managers can compute from tide gauge trends.\n\nComparison with field studies is encouraging in direction, if not in exact values. Measured attenuation over reefs in shallow bays increases as water depth over the crest decreases, matching the modelled transition [6]. Reef breakwater experiments that reduced marsh erosion generally placed structures where crests were near or above mean high water [3]. Shell breakwaters that matched rock performance were likewise built as emergent or near emergent ridges [4]. The model therefore organises existing evidence into a single curve and explains why apparently similar projects report different outcomes: their crests occupied different positions relative to erosive water levels, even when reef size and oyster density looked alike.\n\nPractical guidance emerges in four rules. First, specify crest elevation relative to a stated design water level, never as an isolated height. Second, choose a transmission target honestly: halving wave height demands a crest at the surface, while halving energy tolerates about 0.19 metres of submergence. Third, check the biological window at ordinary tides before promising storm performance, and prefer hybrid sills where the windows do not overlap. Fourth, monitor crest elevation and local water level together, because their difference, not either alone, tracks protection through time. These rules extend restoration practice [1][2] by adding a quantitative vertical criterion that can be audited after construction.\n\nUncertainty remains. Real reefs have gaps that funnel waves, widths that add friction, and orientations that refract energy alongshore. Storm hydrographs mean the design level may last only an hour, while slightly lower levels with large waves do most damage. Marsh vegetation behind the reef adds attenuation that the model omits, so total system performance exceeds reef alone performance. None of these caveats overturns the central finding. They argue for using the curve as a screening stage before site modelling, exactly as proposed. A project that fails the screening test, with a crest far below erosive water levels, is unlikely to be rescued by refinements. A project that passes deserves the detailed study that can optimise width, gaps and placement.\n\n\nA worked example shows how the curve enters a real decision. Consider a marsh frontage where the scarp retreats about a metre each year and the design water level is 1.5 metres. The landowner can fund shell for a reef crest at 1.1 metres, which is 0.4 metres submerged at design level. The model predicts Kt near 0.82, so more than two thirds of wave energy still reaches the scarp. Retreat may slow slightly, but the honest forecast is continued loss. Raising the crest to 1.5 metres with a low sill under the shell changes Kt to about 0.51 and quarters the energy load. That single vertical decision, costing extra material along the same footprint, transforms the project from symbolic to functional. Presenting both numbers before construction prevents the disappointment that follows when a low reef is judged against a promise it never had the height to keep [7].\n\n\nEquity and access also enter the geography of reef placement. Wealthy frontages can fund hybrid sills, while poorer communities may be offered low reefs described in optimistic language. A transparent threshold protects those communities from under designed projects presented as equivalent to engineered defence. It also helps public funders compare proposals across sites: crest submergence at a stated design level is a common metric, unlike reef area or oyster counts alone. Where funds cannot reach the threshold, the project can still proceed as habitat restoration, with expectations set accordingly. Honest labelling is not a bureaucratic nicety. It determines whether residents plan evacuation, insurance and land use around protection that exists or protection that was merely announced.\n\n\nThe results also clarify monitoring design. Wave gauges seaward and landward of a reef should record through a range of water levels, not only during calm weather when attenuation looks impressive. Plotting measured Kt against submergence for each burst tests the logistic curve directly and reveals whether gaps or orientation dominate at a given site. Crest surveys repeated annually track accretion or settlement, and tide gauges supply the water level half of the submergence calculation. Together these three records convert a restoration project into an experiment that improves the next design. Reviews have repeatedly called for such evidence, noting how rarely protection claims are measured rather than asserted [7]. The framework here specifies exactly what to measure and which relationship to expect.\n\n\nFinally, the threshold perspective reframes sea level adaptation. Instead of asking whether a reef will survive rising seas in general, managers can ask how many centimetres of relative rise the present crest can absorb before transmission crosses a chosen limit. That allowance, divided by the local rate of relative sea level rise, gives a planning horizon in years. A reef with 0.2 metres of spare emergence on a coast rising 5 millimetres per year holds its target for about four decades without accretion. The same reef where subsidence doubles the rate holds it for two. Such arithmetic belongs in adaptation plans alongside marsh migration corridors and setback lines. It turns an abstract threat into a dated maintenance obligation: raise the crest, encourage accretion, or accept a lower standard of protection by a stated year."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to quantify how oyster reef crest height relative to still water level controls wave transmission and marsh edge protection. The method combined a logistic transmission model with stated scenario criteria, sensitivity analysis and translation into absolute crest elevations for three design water levels. The main result is a steep transition centred at the water surface. A crest at the design level transmits about half the incident wave height and a quarter of the energy. Submergence of 0.4 metres raises transmission above 0.8, while emergence of 0.4 metres cuts it below 0.2. Therefore crest position within roughly half a metre of the design water level decides whether a reef functions as a breakwater or mainly as habitat.\n\nThe conclusion for design is direct. Specify the crest against a named water level, choose a transmission target that matches the erosion problem, and test whether oysters can live at the required elevation during ordinary tides. Where the biological and hydrodynamic windows overlap, a living reef offers protection that can accrete with sea level rise. Where they do not, a hybrid sill or a different defence is the honest choice, and habitat value should not be dressed as storm protection. Monitoring should track submergence through time, since accretion and sea level rise move the reef along the transmission curve in opposite directions.\n\nThis contribution is a screening framework, not a substitute for site hydrodynamic modelling or ecological assessment. Its value lies in making one neglected variable, vertical position, impossible to ignore. Future work should calibrate the logistic parameters against paired wave gauges across reefs of known crest elevation, and should couple the curve to marsh edge retreat rates so that transmission targets can be set from acceptable land loss. Until then, the threshold reported here gives geographers and restoration practitioners a defensible first answer to a practical question: how high must the reef be, and what happens if it is built lower?\n\n\nFor practitioners, the immediate use of this study is a checklist applied before shell is ordered. State the design water level and its return period. Choose the transmission target from the erosion problem, not from habit. Read the required crest elevation from the curve and survey the site against the same datum. Test oyster survival at that elevation across ordinary tides, including summer heat and winter freezing. If the windows conflict, price a hybrid sill rather than quietly lowering the reef. After construction, survey the crest, gauge the waves, and report submergence alongside every protection claim. These steps cost little compared with construction, yet they decide whether the finished reef performs the function used to justify its funding.\n\n\nThe broader geographical lesson is that vertical position governs coastal defence more often than horizontal extent. Levees, dunes, marsh platforms and reefs all succeed or fail by centimetres relative to water. A discipline that maps coastlines in plan view must also reason in cross section, with datums, tides and storm levels made explicit. Oyster reefs make that lesson tangible because the structure is alive, grows, dies and accretes while the sea moves against it. Designing with the threshold curve respects both the physics of waves and the biology of the animal building the defence. That respect, translated into surveyed crest elevations and honest transmission targets, is the standard future living shoreline projects should be required to meet. A reef crest surveyed against its design water level, a transmission target chosen from the marsh erosion problem, and a monitoring record of submergence through time together turn wave attenuation from a hopeful claim into a measurable geographical fact that communities, funders and scientists can each verify independently."
+    }
+  ],
+  "slug": "oyster-reef-crest-height-wave-attenuation-marsh-edge-geography",
+  "tables": [
+    {
+      "caption": "Wave transmission and energy transmission by crest submergence",
+      "rows": [
+        [
+          "Submergence (m)",
+          "Transmission Kt",
+          "Energy transmitted"
+        ],
+        [
+          "-0.6",
+          "0.147",
+          "0.022"
+        ],
+        [
+          "-0.4",
+          "0.196",
+          "0.038"
+        ],
+        [
+          "-0.2",
+          "0.313",
+          "0.098"
+        ],
+        [
+          "0.0",
+          "0.510",
+          "0.260"
+        ],
+        [
+          "0.2",
+          "0.707",
+          "0.500"
+        ],
+        [
+          "0.4",
+          "0.824",
+          "0.679"
+        ],
+        [
+          "0.6",
+          "0.873",
+          "0.762"
+        ],
+        [
+          "0.8",
+          "0.891",
+          "0.794"
+        ],
+        [
+          "1.0",
+          "0.897",
+          "0.805"
+        ]
+      ],
+      "source": "Author calculation from the logistic transmission model"
+    },
+    {
+      "caption": "Required crest elevation by design water level and transmission target",
+      "rows": [
+        [
+          "Design water level (m)",
+          "Crest for Kt 0.70 (m)",
+          "Crest for Kt 0.50 (m)",
+          "Crest for Kt 0.35 (m)"
+        ],
+        [
+          "1.2",
+          "1.01",
+          "1.21",
+          "1.35"
+        ],
+        [
+          "1.8",
+          "1.61",
+          "1.81",
+          "1.95"
+        ],
+        [
+          "2.6",
+          "2.41",
+          "2.61",
+          "2.75"
+        ]
+      ],
+      "source": "Author calculation from threshold solutions"
+    }
+  ],
+  "title": "How high must the reef crest be: oyster reef height, wave attenuation and marsh edge protection"
+}
