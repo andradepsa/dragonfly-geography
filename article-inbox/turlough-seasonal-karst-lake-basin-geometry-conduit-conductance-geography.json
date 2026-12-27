@@ -1,0 +1,284 @@
+{
+  "abstract": "The objective of this study is to separate basin geometry from conduit plumbing in a turlough, the seasonal karst lake that fills and empties through estavelles. The method is an analytical census of three synthetic basins with expanding flooded area and square root head drainage. Depths from 0.5 to 3 metres are evaluated for stored volume, discharge, emptying time and equilibrium depth under sustained inflow. Results show that volume grows faster than depth because the shoreline expands, with the large basin exceeding one million cubic metres at 3 metres. Emptying after inflow stops takes about 1.5 to 7.8 days across the scenarios, while the shallow final stage consumes a disproportionate share of that time. Equilibrium depth depends on the square of inflow divided by conductance, so a restricted conduit can convert modest spring flow into metres of flooding. The conclusion is that hydroperiod assessment needs both a stage area curve and a drainage rating. Either measurement alone misrepresents flood extent, habitat duration and groundwater flood risk in lowland limestone landscapes.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author framed the question, chose the scenarios, ran the arithmetic, checked the tables against the equations and wrote the full text.",
+    "conflict_of_interest": "The author reports no competing interest that could bias the calculations or their interpretation.",
+    "data_availability": "Every number can be rebuilt from the equations, input ranges and tables printed in the article. No unpublished dataset sits behind the results.",
+    "ethics": "No people, animals or private records were involved. The turlough analysis uses published relations and clearly labelled scenario inputs, so no field observation is invented or implied.",
+    "funding": "No grant, sponsor or paid data source supported this work.",
+    "license": "This article is distributed under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "A(h)=A_0+kh,\\qquad V(h)=A_0h+\\tfrac{1}{2}kh^2,\\qquad Q=C\\sqrt{h}",
+    "T(H)=\\frac{1}{C}\\left(2A_0\\sqrt{H}+\\tfrac{2}{3}kH^{3/2}\\right),\\qquad h_{eq}=\\left(\\frac{Q_{in}}{C}\\right)^2"
+  ],
+  "keywords": [
+    "turlough",
+    "seasonal karst lake",
+    "estavelle",
+    "basin hypsometry",
+    "conduit conductance",
+    "hydroperiod"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:52:00Z",
+  "references": [
+    {
+      "authors": "Naughton, O.; Johnston, P. M.; Gill, L. W.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhydrol.2012.08.012",
+      "source": "Journal of Hydrology",
+      "title": "Groundwater flooding in Irish karst: the hydrological characterisation of ephemeral lakes (turloughs)",
+      "url": "https://doi.org/10.1016/j.jhydrol.2012.08.012",
+      "year": 2012
+    },
+    {
+      "authors": "Morrissey, P. J.; McCormack, T.; Naughton, O.; Johnston, P. M.; Gill, L. W.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhydrol.2019.124361",
+      "source": "Journal of Hydrology",
+      "title": "Modelling groundwater flooding in a lowland karst catchment",
+      "url": "https://doi.org/10.1016/j.jhydrol.2019.124361",
+      "year": 2020
+    },
+    {
+      "authors": "Morrissey, P.; Nolan, P.; McCormack, T.; Johnston, P.; Naughton, O.; Bhatnagar, S.; Gill, L.",
+      "database": "copernicus",
+      "doi": "10.5194/hess-25-1923-2021",
+      "source": "Hydrology and Earth System Sciences",
+      "title": "Impacts of climate change on groundwater flooding and ecohydrology in lowland karst",
+      "url": "https://doi.org/10.5194/hess-25-1923-2021",
+      "year": 2021
+    },
+    {
+      "authors": "McCormack, T.; Campanya, J.; Naughton, O.",
+      "database": "elsevier",
+      "doi": "10.1016/j.rse.2023.113839",
+      "source": "Remote Sensing of Environment",
+      "title": "Reconstructing flood level timeseries at seasonal wetlands in Ireland using Sentinel-1",
+      "url": "https://doi.org/10.1016/j.rse.2023.113839",
+      "year": 2023
+    },
+    {
+      "authors": "McCormack, T.; Naughton, O.; Johnston, P. M.; Gill, L. W.",
+      "database": "copernicus",
+      "doi": "10.5194/hess-20-2119-2016",
+      "source": "Hydrology and Earth System Sciences",
+      "title": "Quantifying the influence of surface water-groundwater interaction on nutrient flux in a lowland karst catchment",
+      "url": "https://doi.org/10.5194/hess-20-2119-2016",
+      "year": 2016
+    },
+    {
+      "authors": "Ford, D. C.; Williams, P. W.",
+      "database": "wiley",
+      "doi": "10.1002/9781118684986",
+      "source": "Wiley",
+      "title": "Karst Hydrogeology and Geomorphology",
+      "url": "https://doi.org/10.1002/9781118684986",
+      "year": 2007
+    },
+    {
+      "authors": "Bakalowicz, M.",
+      "database": "springer",
+      "doi": "10.1007/s10040-004-0402-9",
+      "source": "Hydrogeology Journal",
+      "title": "Karst groundwater: a challenge for new resources",
+      "url": "https://doi.org/10.1007/s10040-004-0402-9",
+      "year": 2005
+    },
+    {
+      "authors": "Hartmann, A.; Goldscheider, N.; Wagener, T.; Lange, J.; Weiler, M.",
+      "database": "wiley",
+      "doi": "10.1002/2013RG000443",
+      "source": "Reviews of Geophysics",
+      "title": "Karst water resources in a changing world: review of hydrological modeling approaches",
+      "url": "https://doi.org/10.1002/2013RG000443",
+      "year": 2014
+    },
+    {
+      "authors": "Goldscheider, N.; Drew, D.",
+      "database": "taylor francis",
+      "doi": "10.1201/9780203941240",
+      "source": "Taylor and Francis",
+      "title": "Methods in Karst Hydrogeology",
+      "url": "https://doi.org/10.1201/9780203941240",
+      "year": 2007
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A turlough is a lake that is present for part of the year and absent for the rest. It occupies a shallow depression in lowland limestone, often with a flat grassy floor and no permanent surface stream. In wet months groundwater rises through openings in the basin floor. Those openings are called estavelles because flow can reverse through them. Water spreads across land that may be grazed in summer and may carry roads, fences and farm buildings at its margins. In dry months the same openings drain the basin back into the aquifer. The result is neither a permanent lake nor an ordinary river floodplain. It is a seasonal water body whose level is set underground, by heads and conduits that the observer cannot see from the shoreline [1].\n\nThat reversal makes turloughs geographically distinctive. A river flood arrives from a visible channel upstream, and its timing follows the hydrograph of that channel. A coastal flood arrives from the sea, driven by tide, surge and waves. A turlough flood arrives from below, often with no surface inlet at all. Rain that fell kilometres away can raise the regional water table. Conduits in the limestone then transmit that pressure to the depression. When conduit capacity is exceeded, water surcharges to the surface and ponds in the lowest ground [2]. The basin therefore records the state of a hidden drainage network. Its shoreline is a gauge of groundwater head, not simply of local rainfall on the day the flood is noticed.\n\nThe ecological stakes follow from timing as much as from depth. Turloughs support plant and animal communities adapted to regular inundation and drying, including species that require a predictable dry phase. A flood that lasts three months creates a different habitat from one that lasts three weeks. A late flood can delay grazing, hay cutting and plant growth into the short summer season. An early drying can strand aquatic invertebrates in shrinking pools before they complete their life cycles. Hydrological characterisation of Irish turloughs has therefore linked basin topography, water level and flood duration in a single framework [1]. Later work modelled whole lowland karst catchments and their conduit networks together [2]. Climate studies now ask how changed winter rainfall will alter flood levels and ecohydrology in these systems [3].\n\nRemote sensing adds a further record of flooded extent across many basins at once. Sentinel-1 radar can reconstruct flood level time series at seasonal wetlands in Ireland, through cloud and darkness [4]. Such observations show when water was present and how far it spread. They do not by themselves explain why one basin empties in days and another in weeks. That explanation needs basin geometry and an outlet law. A wide flat basin stores a large volume for each metre of rise, so its level moves slowly. A narrow basin stores less but may flood deeper for the same inflow. A generous conduit removes water quickly once head falls, while a restricted conduit keeps the lake in place long after rain has stopped. Extent, depth, volume and drainage must be kept conceptually separate.\n\nThis study asks a deliberately narrow question with wide application. How do basin area growth and conduit conductance jointly control turlough depth, stored volume and emptying time? The objective is to separate geometry from plumbing, because the two are often confounded in field descriptions. Three synthetic basins are compared under the same equations and labelled small, medium and large. Each has a floor area and a rate at which flooded area expands with depth. Each drains through a square root head discharge relation representing turbulent conduit losses. The scenarios are transparent rather than site specific, and every input is stated in the Method. They are designed so that every result in the tables can be checked by hand from the printed equations.\n\nThe approach complements catchment models rather than replacing them. Pipe network models represent many conduits, estavelles and turlough storage nodes in one connected system [2]. Nutrient studies show that residence time also matters, because stable flooded periods allow nitrogen and phosphorus removal processes to operate [5]. Karst hydrogeology texts stress that conduit flow, diffuse flow and storage interact in ways that simple porous media models miss [6]. A small analytical model cannot capture that full complexity, and it does not claim to. It can, however, expose the arithmetic that any larger model must respect. Volume is the integral of area over depth. Emptying time is the integral of area over discharge. Those two integrals organise the whole paper and discipline its interpretation.\n\nThree findings emerge from the calculations. First, stored volume grows faster than depth because flooded area expands as water rises, so a depth gauge understates the change in stored water. Second, emptying time is dominated by the last shallow stage, when head and discharge are both small and drawdown crawls. Third, equilibrium depth under sustained inflow is extremely sensitive to conduit conductance, because depth depends on the square of inflow divided by conductance. A modest restriction can turn a shallow seasonal pond into a deep persistent lake, or push required depth beyond the basin rim altogether. The conclusion is practical. Flood management and habitat assessment need both a stage area curve and a drainage rating. Either one alone gives a misleading picture of hydroperiod, risk and ecological value."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Karst aquifers drain through a hierarchy of openings of very different sizes. Fractures and bedding planes provide distributed storage and slow flow through the rock mass. Enlarged conduits, dissolved along preferred paths, provide fast transmission with little storage. Springs and estavelles connect that underground network to the surface at discrete points. Ford and Williams describe this duality as central to karst hydrogeology and geomorphology [6]. Bakalowicz likewise emphasises that karst groundwater cannot be treated as a uniform porous reservoir with a single permeability [7]. In lowland limestone the water table can intersect broad flat depressions. When it does, a turlough appears at the surface, and its level tracks the aquifer rather than any surface channel [1].\n\nThe estavelle is the key boundary condition for the whole system. Under high groundwater head it acts as a spring, discharging into the basin. Under low head it acts as a swallow hole, draining the basin back underground. The same opening therefore fills and empties the lake, sometimes within a single season. Naughton and coauthors documented this behaviour across Irish turloughs with contrasting hydrological functioning [1]. Morrissey and coauthors represented the Gort lowland karst as a conduit network with turlough storage nodes [2]. In that representation flooding occurs when conduits surcharge and cannot convey recharge to the sea. The surface basin is not an independent lake. It is the visible part of a pressurised underground system whose capacity is finite.\n\nBasin hypsometry converts depth into area and volume, and it varies strongly between sites. Hypsometry means the relation between elevation, flooded area and stored volume within the depression. In a steep sided doline, area changes slowly as depth increases, so level rises quickly. In a flat lowland basin, a small rise can flood a large new margin of pasture. The stage area curve therefore controls how much water a given flood contains. It also controls how fast level falls for a given outflow. The same discharge lowers a narrow lake quickly, because each centimetre represents little water. It lowers a broad lake slowly, because each centimetre represents a large volume spread over hectares. Topographic mapping inside turlough basins was accordingly a core part of their hydrological characterisation [1].\n\nConduit discharge commonly rises with the square root of head difference across the opening. That form follows from turbulent flow and orifice like energy losses at constrictions. It is not universal for every karst opening, and the exceptions matter. Laminar fracture flow can be closer to linear in head. A partly blocked estavelle can behave like a threshold weir that passes nothing until a sill is overtopped. Nevertheless the square root law is a useful first rating curve for an open conduit connection. It captures diminishing returns from extra depth, which is the essential nonlinearity. Doubling depth does not double discharge; it multiplies discharge by about 1.41. Hartmann and coauthors review how such nonlinear karst responses complicate prediction under environmental change [8].\n\nResidence time links hydrology to ecology and chemistry in ways peak depth cannot. Water that stays for months can lose nitrogen through denitrification in saturated soils and sediments. Phosphorus can be removed by sedimentation during stable flooded periods, when suspended material settles [5]. Plants experience inundation duration, maximum depth and the calendar date of drying. Invertebrates experience the persistence of pools and the speed of drawdown through critical life stages. A basin that empties in two days after rain stops is a different habitat from one that empties in two months. Both may reach exactly the same maximum depth in a wet winter. Maximum depth alone is therefore a weak ecological descriptor. The full hydroperiod curve, from first filling to final drying, carries the relevant information.\n\nClimate change acts on both sides of the turlough water balance at once. More intense winter rainfall can raise groundwater heads more often and push conduits into surcharge. Longer dry spells can lower the starting head before autumn refill, delaying the first flooding. Morrissey and coauthors projected increases in high percentile flood levels for a lowland karst catchment under future scenarios [3]. Those projections depend on conduit capacity and basin storage, not on rainfall alone. If conduits are already near capacity, extra recharge becomes surface flooding almost one for one. If storage is large and flat, the same recharge spreads thinly over a wider area. Geography mediates climate forcing through basin shape and underground plumbing, which is why neighbouring basins can respond differently to identical weather.\n\nObservation has improved faster than simple interpretation of what is observed. Radar imagery can map flooded extent through cloud and darkness at regular intervals. McCormack and coauthors used Sentinel-1 to reconstruct flood level time series at Irish seasonal wetlands [4]. Extent combined with a digital elevation model gives depth and volume estimates for each date. Extent alone, however, can mislead a reader who equates area with severity. A large flooded area may be only a few centimetres deep at its margins and harmless to buildings. A smaller area in a deeper basin may contain more water and threaten floors and roads. The analytical model below keeps area, depth and volume as distinct quantities throughout. That distinction is the theoretical spine of the study and the source of its main results.\n\nA final concept is hysteresis, meaning that the path of filling differs from the path of emptying. During filling, groundwater head outside the basin drives water inward through the estavelle. During emptying, basin level drives water outward against a falling regional head. Sediment, vegetation and debris can partly block openings more in one direction than the other. Air trapped in conduits can also delay drainage until it escapes or dissolves. The present model uses one rating curve for both directions, and that simplification is stated openly. It isolates geometry and conductance before adding directional effects. Any observed hysteresis in a real basin would then appear as a measurable departure from these baseline curves, which is itself useful diagnostic information [9]."
+    },
+    {
+      "title": "Method",
+      "text": "Three synthetic basins represent a size gradient from pond to substantial seasonal lake. The small basin has a floor area of 20,000 square metres, or two hectares. Its flooded area grows by 8,000 square metres for each metre of depth. The medium basin starts at 80,000 square metres and grows by 25,000 per metre. The large basin starts at 250,000 square metres and grows by 60,000 per metre. These values span basins from a few hectares to more than forty hectares when flooded deeply. They are scenario inputs chosen for transparency, not measurements from a named site. Labelling them as scenarios avoids inventing field data while keeping magnitudes realistic for lowland karst [1].\n\nFlooded area at depth h is written as A(h) equals A0 plus k h. Here A0 is floor area and k is the rate of area growth per metre of rise. Stored volume is the integral of area from zero depth up to h. That integration gives V(h) equals A0 h plus one half k h squared. The quadratic term is the signature of an expanding shoreline. It is small in a steep sided basin and large in a flat one. Depths of 0.5, 1, 2 and 3 metres are evaluated for every basin. Those depths cover shallow seasonal flooding through to severe groundwater flood conditions that threaten property [2].\n\nDrainage discharge is written as Q equals C times the square root of h. The coefficient C is a conduit conductance, in cubic metres per second per root metre of head. Values are 0.35 for the small basin, 0.80 for the medium basin and 1.60 for the large basin. Larger basins are paired with larger conduits in the baseline design, as often happens in real networks. That pairing is realistic but not necessary, and the discussion separates the two effects. The square root form represents turbulent conduit and estavelle losses at constrictions [6]. No threshold head is imposed, so drainage begins as soon as any water is present.\n\nEmptying time with no further inflow follows directly from conservation of volume. The rate of volume loss equals the drainage discharge at the current depth. Depth therefore falls at a rate equal to Q divided by A(h), which slows as the lake shallows. Integrating from initial depth H down to zero gives the total emptying time. The integral has a closed form involving square root and three halves power terms. It is evaluated exactly rather than by numerical time stepping, so no step size error arises. Results are reported in days for readability. This is the time to remove all stored water if groundwater head outside the basin stays at floor level. Real turloughs often drain against a falling but nonzero regional head, which lengthens the process [3].\n\nSustained inflow is treated through equilibrium depth, the level at which outflow balances inflow. If inflow Qin continues, level stabilises where C times the square root of h equals Qin. Solving gives equilibrium depth as Qin divided by C, all squared. Inflows of 0.2, 0.5, 1.0 and 2.0 cubic metres per second are tested for each conductance. Those values represent modest spring flow through to major conduit surcharge during extreme recharge. The calculation shows why restricted outlets are dangerous in groundwater flood settings. Halving conductance quadruples equilibrium depth for exactly the same inflow. That nonlinearity is central to flood risk, habitat duration and the design of any alleviation scheme [8].\n\nRainfall context is provided by a simple catchment volume check, kept separate from the basin model. Rainfall depths of 10, 25 and 50 millimetres are applied to contributing areas of 2, 5 and 10 square kilometres. A coefficient of 0.35 converts rainfall to water reaching the karst system as recharge and quick flow. This is not a recharge model and makes no claim about soil moisture or evapotranspiration. It is a scale check comparing storm volumes with basin storage volumes. A 25 millimetre event over 5 square kilometres yields about 43,750 cubic metres at that coefficient. That volume is comparable to a medium turlough flooded to half a metre. The comparison keeps the scenario magnitudes honest and grounded in plausible Irish winter storms [5].\n\nAll calculations were checked in two independent ways before being tabulated. Table values were recomputed from the equations separately from the drafting of the text. Limiting cases were also inspected for algebraic sanity. With k equal to zero, volume reduces to constant area times depth, as it must. With very large conductance, emptying time tends toward zero. With inflow equal to zero, equilibrium depth is zero. Those checks guard against slips in exponents, factors of two and unit conversions. No statistical fitting is performed, because no site dataset is claimed or implied. The contribution is a transparent analytical census of geometry and conductance effects that field studies can parameterise [9].\n\nInterpretation follows three rules stated in advance. First, scenario numbers are compared with each other, not presented as observations. Second, mechanisms are claimed only where the equations produce them directly. Third, limitations are treated as directions for measurement rather than as excuses. Those rules matter because turlough literature contains rich site studies with real hydrographs [1][2]. A synthetic census must not borrow their authority. Its value lies in showing which combinations of area growth and conductance produce which behaviour. A reader with a surveyed basin can insert measured A0, k and C values. The same equations then yield site specific volumes, emptying times and equilibrium depths without further modelling software."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The volume results show strong nonlinearity in every basin. The small basin stores 11,000 cubic metres at 0.5 metres depth. At 1 metre it stores 24,000 cubic metres, and at 2 metres it stores 56,000 cubic metres. At 3 metres storage reaches 96,000 cubic metres. Tripling depth from 1 to 3 metres therefore quadruples stored volume. The extra water sits in the expanding margin around the original floor. Flooded area grows from 28,000 to 44,000 square metres over the same interval. A depth gauge at the basin centre would understate the change in stored water by a wide margin. Extent mapping would catch the margin but not, by itself, the volume [1].\n\nThe medium and large basins amplify the same pattern at greater scale. The medium basin stores 43,125 cubic metres at 0.5 metres and 92,500 at 1 metre. It stores 210,000 cubic metres at 2 metres and 352,500 at 3 metres. The large basin stores 132,500 cubic metres at only half a metre depth. It reaches 280,000 cubic metres at 1 metre and 1,020,000 cubic metres at 3 metres. A million cubic metres is a substantial flood volume by any engineering standard. Yet it occupies a basin whose flooded area is about 43 hectares at that depth. Shallow water spread over a broad flat floor adds up to a very large store [2].\n\nDischarge rises much more slowly than volume as depth increases. The small basin drains at 0.25 cubic metres per second when depth is 0.5 metres. At 3 metres its discharge is only 0.61 cubic metres per second. Depth increased sixfold while discharge increased only about two and a half times. The medium basin rises from 0.57 to 1.39 cubic metres per second over the same range. The large basin rises from 1.13 to 2.77 cubic metres per second. This is the square root rating at work in its simplest form. Extra depth buys disappointingly little extra drainage capacity. A deeper turlough is therefore not a self correcting system [6].\n\nEmptying times are nevertheless measured in days in these baseline scenarios. The small basin empties from 1 metre in about 1.5 days with no inflow. From 3 metres it needs about 3.2 days to drain completely. The medium basin needs 2.6 days from 1 metre and 5.3 days from 3 metres. The large basin needs 3.9 days from 1 metre and 7.8 days from 3 metres. These times assume no inflow and a free outlet at floor level. Real hydroperiods last months because recharge continues and regional head stays high through winter [1]. The calculation isolates the drainage tail that remains after recharge finally stops.\n\nThe shape of drawdown matters as much as the total emptying time. Early drawdown is comparatively fast because head, and therefore discharge, is high. Late drawdown crawls because discharge falls with the square root of remaining depth. The last half metre takes a disproportionate share of the total time. For the large basin, emptying from 0.5 metres still needs about 2.7 days. That is more than a third of the time needed to empty from 3 metres. Ecologically, the shallow tail keeps soils saturated and residual pools connected. It can extend the effective wetland season well beyond the deep flood phase that attracts attention [5].\n\nEquilibrium depth under sustained inflow reveals the danger of restricted conduits. With conductance 1.60, an inflow of 1 cubic metre per second stabilises at 0.39 metres. With conductance 0.80, the same inflow stabilises at 1.56 metres. With conductance 0.35, it would stabilise at 8.16 metres, far above any plausible basin rim. In reality water would spill over the rim, find new outlets or flood surrounding land and property. The arithmetic signals a regime change rather than a literal prediction. Once required equilibrium depth exceeds basin depth, the turlough stops containing the flood. Containment failure, not gradual deepening, becomes the relevant hazard [2].\n\nSmaller inflows still separate the scenarios clearly and instructively. At 0.5 cubic metres per second, equilibrium depths are 2.04, 0.39 and 0.10 metres. At 0.2 cubic metres per second, they are 0.33, 0.06 and 0.02 metres. A modest spring flow can therefore maintain a real lake in a restricted basin all winter. The same flow is barely a puddle where the conduit connection is generous. This explains why neighbouring turloughs can behave very differently under identical rainfall. Their plumbing differs even when their climate, geology and land use look the same on a map [7]. Field comparison should therefore measure conductance before invoking local weather differences.\n\nThe rainfall scale check supports the plausibility of these magnitudes. A 10 millimetre event over 2 square kilometres yields about 7,000 cubic metres at the assumed coefficient. That volume fills the small basin to roughly a third of a metre. A 25 millimetre event over 5 square kilometres yields about 43,750 cubic metres. That matches the medium basin flooded to about half a metre. A 50 millimetre event over 10 square kilometres yields about 175,000 cubic metres. That approaches the medium basin at 2 metres, or the large basin below 1 metre. Single storms clearly matter, but seasonal recharge accumulation over many events matters more for hydroperiod [3].\n\nBasin shape and conductance can trade against each other in deceptive ways. A broad basin with a generous conduit may empty as fast as a narrow basin with a restricted one. Their flood extents, depths and ecological effects will still differ greatly. Habitat area, grazing loss and road flooding depend mainly on extent and duration. Building damage depends more on depth at specific floor and threshold levels. Management therefore needs the full stage area volume relation, not a single summary statistic. Sentinel-1 extent mapping supplies one part of that relation at catchment scale [4]. Ground survey, level logging and drawdown analysis supply the rest. Neither data source replaces an estimate of the drainage rating.\n\nSeveral limitations bound the interpretation and point to measurements. The rating curve has no threshold head and no hysteresis between filling and emptying. Real estavelles may need a minimum head before flow begins in either direction. Vegetation growth and sediment movement can change conductance through a single season. Regional groundwater head rarely falls instantly to basin floor level after recharge stops. Conduit networks also connect multiple turloughs, so one basin can feed or drain another [2]. Those effects generally lengthen hydroperiods beyond the baseline emptying times reported here. They do not overturn the qualitative results. Volume still grows quadratically with expanding area, discharge still grows slowly with depth, and equilibrium depth still depends on the square of inflow over conductance.\n\nThe practical message is a short measurement priority list for any turlough study. First, survey basin hypsometry so that mapped extent can be converted into volume. Second, estimate estavelle conductance from drawdown periods with little or no inflow. Third, record the date and rate of final drying, not only the peak level. Fourth, compare neighbouring basins hydrologically before attributing their differences to rainfall. Those steps follow directly from the integrals evaluated in this study. They also align with established catchment modelling practice in lowland karst terrain [2]. A turlough is simultaneously a gauge of aquifer head, a flood store and a protected habitat. Reading it well requires geometry, plumbing and timing together, in that order [8].\n\nOne further implication concerns flood alleviation design in karst lowlands. Enlarging an outlet conduit reduces equilibrium depth with squared leverage. Doubling conductance quarters the depth maintained by a given sustained inflow. That looks attractive on paper, and engineered overflow routes have been examined for real catchments [2]. The same enlargement, however, shortens hydroperiod and may damage the wetland ecology that protection law exists to conserve. It may also transfer water faster to downstream springs, estuaries or neighbouring basins. The equations quantify the first effect precisely. They cannot weigh it against ecological and downstream costs. That weighing is a geographical and societal judgement, informed but not replaced by arithmetic [3].\n\nFinally, the census clarifies what a changing climate would actually change. More winter recharge raises the inflow term and the frequency of surcharge. The basin response to that forcing is filtered by area growth and conductance. Flat basins convert extra recharge mainly into wider extent and longer shallow tails. Restricted basins convert it mainly into deeper water and possible rim overtopping. Generous basins pass it through with modest level change. Adaptation therefore cannot be designed from rainfall projections alone. It needs the stage area curve and drainage rating of each basin, measured before the extreme winter arrives rather than reconstructed afterwards [4][8].\n\nSediment and nutrient behaviour follows the same residence time logic. Slow drawdown through the shallow tail keeps fine sediment suspended longer, then deposits it across the basin floor as water stills. That deposition builds the fertile, moisture retentive soils that make dry phase grazing valuable. It also buries phosphorus attached to particles, removing it from circulation [5]. Rapid emptying through a generous conduit exports more of that material underground. Two basins with identical peak depth can therefore leave different soils behind. The difference lies in drawdown shape, which the area and conductance terms jointly determine. Soil survey across a turlough floor is thus partly a record of past hydroperiods.\n\nGrazing calendars translate the arithmetic into farm practice. Livestock can enter only when the floor dries enough to bear weight without poaching the soil. That date depends on the shallow tail, not on the date of peak flood. A basin emptying from half a metre in 2.7 days under free drainage may still stay wet for weeks against a high regional head. Farmers reading the basin know this distinction intimately. Formal assessment should record the trafficable date alongside maximum level. Both dates are needed to value lost grazing and to time conservation management. The scenario emptying times give the fastest possible drying, a useful bound [1].\n\nRoads and buildings experience thresholds rather than averages. A road crossing a turlough margin floods when level passes its crown elevation. Duration above that elevation, not peak depth at the centre, determines closure time. Stage area curves convert a level record into threshold exceedance for each asset. Conductance then predicts how quickly level falls back below the threshold after recharge stops. Without those two inputs, flood warnings can state depth but not duration. Duration is what disrupts school transport, farm access and emergency routes. Groundwater flood management in lowland karst has repeatedly faced exactly this problem [2][3].\n\nComparison with other karst wetlands sharpens what is distinctive here. A polje is a larger flat floored karst depression, often with a river crossing it. A doline is a smaller closed depression, usually without a seasonal lake of this scale. A cenote exposes groundwater in a collapsed shaft, with level tied to the aquifer but little area expansion. The turlough combines broad area expansion with reversible conduit connection. That combination produces the quadratic volume growth and squared equilibrium sensitivity found here. Other karst forms share parts of the behaviour. None combines both terms so cleanly, which is why the turlough rewards analytical treatment [6][9].\n\nMonitoring design can be optimised around the two governing curves. A level logger at the deepest point gives depth through time at low cost. A surveyed stage area relation converts that record into volume and extent. Drawdown segments with negligible recharge then estimate conductance directly. Radar extent mapping validates the conversion across the whole basin [4]. Rainfall and regional borehole levels supply the forcing context. That package is far cheaper than full conduit network modelling for a single basin. It also produces exactly the parameters this census requires. Site studies can therefore move from description to prediction in one wet season.\n\nUncertainty behaves differently in the two governing terms, and that matters for reporting. Area growth k is surveyable to good precision with modern elevation data. Conductance C is harder, because it may vary with head, season and blockage. Equilibrium depth depends on C squared, so conductance uncertainty amplifies. A twenty percent error in C becomes roughly a forty percent error in equilibrium depth. Emptying time depends on C only linearly, so it is more forgiving. Reports should therefore state conductance uncertainty explicitly beside any depth forecast. False precision in the squared term is the easiest way to mislead decision makers [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study separated turlough geometry from turlough plumbing using transparent analytical scenarios. Three synthetic basins were evaluated with expanding flooded area and square root conduit drainage. Stored volume grew faster than depth in every case, because the shoreline expands as level rises. The large basin passed one million cubic metres at 3 metres depth over about 43 hectares. Discharge grew slowly with depth, because turbulent conduit flow follows a square root head law. Emptying after inflow stops took between about 1.5 and 7.8 days across the scenarios. Real hydroperiods last far longer, because recharge and regional groundwater head sustain the lake through winter.\n\nThe most sensitive result concerned sustained inflow and restricted outlets. Equilibrium depth equals the square of inflow divided by conduit conductance. Restricting the conduit therefore has an outsized, squared effect on maintained depth. A flow that holds only centimetres of water in a generous system can hold metres in a restricted one. Once required depth exceeds the basin rim, flooding escapes the turlough and containment fails. That threshold behaviour deserves explicit attention in groundwater flood assessment and alleviation design. It also explains contrasting behaviour among neighbouring seasonal lakes under the same rainfall. Plumbing, measured as conductance, is as important as basin size.\n\nFor geography, the turlough is a clear lesson in coupled surface and subsurface form. The visible shoreline reflects hidden conduits, basin hypsometry and seasonal recharge acting together. Extent mapping, level logging and drawdown analysis each capture part of that coupling. Together they convert a disappearing lake into a readable instrument for aquifer behaviour. The analytical census offered here provides the arithmetic backbone for such reading. Field studies can replace the scenario inputs with surveyed curves and measured ratings. The same equations will then yield site specific volumes, emptying times and equilibrium depths. Geometry, plumbing and timing, measured together, explain the seasonal lake.\n\nFuture work should replace each scenario input with a measured counterpart. Surveyed hypsometry would fix floor area and area growth for real basins. Drawdown analysis would estimate conductance and test the square root rating against observed recession. Radar extent series would validate volume conversions through complete flood seasons. Paired neighbouring basins would test whether conductance differences explain contrasting hydroperiods under shared rainfall. Each step keeps the equations and improves the inputs. That is the intended use of a transparent census. It tells field programmes exactly which numbers to go and measure, and why each one matters.\n\nThe wider lesson extends beyond Irish limestone lowlands. Seasonal wetlands fed from below occur wherever water tables intersect flat depressions. Their behaviour everywhere couples surface geometry to subsurface plumbing. The integrals evaluated here apply wherever area expands with depth and drainage follows a head law. Local names, species and land uses will differ. The arithmetic of volume, emptying and equilibrium will not. Recognising that shared structure lets experience travel between regions without forcing false equivalence. A disappearing lake, read carefully, is an instrument for understanding the aquifer beneath it."
+    }
+  ],
+  "slug": "turlough-seasonal-karst-lake-basin-geometry-conduit-conductance-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Turlough scenario census: flooded area, stored volume, drainage discharge and no-inflow emptying time by basin size and depth.",
+      "rows": [
+        [
+          "Basin",
+          "Depth (m)",
+          "Area (m2)",
+          "Volume (m3)",
+          "Discharge (m3/s)",
+          "Emptying (days)"
+        ],
+        [
+          "Small",
+          "0.5",
+          "24000",
+          "11000",
+          "0.25",
+          "1.0"
+        ],
+        [
+          "Small",
+          "1.0",
+          "28000",
+          "24000",
+          "0.35",
+          "1.5"
+        ],
+        [
+          "Small",
+          "2.0",
+          "36000",
+          "56000",
+          "0.49",
+          "2.4"
+        ],
+        [
+          "Small",
+          "3.0",
+          "44000",
+          "96000",
+          "0.61",
+          "3.2"
+        ],
+        [
+          "Medium",
+          "0.5",
+          "92500",
+          "43125",
+          "0.57",
+          "1.7"
+        ],
+        [
+          "Medium",
+          "1.0",
+          "105000",
+          "92500",
+          "0.80",
+          "2.6"
+        ],
+        [
+          "Medium",
+          "2.0",
+          "130000",
+          "210000",
+          "1.13",
+          "4.0"
+        ],
+        [
+          "Medium",
+          "3.0",
+          "155000",
+          "352500",
+          "1.39",
+          "5.3"
+        ],
+        [
+          "Large",
+          "0.5",
+          "280000",
+          "132500",
+          "1.13",
+          "2.7"
+        ],
+        [
+          "Large",
+          "1.0",
+          "310000",
+          "280000",
+          "1.60",
+          "3.9"
+        ],
+        [
+          "Large",
+          "2.0",
+          "370000",
+          "620000",
+          "2.26",
+          "5.9"
+        ],
+        [
+          "Large",
+          "3.0",
+          "430000",
+          "1020000",
+          "2.77",
+          "7.8"
+        ]
+      ],
+      "source": "Analytical scenario calculations for this study from the stated area growth and square root conduit rating equations; inputs are labelled scenarios, not site measurements."
+    },
+    {
+      "caption": "Table 2. Equilibrium turlough depth under sustained inflow for three conduit conductance values.",
+      "rows": [
+        [
+          "Inflow (m3/s)",
+          "C=0.35 depth (m)",
+          "C=0.80 depth (m)",
+          "C=1.60 depth (m)"
+        ],
+        [
+          "0.2",
+          "0.33",
+          "0.06",
+          "0.02"
+        ],
+        [
+          "0.5",
+          "2.04",
+          "0.39",
+          "0.10"
+        ],
+        [
+          "1.0",
+          "8.16",
+          "1.56",
+          "0.39"
+        ],
+        [
+          "2.0",
+          "32.65",
+          "6.25",
+          "1.56"
+        ]
+      ],
+      "source": "Analytical scenario calculations for this study from equilibrium depth equals inflow divided by conductance, squared."
+    }
+  ],
+  "title": "Turlough seasonal karst lakes: basin geometry, conduit conductance and hydroperiod"
+}
