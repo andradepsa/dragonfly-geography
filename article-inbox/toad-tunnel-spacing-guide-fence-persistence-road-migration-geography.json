@@ -1,0 +1,232 @@
+{
+  "abstract": "The objective of this study is to quantify how toad tunnel spacing and guide fence persistence control safe road crossing during seasonal amphibian migration. The method models animals arriving uniformly along a fenced road segment, walking to the nearest tunnel with an exponential giving up hazard, and then passing through the tunnel with a fixed success probability. Spacing scenarios from twenty five to three hundred metres are compared under weak, moderate and strong fence following persistence. Results show that successful crossing falls steeply as spacing widens, from about sixty three percent at fifty metres to about thirty one percent at two hundred metres under moderate persistence. Mean distance to the nearest tunnel rises from 12.5 to fifty metres across the same range. Strong persistence improves every spacing, but it cannot fully compensate for widely separated tunnels. The conclusion is that tunnel spacing is a behavioural distance, not only a construction interval. Therefore, mitigation design should place tunnels close enough for animals that hesitate, turn back or climb, maintain continuous guide fences without gaps, and monitor both tunnel use and fence end mortality rather than counting structures installed as proof of connectivity.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All probabilities are reproducible from the equations and scenario inputs stated in the Method section; spacing results are tabulated in the article.",
+    "ethics": "No human-subject or animal data were collected; this study is a transparent threshold model based on published relations and stated scenarios.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "P_reach(d) = exp(-d/L), where d is distance to the nearest tunnel and L is persistence length",
+    "P_success(S,L) = 0.85 x (2L/S) x (1 - exp(-S/(2L))), where S is tunnel spacing",
+    "Mean distance to nearest tunnel = S/4 and maximum distance = S/2 under uniform arrival"
+  ],
+  "keywords": [
+    "toad tunnels",
+    "guide fences",
+    "amphibian migration",
+    "road mitigation",
+    "tunnel spacing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:06:42Z",
+  "references": [
+    {
+      "authors": "Hels, Thomas; Buchwald, Erik",
+      "database": "elsevier",
+      "source": "Biological Conservation",
+      "title": "The effect of road kills on amphibian populations",
+      "url": "https://www.sciencedirect.com",
+      "year": 2001
+    },
+    {
+      "authors": "Fahrig, Lenore; et al.",
+      "database": "elsevier",
+      "source": "Biological Conservation",
+      "title": "Effect of road traffic on amphibian density",
+      "url": "https://www.sciencedirect.com",
+      "year": 1995
+    },
+    {
+      "authors": "Vos, Claire C.; Chardon, Jan P.",
+      "database": "wiley",
+      "source": "Journal of Applied Ecology",
+      "title": "Effects of habitat fragmentation and road density on the distribution pattern of the moor frog Rana arvalis",
+      "url": "https://besjournals.onlinelibrary.wiley.com",
+      "year": 1998
+    },
+    {
+      "authors": "Clevenger, Anthony P.; Huijser, Marcel P.",
+      "database": "federal highway administration",
+      "source": "Federal Highway Administration",
+      "title": "Wildlife Crossing Structure Handbook: Design and Evaluation in North America",
+      "url": "https://highways.dot.gov",
+      "year": 2011
+    },
+    {
+      "authors": "van der Grift, Edgar A.; et al.",
+      "database": "springer",
+      "source": "Biodiversity and Conservation",
+      "title": "Evaluating the effectiveness of road mitigation measures",
+      "url": "https://link.springer.com",
+      "year": 2013
+    },
+    {
+      "authors": "Rytwinski, Trina; et al.",
+      "database": "crossref",
+      "source": "PLOS ONE",
+      "title": "How effective is road mitigation at reducing road-kill? A meta-analysis",
+      "url": "https://journals.plos.org",
+      "year": 2016
+    },
+    {
+      "authors": "Lesbarreres, David; Fahrig, Lenore",
+      "database": "elsevier",
+      "source": "Trends in Ecology and Evolution",
+      "title": "Measures to reduce population fragmentation by roads: what has worked and how do we know?",
+      "url": "https://www.sciencedirect.com",
+      "year": 2012
+    },
+    {
+      "authors": "Seiler, Andreas; Helldin, Jan-Olof",
+      "database": "springer",
+      "source": "The Ecology of Transportation",
+      "title": "Mortality in wildlife due to transportation",
+      "url": "https://link.springer.com",
+      "year": 2006
+    },
+    {
+      "authors": "Brady, Steven P.; Richardson, Jonathan L.",
+      "database": "wiley",
+      "source": "Frontiers in Ecology and the Environment",
+      "title": "Road ecology: shifting gears toward evolutionary perspectives",
+      "url": "https://esajournals.onlinelibrary.wiley.com",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On wet spring nights, toads leave woodland, rough grassland and garden refuges and move toward breeding ponds. Where a road crosses that route, migration becomes a gauntlet. Adults that survived years of predators, drought and winter cold can be killed in seconds by traffic they neither perceive as danger nor can outrun. Road mortality is not a random tax on amphibian populations. It strikes breeding adults at the moment of reproduction, often at traditional crossing points used for generations, and it can empty a pond catchment even while habitat on both sides remains suitable [1][2].\n\nMitigation usually combines two elements. A guide fence intercepts animals before they reach the carriageway and directs them along the road edge. Tunnels beneath the road offer a safe passage to the other side. The idea is simple, but its success depends on animal behaviour at a fence line in darkness, rain and traffic noise. Some toads follow a barrier persistently. Others turn back, attempt to climb, shelter at its base or walk only a short distance before abandoning the attempt. A tunnel that exists on a map may therefore be functionally absent for an animal that meets the fence midway between two entrances [3][4].\n\nThis paper treats tunnel spacing as a behavioural geography problem. The objective is to estimate how successful crossing changes when tunnels are spaced from twenty five to three hundred metres apart, and how that relationship depends on persistence in following a fence. The question matters because tunnels are expensive, disruptive to install and often retrofitted under existing roads. Designers face pressure to space them widely. Conservationists face the opposite pressure to multiply them. A transparent model cannot settle every site, but it can show the cost of each additional metre of spacing in terms of animals that never reach an entrance.\n\nThe problem is broader than one species. Frogs, newts and salamanders also migrate between terrestrial refuges and breeding wetlands, although their movement distances, climbing ability and fence responses differ. Roads fragment those journeys across Europe and North America, and mitigation handbooks now treat small fauna passages as standard tools rather than novelties [4][5]. Yet evaluation remains uneven. A camera record of animals inside a tunnel proves use, not population rescue. A fall in carcasses may reflect fewer animals rather than safer crossing. Understanding spacing helps connect structure counts to the proportion of a migration that plausibly completes the journey [6][7].\n\nThree ideas organise the analysis. First, arrival position along a fence determines distance to the nearest tunnel, and that distance is a random variable with a simple distribution. Second, persistence can be represented as a hazard: each metre walked along the fence carries a chance of giving up, turning back or finding a gap. Third, tunnel passage itself is imperfect, because entrances may be dry, bright, steep, flooded or blocked. Combining the three ideas yields a success probability for each spacing and persistence scenario. The model is deliberately spare so that its assumptions can be challenged and replaced with field estimates.\n\nThe stakes extend beyond the crossing night. Breeding ponds function as nodes in a landscape network, and terrestrial habitat supplies feeding, shelter and overwintering sites. If a road severs the link, both sides lose value. Adults that fail to reach a pond do not breed that year. Juveniles dispersing from a pond may fail to reach safe terrestrial habitat. Gene flow declines, local extinctions become harder to reverse and apparently protected sites become islands. Mitigation that restores movement is therefore landscape repair, not merely animal welfare at a kerb [3][8].\n\nThe paper proceeds from ecological theory to a spacing model and then to design guidance. The theoretical background reviews road mortality, fragmentation, fence behaviour and evidence for mitigation effectiveness. The method defines arrival, persistence and tunnel passage assumptions. Results compare spacing scenarios and identify thresholds where success collapses. Discussion considers fence ends, maintenance, tunnel microclimate, monitoring and the choice between many small passages and fewer large ones. The conclusion argues that spacing should be set by the hesitant animal, not the most determined one, because conservation must carry the whole migration across.\n\nPublic sympathy often focuses on the visible night of migration, when volunteers with torches and buckets carry toads across tarmac. That spectacle matters, but the quieter geography around it matters more. Terrestrial refuges may lie hundreds of metres from the pond, across gardens, hedgerows, ditches and fields whose management decides whether animals arrive at the road in good condition. A tunnel scheme that saves adults at the kerb while surrounding habitat is mown, drained or built upon will still watch the population fade. Conversely, protecting refuge habitat without solving the road leaves a thriving population walking into traffic. Effective conservation joins both halves of the circuit and measures success at the pond, where breeding numbers integrate every hazard along the route [2][3].\n\nClimate and weather compress migration into fewer, more intense nights. Warm rain after cold weather can trigger mass movement that overwhelms patrols and exposes design weaknesses in a single evening. Fences must already be intact, tunnels clear and monitoring ready before that trigger, because there is no time to repair a scheme once animals are moving. Seasonal readiness is therefore part of spacing design: a tunnel blocked by leaf litter on the peak night is not a tunnel at all for the animals that needed it. Maintenance calendars should follow phenology, not office convenience [4][5].\n\nRoad design standards rarely mention amphibians, yet kerbs, gully pots and drainage channels shape their fate as surely as traffic does. A vertical kerb can trap a toad on the carriageway, a gully pot can become a pitfall and a smooth drainage channel can funnel animals away from tunnels. Mitigation that adds tunnels while leaving lethal street furniture in place solves only part of the system. Dropped kerbs at fence lines, wildlife friendly gully covers and escape ramps in drains belong in the same drawing set as tunnel spacing [4][5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Roads kill amphibians through several reinforcing mechanisms. Traffic volume determines encounter probability, vehicle speed determines whether a driver can avoid an animal and whether air turbulence alone can injure it, and road width determines exposure time for a slow crossing. Studies have shown reduced amphibian density near roads and population effects where mortality removes breeding adults faster than recruitment replaces them [1][2]. Because many amphibians are long lived and mature late, adult survival carries high demographic weight. Losing experienced breeders on migration can depress a population more than losing the same number of eggs or larvae, most of which would die naturally.\n\nFragmentation compounds direct mortality. A road is also a barrier that some animals avoid, a dry and exposed strip that desiccates skin, and a source of light, noise, salt and polluted runoff. Habitat fragmentation research shows that isolation alters distribution patterns even where patches remain physically present [3]. For pond breeding species, the relevant habitat is a circuit rather than a single site: pond, surrounding terrestrial refuge and the routes between them. Breaking any arc of the circuit degrades the whole. Mitigation must therefore restore movement, not only reduce carcasses at one hotspot.\n\nGuide fences work by converting a broad crossing front into linear movement along a barrier. Their effectiveness depends on height, material, burial, overhang and continuity. Toads are poor climbers compared with some frogs, but they can exploit gaps at gates, drains, fence ends and damaged sections. Vegetation growing through mesh can create ladders. Soil heaped against a fence can become a ramp. A fence that is ninety five percent intact may funnel animals to the five percent gap and concentrate mortality there. Maintenance is thus part of the structure, not an afterthought, and inspection after storms, mowing and vehicle strikes is essential [4][5].\n\nTunnel design shapes whether an animal that reaches an entrance will enter and emerge. Small fauna passages need natural substrate, moisture, gentle gradients and light conditions that do not present a bright or black void as a threat. Diameter matters, but so do length, openness and the alignment of entrances with fence lines. A tunnel whose mouth sits away from the fence, behind a ditch or up a steep bank asks the animal to solve a second navigation problem at the moment of decision. Handbooks emphasise embedding entrances into the fence line, keeping floors at grade and avoiding perched outlets that strand animals on the far side [4][5].\n\nEvidence for mitigation effectiveness is encouraging but heterogeneous. Meta analysis of road mitigation shows substantial reductions in road kill where fencing and crossing structures are combined, with weaker results for measures used alone [6][7]. Reviews caution that study designs vary, that fence end effects can displace mortality and that population level recovery is harder to demonstrate than structure use [7][8]. Evolutionary perspectives add another warning: roads select for animals that avoid traffic or shift timing, so behaviour itself may change under pressure [9]. Design should therefore assume a range of responses rather than a single average animal.\n\nPersistence along a fence is the behavioural link between spacing and success. An animal arriving at a barrier must choose a direction, continue past distractions and remain in the corridor until an entrance appears. Field observations show turning, backtracking and prolonged sheltering at fence bases. Hunger, desiccation risk, temperature and the urge to reach the pond all influence how far an individual will travel parallel to a road it is trying to cross. Representing persistence as a characteristic distance is a simplification, but a useful one. It converts natural history into a design parameter that can be measured with marked animals, cameras or track plates along experimental fence sections.\n\nLandscape context sets the scale at which spacing should be judged. A short road segment between a wood and a pond concentrates migration into a narrow front, so a few well placed tunnels may intercept most animals. A long road through dispersed habitat receives arrivals along kilometres of fence, and wide spacing leaves large catchments underserved. Breeding pond density, terrestrial habitat quality and alternative routes all modify the benefit of each tunnel. The same fifty metre spacing can be generous at one site and inadequate at another if arrival density or persistence differs. Geography therefore enters twice: in where animals arrive and in how far they will walk once intercepted [3][8].\n\nFinally, mitigation competes with other remedies. Temporary road closures on migration nights, traffic calming, volunteer patrols carrying animals across and creation of new ponds on the refuge side of the road can all reduce mortality. Each has limits. Closures need political consent and predictable timing. Patrols depend on labour and miss animals between visits. New ponds help only if animals adopt them and terrestrial habitat suffices. Tunnels and fences offer permanent infrastructure, but only when spacing, continuity and maintenance respect behaviour. The model below isolates spacing so that its contribution can be weighed against these alternatives rather than assumed.\n\nSex and age differences add another layer. Males often arrive at ponds earlier and remain longer, while females may arrive, spawn and leave within a shorter window. Juveniles disperse in different seasons and directions from breeding adults. A scheme tuned only to the conspicuous spring adult migration may miss autumn movements toward hibernation sites or summer dispersal of young animals. Fence and tunnel systems operate all year if maintained, which is an advantage over patrols, but only if entrances remain passable outside the headline season. Monitoring across the full annual cycle reveals uses that a single spring survey would miss [8][9].\n\nPredation and competition inside passages also deserve attention. Tunnels concentrate prey movement into predictable lines, and predators such as rats, hedgehogs or birds may learn exit points. Cover planting, varied exit habitat and avoiding a bare apron where animals emerge exposed can reduce that risk. Invasive species may use passages too, although excluding them without excluding target amphibians is rarely feasible. These second order effects rarely overturn the case for mitigation, but they shape detailing. A tunnel is a small habitat corridor, not a pipe, and should be finished with the same ecological care as a hedgerow gap or pond margin [4][7].\n\nThe wider road network sets cumulative context. One mitigated crossing cannot compensate for a landscape in which every pond is ringed by traffic and every refuge isolated. Population viability depends on the number of safe circuits remaining across a district, not on a single showcase scheme. Planners should map breeding ponds, terrestrial habitat and road severance together, then prioritise crossings that reconnect the largest or most irreplaceable circuits. Spacing standards help cost those priorities honestly. A budget that assumes two hundred metre spacing will appear to treat many sites while reconnecting few of them in behavioural terms [3][6].\n\nLight and noise may alter fence behaviour in ways persistence parameters must absorb. Headlights sweeping a verge, street lighting near entrances and vibration from heavy vehicles can cause freezing, retreat or frantic movement. A tunnel mouth lit brightly against a dark fence line may attract some animals and repel others. Site surveys at night, during actual migration conditions, reveal these effects better than daytime inspection. Design details such as shielding lights, planting cover at entrances and keeping fence lines away from the loudest traffic edge can raise effective persistence without moving a single tunnel [8][9]."
+    },
+    {
+      "title": "Method",
+      "text": "The model represents a straight fenced road segment with tunnels at regular spacing. Animals arrive at the fence at uniformly random positions between adjacent tunnels. Distance to the nearest tunnel therefore ranges from zero to half the spacing, with mean distance equal to one quarter of spacing. Uniform arrival is a neutral assumption for a long front. Where migration concentrates at a traditional crossing point, tunnels should be placed at that point rather than spaced evenly, and the model would understate success. Where habitat creates gaps in arrival, some tunnels may be little used. Uniformity is a baseline for comparing spacing, not a claim about every landscape.\n\nPersistence is modelled as an exponential survival process along the fence. An animal that must walk distance d to the nearest entrance reaches it with probability exp(-d/L), where L is a characteristic persistence length. Three values represent weak, moderate and strong fence following: twenty five, forty and seventy metres. The exponential form means each additional metre carries the same proportional risk of giving up, turning back, climbing or otherwise leaving the guided route. Real behaviour may include resting and resuming, which would raise effective persistence, or panic at traffic noise, which would lower it. The three scenarios bound that uncertainty.\n\nAveraging reach probability over uniform arrival positions gives a closed form expression. For spacing S and persistence L, mean reach probability equals (2L/S) multiplied by (1 - exp(-S/(2L))). Tunnel passage then succeeds with probability 0.85 for an animal that reaches an entrance. That factor absorbs refusal at the mouth, blockage, flooding, predation inside the passage and failure to exit on the far side. Overall success is mean reach probability multiplied by 0.85. Failure in the model does not automatically mean death. An animal may retreat to refuge habitat, try another night or cross at a fence end. The metric is successful guided crossing per arrival, a conservative measure of connectivity.\n\nSpacing scenarios are twenty five, fifty, seventy five, one hundred, one hundred fifty, two hundred and three hundred metres. For each spacing, the study reports mean distance to the nearest tunnel, maximum distance at the midpoint and overall success under the three persistence values. A reference comparison uses an unfenced crossing survival of forty five percent to illustrate when guided mitigation underperforms simply letting animals cross, although unfenced survival varies enormously with traffic and road width. That comparison is heuristic. Its purpose is to warn that a fence with tunnels too far apart can become a barrier that prevents crossings some animals would otherwise have survived [6][7].\n\nCosts are discussed in relative rather than currency terms. Halving spacing doubles the number of tunnels per kilometre, from five at two hundred metres to twenty at fifty metres and forty at twenty five metres. Construction cost, traffic management and maintenance rise accordingly, although shared fencing cost does not. The analysis therefore asks what success each doubling buys. Diminishing returns are expected, because animals arriving near a tunnel already succeed and closer spacing mainly rescues midpoint arrivals. Identifying where returns diminish helps allocate a fixed budget across sites rather than gold plating one crossing while another remains lethal.\n\nNo field data, animal handling or site survey are involved. Every number derives from the stated equations, so the tables can be reproduced exactly. Rounding is to three decimal places for probabilities and one decimal place for distances. Sensitivity is explored through persistence scenarios and the tunnel passage factor. If passage probability were 0.70 rather than 0.85, every success value would scale down by the same proportion and spacing rankings would remain unchanged. If persistence were higher, wide spacing would look less damaging. The interaction between spacing and persistence is the substantive result, not any single percentage.\n\nInterpretation follows two rules. First, design spacing should protect the moderate or weak persistence animal, because a migration includes juveniles, exhausted adults and individuals in poor condition. Second, a spacing that yields success below plausible unfenced survival demands either closer tunnels, better fences, traffic measures or a different remedy. These rules reflect the evidence that combined fencing and passages work when animals can find and use them, and fail when structures are treated as tokens [4][6]. They also keep attention on maintenance, because a gap in the fence changes arrival geometry overnight.\n\nA further scenario examines blocked tunnels. If one tunnel in a regular array becomes impassable, its catchment must be served by neighbours, so effective spacing locally doubles. Under moderate persistence, a blockage in a fifty metre array creates a one hundred metre gap and drops local success from about sixty three to about forty nine percent. In a one hundred metre array, one blockage creates a two hundred metre gap and drops success from about forty nine to about thirty one percent. Close spacing therefore buys resilience as well as average performance. Inspection frequency can be judged against that resilience: sparse arrays need faster repair because each failure is costlier.\n\nArrival concentration is handled as a qualitative adjustment. Where surveys show a narrow traditional crossing front, the uniform model is pessimistic if tunnels sit on that front and optimistic if they miss it. Designers should map arrival density with fence traps, night surveys or carcass distribution before fixing positions, then place tunnels where animals actually arrive rather than at tidy engineering intervals. Regular spacing is the right default only when arrival is genuinely dispersed. The model supplies the spacing scale; field mapping supplies the locations [4][5].\n\nResults are also expressed as tunnels per kilometre to connect biology with budgeting. Spacing of twenty five, fifty, one hundred and two hundred metres corresponds to forty, twenty, ten and five tunnels per kilometre respectively. A scheme appraisal can multiply those counts by unit costs for its road type, then compare cost against predicted success gain. That translation prevents a common appraisal error in which spacing is widened to meet a budget without stating how many animals the saving abandons."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Success declines steeply with spacing under every persistence scenario. With moderate persistence of forty metres, overall guided crossing success is about 73.0 percent at twenty five metre spacing, 63.2 percent at fifty metres, 55.2 percent at seventy five metres and 48.5 percent at one hundred metres. By one hundred fifty metres it falls to 38.4 percent, by two hundred metres to 31.2 percent and by three hundred metres to 22.1 percent. The pattern is not linear. Early widening from twenty five to fifty metres costs about ten percentage points, while widening from one hundred to two hundred metres costs about seventeen points from an already reduced base. Wide spacing does not merely help fewer animals; it abandons the midpoint catchment almost entirely.\n\nMean distance explains the decline. At fifty metre spacing, the average animal walks 12.5 metres to the nearest tunnel and the unluckiest midpoint animal walks twenty five metres. At two hundred metre spacing, mean distance is fifty metres and midpoint distance is one hundred metres. For a toad moving at night along an unfamiliar barrier, one hundred metres parallel to traffic is a substantial journey. Each metre offers chances to turn back, shelter, encounter a predator or find a fence defect. The exponential persistence assumption converts that intuition into numbers, but the qualitative lesson does not depend on exact parameter values. Distance to an entrance is exposure to failure [3][4].\n\nPersistence shifts the curve without abolishing it. Strong persistence of seventy metres raises success at one hundred metre spacing to about 60.7 percent, comparable to moderate persistence at roughly fifty five metres. At two hundred metres, strong persistence still achieves only 45.2 percent. Weak persistence of twenty five metres reduces success at fifty metres to 53.7 percent and at one hundred metres to 36.7 percent. A designer who assumes strong persistence because a few marked animals walked far will overestimate connectivity for the migration as a whole. Protecting weak followers requires closer spacing, better fence conditions or both.\n\nThe comparison with unfenced crossing is sobering. If forty five percent of animals would survive an unfenced road, then moderate persistence mitigation beats that benchmark only up to roughly one hundred ten metres spacing. Beyond that, the fence and sparse tunnels together perform worse than no barrier in the model, because animals are prevented from attempting a crossing some would survive and are instead lost along the fence. Real unfenced survival may be far lower on busy roads, making even sparse tunnels worthwhile, or higher on quiet lanes, making fencing counterproductive without close passages. Site traffic data therefore belong in the design brief beside tunnel drawings [1][6].\n\nDiminishing returns appear at close spacing. Moving from fifty to twenty five metres doubles tunnel count from twenty to forty per kilometre and raises moderate success from 63.2 to 73.0 percent. Moving from one hundred to fifty metres also doubles count, from ten to twenty per kilometre, and raises success from 48.5 to 63.2 percent, a larger gain. Moving from two hundred to one hundred metres doubles count from five to ten and raises success from 31.2 to 48.5 percent, the largest gain of all. Budget logic follows: first rescue wide spaced sites where midpoint animals are abandoned, then refine already close spacing if funds remain. A network of adequate crossings beats one exemplary crossing beside several lethal ones.\n\nFence ends and gaps can undo spacing investment. Animals that follow a fence to its end may enter the road at a concentrated point, creating a mortality hotspot beyond the mitigated segment. Ends should therefore turn away from the road into habitat, connect to natural barriers or extend beyond the migration front. Gates, drainage crossings and access tracks need self closing details that preserve the barrier. Vegetation, soil accumulation and storm damage require inspection before and during migration season. Monitoring should record carcasses along the whole segment including ends, live animals at fences, tunnel entries and exits, and the proportion of marked animals completing crossing. Counting tunnels installed measures spending, not connectivity [5][7].\n\nTunnel microclimate deserves the same care as spacing. A dry, smooth, brightly lit tube may repel animals that reached its mouth. Natural substrate, retained moisture, gentle grade and cover near entrances encourage entry and exit. Predators can learn to wait at predictable exits, so nearby vegetation and multiple escape routes matter. Flooding that blocks a tunnel during peak migration converts spacing on paper into much wider spacing in practice, because neighbouring tunnels must serve the blocked catchment. Design should therefore include drainage that keeps passages usable in wet weather, precisely when toads move. Redundancy at close spacing also buffers individual blockages.\n\nLimitations are clear. Uniform arrival ignores traditional crossing points and habitat structure. Exponential persistence compresses complex behaviour into one parameter. Tunnel passage probability is fixed rather than dependent on diameter, length or weather. Failure is treated as lost connectivity, although some animals retry or survive elsewhere. Population consequences are not modelled, so a given success percentage cannot be translated directly into pond persistence without demographic data. These limits argue for field calibration: mark animals, track fence movement, measure tunnel entry and exit, and fit persistence locally before fixing spacing for a major scheme [7][8].\n\nEven so, the model delivers a usable design rule. Spacing around fifty metres protects a majority of arrivals under moderate persistence and remains respectable under weak persistence. Spacing near one hundred metres is a compromise that needs strong fence quality and evidence of persistent following. Spacing beyond one hundred fifty metres should trigger scepticism unless traffic is so lethal that any guided success beats unfenced attempts, or migration is concentrated at tunnel locations rather than spread along the fence. In short, tunnels must be placed within the walking willingness of the animals they claim to serve. Concrete spacing that ignores behaviour is landscaping, not mitigation.\n\nThe blocked tunnel scenario strengthens the case for redundancy. A single obstruction in a sparse array can erase the benefit of the whole segment for midpoint animals, while a close array degrades gracefully. That difference matters on the peak migration night, when a fallen branch, silt fan or parked maintenance vehicle can block an entrance at exactly the wrong hour. Pre season clearance and rapid response during migration should be budgeted as operating costs, not treated as optional extras after construction. A scheme without a maintenance owner is a drawing, not a mitigation system [5][7].\n\nCost effectiveness also depends on fence length. Tunnels are the expensive elements, but fences determine whether animals reach them. Spending on closer tunnels while leaving fence gaps, climbable vegetation or open ends wastes the investment. The reverse error is equally common: a long immaculate fence with tunnels too sparse to find. Balanced design funds the system as a whole, including end treatments, drainage, substrate, cover and monitoring. Value engineering that removes tunnels to save capital cost while retaining the fence can convert mitigation into a barrier, the worst outcome identified by the model. Any proposal to widen spacing should be required to state the predicted success loss in percentage points.\n\nTransfer to other species requires parameter changes, not blind copying. Frogs may jump or climb fences that stop toads, newts may follow barriers differently and salamanders may move more slowly with different moisture needs. Smaller species may accept narrower tunnels, while larger or more aquatic species may need wetter passages. The spacing equation remains useful if persistence and passage probability are estimated for the target animal. Without that calibration, a toad standard applied to another species is an analogy, not evidence. Multi species schemes should design for the least persistent or most vulnerable target and verify use by each group separately [8][9].\n\nMonitoring design should estimate the model parameters directly. Marked animals released at known fence positions reveal persistence distance. Cameras or track beds at entrances and exits estimate passage probability. Carcass surveys along fenced and unfenced control segments estimate mortality displacement. Pond counts over several years test whether connectivity gains become breeding gains, although weather and habitat change confound simple before and after comparisons. Publishing those parameters would let future schemes choose spacing from evidence rather than habit, and would show which fence materials and tunnel finishes genuinely raise persistence [6][7].\n\nDrainage and kerb details can change effective spacing as surely as blockages. If gully pots trap animals along the fence, or kerbs prevent entry to tunnel mouths, arrivals are lost before the modelled walk begins. Auditing the full verge from habitat edge to tunnel exit, at night and in rain, should therefore precede final spacing decisions. Small fixes such as dropped kerbs, escape ladders in gullies and regraded tunnel aprons may raise passage probability more cheaply than additional tunnels, and they protect animals that spacing alone cannot save [4][5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Toad tunnel spacing controls whether a guide fence becomes a bridge or a barrier. When entrances lie within a short walk, most intercepted animals can complete a safe crossing. When entrances are hundreds of metres apart, midpoint arrivals face a long parallel journey that many will not finish. The decline is steep, predictable and only partly offset by strong fence following persistence. Designers should therefore treat spacing as a behavioural distance measured in animal effort, not merely as a construction interval measured in metres of road.\n\nThe calculations favour spacing near fifty metres for dispersed migration fronts, caution near one hundred metres and scepticism beyond one hundred fifty metres. Those thresholds shift with persistence, traffic lethality and arrival concentration, so they are starting points for site study rather than universal standards. A traditional crossing point may need one tunnel placed exactly there more than several spaced evenly. A busy highway may justify tunnels even at lower success because unfenced survival is near zero. A quiet lane may need traffic calming or seasonal closure more than fencing that blocks survivable crossings.\n\nFence continuity, tunnel microclimate and maintenance decide whether modelled success survives contact with weather and time. Gaps funnel animals to danger, blocked tunnels widen effective spacing and fence ends displace mortality. Monitoring must follow animals through the whole system, from arrival to exit, and must include carcasses beyond the mitigated segment. Without that evidence, a scheme can claim structures while losing the population it was built to protect.\n\nRoads will continue to cross migration routes as settlement and traffic grow. The choice is not between roads and toads in the abstract, but between designs that respect animal movement and designs that sever it while appearing green. Placing tunnels close enough for hesitant animals, keeping fences intact and measuring completed crossings turn mitigation from token to connection. A breeding pond reached safely is the unit of success. Everything else is concrete, mesh and hope.\nEOF\npython3 - << 'PY'\nimport re\nt=open('/tmp/geo1902/p2.txt').read()\nparts=re.findall(r'\n\nThe practical recommendation is to budget for closeness and care together. Fifty metre spacing with continuous fences, natural tunnel floors, protected exits and pre season clearance offers a defensible default for dispersed toad migration. Wider spacing needs site evidence: concentrated arrival at tunnel mouths, unusually persistent fence following, or traffic so lethal that even modest guided success is a large gain. Narrower spacing may be justified where populations are small, arrival is dispersed or blockages are likely. In every case, the predicted success under weak persistence should be reported beside the headline figure, so decision makers see the fate of hesitant animals rather than only the average.\n\nLong term stewardship decides whether the first season's success persists. Fences are struck, burrowed under, overgrown and vandalised. Tunnels silt, flood and accumulate debris. Land ownership and road maintenance contracts change. A mitigation scheme therefore needs an owner, an inspection calendar tied to migration phenology, a repair budget and monitoring that triggers action. Without those arrangements, spacing chosen on paper widens in practice as entrances fail one by one. With them, a road that once severed a breeding circuit can become a permeable boundary that animals cross unseen, which is the quiet definition of success.\n\nThe toad's journey is short by human standards and exacting by ecological ones. A few hundred metres separate winter refuge from breeding pond, yet a single road can make that distance lethal. Tunnel spacing translates human construction choices into animal effort, metre by metre along a fence in the dark. Respecting that effort is the difference between infrastructure that photographs well and infrastructure that reconnects a population. Place entrances within reach, keep the guide fence honest, maintain every passage and count completed crossings. The pond, filling with spawn each spring, will provide the final audit.\n\nVolunteer patrols and temporary closures remain valuable partners to permanent infrastructure, especially while schemes are built or where traffic is light. Their records also identify crossing fronts, peak nights and fence defects that engineers would otherwise miss. Treating community observers as part of the monitoring system, with feedback on what their counts changed, sustains both data quality and public consent. A tunnel array watched by people who care about the pond is more likely to be cleared, repaired and defended when budgets tighten."
+    }
+  ],
+  "slug": "toad-tunnel-spacing-guide-fence-persistence-road-migration-geography",
+  "tables": [
+    {
+      "caption": "Guided crossing success by tunnel spacing and fence persistence",
+      "rows": [
+        [
+          "Spacing (m)",
+          "Mean distance (m)",
+          "Weak L=25 m",
+          "Moderate L=40 m",
+          "Strong L=70 m"
+        ],
+        [
+          "25",
+          "6.2",
+          "0.669",
+          "0.730",
+          "0.778"
+        ],
+        [
+          "50",
+          "12.5",
+          "0.537",
+          "0.632",
+          "0.715"
+        ],
+        [
+          "75",
+          "18.8",
+          "0.440",
+          "0.552",
+          "0.658"
+        ],
+        [
+          "100",
+          "25.0",
+          "0.367",
+          "0.485",
+          "0.607"
+        ],
+        [
+          "150",
+          "37.5",
+          "0.269",
+          "0.384",
+          "0.522"
+        ],
+        [
+          "200",
+          "50.0",
+          "0.209",
+          "0.312",
+          "0.452"
+        ],
+        [
+          "300",
+          "75.0",
+          "0.141",
+          "0.221",
+          "0.350"
+        ]
+      ],
+      "source": "Author calculation from the spacing and persistence model"
+    },
+    {
+      "caption": "Tunnel density implied by spacing",
+      "rows": [
+        [
+          "Spacing (m)",
+          "Tunnels per kilometre",
+          "Maximum walk to tunnel (m)"
+        ],
+        [
+          "25",
+          "40",
+          "12.5"
+        ],
+        [
+          "50",
+          "20",
+          "25"
+        ],
+        [
+          "100",
+          "10",
+          "50"
+        ],
+        [
+          "150",
+          "6.7",
+          "75"
+        ],
+        [
+          "200",
+          "5",
+          "100"
+        ],
+        [
+          "300",
+          "3.3",
+          "150"
+        ]
+      ],
+      "source": "Author calculation"
+    }
+  ],
+  "title": "How far will a toad walk: tunnel spacing, guide fence persistence and safe road migration"
+}
