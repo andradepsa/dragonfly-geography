@@ -1,0 +1,221 @@
+{
+  "abstract": "The objective of this study is to quantify how a cold snowpack buffers rain-on-snow runoff through cold content and liquid holding capacity. The method is a scenario analysis converting snow water equivalent and temperature deficit into the rain depth required to ripen the pack, then adding capillary storage and storm energy fluxes. Snow water equivalent ranged from 100 to 800 millimetres, temperature deficit from 2 to 10 degrees Celsius and holding capacity from 3 to 7 percent of snow mass. The results show that refreezing demand is modest for shallow or nearly ripe packs but substantial for deep cold packs. A 400 millimetre pack at minus 5 degrees requires about 12.6 millimetres of refrozen water to remove cold content, plus about 20 millimetres of holding storage at 5 percent, giving a buffer near 32.6 millimetres before free drainage. Rain heat alone is small: 50 millimetres of rain at 5 degrees can melt only about 3.1 millimetres of snow. Turbulent and radiative energy fluxes therefore decide whether the buffer is overwhelmed. The conclusion is that identical rainfall can produce delayed minor runoff from a cold pack or rapid flooding from a ripe pack. This contribution provides a screening buffer depth for forecast discussion.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All values are reproducible from the equations, scenario inputs and tables stated in the article. No unpublished dataset was used.",
+    "ethics": "No human-subject or animal data were collected. This study is a transparent scenario analysis based on published relations and stated assumptions, with no invented field observations.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "CC=c_i \\cdot SWE \\cdot \\Delta T",
+    "R_{\\mathrm{refreeze}}=\\frac{CC}{L_f}=\\frac{c_i}{L_f}SWE\\Delta T",
+    "B=R_{\\mathrm{refreeze}}+f_h SWE",
+    "M_{\\mathrm{rain}}=\\frac{c_w}{L_f}P T_r,\\qquad M_Q=\\frac{Q\\Delta t}{L_f}"
+  ],
+  "keywords": [
+    "rain-on-snow",
+    "cold content",
+    "liquid holding capacity",
+    "snow water equivalent",
+    "runoff delay",
+    "flood screening"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:59:00Z",
+  "references": [
+    {
+      "authors": "Brandt, W. Tyler; Haleakala, Kayden; Hatchett, Benjamin J.; Pan, Ming",
+      "database": "frontiers",
+      "doi": "10.3389/feart.2022.791760",
+      "source": "Frontiers in Earth Science",
+      "title": "A review of the hydrologic response mechanisms during mountain rain-on-snow",
+      "url": "https://doi.org/10.3389/feart.2022.791760",
+      "year": 2022
+    },
+    {
+      "authors": "Musselman, Keith N.; Lehner, Flavio; Ikeda, Kyoko; Clark, Martyn P.; Prein, Andreas F.; Liu, Changhai; Barlage, Michael; Rasmussen, Roy",
+      "database": "nature",
+      "doi": "10.1038/s41558-018-0236-4",
+      "source": "Nature Climate Change",
+      "title": "Projected increases and shifts in rain-on-snow flood risk over western North America",
+      "url": "https://doi.org/10.1038/s41558-018-0236-4",
+      "year": 2018
+    },
+    {
+      "authors": "McCabe, Gregory J.; Clark, Martyn P.; Hay, Lauren E.",
+      "database": "crossref",
+      "doi": "10.1175/BAMS-88-3-319",
+      "source": "Bulletin of the American Meteorological Society",
+      "title": "Rain-on-snow events in the western United States",
+      "url": "https://doi.org/10.1175/BAMS-88-3-319",
+      "year": 2007
+    },
+    {
+      "authors": "Jennings, Keith S.; Kittel, Timothy G. F.; Molotch, Noah P.",
+      "database": "copernicus",
+      "doi": "10.5194/tc-12-1595-2018",
+      "source": "The Cryosphere",
+      "title": "Observations and simulations of the seasonal evolution of snowpack cold content and its relation to snowmelt and the snowpack energy budget",
+      "url": "https://doi.org/10.5194/tc-12-1595-2018",
+      "year": 2018
+    },
+    {
+      "authors": "Juras, Roman; Würzer, Sebastian; Pavlásek, Jirka; Vitvar, Tomáš; Jonas, Tobias",
+      "database": "copernicus",
+      "doi": "10.5194/hess-21-4973-2017",
+      "source": "Hydrology and Earth System Sciences",
+      "title": "Rainwater propagation through snowpack during rain-on-snow sprinkling experiments under different snow conditions",
+      "url": "https://doi.org/10.5194/hess-21-4973-2017",
+      "year": 2017
+    },
+    {
+      "authors": "Würzer, Sebastian; Wever, Nander; Juras, Roman; Lehning, Michael; Jonas, Tobias",
+      "database": "copernicus",
+      "doi": "10.5194/hess-21-1741-2017",
+      "source": "Hydrology and Earth System Sciences",
+      "title": "Modelling liquid water transport in snow under rain-on-snow conditions: considering preferential flow",
+      "url": "https://doi.org/10.5194/hess-21-1741-2017",
+      "year": 2017
+    },
+    {
+      "authors": "Wever, Nander; Würzer, Sebastian; Fierz, Charles; Lehning, Michael",
+      "database": "copernicus",
+      "doi": "10.5194/tc-10-2731-2016",
+      "source": "The Cryosphere",
+      "title": "Simulating ice layer formation under the presence of preferential flow in layered snowpacks",
+      "url": "https://doi.org/10.5194/tc-10-2731-2016",
+      "year": 2016
+    },
+    {
+      "authors": "Kormos, Patrick R.; Marks, Danny; McNamara, James P.; Marshall, Hans-Peter; Winstral, Adam; Flores, Alejandro N.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhydrol.2014.06.051",
+      "source": "Journal of Hydrology",
+      "title": "Snow distribution, melt and surface water inputs to the soil in the mountain rain-snow transition zone",
+      "url": "https://doi.org/10.1016/j.jhydrol.2014.06.051",
+      "year": 2014
+    },
+    {
+      "authors": "Hale, Kendra; et al.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhydrol.2022.128699",
+      "source": "Journal of Hydrology",
+      "title": "Drivers of spatiotemporal patterns of surface water inputs in a catchment at the rain-snow transition zone of the water-limited western United States",
+      "url": "https://doi.org/10.1016/j.jhydrol.2022.128699",
+      "year": 2023
+    },
+    {
+      "authors": "Haleakala, Kayden; et al.",
+      "database": "oxford academic",
+      "doi": "10.1093/pnasnexus/pgac295",
+      "source": "PNAS Nexus",
+      "title": "Watershed memory amplified the Oroville rain-on-snow flood of February 2017",
+      "url": "https://doi.org/10.1093/pnasnexus/pgac295",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Rain falling on snow sounds like a simple recipe for flood. Sometimes it is. A warm storm over a ripe mountain snowpack can release rain and meltwater together, filling channels with little warning. At other times the same rainfall seems to vanish into the snow. Streamflow rises slowly, or hardly at all, because the pack is cold and must be warmed before it can drain. The difference lies in the physical state of the snow before the storm arrives. Antecedent cold content and liquid holding capacity act as a buffer whose size can be estimated.\n\nThe problem is that rain-on-snow forecasts often begin with precipitation totals. Rainfall depth is essential, but it is not the whole input to a stream. Snow can store liquid water, refreeze part of it, add meltwater when energy fluxes are strong, or route rain rapidly through preferential flow paths. Reviews of mountain rain-on-snow therefore distinguish active snowpacks, which contribute melt, from passive snowpacks, which mainly convey or delay rain [1]. Without that distinction, two storms with equal rainfall can be assigned equal flood risk for the wrong reason.\n\nClimate change sharpens the question. Warming shifts precipitation from snow toward rain and moves the rain-snow transition upslope. Some low-elevation basins may experience fewer rain-on-snow events because snow is absent more often. Higher basins may experience more, because rain reaches snow that previously received snowfall. Projections for western North America show exactly this elevation-dependent pattern, with increased flood risk in many mountain regions [2]. Historical analyses likewise link rain-on-snow frequency to elevation, temperature and storm track [3]. A local buffer calculation helps translate those regional tendencies into catchment behaviour.\n\nThis article asks how large the snowpack buffer is in millimetres of water. That unit is deliberate. Forecasters can compare buffer depth directly with forecast rainfall, snowmelt and runoff. The objective is to convert snow water equivalent, temperature deficit and holding capacity into an equivalent rain depth required before free drainage begins. The analysis also separates rain heat from other energy fluxes, because popular accounts often exaggerate the direct melting power of warm rain. Wind, humidity and radiation during a storm can supply far more energy than the sensible heat carried by raindrops [1].\n\nThe contribution is a screening framework rather than a flood model. It identifies when cold content is a minor delay and when it can absorb a substantial part of a storm. It also shows why holding capacity, not cold content alone, often dominates the buffer. The framework is intentionally simple enough to use with snow-pillow data, a temperature profile or a modelled snow state. Its limits are equally important: preferential flow, ice layers, spatial variability and soil frost can bypass or reshape the buffer. Those processes are discussed after the basic accounting is established.\n\nMountain communities experience this buffer as a timing problem. A reservoir operator deciding whether to release water before a storm needs to know whether rain will run off immediately or be stored in snow. A road authority watching avalanche and debris-flow risk needs to know whether liquid water is loading the pack. Farmers and ecosystems downstream depend on whether winter precipitation is delayed into spring or delivered as a midwinter flood. The same snowpack can be a reservoir, a sponge or an amplifier depending on its thermal and liquid-water state. Buffer depth gives those roles a common measure.\n\nThe question also matters outside famous mountain ranges. Low-altitude hills with intermittent snow can produce rain-on-snow runoff when a shallow pack ripens suddenly. Urban areas at the snowline may receive rain while nearby slopes still hold snow that drains into the same channels. Forest roads, culverts and small bridges are often sized from rainfall statistics that treat snow as either present or absent. A buffer calculation adds the missing state variable. It asks not only how much snow exists, but how ready that snow is to release water.\n\nPublic communication benefits from the same accounting. Saying that rain will fall on snow invites either alarm or dismissal, depending on memory of past floods. Saying that the pack can absorb roughly 30 millimetres before draining, while forecast rain and melt total 55 millimetres, gives residents and officials a reasoned basis for action. It also explains why warnings may change during a storm as the buffer is spent. Transparent numbers do not remove uncertainty, but they show which observation would change the decision. That is especially valuable where mountain weather varies sharply over short distances.\n\nWater supply planning faces the same state problem at seasonal scale. Snowpack is often counted as stored water that will arrive in spring. Rain-on-snow can move part of that storage into winter flood flow, reducing later supply while increasing immediate hazard. Buffer absorption delays some water and refreezes some rain into the pack, partly preserving storage. Whether a storm is a loss, a delay or a transfer depends on cold content, holding capacity and energy flux. Seasonal outlooks that report only snow water equivalent miss the readiness of that storage to release."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cold content is the energy required to warm a snowpack to the melting point. For a pack with snow water equivalent SWE and mean temperature deficit below zero, cold content is proportional to SWE multiplied by the deficit and by the specific heat of ice. Observations and simulations of seasonal cold-content evolution show that it builds during cold periods and is removed by surface energy input and refreezing liquid water [4]. Expressing cold content as an equivalent depth of refrozen water makes its hydrological meaning clear. Rain or meltwater that refreezes releases latent heat, warming surrounding snow. The amount needed is cold content divided by the latent heat of fusion.\n\nThe arithmetic contains a useful surprise. Specific heat of ice is about 2100 joules per kilogram per degree, while latent heat of fusion is about 334000 joules per kilogram. Their ratio is roughly 0.0063 per degree. A pack 5 degrees below zero therefore needs refreezing equal to about 3.1 percent of its snow water equivalent to become isothermal, if refreezing is the only warming mechanism. For 400 millimetres SWE, that is about 12.6 millimetres. The buffer is real but not enormous. Surface energy fluxes can remove cold content without consuming rain, especially during warm windy storms [1][4].\n\nReaching zero degrees does not immediately produce drainage. Liquid water is held in pore spaces by capillary forces. This liquid holding capacity is commonly represented as a few percent of snow mass, although it varies with grain size, density, layering and wetting history. Only after storage exceeds that capacity does water move freely to the base under gravity. Sprinkling experiments show that ripe and non-ripe packs route rain differently, with preferential paths sometimes allowing rapid transmission before the whole matrix is wet [5]. Holding capacity is therefore both a storage term and a reminder that flow paths are uneven.\n\nPreferential flow complicates any bucket model. Fingers of water can descend through cold snow, refreeze on their margins, form ice layers or reach the base while much of the pack remains dry. Modelling that includes preferential flow reproduces faster and more heterogeneous wetting than a uniform front [6]. Ice layers can perch water, divert it laterally or later fail and release a pulse [7]. These processes do not abolish the buffer concept. They mean the effective buffer for first runoff may be smaller than the whole-pack average, while the buffer for complete ripening may be larger. Forecast language should specify which threshold is meant.\n\nEnergy balance decides whether snow adds meltwater during rain. Rain heat is easy to calculate and usually small. Fifty millimetres of rain at 5 degrees carries enough sensible heat to melt only about 3 millimetres of snow. By contrast, a net energy flux of 200 watts per square metre sustained for a day can melt about 52 millimetres. Warm humid wind over a melting surface can generate large sensible and latent heat fluxes, especially where terrain channels flow. Rain-on-snow floods are therefore often energy-driven events in which rainfall coincides with turbulent transfer, not events caused by hot raindrops alone [1][8].\n\nSpatial pattern matters as much as vertical state. Elevation bands ripen at different times. North-facing slopes retain cold content longer than sunlit slopes. Forest canopy intercepts rain and snow, shades the pack and modifies wind. Drifts hold deep cold snow beside shallow patches that disappear early. Catchment studies in the rain-snow transition show that surface water input patterns shift through the season as energy and precipitation controls change [8][9]. A single buffer depth for a whole basin is thus a summary, not a physical constant. The distribution of buffer depths across elevation and aspect determines how much of the basin contributes runoff at each stage of a storm.\n\nLayering makes the buffer a profile rather than a single temperature. A cold surface layer over a ripe base behaves differently from a ripe surface over cold depth hoar. Rain may refreeze near the top, forming an ice crust that later sheds water sideways. Or rain may pass through a warm upper pack and refreeze at a cold interface, creating a perched saturated layer. Snow pits that record temperature, density, grain type and liquid water by layer therefore contain more forecast value than depth alone. Averaging those layers into one deficit is acceptable for screening only if the averaging is acknowledged and extreme layer contrasts are flagged.\n\nRefreezing also changes the snowpack that remains. Water that freezes in pores adds mass, increases density and can strengthen or weaken layers depending on where ice forms. Ice lenses may become sliding surfaces or barriers. A storm that produces little runoff can still transform avalanche conditions and set up a later flood by ripening the pack. Buffer absorption should not be read as harmless disappearance. It is storage and phase change with consequences for the next storm. Sequential events matter: the first rain may pay the cold-content debt, leaving the second rain to run off from a ripe pack with little delay.\n\nAlbedo and surface state influence the energy side of the buffer. Fresh snow reflects much incoming solar radiation, while old wet snow absorbs more. Dust, algae and debris darken the surface and can accelerate ripening. Rain itself can compact snow, destroy weak surface layers and change roughness, altering turbulent exchange. A pack that begins a storm cold and bright may end it wet, dark and ready to melt quickly in the next clear period. Buffer accounting should therefore be updated after major storms, not treated as a seasonal constant. The state variables move together.\n\nVegetation and aspect create persistent differences in that evolution. South-facing openings in the Northern Hemisphere receive more solar energy and often ripen earlier than shaded north-facing forest. Canopy interception can reduce snow accumulation beneath trees while also sheltering the pack from wind. These effects do not cancel in a predictable universal way. Local observation must establish whether forest or opening holds the larger buffer in a given basin. Remote sensing of snow cover and surface temperature can guide that sampling, but it cannot by itself measure cold content at depth.\n\nSnow microstructure links buffer to metamorphism. Fine-grained cold snow has high surface area and can hold liquid water in small pores, but it also forms weak layers. Coarse wet grains drain more readily and conduct heat differently. Melt-freeze crusts record previous ripening and redirect later flow. Temperature gradient metamorphism can create depth hoar that collapses when loaded by rain. Buffer depth is therefore not only a hydrological quantity; it is tied to snowpack structure and stability. Field observations of grain form and layer hardness help explain why two packs with equal SWE and mean temperature respond differently to the same rain."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a transparent scenario analysis. Snow water equivalent was set at 100, 200, 400 and 800 millimetres. Mean temperature deficit was set at 2, 5 and 10 degrees Celsius below melting point. Cold content was calculated with specific heat of ice of 2100 joules per kilogram per degree. Equivalent refreezing depth was obtained by dividing cold content by latent heat of fusion, 334000 joules per kilogram. Because one millimetre of water over one square metre has mass one kilogram, the result is directly in millimetres. No field observations were invented; the scenarios span shallow seasonal packs to deep mountain accumulations.\n\nLiquid holding capacity was set at 3, 5 and 7 percent of snow water equivalent. Total buffer depth was defined as refreezing demand plus holding storage. This definition assumes rain first refreezes enough to remove cold content and then fills capillary storage before free drainage. It is a whole-pack, uniform-wetting assumption. The analysis treats it as an upper-bound screening buffer for first substantial drainage, while recognising that preferential flow can produce earlier local breakthrough. Selection criteria favoured parameters that forecasters can estimate from snow surveys, pillows, pits or models.\n\nRain heat was calculated separately. Rainfall depths of 20, 50 and 100 millimetres at temperatures of 2, 5 and 10 degrees were converted into melt equivalent using specific heat of water of 4186 joules per kilogram per degree. This isolates the direct thermal effect of rain from turbulent and radiative fluxes. Storm energy scenarios used net fluxes of 50, 100, 200 and 400 watts per square metre. Melt rate was calculated by dividing daily energy input by latent heat of fusion. Ripening time for selected cold contents was also estimated at fluxes of 50, 150 and 300 watts per square metre.\n\nComparison cases illustrate storm outcomes. A shallow ripe pack, a moderate cold pack and a deep cold pack were each exposed to 50 millimetres of rain. The comparison asks how much rain remains after filling the buffer, before adding storm melt or soil runoff. It is not a hydrograph forecast. Channel routing, soil infiltration, frozen ground, reservoir operation and rainfall intensity all shape peak flow. Watershed-memory research shows that antecedent wetness beyond the snowpack can amplify flood response [10]. The protocol therefore keeps snow buffer accounting separate from catchment routing so that each term can be challenged.\n\nUncertainty was handled by ranges rather than false precision. Temperature deficit is a mean over the pack; real profiles are layered. Holding capacity varies with microstructure and prior wetting. Rain may fall as a mixture of rain and wet snow near the transition elevation. Energy fluxes vary with wind exposure and canopy. The scenario grid shows which uncertainties matter most. If buffer depth changes little across plausible holding capacities, forecast attention should move to rainfall and energy flux. If it changes by tens of millimetres, snow-state measurement becomes the priority. That decision value is the main reason for keeping the calculation simple.\n\nA field-ready version needs only four inputs: snow water equivalent, mean temperature deficit, existing liquid water content and forecast rain plus energy flux. Snow pillows measure SWE but not temperature profile. Snow pits measure profile but only at points. Models estimate both but depend on forcing and parameter choices. The protocol is to state the source of each input and carry a range where sources disagree. If pillow SWE is 350 millimetres and a pit suggests 450 millimetres in a drifted basin, buffer should be reported as a range. False precision is worse than an honest interval because decisions near the threshold need to know that they are near it.\n\nValidation can use simple event accounting. For past storms, compare forecast or observed rain, estimated buffer, storm melt and measured runoff response. Cases where runoff began well before buffer was filled point to preferential flow, bare ground, frozen soil or an overestimated deficit. Cases where runoff lagged despite input exceeding buffer point to storage in soil, wetlands, reservoirs or an underestimated holding capacity. The aim is not to tune one coefficient until history fits. It is to learn which process dominates in a particular basin. That local learning is what turns a generic screening equation into geographical knowledge.\n\nDecision thresholds were framed as comparisons, not universal warnings. If forecast rain plus storm melt is less than half the estimated buffer, storage is the expected first response, subject to preferential-flow checks. If input is between half and one-and-a-half times buffer, timing, elevation distribution and intensity decide the outcome. If input exceeds twice buffer, the pack should be assumed to drain and possibly contribute melt. These bands are deliberately wide because buffer estimates are uncertain. Their purpose is to force explicit discussion of margin, rather than hiding uncertainty behind a single deterministic runoff number.\n\nRemote sensing can extend point estimates if its limits are respected. Snow-covered area shows where buffer may exist, but not its depth or temperature. Passive microwave estimates of SWE struggle in wet snow and forest. Lidar can map depth distribution across elevation bands. Thermal infrared sees surface temperature, not the cold interior. The protocol is to combine remote spatial pattern with ground profile measurements. That combination is stronger than either alone: imagery shows where to sample, pits and pillows show what the sampled snow can absorb.\n\nTwo comparison studies guided the choice of scenario ranges. Catchment work in the rain-snow transition shows how energy fluxes and precipitation distribution reorganise surface water input through a season [8]. Later catchment analysis likewise links the timing of surface water input to elevation, aspect and snowpack ripeness [9]. The present grid therefore spans shallow to deep packs and cold to nearly ripe states, rather than tuning scenarios to one basin. That breadth is what makes the buffer comparison transferable, while local application still requires measured snow state."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Cold content alone provides a measurable but bounded buffer. A 100 millimetre pack that is 5 degrees below zero needs about 3.1 millimetres of refreezing to become isothermal. A 200 millimetre pack at the same deficit needs 6.3 millimetres. A 400 millimetre pack needs 12.6 millimetres, and an 800 millimetre pack needs 25.1 millimetres. At a deficit of 10 degrees, those values double, reaching 50.3 millimetres for the deepest case. At a deficit of only 2 degrees, even the 800 millimetre pack needs just 10.1 millimetres. Temperature state therefore matters as much as snow amount. A deep but nearly ripe pack may buffer less rain than a shallower cold pack [4].\n\nHolding capacity often exceeds refreezing demand. At 5 percent of snow water equivalent, storage is 5 millimetres for a 100 millimetre pack, 10 for 200, 20 for 400 and 40 for 800. Combined buffer for a 400 millimetre pack at minus 5 degrees is about 32.6 millimetres. For an 800 millimetre pack at minus 5 degrees, combined buffer is about 65.1 millimetres. For a 200 millimetre pack at minus 2 degrees, it is only about 12.5 millimetres. These differences are large relative to common storm rainfall. They explain why antecedent snow state can decide whether a forecast rain total becomes immediate runoff or delayed drainage [1][5].\n\nThe comparison with 50 millimetres of rain is instructive. Against the moderate 400 millimetre cold pack, about 17.4 millimetres of rain remains after filling the estimated buffer, before storm melt is added. Against the deep 800 millimetre pack at minus 5 degrees, the whole 50 millimetres could be absorbed by refreezing and holding storage under uniform wetting. Against a shallow ripe pack with negligible cold content and only a few millimetres of remaining storage, nearly all 50 millimetres is available for runoff. The same rainfall thus spans outcomes from storage to flood input. Preferential flow can move the deep-pack case toward earlier breakthrough, but it does not erase the contrast [5][6].\n\nRain heat is too small to explain rapid melt by itself. Twenty millimetres of rain at 5 degrees can melt about 1.3 millimetres of snow. Fifty millimetres at 5 degrees melts about 3.1 millimetres. Even 100 millimetres at 10 degrees melts only about 12.5 millimetres. These values are minor beside buffer depths of 30 to 65 millimetres. A forecast narrative that says warm rain melted the pack should therefore be questioned unless wind, humidity, radiation or an already ripe state supplied the energy. The rain mainly adds water and triggers release; the atmosphere often supplies the melt energy [1][8].\n\nStorm energy flux can overwhelm the buffer quickly. A net flux of 50 watts per square metre melts about 12.9 millimetres per day if the pack is already isothermal. At 100 watts the rate is 25.9 millimetres per day, at 200 watts it is 51.7 and at 400 watts it is 103.5. Before melt begins, the same energy can remove cold content. A cold content of 4.2 megajoules per square metre, corresponding to 400 millimetres SWE at minus 5 degrees, is removed in about 23 hours at 50 watts, 7.8 hours at 150 watts or 3.9 hours at 300 watts. Warm windy storms therefore shorten the delay that cold content appears to promise.\n\nTiming is as important as total depth. Rain arriving slowly may refreeze and fill storage gradually, allowing the pack to ripen without a sharp runoff pulse. Rain arriving in a few hours may exploit preferential paths and reach the base before the matrix has warmed. Experiments with sprinkling show that rainwater contribution to outflow grows during an event and that non-ripe packs can develop efficient flow paths [5]. Ice layers add another timing effect by perching water until it finds a break or flows laterally to a channel [7]. Buffer depth should thus be paired with rainfall intensity and duration in forecast discussion.\n\nElevation distribution turns a point buffer into a catchment response. Lower slopes may be ripe and contributing while upper slopes still absorb rain. As the freezing level rises during a storm, the contributing area expands upslope. This expansion can produce a second rise in streamflow even if rainfall rate is steady. Catchment modelling in rain-snow transition zones shows that the most productive surface-water inputs often occur after peak snow water equivalent, when ripe packs receive rain and turbulent fluxes are strong [9]. A basin-average buffer that ignores elevation bands will miss that sequence. Mapping buffer by elevation and aspect is more informative than reporting one number.\n\nForest and terrain shelter modify both energy and snow state. Canopy can intercept rain, reduce wind speed and shade snow from radiation, while also emitting longwave radiation toward the pack. Exposed ridges may have shallow wind-packed snow that ripens early. Lee drifts may remain deep and cold. The result is a mosaic of buffers at scales smaller than many forecast grids. Field effort should target representative elevation-aspect-canopy combinations rather than a single accessible snow course. Distributed snow studies show that forcing resolution and terrain representation strongly affect simulated melt patterns [8][9].\n\nThe screening rule that emerges is practical. Estimate buffer depth from SWE, temperature deficit and holding capacity. Compare it with forecast rain plus expected storm melt. If input is well below buffer, immediate snowpack drainage is unlikely, although preferential flow and bare-ground runoff still need checks. If input is near buffer, timing and spatial distribution decide the outcome. If input greatly exceeds buffer, the pack should be treated as a runoff source and possible melt contributor. This rule does not replace hydrological modelling. It gives forecasters and geographers a shared quantity for discussing why similar storms behave differently across basins and through a season [2][10].\n\nLimitations remain substantial. Uniform wetting overstates the buffer for first breakthrough where fingers or pipes form. Holding capacity is not a fixed percentage for all snow types. Liquid water already in the pack reduces remaining storage. Soil frost, saturated soils and urban surfaces can generate runoff regardless of snow buffer. Rain-snow partitioning near zero degrees is uncertain, and wet snow falling during the storm adds both mass and cold content. The scenario results are therefore best read as bounds and sensitivities. Their value lies in making antecedent snow state quantitative instead of treating rain-on-snow as rainfall plus an unexamined snowpack.\n\nSequential storms deserve special emphasis. Imagine a 400 millimetre pack at minus 5 degrees with buffer near 32.6 millimetres. A first storm delivers 25 millimetres of rain and modest energy. Little drainage occurs, but cold content is largely removed and holding storage is nearly full. A second storm two days later delivers another 25 millimetres. Now almost all of it can drain, and storm melt adds to runoff. Judged separately, each storm looks moderate. Judged as a sequence, the first storm primes the catchment for the second. Forecast discussions should therefore carry forward snowpack state between events instead of resetting attention with each new rainfall total.\n\nRain-snow elevation movement can produce a similar priming pattern across space. Early in a storm, rain falls only on lower ripe snow while upper basins receive snow. As warm air deepens, the rain line rises into colder, deeper packs. Those upper packs may initially absorb rain, delaying their contribution. If the storm persists, they ripen and begin draining while lower areas are already saturated. The flood peak then reflects expanding contributing area as much as rainfall intensity. Elevation-band buffer accounting captures this progression better than a basin mean. It also identifies the elevation at which measurement would most reduce uncertainty during the event.\n\nSoil and groundwater state can override snow buffer. Frozen soil may shed water that the snowpack releases slowly, producing rapid channel response from a small drainage flux. Saturated soil may convert modest snow drainage into overland flow. Dry soil may absorb snowpack outflow and delay stream rise. Urban surfaces, roads and compacted snow add fast pathways. The snow buffer is therefore one store in a chain. Its value is greatest when other stores are also estimated, even roughly. A catchment with large snow buffer but saturated soils is not safe; it is a system whose delay may end abruptly once drainage begins.\n\nEcological effects follow the same timing logic. Midwinter release of rain and melt can scour streambeds, mobilise sediment and disturb overwintering organisms. Delayed release can sustain soil moisture and spring flow. Refreezing rain in the pack can create ice layers that affect plant emergence and animal movement across snow. A buffer framework helps connect flood forecasting with habitat and land management because it predicts not only how much water moves, but when the pack changes state. That state change is often the event that other systems respond to.\n\nUncertainty in holding capacity deserves targeted measurement. The difference between 3 and 7 percent for an 800 millimetre pack is 32 millimetres of storage, comparable to a major rain event. Grain size, density and liquid-water measurements can narrow that range. Temperature deficit uncertainty has a smaller but still material effect: each degree for 400 millimetres SWE changes refreezing demand by about 2.5 millimetres. SWE error scales both terms. Measurement priority therefore depends on pack size. For deep packs, holding capacity and SWE dominate. For shallow packs, spatial coverage and rain-snow partitioning may matter more than refining a small buffer.\n\nA numerical sequence shows the value of updating state. Start with 400 millimetres SWE at minus 5 degrees and buffer 32.6 millimetres. A storm adds 20 millimetres of rain and energy equivalent to 8 millimetres of melt. If that input refreezes and fills storage, remaining buffer falls to roughly 4.6 millimetres and the pack is near ripe. A second storm adding 20 millimetres then produces about 15 millimetres of drainage before soil and routing effects. The second storm is not larger; the catchment is different. Operational systems that assimilate snow temperature and liquid water can capture this transition, while rainfall-only triggers cannot.\n\nAvalanche and debris-flow concerns rise when liquid water reaches weak layers or channels. Rain that is absorbed high in the pack may still add load and weaken bonds before any stream response is seen. Water perched on an ice layer can lubricate a slab or fail through it suddenly. In channels, snowpack drainage can combine with rain runoff to mobilise sediment and woody debris. A buffer estimate that predicts delayed streamflow should not be translated into a general statement of safety. It addresses one pathway, drainage to streams, while slope stability follows related but distinct thresholds.\n\nReservoir operation illustrates the decision value of margin. If buffer is 60 millimetres and forecast rain plus melt is 35 millimetres, pre-release may waste water and create downstream risk unnecessarily. If buffer is 10 millimetres and forecast input is 70 millimetres, waiting for observed rise may surrender the time needed to create storage. The comparison does not dictate the release, because dam safety, downstream capacity and forecast uncertainty govern. It does show whether snowpack state is a reason to act early or a reason to wait. That is the proper role of a screening quantity in operational judgement."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study quantified how a cold snowpack buffers rain-on-snow runoff through cold content and liquid holding capacity. The scenario analysis shows that refreezing demand rises with snow water equivalent and temperature deficit, while holding storage adds a few percent of snow mass. A 400 millimetre pack at minus 5 degrees has a combined buffer near 32.6 millimetres before free drainage. A deep 800 millimetre pack at the same deficit can buffer about 65.1 millimetres under uniform wetting. A shallow or nearly ripe pack buffers only a few millimetres, so identical rainfall can produce delayed minor runoff or rapid flooding.\n\nRain heat alone is small. Fifty millimetres of rain at 5 degrees melts only about 3.1 millimetres of snow. Storm energy fluxes are the decisive addition, because sustained net fluxes of 100 to 200 watts per square metre can ripen a cold pack in hours and then melt tens of millimetres per day. Preferential flow, ice layers, elevation bands, aspect and canopy further modify the effective buffer and the timing of release. Buffer depth must therefore be read with rainfall intensity, freezing-level movement and catchment wetness.\n\nFor forecast practice, the useful quantity is buffer depth in millimetres, compared directly with forecast rain plus storm melt. If input is below buffer, storage and delay are plausible. If input exceeds buffer by a wide margin, the snowpack should be treated as ripe, contributing and potentially flood-amplifying. Measuring snow water equivalent, temperature profile and liquid water state before major storms would reduce uncertainty where the comparison is close. The contribution is a transparent screening calculation that turns antecedent snowpack state into a number decision-makers can debate.\n\nThe central lesson is that snowpack state is a forecast variable, not background scenery. Cold content and liquid holding capacity convert part of a storm into storage and phase change; energy flux and preferential flow decide how quickly that protection is spent. Reporting buffer depth alongside rainfall, freezing level and storm energy would make rain-on-snow warnings more intelligible. It would also explain, after an event, why one basin flooded and a neighbouring basin did not. That explanatory power is the contribution of the screening framework.\n\nThe buffer framework also clarifies what to measure before the next storm. Snow water equivalent sets the scale of both refreezing demand and holding storage. Temperature profile sets cold content. Liquid water content shows how much storage remains. Wind, humidity and radiation forecasts estimate whether energy flux will spend the buffer quickly. Elevation and aspect mapping shows where contributing area will expand. No single instrument supplies all of these, so snow pillows, pits, weather stations and models must be combined with their uncertainties stated.\n\nThe conclusion for flood screening is direct. Cold snowpack can absorb tens of millimetres of rain, especially when deep, cold and dry. Ripe snowpack can convert similar rain into rapid runoff and add meltwater when storm energy is strong. Rain heat alone rarely decides the outcome. Buffer depth, compared with forecast rain plus melt and updated between sequential storms, is the quantity that separates delay from amplification. Used with elevation bands and catchment wetness, it gives forecasters a transparent way to explain changing risk during rain-on-snow events.\n\nA final caution concerns averages. Basin-mean buffer can hide a ripe low-elevation zone that floods roads while upper snow still absorbs rain. It can also hide a cold drift that later releases water after the main peak. Reporting buffer by elevation band, aspect and canopy class preserves the geography that controls timing. The screening framework is most useful when it remains spatial. Snowpack state, like rainfall, must be mapped before it is averaged.\n\nThis novel screening framework should be updated as snow state changes through a storm sequence. A pack that absorbed the first rain may have little buffer left for the second, while a pack that received new cold snow may regain protection. Elevation-band reporting, sequential updating and explicit comparison with rain plus melt are the habits that make the calculation useful. They turn antecedent snowpack condition from a qualitative remark into a measured part of flood judgement."
+    }
+  ],
+  "slug": "rain-on-snow-cold-content-holding-capacity-runoff-delay-geography",
+  "tables": [
+    {
+      "caption": "Refreezing depth in millimetres required to remove cold content, by snow water equivalent and temperature deficit.",
+      "rows": [
+        [
+          "SWE (mm)",
+          "Deficit 2 C",
+          "Deficit 5 C",
+          "Deficit 10 C"
+        ],
+        [
+          "100",
+          "1.3",
+          "3.1",
+          "6.3"
+        ],
+        [
+          "200",
+          "2.5",
+          "6.3",
+          "12.6"
+        ],
+        [
+          "400",
+          "5.0",
+          "12.6",
+          "25.1"
+        ],
+        [
+          "800",
+          "10.1",
+          "25.1",
+          "50.3"
+        ]
+      ],
+      "source": "Author calculation from cold-content equations and scenario inputs stated in the Method section"
+    },
+    {
+      "caption": "Combined snowpack buffer in millimetres: refreezing demand at minus 5 degrees plus liquid holding capacity.",
+      "rows": [
+        [
+          "SWE (mm)",
+          "Holding 3%",
+          "Holding 5%",
+          "Holding 7%"
+        ],
+        [
+          "100",
+          "6.1",
+          "8.1",
+          "10.1"
+        ],
+        [
+          "200",
+          "12.3",
+          "16.3",
+          "20.3"
+        ],
+        [
+          "400",
+          "24.6",
+          "32.6",
+          "40.6"
+        ],
+        [
+          "800",
+          "49.1",
+          "65.1",
+          "81.1"
+        ]
+      ],
+      "source": "Author calculation from scenario inputs stated in the Method section"
+    }
+  ],
+  "title": "Cold snowpack as a rain buffer: cold content, liquid holding capacity and runoff delay"
+}
