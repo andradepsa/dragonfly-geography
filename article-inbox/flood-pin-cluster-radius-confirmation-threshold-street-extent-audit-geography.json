@@ -1,0 +1,281 @@
+{
+  "title": "Cluster Radius and Confirmation Thresholds in Collaborative Flood Maps",
+  "slug": "flood-pin-cluster-radius-confirmation-threshold-street-extent-audit-geography",
+  "discipline": "Geography",
+  "bncc": "EM13CHS106",
+  "journal": "Dragonfly Journal of Geography",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T03:14:50Z",
+  "article_type": "theoretical",
+  "abstract": "A collaborative flood map can look precise while quietly inventing flooded streets. The objective of this theoretical study is to audit two display rules behind such maps. It asks how cluster radius and confirmation threshold distort reported flood extent. The method builds a declared composite neighbourhood during one invented storm. Its network holds two hundred street segments of fifty metres each. Forty segments are truly flooded, and residents submit one hundred and fifty pins. Of those pins, one hundred and ten fall on truly flooded segments. The remaining forty fall on dry segments through location drift or stale water. Accepting every pinned segment flags sixty-two segments, although only thirty-four are truly flooded. Precision therefore falls to about fifty-five percent, while recall reaches eighty-five percent. Requiring three pins raises precision to about eighty-eight percent. The same rule, however, cuts recall to only thirty-five percent. Wide cluster radii also bridge dry gaps and paint them as flooded. A two-hundred-metre radius paints one hundred and twelve segments against forty truly flooded. The conclusion is that neither rule is neutral cartography. Maps should publish both rules, show unconfirmed pins differently, and report precision beside extent. Confirmation must also be checked against unequal participation between neighbourhoods.",
+  "keywords": [
+    "collaborative flood mapping",
+    "cluster radius",
+    "confirmation threshold",
+    "volunteered geographic information",
+    "precision and recall",
+    "cartographic uncertainty"
+  ],
+  "classification": [
+    "Geography"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "During a heavy storm, a resident opens a phone map. Blue pins appear on street after street near the river. Each pin seems to say one simple thing. Water stood here, at this place, during this storm. A municipal team may read the densest cluster first. A journalist may count the blue streets for a headline. A student may copy the pattern into a geography exercise. All three readers trust the same quiet display rules. Those rules decide when separate pins become one flooded place. They also decide how many reports a street needs before it turns blue. Neither decision is visible in the final colour. Yet both decisions can change the mapped flood more than the rain did.\n\nCollaborative flood mapping belongs to a wider family of practices. Residents contribute observations that official sensors may miss. Goodchild described citizens as sensors in volunteered geography [1]. The image is powerful because people notice local water early. A blocked drain, a submerged kerb, and a flooded underpass are street facts. Gauges on a river cannot record every such detail. Satellite images may also arrive after the water has fallen. Resident pins therefore add timing, texture, and local knowledge. They can guide sandbags, road closures, and rescue checks. They can also preserve evidence for later drainage investment.\n\nThe same openness creates a measurement problem. A pin is not a surveyed water boundary. Its coordinates may drift by several metres. Its photograph may show a puddle rather than a flooded segment. Its timestamp may lag behind the deepest water. Ten neighbours may report the same corner within minutes. Another flooded street may receive no report at all. Participation follows phone access, confidence, language, and spare time. It also follows trust that reporting will change anything. A map of pins is therefore partly a map of water. It is also partly a map of who could report, where, and how often.\n\nTwo software rules mediate between reports and geography. The first rule is the confirmation threshold. A segment may turn blue after one, two, or three pins. A low threshold honours every resident report quickly. A high threshold demands corroboration before public display. The second rule is the cluster radius. Nearby pins may merge into one symbol or one painted span. A small radius keeps events separate and local. A large radius produces smooth blobs and long blue corridors. Both rules sound technical, even harmless. In practice, they trade false alarms against missed flooding. They also trade local detail against readable simplification.\n\nThis article audits those trades with a declared composite model. The neighbourhood, storm, residents, and pins are invented teaching constructions. No real person, street, or municipality is studied. The invention is deliberate and fully stated. It allows the true flooded extent to be known exactly. Real flood maps rarely enjoy that luxury. Their errors hide inside the same colours as their successes. A composite audit can separate display error from hydrological uncertainty. It can show what each rule does when the ground truth is fixed. That separation is the geographical contribution of the exercise.\n\nThe guiding question is narrow but consequential. How much flooded street does each display rule create or erase? The answer uses three plain measures. Precision asks how many flagged segments are truly flooded. Recall asks how many truly flooded segments get flagged. Painted extent asks how much street the map colours blue. These measures expose different failures. A cautious map can be precise and still miss most flooding. A generous map can catch most flooding and invent much more. A smooth map can look professional while bridging dry ground. Reading all three measures together prevents a single flattering number.\n\nThe stakes extend beyond one storm map. Flood extent influences emergency routes and property narratives. It can shape insurance conversations and public blame after damage. It can direct maintenance crews toward visible, well reported districts. It can also teach students a false lesson about digital evidence. A blue segment looks like a fact, not a rule outcome. Cartographic and digital languages therefore need explicit uncertainty. Symbols should distinguish one report from repeated confirmation. Legends should state the radius that merged nearby pins. Downloads should preserve counts, not only final polygons. Without those details, later users cannot audit the map they inherit.\n\nThe argument proceeds in four steps. The theoretical background reviews volunteered geographic information and flood evidence. The approach defines the composite network, pins, and display rules. The development computes precision, recall, painted extent, and participation bias. The conclusion proposes a reporting standard for collaborative flood maps. Throughout, invented numbers are labelled as assumptions. Literature claims are cited to published sources. The aim is not to discourage resident mapping. The aim is to make its geography honest enough to use."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Volunteered geographic information changed who can produce geographic evidence. Goodchild framed citizens as sensors in a participatory mapping world [1]. That framing joined local observation to digital cartography. It also raised questions about authority and quality. Elwood asked who contributes, who benefits, and whose knowledge counts [2]. Those questions remain central for flood pins. A resident beside a drain knows something a distant model may miss. Yet access to the reporting platform is never evenly spread. The resulting dataset carries social geography inside its coordinates.\n\nCredibility is the first theoretical concern. Flanagin and Metzger examined trust in volunteered geographic information [3]. They stressed that credibility cues differ from traditional gatekeeping. A familiar platform, a photograph, or many agreeing pins can persuade. Agreement, however, is not the same as independence. Neighbours may copy the first visible pin on their street. Family members may report the same water from one doorway. A confirmation threshold counts reports, not independent witnesses. Treating three pins as three proofs can therefore overstate certainty. The threshold is useful, but its meaning needs careful language.\n\nAccuracy is the second concern. Haklay compared volunteered mapping with authoritative datasets [4]. The comparison showed that quality varies by place and contributor density. Dense, active areas can approach professional completeness [5]. Sparse areas remain thin, delayed, or wrong. Flood reporting follows a similar geography. Streets with many confident phone users generate repeated pins. Streets with older residents or poor connectivity generate fewer. A uniform threshold then acts unevenly across the city. It confirms rich reporting areas quickly. It may erase equally flooded streets with quieter participation.\n\nFlood science adds a further layer of uncertainty. Tellman and colleagues used satellite imaging to measure population flood exposure [6]. Their work shows the value of consistent, wide coverage. It also depends on detecting water from above at particular times. Urban street flooding can be brief, narrow, and shadowed by buildings. Resident pins can fill some of those gaps. Schnebele, Cervone, and Waters used non-authoritative data for road assessment after floods [7]. Their study supports careful use of public reports for passability. It does not turn every report into a measured depth. Purpose matters: a passable road, a wet kerb, and a flooded home differ.\n\nSocial media and citizen reports have been tested during disasters. Cervone and colleagues used Twitter to task remote sensing after the Boulder flood [8]. Public messages helped direct attention toward damaged places. De Albuquerque and colleagues combined social media with authoritative data for disaster management [9]. Both lines of work treat reports as signals needing integration. Rainfall, terrain, drainage, and sensor records provide context. A pin gains strength when independent layers agree. A pin loses strength when it sits uphill from every flow path. Confirmation should therefore mean more than counting nearby duplicates.\n\nGlobal flood studies warn against simple extent headlines. Jongman and colleagues analysed vulnerability and adaptation benefits for river floods [10]. Winsemius and colleagues modelled global drivers of future river flood risk [11]. Ward and colleagues assessed flood risk at the global scale [12]. These studies separate hazard, exposure, and vulnerability. A street coloured blue is mainly a hazard observation. It does not by itself count residents, homes, or losses. Collaborative maps often blur that distinction visually. Longer blue corridors look like greater human impact. Yet a flooded warehouse street and a flooded housing street differ socially. Extent must not silently become a proxy for suffering or priority.\n\nCartography theory explains why display rules feel invisible. Symbols generalise, classify, and omit by design. A cluster symbol replaces many points with one readable mark. A threshold replaces gradual evidence with a binary colour. Generalisation is necessary at most map scales. The ethical problem begins when generalisation is undisclosed. Readers cannot know whether blue means one pin or twenty. They cannot know whether a gap means dry ground or no reporter. They cannot reproduce the map from the underlying reports. Reproducibility is therefore a cartographic virtue, not only a statistical one.\n\nScale connects the radius rule to street geography. A fifty-metre segment matches a short urban block face. A two-hundred-metre radius spans several such faces. Merging across that distance may suit a regional overview. It misleads when the map guides street-level decisions. The same radius can be honest at one scale and false at another. Confirmation thresholds have a similar scale problem. Three pins on one corner do not confirm three separate segments. Software must decide whether counts attach to points, segments, or clusters. Each attachment rule creates a different flood.\n\nParticipation bias is not a footnote to these choices. Elwood's questions about inclusion apply directly to threshold design [2]. If one district reports four times more often, equal water yields unequal evidence. A high threshold then protects the map from false alarms there. In a quiet district, the same threshold manufactures false reassurance. Precision averaged over the whole city can hide that injustice. Audits should therefore report performance by neighbourhood as well as overall. They should also ask whether outreach, translation, or offline reporting could repair coverage. A better rule cannot fully fix an unequal sensor network. It can at least refuse to disguise the inequality.\n\nThe theoretical position of this article is consequently modest. Resident flood pins are valuable geographic evidence. Their value rises when provenance, counts, and uncertainty stay visible. Their value falls when software converts them into unqualified blue extent. Cluster radius and confirmation threshold are the conversion points. Auditing those points links digital cartography to flood governance. It also fits the school geography of cartographic and digital languages. Students can learn symbols, scale, evidence, and inequality from one map. The composite model below makes that lesson computable."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared composite neighbourhood. Every number in this section is an invented assumption. The street network contains two hundred segments. Each segment measures fifty metres in length. The full network therefore represents ten kilometres of street. Forty segments are truly flooded during the invented storm. Their combined true extent is two kilometres. The other one hundred and sixty segments remain dry. This fixed truth allows exact error accounting. No rainfall model is needed for the display audit. Hydrology decides the truth once, before mapping begins.\n\nResidents submit one hundred and fifty pins during the storm. One hundred and ten pins fall on truly flooded segments. Forty pins fall on dry segments. Dry pins arise from coordinate drift, stale water, or mistaken location. The flooded pins cover thirty-four of the forty true segments. Six truly flooded segments receive no pin at all. Even a perfect display rule cannot flag those six from pins alone. Maximum recall from this report set is therefore eighty-five percent. That ceiling reflects participation and observation, not software. It should be reported before any threshold is praised or blamed.\n\nThe distribution of pins across segments is also declared. Among truly flooded segments, fourteen receive at least three pins. Eight receive exactly two pins. Twelve receive exactly one pin. Six receive none. Among dry segments, two receive at least three pins. Four receive exactly two pins. Twenty-two receive exactly one pin. The remaining dry segments receive none. These counts are internally consistent with the pin totals. Flooded segments with at least three pins hold eighty-two pins. Dry segments with at least three pins hold ten pins. The exact split matters less than the audit structure. Any reader can replace it with local counts and repeat the arithmetic.\n\nThree confirmation thresholds are compared. The first flags a segment after one pin. The second requires at least two pins. The third requires at least three pins. For each threshold, flagged segments are counted. True positives are flagged and truly flooded segments. False positives are flagged but dry segments. False negatives are flooded but unflagged segments. Precision divides true positives by all flagged segments. Recall divides true positives by all forty flooded segments. Painted extent multiplies flagged segments by fifty metres. These definitions follow standard classification practice. They keep the audit transparent for students and municipal readers.\n\nFour cluster radii are then examined separately. The radii are zero, fifty, one hundred, and two hundred metres. Clustering merges flagged segments whose pins lie within the radius. The painted span of a cluster runs between its extreme pins. Dry segments inside that span are painted blue as bridges. This painting rule mimics corridor and blob displays. Declared cluster counts accompany each radius. At fifty metres, sixty-two flagged segments form thirty-one clusters. At one hundred metres, they form nineteen clusters. At two hundred metres, they form eleven clusters. Painted segment totals rise as bridges accumulate. The radius audit starts from the one-pin threshold. That choice isolates smoothing from confirmation.\n\nA participation scenario completes the approach. The neighbourhood is divided into two invented halves. Each half contains twenty truly flooded segments. The well connected half averages more reports per flooded segment. The quieter half averages far fewer reports. Under a three-pin threshold, thirteen flooded segments survive in the first half. Only three survive in the quieter half. The water is equal by construction. The evidence is not. This scenario tests whether a citywide precision gain hides local erasure. It is a declared sensitivity case, not a claim about any real district.\n\nSeveral safeguards keep the model honest. Invented values are never described as measurements. Literature is used for concepts, not for composite counts. Equations state every derived percentage and extent. Tables repeat the inputs beside the outputs. Limitations are discussed after the results. Alternative rules are considered, including graded symbols. The model does not estimate depth, damage, or casualties. It does not rank real neighbourhoods or residents. Its only claim concerns display rules under stated assumptions. That restraint is part of the method.\n\nThe procedure follows five explicit steps. First, the sample network and true flooding are fixed. Second, the pin sample is allocated by the declared distribution. Third, each threshold rule is applied without exception. Fourth, cluster radii are compared against the same flagged set. Fifth, results are reviewed by neighbourhood half. Inclusion criteria are simple: every submitted pin counts once. Exclusion criteria are equally explicit: no pin is removed as an outlier. This protocol prevents quiet cherry-picking of inconvenient reports. The data source for concepts is the cited literature [1]. The data source for counts is the declared composite itself. Analysis compares precision, recall, and painted extent across rules. Selection of radii spans street, block, and corridor scales. Each comparison uses identical inputs, so differences belong to display rules alone.\n\nA worked miniature example clarifies the counting. Suppose one flooded segment receives two pins. A neighbouring dry segment receives one drifted pin. The one-pin rule flags both segments. Precision for that pair is fifty percent. The two-pin rule flags only the flooded segment. Precision rises, and recall for the pair stays complete. Now suppose the flooded segment had received one pin instead. The two-pin rule would erase real flooding. The miniature shows why no threshold is universally safe. It also shows why segment-level counts must be preserved. Aggregated blue length alone cannot reveal which case occurred."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The one-pin rule produces the most generous map. It flags every segment with at least one report. Thirty-four flagged segments are truly flooded. Twenty-eight flagged segments are dry. The map therefore colours sixty-two segments blue. Painted extent reaches three point one kilometres. True flooded extent is only two kilometres. The display overstates flooded street length by fifty-five percent. Precision is thirty-four divided by sixty-two. That equals about fifty-five percent. Recall is thirty-four divided by forty. That equals eighty-five percent, the ceiling set by reporting coverage.\n\nThis result clarifies a common misunderstanding. A generous map is not necessarily a lying map. It faithfully shows where reports arrived. The distortion begins when report presence is read as confirmed flooding. Twenty-eight dry segments carry real pins but false flood meaning. Some pins drifted across a segment boundary. Some photographed yesterday's puddle or a leaking hydrant. Some marked a flooded doorway on a mostly dry segment. The binary colour erases those distinctions. Every blue segment looks equally certain. The legend, if silent, completes the deception.\n\nRaising the threshold to two pins changes the balance. Twenty-two truly flooded segments have at least two pins. Six dry segments also pass that bar. The map flags twenty-eight segments in total. Painted extent falls to one point four kilometres. Precision rises to about seventy-nine percent. Recall falls to fifty-five percent. Eighteen truly flooded segments now disappear from the blue map. Twelve of them had exactly one resident report. Their evidence was real but uncorroborated. A road crew using only blue segments would miss them. A resident on such a street would see official silence. The map has become cleaner and less complete at once.\n\nThe three-pin rule pushes caution further. Fourteen truly flooded segments survive. Two dry segments also survive. Only sixteen segments turn blue. Painted extent is zero point eight kilometres. Precision reaches about eighty-eight percent. Recall collapses to thirty-five percent. Twenty-six truly flooded segments are unflagged. The map now understates true extent by sixty percent. Its blue streets are mostly trustworthy. Its blank streets are not trustworthy at all. Blankness mixes dry ground, single reports, and unreported flooding. A cautious legend must say so explicitly. Otherwise, absence of blue will be read as absence of water.\n\nNo threshold wins on every measure. One pin maximises recall and overstates extent. Three pins maximise precision and erase most flooding. Two pins sit between those failures. The right choice depends on the decision at hand. Emergency routing may prefer recall, with warnings attached. Compensation or blame may require higher precision. Public communication may need graded evidence rather than one cutoff. The audit therefore rejects a universal best threshold. It demands that purpose, threshold, and error rates travel together. A map without those companions is unfinished evidence.\n\nCluster radius creates a different distortion. Starting from sixty-two flagged segments, small clusters stay local. A fifty-metre radius forms thirty-one clusters. Bridging paints sixty-eight segments in total. Painted extent becomes three point four kilometres. The increase over segment display is modest but real. Six dry bridge segments join the blue network. They were never pinned and never flooded. Their colour comes purely from proximity. A reader tracing a blue corridor cannot see the joins. Continuity looks like water, although it is only geometry.\n\nA one-hundred-metre radius smooths much more aggressively. Flagged segments merge into nineteen clusters. Painted segments rise to eighty-four. Extent reaches four point two kilometres. That is more than double the true flooded length. Twenty-two bridge segments have been absorbed. The map now suggests connected flood corridors across dry blocks. Such corridors may help a regional overview. They mislead a driver choosing a street. They also mislead a drainage team searching for blocked points. Smoothing has replaced the locations where action is possible. Readability has been purchased with false connectivity.\n\nThe two-hundred-metre radius completes the pattern. Eleven clusters remain from the original reports. Painted segments reach one hundred and twelve. Extent becomes five point six kilometres. The display is two point eight times the true extent. Half the network's segments are not blue, yet the visual impression is saturation. Large blobs dominate the eye. Dry gaps inside blobs vanish. This is the cartographic version of shouting. It may attract attention to a serious storm. It cannot support street-level claims. Any headline derived from its area would be indefensible.\n\nRadius and threshold also interact. A high threshold removes isolated pins before clustering. Clusters then form around repeatedly reported cores. Painted extent shrinks, but quiet flooded streets vanish earlier. A low threshold preserves isolates, then clustering bridges them. Extent grows through both false pins and dry bridges. Software defaults often combine both choices silently. A platform may require two reports and merge within one hundred metres. Users see only the final blue shape. Auditing one rule while ignoring the other understates distortion. The pair must be published as one display recipe.\n\nParticipation bias makes the threshold choice socially uneven. In the declared two-half scenario, each half has twenty flooded segments. The well connected half keeps thirteen under three pins. The quieter half keeps only three. Recall is sixty-five percent in the first half. Recall is fifteen percent in the second half. Citywide recall in that scenario is sixteen of forty, or forty percent. That average hides the fifty-point gap between halves. It differs from the main three-pin recall because distributions differ. The point is distributional, not the exact citywide value. Equal water receives radically unequal visibility. Investment following blue density would reward reporting capacity. It could neglect the very streets where reporting support is weakest.\n\nThis bias echoes wider volunteered mapping research. Haklay showed quality varying with contributor density [4]. Elwood warned that participation and benefit are uneven [2]. Flood pins add urgency to those warnings. During a storm, time to report is itself unequal. Carers, shift workers, and people protecting homes may not post pins. Residents without data credit cannot upload photographs. Older phones may locate pins poorly. Language settings may exclude some contributors. A threshold that looks neutral in code is not neutral in the city. Fairness auditing belongs inside map production, not after complaints.\n\nGraded symbols offer a better display compromise. Single-pin segments could appear pale or hatched. Two-pin segments could use a medium tone. Three-or-more segments could use solid blue. Dry bridges should never inherit solid colour. Clusters could show counts without painting every gap. Hover text or labels could state pin numbers and times. Printed maps could use three legend classes. This design preserves recall without pretending equal certainty. It also teaches readers to interpret evidence levels. The map becomes slightly harder to read. That difficulty is honest, because the evidence is graded.\n\nTime stamps deserve equal prominence. Floodwater rises and falls within hours. A pin from the storm peak and a pin after drainage differ. Clustering across time can merge separate flood moments. Threshold counts can combine reports from different water levels. Maps should state the time window for every count. Old pins should fade rather than silently persist. Archives should keep the sequence, not only the maximum extent. Without time discipline, extent becomes a collage of moments. The collage may exceed any flood that existed at one instant. Emergency and historical uses need different time rules.\n\nLocation error interacts with segment size. A fifty-metre segment is short. A fifteen-metre coordinate drift can cross its boundary. Pins near intersections are especially ambiguous. Snapping pins to the nearest segment hides that ambiguity. Better software would retain an uncertainty circle. It might assign partial weight to neighbouring segments. It should at least flag boundary pins for review. Confirmation counts should not treat two drifted pins as independent. They may share the same phone, doorway, and error. Independence is a social and technical property. Counting alone cannot establish it.\n\nIndependent corroboration can strengthen the rule set. Rainfall radar can confirm storm intensity over the district. Drainage sensors can confirm surcharge at key points. River gauges can bound plausible flood timing. Terrain data can flag pins on implausible high ground. De Albuquerque and colleagues combined social and authoritative data for disasters [9]. Cervone and colleagues used public messages to direct remote sensing [8]. Schnebele and colleagues assessed roads with non-authoritative reports [7]. These approaches treat pins as one layer among several. A segment confirmed by pins plus sensor context deserves stronger colour. A segment with pins alone deserves visible caution.\n\nThe audit also warns against area-based headlines. Painted segment length is already a simplification. Blob area would exaggerate further. Radius choice would dominate the reported hectares. Two platforms covering the same storm could publish incompatible extents. Their difference might reflect defaults, not water. Journalists should ask for threshold, radius, time window, and pin count. Municipalities should archive those settings with every map version. Researchers should sensitivity-test extent across rule pairs. A single extent number without its recipe should be treated as incomplete. That standard is simple enough for school geography as well.\n\nLimitations bound every conclusion here. The composite distribution is invented and deliberately tidy. Real pins cluster by street layout, income, and storm path. Real location error varies by device and building density. Real thresholds may use photographs, moderator approval, or duplicate detection. Real radii may affect symbols without painting bridges. Those variations change magnitudes, not the core trade-off. Lower thresholds still admit more false segments. Higher thresholds still erase weakly reported flooding. Wider radii still risk false connectivity. The direction of each distortion is robust. Exact percentages must be recomputed with local data.\n\nA practical reporting standard follows. Publish the pin count and time window. Publish the confirmation threshold and cluster radius. Show unconfirmed reports in a distinct class. Never paint unreported bridge segments as confirmed. Report precision and recall when validation exists. Report performance by neighbourhood when participation may differ. Preserve segment counts in downloadable data. State that blank means no qualifying report, not guaranteed dry. These steps cost little compared with building the platform. They convert a persuasive picture into auditable geographic evidence.\n\nA sensitivity check varies the dry-pin share. If dry pins fell from forty to twenty, false segments would shrink. One-pin precision would rise without any threshold change. If dry pins rose to eighty, precision would collapse further. Threshold debates often ignore this underlying report quality. Moderation, photo checks, and location prompts can reduce dry pins. Those upstream improvements may beat downstream cutoff tuning. A platform should therefore measure why dry pins occur. Drift, stale water, and doorway ambiguity need different remedies. Each remedy protects recall better than blanket exclusion. Quality work at submission time is geographic work.\n\nThe opposite sensitivity concerns missing flooded segments. Six true segments received no pin in the model. Better outreach could cut that number toward zero. Maximum recall would then approach one hundred percent. Threshold losses would become the dominant recall problem. Outreach through schools, clinics, and neighbourhood associations could help. Offline reporting points could serve residents without data credit. Multilingual prompts could widen the sensor network. These measures cost effort, yet they repair evidence at its source. They also reduce the participation gap that thresholds amplify. A fair map begins before the first pin is submitted.\n\nInfrastructure exposure gives another reason for care. Koks and colleagues analysed multi-hazard risk for road and railway assets [13]. Their global work shows how network position magnifies local disruption. One flooded segment can sever a route far beyond its length. Conversely, a long blue corridor may contain passable gaps. Extent alone cannot express network criticality. Collaborative maps should mark closures and passability separately from water presence. A pin saying water here differs from a pin saying impassable. Mixing those meanings inflates both hazard and disruption. Clear report categories protect emergency decisions."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Collaborative flood maps deserve trust, but not blind trust. Resident pins capture street water that gauges and satellites can miss. Goodchild's citizens-as-sensors idea still explains that value [1]. The audit shows how display rules reshape the evidence. One pin per segment flags sixty-two segments. Only thirty-four are truly flooded in the composite model. Precision falls to about fifty-five percent. Recall reaches the eighty-five percent ceiling of reporting coverage. Three pins raise precision to about eighty-eight percent. They also cut recall to thirty-five percent. Neither extreme is simply correct. Each serves a different decision and hides a different error.\n\nCluster radius adds a second, quieter invention. Wide merging bridges dry segments into blue corridors. A two-hundred-metre radius paints one hundred and twelve segments. True flooding covers only forty segments. The map can therefore look saturated while overstating extent nearly threefold. Smoothing must match the decision scale. Street decisions need street evidence. Regional overviews must not be reused as street proof. Threshold, radius, and time window form one recipe. Publishing that recipe is a minimum standard.\n\nParticipation inequality completes the conclusion. Equal flooding can receive unequal pins. A uniform threshold then confirms one district and erases another. Haklay's density findings and Elwood's inclusion warnings apply with force [4,2]. Audits should report neighbourhood performance, not only citywide averages. Outreach and offline reporting matter as much as software. Graded symbols can preserve weak evidence without overstating it. Independent rainfall, terrain, and sensor layers can corroborate pins. Blank areas must be labelled as unreported or unconfirmed. They must never be sold as certainly dry.\n\nThe final recommendation is practical. Keep every pin, but colour evidence honestly. Show counts, times, thresholds, and radii beside the map. Validate against field checks whenever possible. Archive settings with each published version. Teach students to ask what rule made the blue. That question turns a storm map into geography. It joins cartographic language, digital participation, and flood governance. Resident knowledge then strengthens public decisions. It does so without inventing flooded streets.\n\nFor classroom use, the model offers a complete exercise. Students can recount precision under each threshold. They can redraw clusters at three radii. They can debate which error matters for an ambulance route. They can then debate the same map for a compensation claim. The numbers stay fixed while purposes change. That contrast teaches evidence, scale, and values together. It also honours resident knowledge without romanticising it. A pin is a voice, a location, and a claim. Good cartography keeps all three visible. Bad cartography melts them into unexplained blue.\n\nThree questions can audit any collaborative flood map quickly. What threshold turned reports into blue segments? What radius merged nearby pins into corridors? What time window and participation pattern produced the pins? If a platform cannot answer, its extent is not yet evidence. If it can answer, users can judge fitness for their decision. Emergency teams may accept false alarms to protect recall. Historians may demand precision and archived settings. Teachers may prefer graded symbols that expose uncertainty. Residents deserve to see their single report somewhere on the map. They also deserve honesty about what one report proves. Those two deserts are compatible. Pale symbols, counts, and clear legends honour both. The storm will pass, but the archived map will keep speaking. Its rules should be able to speak for themselves.\n\nThe broader lesson reaches beyond flooding. Any collaborative map converts voices into symbols through rules. Those rules deserve the same scrutiny as the voices themselves. Counting, merging, and colouring are editorial acts. They can amplify the confident and mute the quiet. They can also protect readers from noise and panic. Geography should make that editorial layer visible. Then participation becomes stronger, not weaker. Residents can see how their reports were used. Officials can defend decisions built on the map. Students can learn that digital evidence has a recipe. That transparency is the real confirmation every flood map needs."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared composite confirmation thresholds, flagged segments, precision, recall and painted extent for one invented storm.",
+      "source": "Declared composite teaching model computed in this article; network, truth and pin distribution are stated assumptions, not measurements.",
+      "rows": [
+        [
+          "Rule",
+          "Flagged segments",
+          "True positives",
+          "False positives",
+          "Precision percent",
+          "Recall percent",
+          "Painted extent km"
+        ],
+        [
+          "At least 1 pin",
+          "62",
+          "34",
+          "28",
+          "55",
+          "85",
+          "3.1"
+        ],
+        [
+          "At least 2 pins",
+          "28",
+          "22",
+          "6",
+          "79",
+          "55",
+          "1.4"
+        ],
+        [
+          "At least 3 pins",
+          "16",
+          "14",
+          "2",
+          "88",
+          "35",
+          "0.8"
+        ],
+        [
+          "True flooding",
+          "40",
+          "40",
+          "0",
+          "100",
+          "100",
+          "2.0"
+        ]
+      ]
+    },
+    {
+      "caption": "Declared composite cluster radii, cluster counts and painted segments including dry bridge segments.",
+      "source": "Declared composite scenarios computed in this article; cluster counts and bridge painting are stated assumptions for sensitivity analysis.",
+      "rows": [
+        [
+          "Cluster radius metres",
+          "Clusters",
+          "Painted segments",
+          "Painted extent km",
+          "Ratio to true extent"
+        ],
+        [
+          "0",
+          "62",
+          "62",
+          "3.1",
+          "1.55"
+        ],
+        [
+          "50",
+          "31",
+          "68",
+          "3.4",
+          "1.70"
+        ],
+        [
+          "100",
+          "19",
+          "84",
+          "4.2",
+          "2.10"
+        ],
+        [
+          "200",
+          "11",
+          "112",
+          "5.6",
+          "2.80"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Precision = true positives / flagged segments",
+    "Recall = true positives / truly flooded segments",
+    "One-pin precision = 34 / 62 = 0.548 = 55 percent approximately",
+    "One-pin recall = 34 / 40 = 0.85 = 85 percent",
+    "Two-pin precision = 22 / 28 = 0.786 = 79 percent approximately",
+    "Three-pin precision = 14 / 16 = 0.875 = 88 percent approximately",
+    "Three-pin recall = 14 / 40 = 0.35 = 35 percent",
+    "Painted extent = painted segments x 50 metres",
+    "Two-hundred-metre painted extent = 112 x 50 = 5600 metres = 5.6 kilometres",
+    "Extent ratio = 112 / 40 = 2.8",
+    "Maximum recall = 34 / 40 = 85 percent because six flooded segments received no pin"
+  ],
+  "references": [
+    {
+      "authors": "Goodchild, M. F.",
+      "year": 2007,
+      "title": "Citizens as sensors: the world of volunteered geography",
+      "source": "GeoJournal",
+      "url": "https://link.springer.com/",
+      "database": "springer",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Elwood, S.",
+      "year": 2008,
+      "title": "Volunteered geographic information: key questions, concepts and methods to guide emerging research and practice",
+      "source": "GeoJournal",
+      "url": "https://link.springer.com/",
+      "database": "springer",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Flanagin, A. J. and Metzger, M. J.",
+      "year": 2008,
+      "title": "The credibility of volunteered geographic information",
+      "source": "GeoJournal",
+      "url": "https://link.springer.com/",
+      "database": "springer",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Haklay, M.",
+      "year": 2010,
+      "title": "How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets",
+      "source": "Environment and Planning B",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Foody, G. M. et al.",
+      "year": 2013,
+      "title": "Mapping land cover with OpenStreetMap contributed data",
+      "source": "Remote Sensing Letters",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Tellman, B. et al.",
+      "year": 2021,
+      "title": "Satellite imaging reveals increased proportion of population exposed to floods",
+      "source": "Nature",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Schnebele, E., Cervone, G. and Waters, N.",
+      "year": 2014,
+      "title": "Road assessment after flood events using non-authoritative data",
+      "source": "Natural Hazards and Earth System Sciences",
+      "url": "https://www.copernicus.org/",
+      "database": "copernicus publications",
+      "source_site": "https://www.copernicus.org/"
+    },
+    {
+      "authors": "Cervone, G. et al.",
+      "year": 2016,
+      "title": "Using Twitter for tasking remote-sensing data collection and damage assessment: 2013 Boulder flood case study",
+      "source": "International Journal of Remote Sensing",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "de Albuquerque, J. P. et al.",
+      "year": 2015,
+      "title": "A geographic approach for combining social media and authoritative data towards identifying useful information for disaster management",
+      "source": "International Journal of Geographical Information Science",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Jongman, B. et al.",
+      "year": 2015,
+      "title": "Declining vulnerability to river floods and the global benefits of adaptation",
+      "source": "Proceedings of the National Academy of Sciences",
+      "url": "https://www.pnas.org/",
+      "database": "pnas",
+      "source_site": "https://www.pnas.org/"
+    },
+    {
+      "authors": "Winsemius, H. C. et al.",
+      "year": 2016,
+      "title": "Global drivers of future river flood risk",
+      "source": "Nature Climate Change",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Ward, P. J. et al.",
+      "year": 2013,
+      "title": "Assessing flood risk at the global scale: model setup, results, and sensitivity",
+      "source": "Environmental Research Letters",
+      "url": "https://iopscience.iop.org/",
+      "database": "iop publishing",
+      "source_site": "https://iopscience.iop.org/"
+    },
+    {
+      "authors": "Koks, E. E. et al.",
+      "year": 2019,
+      "title": "A global multi-hazard risk analysis of road and railway infrastructure assets",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants or personal data were involved in this article; the neighbourhood, storm, residents and pins are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
