@@ -1,28 +1,8 @@
 {
   "approved": [
     {
-      "slug": "lake-ice-road-thickness-bearing-capacity-vehicle-crossing-geography",
-      "title": "How thick must the lake be: ice road thickness, bearing capacity and vehicle crossing thresholds",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T22:06:42Z",
-      "published_long": "26 December 2026, 22:06 UTC (GMT)",
-      "abstract": "The objective of this study is to quantify how lake ice thickness controls bearing capacity, vehicle crossing safety and seasonal access on winter ice roads. The method combines the Gold bearing capacity relation, a Stefan freezing degree day growth model and explicit safety factors for seven vehicle classes. The analysis compares clear ice and weaker white ice across thicknesses from ten to one hundred centimetres. Results show that capacity rises with the square of thickness, so modest late season growth unlocks disproportionately heavier loads. A thirty centimetre clear sheet carries about 3,150 kilograms at failure level, whereas sixty centimetres carries about 12,600 kilograms. Applying a safety factor of two raises the required thickness for a 3,500 kilogram vehicle from 31.6 to 44.7 centimetres. Snow insulation slows growth sharply, delaying safe opening even under severe air temperatures. The conclusion is that ice road geography is governed less by distance across a lake than by thickness, ice quality, snow cover and disciplined load control. Therefore, route planning should measure thickness along the crossing, separate vehicle classes by opening date and treat white ice, currents and pressure ridges as local reductions in capacity rather than minor imperfections.",
-      "keywords": [
-        "lake ice roads",
-        "bearing capacity",
-        "ice thickness",
-        "winter access",
-        "freezing degree days"
-      ],
-      "code": "V41nKdCsntpL"
-    },
-    {
-      "slug": "pedestrian-signal-clearance-crossing-width-walking-speed-geography",
-      "title": "Pedestrian Signal Clearance, Crossing Width and Walking Speed",
+      "slug": "floating-solar-coverage-reservoir-evaporation-cooling-geography",
+      "title": "Floating Solar Coverage, Reservoir Evaporation and Surface Cooling",
       "discipline": "Geography",
       "bncc": "",
       "article_type": "research",
@@ -30,49 +10,70 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T21:57:26Z",
       "published_long": "26 December 2026, 21:57 UTC (GMT)",
-      "abstract": "Pedestrian signal timing decides whether a person who steps off the kerb lawfully can reach the far side before conflicting traffic moves. The objective of this study is to quantify how crossing width, walking speed, and start-up time jointly determine the clearance interval that signalised intersections must provide. The method calculates required crossing time for widths from 7 to 28 metres and walking speeds from 0.8 to 1.4 metres per second, adding a two-second start-up allowance. Results show that a 14 metre crossing needs 12.0 seconds at 1.4 metres per second but 19.5 seconds at 0.8 metres per second, while a 28 metre crossing needs 37.0 seconds for the slower walker. Refuge islands that halve the exposed width cut the slow-walker requirement from 37.0 to 19.5 seconds per stage. The conclusion is that designing for an average walker systematically excludes older and disabled pedestrians, and therefore clearance timing, kerb extensions, and staged crossings should be planned around slow design speeds.",
+      "abstract": "Floating solar panels on reservoirs promise electricity without occupying farmland, but their effect on evaporation and water temperature depends strongly on how much of the surface they cover. The objective of this study is to quantify how floating photovoltaic coverage ratio controls evaporation saving, surface cooling, and the trade-offs for reservoir operation. The method applies a surface energy and water balance analysis to a representative reservoir losing 1,400 millimetres per year to evaporation, testing coverage ratios from 10 to 80 percent with a 75 percent suppression of evaporation beneath the array. Results show that annual saving rises from 105 millimetres at 10 percent coverage to 840 millimetres at 80 percent coverage, equivalent to 60 percent of total evaporation. Moderate coverage near 25 to 40 percent saves 263 to 420 millimetres while retaining most open water for ecology and access. The conclusion is that floating solar is best planned as a water-energy system, with coverage chosen jointly for power output, evaporation saving, and aquatic habitat rather than for electricity alone.",
       "keywords": [
-        "pedestrian clearance",
-        "signal timing",
-        "walking speed",
-        "crossing width",
-        "accessibility"
+        "floating solar",
+        "reservoir evaporation",
+        "coverage ratio",
+        "surface cooling",
+        "water-energy"
       ],
-      "code": "saUCxgFpDmbV"
+      "code": "DimQwTi1hzKq"
+    },
+    {
+      "slug": "haitian-remittance-fee-exchange-school-classroom-cost-audit-geography",
+      "title": "What Arrives at the Classroom: Haitian Remittance Fees, Exchange Margins and School Cost",
+      "discipline": "Geography",
+      "bncc": "EM13CHS201",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:43:24Z",
+      "published_long": "27 December 2026, 00:43 UTC (GMT)",
+      "abstract": "Haitian migrants in Brazil may send money home each month, and a hometown school may depend on that steady flow. The objective of this theoretical study is to audit how remittance fee and exchange margin change the classroom cost that such transfers can truly cover. The method uses a declared composite case with forty senders, a monthly transfer, three sending channels and one school budget. It compares gross sending with delivered value, fixed charges, transfer frequency, attendance denominators and a three month reserve. The results show that a channel leaking about five percent leaves a yearly shortfall, even when gross sending almost matches the budget. A low cost channel narrows the gap sharply, while an expensive channel widens it beyond a full classroom share. Fixed charges punish small transfers, and quarterly sending saves money only when delay does not harm payroll or meals. Attendance changes the cost per attending pupil without changing the bills that must be paid. The conclusion is that families and school managers should audit delivered value, not the amount handed over at sending. This original contribution gives geography teaching a clear ledger for migration, money, distance and everyday schooling.",
+      "keywords": [
+        "Haitian migration",
+        "remittance fees",
+        "exchange margin",
+        "school cost",
+        "delivered value",
+        "Brazil"
+      ],
+      "code": "AJKIETOpQBfl"
     }
   ],
   "rejected": [
     {
-      "file": "carbon-offsets-great-victoria-desert-commodity-booms.json",
+      "file": "geography-cartography-density-distance-learning-comparison-and-synthesis-243.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carbon-offsets-great-victoria-desert-commodity-booms | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-cartography-density-distance-learning-comparison-and-synthesis-243 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "carbon-offsets-thames-basin-metro-extensions.json",
+      "file": "geography-landscape-density-examination-preparation-comparison-and-synthesis-242.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carbon-offsets-thames-basin-metro-extensions | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-landscape-density-examination-preparation-comparison-and-synthesis-242 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "gated-condominiums-watershed-impervious-runoff-retention-audit-geography.json",
+      "file": "geography-territory-density-vocational-training-comparison-and-synthesis-241.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: percentage over 100 in column 'Extra (%)': '131' (swapped indicator); fix the table values/labels)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gated-condominiums-watershed-impervious-runoff-retention-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: percentage over 100 in column 'Extra (%)': '131' (swapped indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-territory-density-vocational-training-comparison-and-synthesis-241 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 233545,
+  "batch_inbox_bytes": 234108,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-V41nKdCsntpL",
-    "Dragonfly-saUCxgFpDmbV"
+    "Dragonfly-DimQwTi1hzKq",
+    "Dragonfly-AJKIETOpQBfl"
   ]
 }
