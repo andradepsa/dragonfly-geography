@@ -1,0 +1,229 @@
+{
+  "abstract": "The objective of this study is to determine how far inland a coastal tide remains detectable in groundwater and how amplitude decay and phase lag reveal aquifer diffusivity. The method is a scenario analysis based on the Ferris periodic-flow solution for a homogeneous aquifer connected to the sea. Transmissivity and storage were combined into hydraulic diffusivity values from 100 to 1000000 square metres per day, and the semidiurnal tide was tracked at distances up to 3000 metres. The results show an exponential loss of amplitude and a linear growth of lag with distance. At diffusivity 10000 square metres per day, only 8.5 percent of the coastal amplitude remains at 100 metres. At diffusivity 1000000, 78 percent remains at 100 metres and 8.5 percent remains at 1000 metres, with a lag near 4.9 hours. Confined aquifers therefore transmit a tidal signal much farther than unconfined aquifers because their storage is far smaller. The conclusion is that paired amplitude and lag measurements provide a low-cost screening estimate of diffusivity, provided beach slope, leakage, heterogeneity and well construction are checked. This contribution turns a routine water-level record into geographical evidence about subsurface connection.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All values are reproducible from the equations, scenario inputs and tables stated in the article. No unpublished dataset was used.",
+    "ethics": "No human-subject or animal data were collected. This study is a transparent scenario analysis based on published relations and stated assumptions, with no invented field observations.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "k=\\sqrt{\\frac{\\pi S}{\\tau T}}=\\sqrt{\\frac{\\pi}{\\tau D}},\\qquad D=\\frac{T}{S}",
+    "\\frac{A(x)}{A_0}=e^{-kx}",
+    "\\phi(x)=kx,\\qquad t_{\\mathrm{lag}}=\\frac{\\phi}{2\\pi}\\tau",
+    "x_e=\\frac{1}{k}=\\sqrt{\\frac{\\tau D}{\\pi}}"
+  ],
+  "keywords": [
+    "coastal aquifer",
+    "tidal propagation",
+    "hydraulic diffusivity",
+    "amplitude decay",
+    "phase lag",
+    "groundwater monitoring"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:59:00Z",
+  "references": [
+    {
+      "authors": "Ferris, John G.",
+      "database": "crossref",
+      "doi": "10.3133/70133368",
+      "source": "United States Geological Survey",
+      "title": "Cyclic fluctuations of water level as a basis for determining aquifer transmissibility",
+      "url": "https://doi.org/10.3133/70133368",
+      "year": 1952
+    },
+    {
+      "authors": "Jiao, Jimmy J.; Post, Vincent E. A.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781139344142",
+      "source": "Cambridge University Press",
+      "title": "Coastal Hydrogeology",
+      "url": "https://doi.org/10.1017/9781139344142",
+      "year": 2019
+    },
+    {
+      "authors": "Nielsen, Peter",
+      "database": "wiley",
+      "doi": "10.1029/WR026i009p02127",
+      "source": "Water Resources Research",
+      "title": "Tidal dynamics of the water table in beaches",
+      "url": "https://doi.org/10.1029/WR026i009p02127",
+      "year": 1990
+    },
+    {
+      "authors": "Guo, Haipeng; Jiao, Jiu J.; Li, Hailong",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhydrol.2009.12.009",
+      "source": "Journal of Hydrology",
+      "title": "Groundwater response to tidal fluctuation in a two-zone aquifer",
+      "url": "https://doi.org/10.1016/j.jhydrol.2009.12.009",
+      "year": 2010
+    },
+    {
+      "authors": "Wang, John; Tsay, Ting-Kuei",
+      "database": "springer",
+      "doi": "10.1023/A:1010634114160",
+      "source": "Transport in Porous Media",
+      "title": "Tidal effects on groundwater motions",
+      "url": "https://doi.org/10.1023/A:1010634114160",
+      "year": 2001
+    },
+    {
+      "authors": "Asadi-Aghbolaghi, Mahdi; et al.",
+      "database": "elsevier",
+      "doi": "10.1016/j.apm.2011.12.009",
+      "source": "Applied Mathematical Modelling",
+      "title": "Groundwater response to tidal fluctuation in a sloping leaky aquifer system",
+      "url": "https://doi.org/10.1016/j.apm.2011.12.009",
+      "year": 2012
+    },
+    {
+      "authors": "Hanckmann, Wout; Sweijen, Thomas; Zech, Alraune",
+      "database": "elsevier",
+      "doi": "10.1016/j.hydroa.2022.100125",
+      "source": "Journal of Hydrology X",
+      "title": "Complex wave propagation from open water bodies into aquifers: a fast analytical approach",
+      "url": "https://doi.org/10.1016/j.hydroa.2022.100125",
+      "year": 2022
+    },
+    {
+      "authors": "Post, Vincent E. A.; Groen, Jacob; Kooi, Henk; Person, Mark; Ge, Shemin; Edmunds, W. Mike",
+      "database": "nature",
+      "doi": "10.1038/nature12858",
+      "source": "Nature",
+      "title": "Offshore fresh groundwater reserves as a global phenomenon",
+      "url": "https://doi.org/10.1038/nature12858",
+      "year": 2013
+    },
+    {
+      "authors": "Rau, Gabriel C.; Cuthbert, Mark O.; Post, Vincent E. A.; et al.",
+      "database": "springer",
+      "doi": "10.1007/s10040-020-02242-7",
+      "source": "Hydrogeology Journal",
+      "title": "Future-proofing hydrogeology by revising groundwater monitoring practice",
+      "url": "https://doi.org/10.1007/s10040-020-02242-7",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A well near the coast may rise and fall twice a day even when no rain has fallen and no pump is running. The sea is speaking through the aquifer. Each tidal cycle raises head at the shoreline, sends a pressure wave inland and then withdraws it. Farther from the coast the groundwater oscillation becomes smaller and later. That paired change, amplitude decay with phase lag, contains information about how readily the aquifer transmits pressure. It also matters for practical decisions: where to place monitoring wells, how to interpret water levels, when saline water may move and whether a supposed inland trend is really a tidal artefact.\n\nThe problem is that distance alone does not predict the signal. A well 500 metres from shore in a confined sandstone may show a clear semidiurnal rhythm. Another well 50 metres from shore in a low-permeability unconfined deposit may show almost none. The controlling property is hydraulic diffusivity, the ratio of transmissivity to storage. High transmissivity lets pressure travel easily. Low storage means little water must move to change head. Confined aquifers combine moderate transmissivity with very small storage, so their diffusivity can be enormous. Unconfined aquifers must fill or drain pore space as the water table moves, which absorbs the wave quickly [1][2].\n\nClassical analysis of cyclic water-level fluctuations made this relationship quantitative. Ferris showed that amplitude decreases exponentially inland while lag increases in proportion to distance [1]. Later coastal hydrogeology extended the idea to sloping beaches, leaky layers, two-zone aquifers and complex tidal spectra [2][3]. The theory is elegant, but its geographical use is sometimes casual. A tidal efficiency reported without distance, period, storage type or well depth cannot be compared between sites. Nor can a lag be interpreted if clocks, datum control or barometric effects are uncertain.\n\nThis article asks how far inland the tide remains detectable under contrasting diffusivity values. It also asks what paired observations can and cannot infer. The objective is to provide a screening calculation for field design and data interpretation. Scenario values span silty unconfined material, productive sand and gravel, leaky systems and confined aquifers. The semidiurnal period of 12.42 hours is used because it dominates many coasts, while the effect of a longer diurnal period is examined as a sensitivity test.\n\nThe novel contribution is to treat detectability, not only amplitude ratio, as the organising idea. A signal can be mathematically present yet too small to separate from noise, pumping or earth-tide effects. Conversely, a large lag is not useful if amplitude has vanished. Mapping both quantities against distance shows where monitoring is informative and where a well is effectively deaf to the sea. That distinction helps geographers and hydrogeologists design transects that test connection rather than merely adding wells at convenient roadside locations.\n\nCoastal settlements depend on this hidden connection in several ways. Drinking-water wells may draw from aquifers that also receive saline water during drought or heavy pumping. Construction dewatering near a harbour can change gradients and invite seawater into excavations. Wetlands behind dunes may depend on groundwater discharge that varies with tide and season. A water-level record that contains a tidal rhythm is evidence of connection, but the strength and lag of that rhythm determine whether the connection is fast, leaky or merely a pressure effect through a confined layer. Misreading the signal can lead to wrong conclusions about both vulnerability and safety.\n\nThe issue also affects long-term trend detection. Sea-level rise, land subsidence, recharge change and pumping all move coastal groundwater levels. If tidal and barometric components are not removed, a short record can alias periodic motion into an apparent trend. Conversely, over-aggressive filtering can remove the very response that proves connection. A physically based propagation model gives analysts a reason to separate constituents by period and distance. It turns data cleaning from a statistical ritual into a hydrogeological test.\n\nThere is also a research-design reason to quantify reach before sampling. Groundwater chemistry, age tracers and ecological surveys are expensive. If wells are placed beyond tidal influence, a study may conclude that marine connection is absent when the design never tested the connected zone. If wells are clustered too close to shore, the study may miss the inland gradient that reveals heterogeneity. A propagation calculation sets spacing in relation to expected e-folding distance. It is a small investment that protects larger field budgets from a basic geographical mistake.\n\nA second practical stake is infrastructure below ground. Tunnels, basements, pipelines and foundations near coasts experience pore-pressure cycles that can affect leakage, uplift and corrosion management. If tidal pressure propagates far through a confined layer, design assumptions based on a static water table may be wrong. If it decays within metres, expensive tidal correction may be unnecessary. The propagation calculation separates those cases before instrumentation is specified. It also tells engineers where piezometers must be screened to measure the pressure that actually acts on a structure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The starting point is one-dimensional groundwater flow toward or away from a straight coast. Head at the shoreline oscillates sinusoidally with amplitude A0 and period tau. In a homogeneous aquifer of transmissivity T and storage coefficient S, the inland head amplitude is A0 multiplied by exp(-kx), where x is distance inland and k equals the square root of pi S divided by tau T. Phase lag in radians is kx, the same dimensionless quantity that controls decay. This coupling is the key diagnostic feature of the Ferris solution [1]. Amplitude and lag are not independent clues; in the ideal aquifer they must tell the same story.\n\nHydraulic diffusivity D, defined as T divided by S, compresses the two aquifer properties into one propagation parameter. The decay coefficient can then be written as the square root of pi divided by tau D. The e-folding distance, where amplitude falls to about 37 percent of its coastal value, is the reciprocal of k. It grows with the square root of diffusivity and with the square root of tidal period. A hundredfold increase in diffusivity therefore extends the e-folding distance only tenfold. This square-root behaviour explains why enormous contrasts in storage are needed to move tidal influence from tens of metres to kilometres [2].\n\nStorage type is the main reason for such contrasts. In an unconfined aquifer, storage is specific yield, often around 0.05 to 0.30. Water must actually enter or leave pores as the water table rises and falls. In a confined aquifer, storage may be 0.00001 to 0.001 because head change is accommodated by slight compression of water and matrix. Even if confined transmissivity is lower, diffusivity can be orders of magnitude larger. The tidal wave then travels as a pressure signal with little water movement. Interpreting amplitude without asking whether the screened interval is confined can therefore produce a seriously wrong permeability estimate [2][4].\n\nReal beaches complicate the boundary. The shoreline moves across a sloping face, a seepage surface forms at low tide and the water table may not follow sea level exactly at the nominal coast. Nielsen's beach-aquifer theory showed how slope and relative tidal amplitude generate asymmetry and mean water-table overheight [3]. Heterogeneity adds another layer. A high-permeability coastal strip can transmit the signal to a less permeable inland zone, producing a constant amplitude reduction and phase shift beyond the interface. Two-zone solutions formalise that effect and warn against fitting one diffusivity to a transect that crosses geological boundaries [4].\n\nLeakage and layering also modify propagation. A leaky confining bed can supply or absorb water as head oscillates, damping the wave and changing the relation between amplitude and lag. Analytical solutions for sloping leaky systems show that bottom angle and leakage can matter, especially where the aquifer thins inland [5][6]. Offshore extent matters too. If a confined aquifer crops out far beneath the sea, the effective boundary is not the visible shoreline. Distance should be measured from the hydraulic connection, which may be buried, faulted or interrupted by low-permeability deposits. Geography enters through structure, not only through map distance to the beach.\n\nFinally, the tide is not a single sine wave. Semidiurnal, diurnal and shallow-water constituents each propagate with their own period. Longer-period constituents decay more slowly because k falls as period rises. A well may therefore record a diurnal rhythm after the semidiurnal signal has faded. Spectral separation is essential before estimating diffusivity. Modern analytical approaches decompose complex boundary records into frequency components and fit propagation through the aquifer, reducing the need to assume a pure tide [7]. The scenario analysis below isolates one constituent so that the physical controls remain visible.\n\nWell hydraulics can imitate aquifer behaviour. Water must move between formation and wellbore as head changes. A narrow, clogged or poorly developed well responds slowly, damping amplitude and adding lag that do not belong to the aquifer. Skin effects from drilling, biofouling or mineral precipitation can produce the same artefact. Slug tests and careful well development are therefore part of tidal analysis, not optional maintenance. Where several wells share a transect, differences in construction should be documented before differences in geology are inferred. A single anomalous well may reveal its own condition rather than a fault or clay lens.\n\nDensity adds a further distinction between pressure propagation and water movement. The tidal pressure wave can travel far through a confined aquifer while individual water particles move only a short distance during each cycle. Saline intrusion, by contrast, depends on net flow, dispersion and the position of the freshwater-saltwater interface over months to years. A strong tidal signal inland does not mean seawater reaches that well twice a day. It means head is connected. A weak tidal signal does not guarantee protection from intrusion under pumping. Keeping pressure, flow and solute transport conceptually separate prevents both alarm and complacency.\n\nEarth tides and barometric loading can confuse the record. The solid earth deforms under lunar and solar attraction, changing pore pressure in confined aquifers even far from the coast. Atmospheric pressure changes load the aquifer and well differently depending on confinement and venting. These signals share periods with ocean tides, so simple correlation with sea level is not enough. Harmonic analysis, barometric correction and comparison with an inland reference well help separate ocean-driven propagation from loading effects. The spatial decay pattern remains the strongest evidence: ocean-driven amplitude should fall and lag should grow systematically away from the effective boundary.\n\nAnisotropy and fractures can channel propagation. In fractured rock, a connected fracture set may transmit pressure rapidly in one direction and poorly in another. The tidal footprint becomes elongated rather than a smooth band parallel to shore. Karst conduits can carry signals far inland with little damping, while adjacent matrix blocks respond slowly. Dual-porosity behaviour may produce two time scales in one well. These cases violate the homogeneous model in informative ways. Mapping amplitude and lag in plan view, not only along one transect, can reveal the direction of connection and the structures responsible.\n\nUnsaturated-zone air can also respond to tides and barometric change. Where the water table is shallow and air is trapped, pressure changes may move water levels in wells without equivalent aquifer flow. This effect is one reason shallow beach wells require careful interpretation. Vented and non-vented loggers, well depth and the thickness of the capillary fringe all matter. A robust study records those details and, where possible, compares wells screened at different depths. Vertical differences in amplitude and lag can separate water-table motion from deeper confined pressure propagation.\n\nTidal constituents provide a natural frequency sweep. Semidiurnal, diurnal and fortnightly signals penetrate to different distances because period enters the decay coefficient. A well that records only the fortnightly modulation may still be connected, but through a low-diffusivity path that filters daily cycles. A well that records semidiurnal motion with little lag is connected through a highly diffusive path. Comparing constituents therefore tests the model more severely than fitting one rhythm. If longer periods do not penetrate farther after noise is accounted for, loading effects or local pumping should be suspected."
+    },
+    {
+      "title": "Method",
+      "text": "The method applies the Ferris solution to a set of diffusivity scenarios. Values of D were 100, 1000, 10000, 100000 and 1000000 square metres per day. They represent a progression from poorly transmissive or high-storage material to a highly diffusive confined system. The tidal period was 12.42 hours, converted to 0.5175 days for consistency with diffusivity units. For each scenario the decay coefficient, e-folding distance, amplitude ratio at selected distances and phase lag were calculated. Distances were 100, 500, 1000 and 3000 metres. Amplitude ratio is reported as a percentage of the coastal groundwater amplitude, not of the full ocean tidal range.\n\nFive named aquifer cases translated diffusivity into familiar combinations of transmissivity and storage. An unconfined sand used T of 200 square metres per day and S of 0.15. An unconfined gravel used T of 2000 and S of 0.20. A leaky system used T of 500 and S of 0.01. A confined aquifer used T of 500 and S of 0.0001. These are illustrative pairings, not universal values. Their purpose is to show why two aquifers with similar transmissivity can transmit tides over utterly different distances. Selection criteria emphasised contrast in storage because that variable is most often overlooked in casual interpretation.\n\nDetectability was assessed against simple amplitude thresholds. Ratios below 1 percent were treated as effectively invisible for ordinary field records, unless instruments and noise control are exceptional. Ratios between 1 and 10 percent were treated as marginal, requiring spectral analysis and careful removal of barometric and pumping effects. Ratios above 10 percent were treated as readily detectable if the coastal amplitude itself is appreciable. For example, 10 percent of a 1 metre coastal groundwater amplitude is 10 centimetres, easily measured. Ten percent of a 5 centimetre amplitude is 5 millimetres, close to noise in many wells. Thresholds must therefore be read with local tidal range in mind.\n\nPhase lag was converted from radians to hours using the tidal period. Lags longer than one period were flagged as ambiguous for a single constituent, because a peak can be matched to the wrong cycle. This is a crucial protocol point. Cross-correlation may return a neat lag even when amplitude is negligible. The analysis therefore requires amplitude and lag to be interpreted together. If the two estimates imply very different diffusivities, the homogeneous model is probably wrong, the boundary distance is wrong or another forcing is present. Such disagreement is evidence, not merely error, and should trigger geological review [4][7].\n\nThe scenarios exclude pumping, recharge events, earth tides, barometric loading, density-driven flow and a moving shoreline. They also assume a fully penetrating well screened in the aquifer of interest. Those exclusions are stated so that field application can add corrections in the right order. Offshore fresh groundwater and submarine discharge remind us that coastal aquifers are three-dimensional systems with long histories, not simple slabs ending at the beach [8]. Monitoring practice likewise needs metadata on screen depth, confinement and datum if tidal analysis is to be comparable through time [9]. The screening calculation is a first step, not a substitute for hydrogeological mapping.\n\nA field protocol follows from the scenarios. First, map the effective tidal boundary, including estuaries, tidal creeks, harbours, reclaimed land and offshore outcrops. Second, classify each well by screened aquifer, confinement and response time. Third, record sea level, barometric pressure and groundwater head on synchronised clocks at intervals short enough to resolve phase. Fourth, estimate amplitude and lag by harmonic constituent rather than by eye. Fifth, plot log amplitude and lag against distance and test whether slopes agree. Only then should diffusivity be converted into transmissivity or storage using independent evidence. Skipping the early steps produces a precise number attached to the wrong physical system.\n\nUncertainty was examined through elasticities. E-folding distance scales with the square root of diffusivity and period, so a fourfold error in diffusivity doubles or halves predicted reach. Amplitude at a fixed distance is more sensitive because it depends exponentially on distance divided by e-folding length. Near the shore, modest parameter error changes amplitude little. Far inland, the same error can change a predicted signal from detectable to invisible. Monitoring design should therefore place at least one well inside the expected e-folding distance and one near the expected detection limit. The pair brackets the gradient and exposes model failure early.\n\nQuality control criteria were defined before interpretation. Records with clock drift large enough to affect phase, unknown datum shifts, pumping during the analysis window or logger drift comparable to tidal amplitude were treated as unsuitable for parameter estimation. They might still show presence or absence of rhythm, but not a defensible diffusivity. This distinction matters because modern loggers produce abundant data even when metadata are weak. Abundance does not repair an unknown screen interval. The protocol therefore ranks evidence: designed transect with metadata first, single well with metadata second, and unlocated water-level series last.\n\nSampling interval and record length were treated as design variables. Phase lag of a few tenths of an hour cannot be estimated from hourly readings without interpolation assumptions. Five- or fifteen-minute logging is preferable during a pilot transect. Record length should cover at least a spring-neap cycle so that amplitude modulation can be separated from trend. Longer records allow diurnal and semidiurnal constituents to be resolved cleanly. These requirements are modest compared with drilling cost, yet they decide whether the resulting data can answer the propagation question."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The diffusivity scenarios reveal a steep geographical gradient. At D of 100 square metres per day, the e-folding distance is only about 4 metres. At D of 1000 it is 13 metres, and at D of 10000 it is 41 metres. Even the last value leaves only 8.5 percent of coastal amplitude at 100 metres and effectively none at 500 metres. These results fit the expectation that many unconfined beach aquifers show strong tidal water-table movement near the shore but little signal a few streets inland. A monitoring well placed for convenience at 300 metres may therefore miss the process it was meant to observe [1][3].\n\nHigher diffusivity transforms the map. At D of 100000 square metres per day, the e-folding distance is about 128 metres. Amplitude ratio is 46 percent at 100 metres, 2.0 percent at 500 metres and near zero at 1000 metres. At D of 1000000, e-folding distance reaches about 406 metres. Amplitude remains 78 percent at 100 metres, 29 percent at 500 metres and 8.5 percent at 1000 metres. The distance at which amplitude falls to 10 percent is roughly 935 metres. This is the scale at which tidal correction becomes relevant to inland water-level interpretation, irrigation scheduling and saline-intrusion monitoring.\n\nPhase lag grows with the same coefficient that damps amplitude. For D of 1000000, lag is about 0.49 hours at 100 metres, 2.44 hours at 500 metres and 4.87 hours at 1000 metres. For D of 100000, lag at 100 metres is already 1.54 hours, while amplitude is still measurable. For D of 10000, lag at 100 metres is 4.87 hours but amplitude has fallen to 8.5 percent. The pairing is diagnostic. A large lag with tiny amplitude suggests low diffusivity or a distant effective boundary. A modest lag with large amplitude suggests high diffusivity. If both amplitude and lag are large, leakage, layering or a second boundary should be suspected [4][6].\n\nNamed aquifer cases make the storage effect concrete. The unconfined sand, with diffusivity near 1333 square metres per day, retains only about 0.1 percent of coastal amplitude at 100 metres. The unconfined gravel, despite ten times the transmissivity, has diffusivity 10000 and retains 8.5 percent at 100 metres. The leaky case, with diffusivity 50000, retains about 33 percent at 100 metres but only 0.4 percent at 500 metres. The confined case, with the same transmissivity as the leaky example but storage one hundred times smaller, has diffusivity 5000000. It retains about 90 percent at 100 metres, 58 percent at 500 metres, 33 percent at 1000 metres and 3.7 percent at 3000 metres. Confinement, not transmissivity alone, explains kilometre-scale tidal propagation [2].\n\nThis contrast has direct consequences for well transect design. In an unconfined setting, wells should be spaced logarithmically near the shore, for example at 10, 30 and 100 metres, if the aim is to estimate diffusivity from decay. Equal spacing at 500 metre intervals would record mostly noise. In a confined setting, a transect extending to several kilometres can capture a clean gradient. The same budget therefore buys very different information depending on prior geological knowledge. A short pilot deployment with one near-shore and one inland logger can prevent a permanent network from being placed beyond the signal.\n\nPeriod sensitivity is smaller but still useful. A diurnal constituent with roughly twice the semidiurnal period has an e-folding distance about 41 percent larger, because distance scales with the square root of period. At a marginal well, the diurnal signal may remain detectable after the semidiurnal signal fades. That pattern should not be read as a daily pumping cycle without checking phase against the ocean tide. Conversely, shallow-water overtides with shorter periods decay faster and are confined to the nearshore zone. Spectral analysis can thus separate processes by their inland reach. Modern frequency-domain methods exploit exactly this behaviour [7].\n\nBoundary location is a major source of error. Suppose a confined aquifer connects to the sea through an offshore outcrop 800 metres from the shoreline. A well mapped as 200 metres inland is hydraulically 1000 metres from the boundary. Its amplitude and lag will imply a much lower diffusivity if map distance is used. The reverse error occurs where a tidal creek, harbour or estuary brings the boundary inland. Distance must be measured to the nearest effective tidal water body connected to the screened aquifer, not simply to the open coast. This is a geographical task involving bathymetry, geological maps, borehole logs and the history of reclamation or dredging [8][9].\n\nHeterogeneity can bend the expected straight lines. In the ideal model, the logarithm of amplitude ratio declines linearly with distance and lag increases linearly with the same slope. A break in slope marks a change in diffusivity, leakage or boundary condition. Two-zone theory predicts that a coastal strip of contrasting properties can shift inland amplitude and phase by near-constant amounts [4]. Field transects should therefore be plotted in log-amplitude and lag form before any single diffusivity is quoted. A forced fit through curved points hides the most interesting evidence: the location of a geological transition.\n\nPractical interpretation needs three checks. First, confirm that the well screen samples the intended aquifer and that the well response time is faster than the tidal cycle. A sluggish well can manufacture lag. Second, remove or model barometric pressure, earth tides and pumping. Third, compare amplitude-derived and lag-derived diffusivity. Agreement supports the homogeneous screening model. Disagreement points to leakage, sloping boundaries, heterogeneity or an incorrect boundary distance. Reviews of coastal hydrogeology stress that analytical solutions are most valuable when their assumptions are tested in this way [2][6].\n\nThe broader implication is that groundwater connection to the sea has a measurable footprint. In unconfined aquifers that footprint may be only tens of metres wide for semidiurnal tides, even though longer-term sea-level change and saline intrusion operate over much larger scales. In confined aquifers the footprint can extend kilometres, so tidal correction may be needed far inland. Confusing these timescales leads to error. Absence of a daily tidal signal does not prove isolation from the sea. Presence of a signal does not by itself prove rapid seawater movement, because pressure propagation is faster than solute transport. The contribution here is a disciplined way to state what the tide can reveal and what it cannot.\n\nA worked example illustrates interpretation. Suppose a semidiurnal coastal groundwater amplitude is 0.80 metres and a well 400 metres inland records 0.24 metres with lag 2.0 hours. The amplitude ratio is 0.30, implying kx near 1.20 and an e-folding distance near 333 metres. The lag implies phase near 1.01 radians and an e-folding distance near 396 metres. The two estimates are reasonably close, supporting a homogeneous screening interpretation with diffusivity around 700000 square metres per day. If instead lag were 0.4 hours, the aquifer would appear far more diffusive from phase than from amplitude. Leakage, a nearer tidal creek or wellbore effects would need investigation before any parameter was reported.\n\nThe same example shows why one well is rarely enough. A single amplitude ratio can be matched by many combinations of boundary distance and diffusivity. A single lag can be matched by clock error or well sluggishness. A transect tests the functional form: exponential decay and linear lag. Departures from that form locate heterogeneity. In geographical terms, the transect converts a point measurement into a spatial argument. It can reveal a buried channel, a fault barrier, a change from confined to unconfined conditions or the influence of a tidal inlet that map distance to the open coast would miss.\n\nManagement implications differ by aquifer type. In unconfined dune aquifers, tidal water-table motion is concentrated near the beach, where it affects swash infiltration, saltwater recirculation and beach ecology. Inland wells used for supply may show little daily rhythm yet still be vulnerable to seasonal saline intrusion. In confined aquifers, tidal correction may be needed for inland monitoring, foundation design and interpretation of pumping tests. A pumping test conducted without tidal correction can bias transmissivity and storage estimates if drawdown is comparable to tidal amplitude. Scheduling tests over full tidal cycles and detrending with a reference well reduce that risk.\n\nClimate and engineering change can move the boundary. Sea-level rise shifts the shoreline and may bring tidal water closer to wells, roads and septic systems. Dredging a harbour or deepening an estuary can improve hydraulic connection to an aquifer. Reclamation can lengthen the flow path or bury the former boundary under fill. Managed aquifer recharge can raise inland head and change gradients, while pumping can reverse them. Repeat tidal analysis after such changes is a low-cost way to detect altered connection. A change in amplitude or lag at fixed wells is an early warning that the subsurface geography has been redrawn.\n\nThe results also set expectations for citizen and agency monitoring. Low-cost pressure loggers can record tidal rhythms well if datum control, venting and clock synchronisation are handled carefully. Their value multiplies when wells are placed along a designed transect and metadata are preserved. Without screen depth and confinement, however, a large dataset can still be uninterpretable. Data rescue should therefore prioritise construction logs and geological context alongside the numbers. Future analysts need to know what each well was actually measuring.\n\nDetectability depends on coastal amplitude as well as ratio. If coastal groundwater amplitude is 1.5 metres, even a 2 percent ratio gives 3 centimetres inland, measurable with good loggers. If coastal amplitude is 0.1 metres, a 29 percent ratio gives only 2.9 centimetres. Macrotidal coasts therefore reveal propagation farther inland than microtidal coasts at the same diffusivity, simply because the input signal is larger. Comparisons between regions must normalise by coastal amplitude and noise level. Otherwise a macrotidal confined aquifer and a microtidal unconfined aquifer may be ranked by signal visibility rather than by subsurface properties.\n\nPumping introduces a competing signal with its own geography. A supply well inland creates drawdown that spreads according to the same diffusivity that controls tidal propagation. High diffusivity means pumping effects travel far and tidal signals also travel far. Low diffusivity localises both. This shared parameter helps explain why some coastal wellfields influence wetlands or saline interfaces at surprising distances, while others remain local. Tidal analysis can therefore inform pumping-test design: observation wells should be placed with the same e-folding logic, and test duration should account for tidal correction.\n\nSaline intrusion risk needs a separate calculation, but tidal reach is a useful first screen. Where pressure connection is strong and gradients reverse during part of the cycle, the mixing zone may be wider and more dynamic. Where connection is weak, intrusion is more likely controlled by long-term pumping and recharge than by daily tides. Management should not use tidal amplitude as a direct measure of salt movement. It should use it to decide where salinity profiling, age dating and density-dependent modelling are most needed. That sequencing saves effort and focuses expensive chemistry on plausible pathways."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study asked how far inland a coastal tide remains detectable in groundwater and how amplitude decay and phase lag reveal aquifer diffusivity. The Ferris scenario analysis shows exponential amplitude loss and linear lag growth with distance. The low-diffusivity scenarios fade within a short walk of the shore, whereas the million-unit diffusivity case still carries a clear rhythm a kilometre inland after several hours of delay. The e-folding distance rises from about 41 metres to about 406 metres across that contrast.\n\nStorage explains the largest differences. Unconfined aquifers absorb the tidal wave by filling and draining pores, so their signal usually fades within tens of metres. Confined aquifers transmit pressure with little water movement, so a clear rhythm can persist for kilometres. Leaky and two-zone systems fall between these end members and can distort the simple relation between amplitude and lag. Effective boundary distance, beach slope, tidal creeks, offshore outcrops and well construction must therefore be checked before diffusivity is estimated from a field record.\n\nFor monitoring design, the message is to place wells where the signal gradient is expected, not where access is easiest. Logarithmic spacing near shore suits unconfined aquifers, while confined systems justify transects extending inland. Paired amplitude and lag measurements then become a low-cost screening tool: agreement supports a homogeneous interpretation, while disagreement locates heterogeneity or leakage. Used with geological mapping and spectral separation, routine water-level records can reveal subsurface connection to the sea and prevent tidal artefacts from being mistaken for inland change.\n\nThe practical recommendation is to report tidal groundwater evidence as a spatial pattern, not as an isolated efficiency value. Distance to the effective boundary, screened aquifer, confinement, amplitude ratio, lag and constituent period belong together. With those items stated, another investigator can reproduce the diffusivity estimate and judge whether the homogeneous model is credible. Without them, comparison between coasts is guesswork. The tide is a free, repeated experiment conducted by the ocean; careful geography determines whether its results can be read.\n\nThe answer to the opening question is therefore conditional in a useful way. The tide speaks only a few metres inland where diffusivity is low, tens of metres in many unconfined settings, hundreds of metres where diffusivity reaches about 1000000 square metres per day, and kilometres in highly diffusive confined aquifers. Amplitude decay tells how much signal survives; phase lag tells how long pressure took to arrive. Together they estimate diffusivity and expose heterogeneity when they disagree. Neither measurement should be reported without distance, period, confinement and boundary geography.\n\nFor practice, design transects around expected e-folding distance, synchronise clocks, correct barometric effects and plot log amplitude with lag before quoting parameters. Treat absence of signal as a statement about detectability at that well, not proof of isolation. Treat presence of signal as proof of pressure connection, not proof of rapid seawater movement. With those cautions, coastal wells become instruments for reading subsurface geography. The daily tide, repeated without cost, can map connection, locate transitions and warn when engineering or sea-level change has altered the boundary.\n\nThe strongest evidence is a coherent spatial pattern: amplitude falling exponentially, lag rising linearly and both implying similar diffusivity. Where that pattern holds, the Ferris screening model is doing real explanatory work. Where it breaks, the break itself maps heterogeneity, leakage or boundary complexity. Either outcome is informative if the transect was designed to test propagation. The aim is not to force every coast into one equation. It is to use the equation to ask sharper geographical questions.\n\nA concise field summary can now be written for any coast. State the constituent period, the effective boundary, the screened aquifer and whether it is confined. Report amplitude ratio and lag at each distance, then the diffusivity implied by each measure. Note where the two implications agree and where they diverge. That summary is short enough for a management briefing and complete enough for another hydrogeologist to audit. It also preserves the geographical reasoning behind the number, which is where confidence in the estimate actually resides."
+    }
+  ],
+  "slug": "coastal-aquifer-tidal-propagation-diffusivity-amplitude-lag-geography",
+  "tables": [
+    {
+      "caption": "Semidiurnal tidal propagation by hydraulic diffusivity: e-folding distance and amplitude ratio inland.",
+      "rows": [
+        [
+          "Diffusivity (m2/day)",
+          "E-folding distance (m)",
+          "Amplitude at 100 m",
+          "Amplitude at 500 m",
+          "Amplitude at 1000 m"
+        ],
+        [
+          "100",
+          "4",
+          "0.0%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "1000",
+          "13",
+          "0.0%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "10000",
+          "41",
+          "8.5%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "100000",
+          "128",
+          "45.9%",
+          "2.0%",
+          "0.0%"
+        ],
+        [
+          "1000000",
+          "406",
+          "78.2%",
+          "29.2%",
+          "8.5%"
+        ]
+      ],
+      "source": "Author calculation from the Ferris solution and scenario inputs stated in the Method section"
+    },
+    {
+      "caption": "Illustrative aquifer cases showing how storage controls tidal reach at similar transmissivity.",
+      "rows": [
+        [
+          "Case",
+          "Transmissivity (m2/day)",
+          "Storage",
+          "Amplitude at 100 m",
+          "Amplitude at 1000 m"
+        ],
+        [
+          "Unconfined sand",
+          "200",
+          "0.15",
+          "0.1%",
+          "0.0%"
+        ],
+        [
+          "Unconfined gravel",
+          "2000",
+          "0.20",
+          "8.5%",
+          "0.0%"
+        ],
+        [
+          "Leaky system",
+          "500",
+          "0.01",
+          "33.2%",
+          "0.0%"
+        ],
+        [
+          "Confined aquifer",
+          "500",
+          "0.0001",
+          "89.6%",
+          "33.2%"
+        ]
+      ],
+      "source": "Author calculation from transmissivity and storage pairings stated in the Method section"
+    }
+  ],
+  "title": "How far inland does the tide speak? Coastal aquifer diffusivity, amplitude decay and phase lag"
+}
