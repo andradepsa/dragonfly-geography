@@ -1,0 +1,217 @@
+{
+  "abstract": "The objective of this study is to explain when a hidden soil pipe in dispersive clay becomes a collapse prone precursor of gully head retreat. The method is a scenario analysis of four hillslope cases that jointly vary exchangeable sodium percentage, pipe width, roof thickness and hydraulic gradient. Span ratio measures roof geometry, and a relative sediment export index combines detachment potential with transport capacity. The results show strongly nonlinear change: span ratio rises from 0.21 to 2.71 while the export index rises about one hundred and fifty fold. Evidence from sensitivity checks shows that gradient reduction slows enlargement, gypsum treatment limits dispersion, and neither measure repairs an already wide void beneath a thin roof. The conclusion is that hazard must be judged jointly from chemistry, hydraulics and roof mechanics. This contribution offers a field screening framework that directs monitoring, drainage redesign and stabilisation to the combinations most likely to collapse.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario parameters and calculations are reported in the article; no new field dataset was generated.",
+    "ethics": "No human participants, animals or sensitive locations were involved; the study is a scenario analysis of published literature and stated parameters.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "R_s = W / H_r",
+    "i = \\Delta h / L",
+    "E_{rel} = (ESP/10) \\times i \\times W",
+    "\\tau = \\rho g R_h S"
+  ],
+  "keywords": [
+    "soil piping",
+    "dispersive clay",
+    "span ratio",
+    "gully erosion",
+    "subsurface erosion",
+    "hillslope hazard"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:49:00Z",
+  "references": [
+    {
+      "authors": "Bernatek-Jakiel, A. and Poesen, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.earscirev.2018.08.006",
+      "source": "Earth-Science Reviews",
+      "title": "Subsurface erosion by soil piping: significance and research needs",
+      "year": 2018
+    },
+    {
+      "authors": "Bernatek-Jakiel, A. and Wrońska-Wałach, D.",
+      "database": "elsevier",
+      "doi": "10.1016/j.catena.2018.05.019",
+      "source": "Catena",
+      "title": "Impact of piping on gully development in mid-altitude mountains under a temperate climate: a dendrogeomorphological approach",
+      "year": 2018
+    },
+    {
+      "authors": "Bernatek-Jakiel, A., Vannoppen, W. and Poesen, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.geomorph.2017.08.027",
+      "source": "Geomorphology",
+      "title": "Assessment of grass root effects on soil piping in sandy soils using the pinhole test",
+      "year": 2017
+    },
+    {
+      "authors": "Bernatek-Jakiel, A. and Nadal-Romero, E.",
+      "database": "wiley",
+      "doi": "10.1002/esp.5431",
+      "source": "Earth Surface Processes and Landforms",
+      "title": "Can soil piping impact environment and society? Identifying new research gaps",
+      "year": 2023
+    },
+    {
+      "authors": "Knapen, A., Poesen, J., Govers, G., Gyssels, G. and Nachtergaele, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.earscirev.2006.08.001",
+      "source": "Earth-Science Reviews",
+      "title": "Resistance of soils to concentrated flow erosion: a review",
+      "year": 2007
+    },
+    {
+      "authors": "Poesen, J.",
+      "database": "wiley",
+      "doi": "10.1002/esp.4250",
+      "source": "Earth Surface Processes and Landforms",
+      "title": "Soil erosion in the Anthropocene: research needs",
+      "year": 2018
+    },
+    {
+      "authors": "Bernatek-Jakiel, A. and Kondracka, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.geomorph.2016.09.018",
+      "source": "Geomorphology",
+      "title": "Combining geomorphological mapping and near surface geophysics (GPR and ERT) to study piping systems",
+      "year": 2016
+    },
+    {
+      "authors": "Valentin, C., Poesen, J. and Li, Y.",
+      "database": "elsevier",
+      "doi": "10.1016/j.catena.2005.06.001",
+      "source": "Catena",
+      "title": "Gully erosion: impacts, factors and control",
+      "year": 2005
+    },
+    {
+      "authors": "Verachtert, E., Maetens, W., Van Den Eeckhaut, M., Poesen, J. and Deckers, J.",
+      "database": "wiley",
+      "doi": "10.1002/esp.2186",
+      "source": "Earth Surface Processes and Landforms",
+      "title": "Soil loss due to piping erosion",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hillslope can lose soil through a tunnel that nobody sees. Water enters cracks, animal burrows or old root channels near the surface. It then travels laterally through a dispersive subsoil horizon. Clay particles detach, disperse and leave with the subsurface flow. The conduit widens from inside while the surface still looks intact. Only later does the roof sag, crack or fall in. Reviews of subsurface erosion stress that this hidden phase is the core difficulty [1]. A field team may map collapse holes accurately yet miss the active network between them.\n\nThe problem is therefore one of timing and geometry, not only of soil chemistry. Dispersive clay explains why particles detach so readily in low electrolyte water. It does not by itself say when a pipe becomes a gully. That transition depends on pipe span, roof thickness, hydraulic gradient and the strength of the material above the void. A narrow conduit beneath a thick, root bound roof may persist for years. A wide conduit beneath a thin, cracked roof may collapse in one storm. The research question follows directly from that contrast. Which combination of span ratio, sodicity and gradient separates stable pipes from collapse prone pipes?\n\nThis question matters because collapse changes the erosion regime abruptly. Before failure, sediment leaves through a small outlet and surface runoff remains partly disconnected. After failure, the open trench captures overland flow from a much larger area. Headcut retreat then accelerates, banks slump and the channel extends upslope. Studies of piping and gully development show that subsurface conduits can prepare the path that surface erosion later exploits [2]. Treating the collapse as a random accident therefore misses a predictable sequence. The void grows first, the roof weakens second and concentrated flow arrives third.\n\nThe gap addressed here is the weak link between laboratory dispersivity tests and landscape scale hazard judgement. Pinhole and crumb tests classify how readily a soil disperses. Geophysics can locate some voids where conditions allow clear contrasts. Neither approach alone gives a simple field rule for roof stability. Grass roots, for example, can raise resistance in sandy soils, yet roots also create macropores that feed pipes [3]. A useful framework must hold those opposing effects together. It must also remain transparent enough for a surveyor with a tape, an auger and a soil test.\n\nThe objective of this study is to build such a framework from stated scenario calculations. Four hillslope cases combine exchangeable sodium percentage, pipe width, roof thickness and hydraulic gradient. Each case receives a span ratio, a relative sediment export index and a qualitative collapse class. The cases are not presented as measurements from one named site. They are a controlled comparison that isolates how geometry amplifies chemical susceptibility. That design follows calls for research that links process understanding to environmental and social consequences [4].\n\nThe novel contribution is a joint reading of chemistry, hydraulics and roof mechanics. Sodium driven dispersion sets the potential for enlargement. Gradient sets the energy available to remove detached particles. Span ratio sets how close the roof stands to mechanical failure. The paper argues that hazard rises fastest when all three move together. It also argues that drainage works can backfire when they raise gradient through an existing pipe. The conclusion therefore favours early detection and gradient reduction over cosmetic filling of collapse holes.\n\nThe geographical setting widens the stakes further. Piping occurs in loess, weathered granite, sodic alluvium, dispersive colluvium and some volcanic soils. It appears on farmland, road batters, reservoir margins, mine spoil and urban fringe slopes. Each setting changes the consequence of the same physical failure. A collapse in rough pasture may cost grazing area and sediment. A collapse beneath a track can block access and concentrate runoff along wheel lines. A collapse near a culvert can undermine the road formation itself. Hazard therefore needs both a process class and a consequence class. The framework developed here keeps those two judgements separate. Process susceptibility comes from chemistry, gradient and span ratio. Consequence comes from assets, connectivity and downstream receptors. Confusing the two leads either to alarm over remote pipes or neglect of dangerous ones near infrastructure.\n\nA second reason for urgency is that surface indicators lag subsurface change. Vegetation may stay green above a pipe because roots reach stored moisture. The surface may even look better than surrounding dry ground. Meanwhile the conduit removes fines and the roof loses support. By the time a depression becomes obvious, span ratio may already exceed one. Early warning must therefore use indirect signs rather than waiting for collapse. Turbid outlets, aligned cracks, small sinkholes and unusually persistent wet patches all carry information. Their value rises when they align along a plausible flow path. The paper treats those signs as part of the evidence system, not as anecdotes."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Soil piping begins where water finds a preferential path through erodible material. Cracks formed during drying are common entry points in clay rich profiles. Burrows, decayed roots and interfaces between horizons provide other routes. Once flow concentrates, shear on the conduit wall removes particles. In dispersive soil, detachment needs little mechanical force. Sodium saturated clay swells and disperses when wetting water carries few dissolved salts. The resulting suspension moves easily, so the pipe enlarges without large discharge [1].\n\nExchangeable sodium percentage, usually shortened to ESP, summarises this chemical susceptibility. Low values suggest clay that flocculates and resists dispersion. High values suggest clay that separates into individual platelets in fresh water. The threshold is not universal, because mineralogy and electrolyte concentration modify behaviour. A soil with moderate ESP may still disperse in rainwater yet remain stable in saline groundwater. Conversely, a highly sodic horizon may stay dormant while it remains dry or deeply buried. Chemistry therefore defines potential, while water routing defines opportunity.\n\nHydraulic gradient supplies the second control. Gradient is the head loss divided by flow path length. A short path from a ponded upslope hollow to a gully bank creates a steep gradient. A long path through a gentle footslope creates a weak gradient. Steeper gradients raise pore water velocity and wall shear stress. They also shorten the time available for particles to settle inside the conduit. Research on concentrated flow erosion shows that detachment rises sharply once critical shear is exceeded [5]. Inside a pipe, that threshold logic still applies, although the flow boundary is enclosed.\n\nRoof mechanics supplies the third control, and it is often treated too briefly. The soil above a pipe acts partly as a beam and partly as an arch. A thick roof can redistribute load sideways into the pipe walls. A thin roof bends, cracks in tension and loses that arching benefit. Span matters because bending stress grows quickly as the unsupported width increases. For a simple beam, stress scales with the square of span divided by thickness. Real soil roofs are irregular, cracked and partly root reinforced. Even so, the span to thickness ratio remains a powerful screening variable.\n\nVegetation complicates the mechanics in both directions. Dense grass roots bind the roof and raise tensile resistance near the surface. Laboratory work on sandy soils found that roots can reduce piping susceptibility in pinhole tests [3]. Yet root channels, especially after plant death, become smooth conduits for water. Trees add another contrast, because canopy interception reduces wetting while large roots open deep pathways. Management that simply plants vegetation over an active pipe may therefore fail. The species, root architecture and drainage pattern must be considered together.\n\nLand use change often triggers the final acceleration. Tracks, drains, irrigation channels and road cuttings concentrate water at pipe inlets. Grazing removes protective cover and compacts some areas while loosening others. Cultivation can break a stable roof or bury collapse holes without removing the conduit. Soil erosion research in the Anthropocene emphasises such human amplification of natural thresholds [6]. A pipe that survived under pasture may fail after a drain shortens its flow path. The soil did not change first; the boundary conditions changed first.\n\nDetection remains difficult because the active void is hidden. Geomorphological mapping records inlets, outlets, collapse holes and sediment fans. Ground penetrating radar and electrical resistivity can extend that picture below ground [7]. Their success depends on moisture contrast, clay content and pipe depth. Wet clay attenuates radar signals, while dry voids may produce clearer reflections. Resistivity surveys struggle where the whole profile is conductive. Repeat surveys after storms often reveal more than one dry season snapshot. No single instrument removes the need for process based interpretation.\n\nThe link to gully erosion gives piping its wider geomorphological importance. Gully networks expand by headcut retreat, bank failure and bed incision. A collapsed pipe offers a ready made line of weakness for each process. It also delivers subsurface water directly to the new channel head. Reviews of gully erosion therefore treat subsurface flow as more than a minor supplement [8]. In some landscapes, the gully is best read as the surface expression of an older pipe system. That reading changes where control structures should be placed.\n\nSediment delivery adds a downstream dimension. Pipe outlets can discharge turbid water long after surface runoff has cleared. Fine dispersive clay stays in suspension and travels far through streams and reservoirs. It raises turbidity, seals bed surfaces and carries adsorbed nutrients. Estimates of soil loss due to piping show that the process can contribute materially to catchment sediment budgets [9]. A small collapse area may thus have an outsized water quality effect. Hazard assessment should weigh sediment connectivity alongside local land loss.\n\nThese ideas combine into a threshold framework with three axes. The chemical axis asks whether particles detach readily. The hydraulic axis asks whether flow can remove them. The mechanical axis asks whether the roof can span the growing void. Failure becomes likely when all three axes enter their adverse ranges together. A single adverse axis usually produces slow change or local damage. Two adverse axes produce an active system that deserves monitoring. Three adverse axes produce the setting for rapid collapse and gully initiation.\n\nPore water chemistry adds a seasonal rhythm to dispersion. During dry periods, evaporation concentrates salts near the surface and in shallow groundwater. Clay may remain flocculated even where ESP is high. The first large storm then delivers dilute rainwater into cracks and inlets. Electrolyte concentration falls quickly inside the pipe. Dispersion can therefore peak during the same event that supplies hydraulic energy. This coincidence explains why collapse often follows the first intense rain after drought. It also explains why a soil sample tested in saline water may look deceptively stable. Testing should use water resembling the water that actually enters the pipe. Rainwater, irrigation water and groundwater can produce different results on the same horizon.\n\nMechanical behaviour also changes with wetting history. A dry roof gains apparent cohesion from matric suction. Cracks may be open, yet the blocks between cracks can still arch effectively. Saturation removes suction and adds weight to the roof material. Slaking breaks aggregates along old root channels and ped faces. The roof then behaves less like a beam and more like loose blocks over a void. Repeated wetting and drying widens cracks and loosens those blocks. Each cycle can remove a little material from the pipe walls. Failure may finally occur under a load that the dry roof carried easily. Span ratio should thus be read as a wet season screening value, not as a fixed property.\n\nSediment choking introduces a further feedback that can mislead observers. A pipe may partly fill with collapsed roof material during one storm. Outlet flow then clears and surface signs appear to improve. Upstream water, however, ponds behind the choke and raises local head. Pressure finds a side branch or forces a new path around the blockage. The next failure may occur beside the apparently healed section. This behaviour is common in branching networks with variable diameter. It warns against judging recovery from one clear outlet sample. Repeat observation through several storms gives a safer picture of system state."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a transparent scenario analysis with four contrasting hillslope cases. Each case represents a pipe beneath a cultivated or grazed slope. The soil profile contains a dispersive subsoil horizon at shallow depth. A surface inlet collects water during intense rainfall. An outlet discharges to a small gully or drain. The four cases vary ESP, pipe width, roof thickness and hydraulic gradient together. That joint variation mirrors field situations where adverse properties often coincide. It also allows the span ratio effect to emerge clearly.\n\nCase A describes a weakly dispersive soil with ESP of 4 percent. Its pipe width is 0.25 metres and its roof thickness is 1.20 metres. The hydraulic gradient is 0.08, representing a long and gentle flow path. Case B uses ESP of 12 percent, width of 0.45 metres and roof thickness of 0.80 metres. Its gradient is 0.18, representing a shorter path to an incised outlet. These two cases span the range from dormant conduit to actively enlarging pipe.\n\nCase C represents a strongly dispersive horizon with ESP of 22 percent. Pipe width reaches 0.70 metres while roof thickness falls to 0.55 metres. Gradient rises to 0.30 because a drain has shortened the flow path. Case D is the severe end member, with ESP of 30 percent. Width is 0.95 metres, roof thickness is 0.35 metres and gradient is 0.42. Such a roof would likely show cracks, sagging or repeated small collapses. The four cases therefore form a deliberate gradient of hazard.\n\nThree calculations structure the comparison. First, span ratio divides pipe width by roof thickness. Values below about 0.5 imply a thick roof relative to the void. Values near 1 imply that span and thickness are comparable. Values above 2 imply a wide void beneath a thin cover. Second, a dispersivity factor scales ESP against a reference value of 10 percent. Third, a relative sediment export index multiplies dispersivity, gradient and pipe width. The index is dimensionless and supports comparison between cases only.\n\nThe export index needs careful interpretation. It is not a measured sediment load in tonnes per year. It assumes that detachment potential rises with ESP above a low threshold. It also assumes that transport capacity rises with gradient and conduit size. Those assumptions are deliberately simple and are stated so they can be challenged. A field application would replace the index with turbidity, discharge and repeat survey data. The scenario purpose is to show relative acceleration, not to forecast an exact load.\n\nCollapse class combines span ratio with the export index. Low hazard requires a span ratio below 0.5 and a small export index. Moderate hazard covers ratios between 0.5 and 1.0 with visible enlargement. High hazard covers ratios between 1.0 and 2.0, especially under steep gradients. Very high hazard covers ratios above 2.0 or any roof with through going cracks. These classes are screening categories, not engineering safety factors. A building, road or dam would require site investigation and formal stability analysis.\n\nSensitivity checks vary one parameter at a time around Case C. Roof thickness changes from 0.35 to 0.90 metres while width stays fixed. Gradient changes from 0.12 to 0.42 while chemistry stays fixed. ESP changes from 8 to 30 percent while geometry stays fixed. These checks show which lever moves hazard most strongly. They also test whether management should target water routing, soil chemistry or roof reinforcement. Gypsum application, for instance, addresses dispersion but not an already wide void.\n\nSelection criteria for the literature followed the same logic. Sources had to address piping, dispersive soil, gully linkage or concentrated flow resistance. Preference went to reviews and field studies with clear process evidence. Inclusion required a recognisable journal and a persistent identifier. Exclusion removed dam engineering papers that lacked hillslope relevance. The resulting base supports mechanism and threshold reasoning rather than site specific calibration. All numerical cases remain author calculations from the stated parameters.\n\nTwo limitations are built into the design and should stay visible. First, real pipes are rarely uniform tubes with one width and one roof thickness. They branch, narrow, choke with sediment and reopen after storms. Second, roof strength depends on moisture, roots, cracks and loading history. A dry roof may stand while the same roof fails when saturated. The scenario classes therefore describe susceptibility under wet conditions. They should trigger inspection after heavy rain, not replace that inspection.\n\nParameter ranges were chosen to stay within plausible field observations. Pipe widths from 0.25 to 0.95 metres match small hillslope conduits rather than large tunnel gullies. Roof thickness from 0.35 to 1.20 metres reflects shallow dispersive horizons beneath topsoil. Gradients from 0.08 to 0.42 cover long footslope paths through to short drain outlets. ESP values from 4 to 30 percent span weakly to strongly sodic conditions. Wider pipes and deeper roofs certainly exist, especially in loess and mine spoil. Those larger systems need the same logic with site specific dimensions. The scenario range targets the common screening problem on agricultural and peri urban slopes. It asks when a modest hidden conduit deserves urgent attention.\n\nA worked example shows how a field team would apply the calculations. Suppose collapse exposes a pipe 0.60 metres wide. Augering beside the line suggests roof thickness near 0.50 metres. Span ratio is therefore 1.20, already in the high mechanical range. Subsoil ESP tests at 18 percent, and the inlet to outlet head drop gives gradient near 0.25. The export index equals 1.8 multiplied by 0.25 multiplied by 0.60, giving 0.27. That value sits between Cases B and C, closer to active enlargement than dormancy. The combined reading would trigger drainage control and detailed survey. It would not justify immediate excavation without locating branches and inlets. The example shows why all three numbers should be reported together.\n\nQuality control in a real application would require duplicate soil tests and surveyed levels. ESP should come from the dispersive horizon, not from mixed topsoil. Roof thickness should be checked at several points along the suspected line. Gradient should use water levels during flow, not only ground surface slope. Pipe width should be recorded at the widest exposed section, because that section controls roof span. Photographs with scale, dated crack maps and outlet turbidity notes would complete the record. Such discipline keeps the simple framework honest. Simplicity is useful only when the input measurements deserve trust. [7]"
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a strongly nonlinear rise in hazard across the four cases. Span ratio increases from 0.21 in Case A to 2.71 in Case D. That is roughly a thirteen fold change in roof geometry. The relative sediment export index rises much faster, from 0.008 to 1.197. The contrast arises because chemistry, gradient and width increase together. Each factor multiplies the others rather than adding a fixed increment. This multiplicative behaviour is the central quantitative finding.\n\nCase A remains a dormant or slowly evolving conduit. Its thick roof can arch load into the surrounding soil. Weak dispersion limits particle detachment even during wetting. The gentle gradient gives detached particles time to settle. Such a pipe may still matter for drainage, because it bypasses the surface soil. It is unlikely, however, to collapse without a major change in water routing. Monitoring inlets and outlets would normally be sufficient.\n\nCase B marks the transition to an active system. Span ratio reaches 0.56, so the roof is less than twice the pipe width. ESP of 12 percent allows dispersion in low electrolyte rainwater. Gradient of 0.18 can move fine clay through the conduit. The export index is about six times the Case A value. Field signs would include turbid outlet flow and small roof cracks. This is the stage where intervention remains comparatively cheap.\n\nCase C crosses into high hazard because geometry and hydraulics reinforce each other. Span ratio reaches 1.27, meaning the void is wider than the roof is thick. Bending and tensile cracking become much more plausible. The export index reaches 0.462, about fifty eight times Case A. A single intense storm could remove roof support at a narrow bridge. Collapse would then connect surface runoff directly to the pipe. The resulting trench would act as a new gully head.\n\nCase D represents imminent or repeated collapse. Span ratio reaches 2.71 beneath a roof only 0.35 metres thick. Even modest livestock or machinery loading could trigger failure. The export index is about one hundred and fifty times Case A. Filling individual holes in such a system would treat symptoms only. Water would find the remaining conduit and reopen the line. Effective treatment would need drainage redesign, chemical amelioration and controlled collapse or excavation.\n\nSensitivity analysis clarifies which management lever matters most. Holding width at 0.70 metres, thickening the roof from 0.35 to 0.90 metres cuts span ratio from 2.00 to 0.78. That change moves the roof from very high to moderate mechanical hazard. In practice, adding soil over a pipe is risky without knowing the full network. Imported fill may load a weak roof and cause the collapse it aims to prevent. Roof thickening therefore belongs in engineered remediation, not casual levelling.\n\nGradient reduction produces a different kind of benefit. Lowering gradient from 0.42 to 0.12 cuts the export index by about 71 percent. It does not immediately shrink an existing void. It does slow further enlargement and reduces outlet turbidity. Dispersing inlet water across a broad vegetated area can achieve this effect. So can blocking a drain that shortens the flow path. The key is to reduce concentrated head without ponding water over the pipe.\n\nChemical treatment acts on detachment rather than transport or span. Reducing effective ESP from 30 to 8 percent cuts the dispersivity factor by almost three quarters. Gypsum supplies calcium that replaces sodium on clay exchange sites. It also raises electrolyte concentration during dissolution. Both effects favour flocculation over dispersion. Yet gypsum cannot restore a roof that has already thinned. Chemical treatment works best before span ratio exceeds about 1.0.\n\nThese findings align with field evidence that piping prepares gully development [2]. They also explain why some gully control works fail unexpectedly. A check dam may stabilise the open channel bed. Meanwhile, a pipe beneath its abutment continues to enlarge. Water then bypasses or undermines the structure during a large storm. Design surveys should therefore search for inlets upslope of proposed works. Outlet turbidity after surface flow stops is a useful warning sign.\n\nThe evidence also refines how vegetation should be used. Root reinforcement helps most in Cases A and B, where the roof remains thick. In Cases C and D, roots cannot bridge a wide and cracked span. Planting may even hide cracks and delay detection. A better sequence is to reduce gradient first and stabilise the void second. Vegetation then protects the repaired surface from raindrop impact and runoff. This sequence respects both the benefit and the limit of biological reinforcement [3].\n\nLandscape position modifies every threshold in the table. A pipe beneath a track crossing carries repeated dynamic loading. A pipe beneath a fence line may escape loading but collect runoff along the fence. A pipe discharging to a reservoir has higher downstream consequence than one discharging to a sediment trap. Hazard class should therefore be paired with consequence class. Moderate hazard above a road culvert may deserve earlier action than high hazard in rough pasture.\n\nUncertainty remains largest for roof strength and pipe continuity. Two pipes with identical span ratios can behave differently after wetting. One roof may contain a dense root mat and cohesive topsoil. Another may contain desiccation cracks that cut the full thickness. Geophysics and careful excavation can reduce this uncertainty at critical points [7]. They cannot remove it across a whole hillslope. The framework therefore supports triage, directing detailed survey to the most adverse combinations. [4]\n\nA practical monitoring protocol follows from the results. Map inlets, outlets, cracks and collapse holes after major storms. Measure pipe width where collapse exposes a cross section. Auger beside, not through, the suspected line to estimate roof thickness. Test subsoil ESP and dispersion in rainwater and in local groundwater. Record outlet turbidity duration after surface runoff ends. Repeat the survey each wet season and after any drainage change. Rising span ratio or longer turbid flow signals movement toward Case C.\n\nThe discussion also warns against a purely chemical map of risk. Regional soil maps can flag dispersive horizons over large areas. Most flagged land will never develop collapse prone pipes. Water must concentrate, a conduit must form and the roof must thin. Conversely, a small unmapped sodic lens can fail where a drain crosses it. Process based screening therefore complements soil mapping rather than replacing it. It focuses attention where chemistry, gradient and geometry coincide. [6]\n\nThe nonlinear pattern has an important implication for monitoring frequency. A pipe moving from Case A toward Case B may change slowly for years. Once span ratio passes about one, each storm can remove roof material and widen the void. Wider span then raises bending stress, which opens more cracks. New cracks admit more surface water, which raises discharge and export. The system enters a self reinforcing loop. Annual inspection may be adequate for low hazard pipes. High hazard pipes need inspection after major storms, not only on a calendar schedule. The cost of one missed season can be a new gully rather than a slightly larger pipe.\n\nComparison with surface erosion control highlights another contrast. Contour banks, grass strips and reduced tillage mainly manage overland flow. They help where runoff feeds pipe inlets, so they still have value. They do not directly strengthen a thin roof or reduce subsurface gradient. A farm plan that lists only surface measures may therefore leave the main process untouched. Subsurface drainage design needs equal attention. Subsoil drains, cut off trenches and outlet protection must avoid creating short steep paths through dispersive horizons. Where drains already exist, their outlets deserve turbidity monitoring. Clear water suggests the drain is relieving pressure safely. Persistently turbid water suggests it is mining the subsoil.\n\nClimate variability shifts the balance between the three axes. Longer dry spells deepen desiccation cracks and raise salt concentration near the surface. More intense rainfall then delivers dilute water at high rate through those cracks. The combination favours rapid dispersion and high peak gradient. Wetter winters keep roofs saturated and weak for longer periods. Either pattern can push a moderate pipe toward collapse, through different routes. Adaptation planning should therefore avoid a single climate storyline. It should ask whether local change brings stronger first storms, longer saturation or both. Drainage capacity and inlet protection need testing against those event patterns.\n\nThe framework also clarifies where not to spend scarce remediation money. Low hazard pipes with thick roofs and weak dispersion rarely justify excavation. Disturbing them can create the very pathways that activate erosion. Moderate pipes justify drainage and chemistry measures while monitoring continues. High hazard pipes justify engineered stabilisation where consequence is significant. Very high hazard pipes may need controlled collapse, backfilling in compacted layers and regrading. That drastic option removes the void instead of bridging it. It succeeds only when inlets are controlled and dispersive material is treated or isolated. Otherwise water simply builds a new pipe beside the repair.\n\nUncertainty in ESP deserves explicit handling in field reports. Laboratory values vary with sampling depth, season and analytical method. A single value of 14 percent should not be treated as exact. The screening class should be checked at plausible upper and lower values. If class changes across that range, the site deserves better sampling. The same caution applies to roof thickness between auger holes. Reporting a range is more honest than reporting false precision. Decision makers can still act, because the adverse end of the range guides precaution. This approach keeps simple calculations from becoming misleading certainty.\n\nDownstream sediment evidence can validate the classification after storms. A high hazard pipe should produce turbid outlet flow that persists after surface runoff ends. Sediment traps below the outlet should collect fine dispersive material. Reservoir or stream turbidity records may show a delayed peak from subsurface delivery. Absence of such signs does not prove safety, because choking can store sediment temporarily. Presence of the signs, however, strongly supports an active classification. Combining hillslope geometry with downstream evidence therefore improves confidence. It also connects landholder action to water quality benefits that others can measure.\n\nA last result concerns the order in which evidence should be gathered. Geometry can be measured quickly where collapse or augering exposes the profile. Chemistry requires laboratory analysis and careful horizon sampling. Gradient requires level survey between inlet, pipe line and outlet. Starting with geometry alone can misclassify a wide pipe in stable soil. Starting with chemistry alone can misclassify sodic land that lacks concentrated flow. The efficient sequence is rapid mapping first, then targeted soil and level work at aligned features. That sequence spends laboratory and survey effort where process evidence already points. It also creates a map that later monitoring can repeat after storms."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to explain when a hidden soil pipe becomes a collapse prone gully precursor. The method compared four scenario cases that jointly varied sodicity, pipe width, roof thickness and hydraulic gradient. Span ratio captured roof geometry, while a relative export index captured detachment and transport potential. The results show multiplicative acceleration rather than gradual linear change. Hazard rose fastest when dispersive chemistry, steep gradient and a wide thin roof coincided. That joint condition is the main contribution of the framework.\n\nThe conclusion is that no single test can classify piping hazard responsibly. ESP identifies whether clay can disperse in wetting water. Gradient identifies whether flow can remove detached particles. Span ratio identifies whether the roof can continue to bridge the void. A low value on one axis can compensate for moderate values on another. Adverse values on all three axes demand prompt action. This triage logic gives field teams a shared language for inspection and priority setting.\n\nManagement should follow the same sequence as the process. First, reduce concentrated head and gradient at pipe inlets. Second, treat dispersive chemistry where gypsum and drainage conditions allow it. Third, stabilise or excavate voids whose span ratio already exceeds safe screening limits. Vegetation then protects the repaired surface and rebuilds root reinforcement. Filling collapse holes without addressing water routing merely hides the next failure. The framework therefore turns a hidden erosion problem into a set of observable decisions.\n\nFuture work should test the screening thresholds against monitored pipe systems. Repeat geophysics, outlet turbidity records and collapse mapping would provide the needed evidence. Particular attention should go to roofs between span ratios of 0.8 and 1.5. That interval appears to contain the practical transition from monitoring to intervention. Better data there would sharpen both land management and infrastructure protection. Until then, the conservative reading is clear: treat coincident dispersion, gradient and thin wide roofs as an urgent landscape signal.\n\nThe practical message can be stated as a short field rule. Measure the span, test the subsoil and trace the water path. If span ratio stays below one half and dispersion is weak, monitor calmly. If span ratio approaches one and outlets run turbid, control inlets and gradient. If span ratio exceeds one under dispersive and steep conditions, treat collapse as likely. That rule will not replace engineering design for roads, dams or buildings. It will prevent the common error of waiting for surface collapse before acting. Early action is cheaper because drainage and chemistry measures still work at moderate hazard. Late action must rebuild landform, not merely manage process.\n\nThe wider contribution is to place hidden erosion inside ordinary geographical reasoning. Landscapes are shaped by visible channels, but also by voids, thresholds and delayed failures. Soil piping shows how chemistry at clay scale can reorganise a hillslope. It links sodium on exchange sites to gully heads, sediment plumes and infrastructure risk. That scale linkage is precisely where geography adds value. The framework offered here makes the linkage measurable with modest field data. It invites testing, refinement and local calibration rather than blind adoption. Used that way, it can reduce surprise collapses and the sediment damage that follows them.\n\nOne final caution concerns transfer to other soil and climate settings. Thresholds calibrated on sodic clay may mislead in loess, where vertical joints and carbonate content govern collapse. They may also mislead in dispersive mine spoil, where loose fill offers little arching strength. The three axis logic should travel, but the numerical boundaries need local evidence. Researchers adapting the framework should report failures and non failures alike. Non failures are essential, because they show where compensation between axes still holds. A database of monitored pipes with span, chemistry, gradient and outcome would steadily sharpen the classes. Until such evidence accumulates, conservative screening remains the responsible choice where people, roads or water supplies stand downslope."
+    }
+  ],
+  "slug": "soil-piping-tunnel-roof-collapse-dispersive-clay-gully-head-retreat-geography",
+  "tables": [
+    {
+      "caption": "Scenario cases for soil pipe roof collapse in dispersive clay",
+      "rows": [
+        [
+          "Case",
+          "ESP (%)",
+          "Pipe width (m)",
+          "Roof thickness (m)",
+          "Span ratio",
+          "Gradient",
+          "Export index",
+          "Hazard"
+        ],
+        [
+          "A",
+          "4",
+          "0.25",
+          "1.20",
+          "0.21",
+          "0.08",
+          "0.008",
+          "Low"
+        ],
+        [
+          "B",
+          "12",
+          "0.45",
+          "0.80",
+          "0.56",
+          "0.18",
+          "0.097",
+          "Moderate"
+        ],
+        [
+          "C",
+          "22",
+          "0.70",
+          "0.55",
+          "1.27",
+          "0.30",
+          "0.462",
+          "High"
+        ],
+        [
+          "D",
+          "30",
+          "0.95",
+          "0.35",
+          "2.71",
+          "0.42",
+          "1.197",
+          "Very high"
+        ]
+      ],
+      "source": "Author scenario calculations described in the Method section"
+    },
+    {
+      "caption": "Sensitivity of hazard levers around the severe piping case",
+      "rows": [
+        [
+          "Lever changed",
+          "Range tested",
+          "Main effect",
+          "Hazard implication"
+        ],
+        [
+          "Roof thickness",
+          "0.35 to 0.90 m",
+          "Span ratio 2.00 to 0.78",
+          "Mechanical hazard falls sharply"
+        ],
+        [
+          "Hydraulic gradient",
+          "0.42 to 0.12",
+          "Export index falls about 71%",
+          "Enlargement slows, void remains"
+        ],
+        [
+          "Effective ESP",
+          "30 to 8%",
+          "Dispersivity falls about 73%",
+          "Detachment falls, roof unchanged"
+        ]
+      ],
+      "source": "Author scenario calculations described in the Method section"
+    }
+  ],
+  "title": "Soil Piping Roof Collapse in Dispersive Clay: Span Ratio, Gradient and Gully Head Retreat"
+}
