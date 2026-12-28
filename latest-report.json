@@ -1,12 +1,223 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "cryoconite-hole-equilibrium-depth-radius-sky-view-ablation-geography",
+      "title": "Cryoconite hole equilibrium depth from radius, sky view and surface ablation",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:06:42Z",
+      "published_long": "27 December 2026, 02:06 UTC (GMT)",
+      "abstract": "The objective of this study is to explain cryoconite hole equilibrium depth through hole radius, sky view, water attenuation, sediment albedo and surface ablation. The method balances absorbed shortwave radiation at the hole floor against the energy needed for floor melt to match surrounding ice ablation. Solar input from 150 to 250 watts per square metre, surface ablation from 10 to 30 millimetres per day and hole radii from 0.05 to 0.25 metres define the analysis. The results show that equilibrium depth rises almost linearly with radius. A radius of 0.10 metres gives depth near 0.11 metres under intermediate conditions, while 0.25 metres gives about 0.23 metres. Doubling surface ablation roughly halves equilibrium depth. Changing sediment albedo from 0.03 to 0.35 reduces depth by only about 29 percent because albedo enters logarithmically. Water attenuation has a similarly moderate effect compared with geometric shading. Holes approach equilibrium within roughly three to four weeks in the scenarios. The conclusion is that cryoconite hole depth is primarily a geometric radiation balance, not a direct measure of sediment darkness. This framework contributes a field test using radius, depth, ablation and irradiance measured together.",
+      "keywords": [
+        "cryoconite hole",
+        "equilibrium depth",
+        "glacier ablation",
+        "sky view factor",
+        "sediment albedo",
+        "supraglacial ecology"
+      ],
+      "code": "NbvFnVCTiR07"
+    },
+    {
+      "slug": "hanging-valley-hang-height-ice-discharge-tributary-junction-geography",
+      "title": "Hang Height, Ice Discharge Contrast and Tributary Junctions in Glaciated Valleys",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:18:43Z",
+      "published_long": "27 December 2026, 02:18 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how hang height at tributary junctions encodes ice discharge contrast between tributary and trunk glaciers in glaciated valleys. The method synthesises published numerical models, analytic profile theory and field tests with scenario calculations varying discharge ratio, valley width, lithology, occupation duration and postglacial gorge incision. Results show hang height rising steeply as tributary to trunk discharge ratio falls, growing downvalley, and shifting by tens of metres with width and rock strength, while gorge incision reduces present hangs below glacial originals. Findings indicate that fluvial hanging valleys must be diagnosed separately before reconstruction, and that hang, gorge depth, widths, catchment areas and lithology should always be measured together. The conclusion contributes a diagnostic framework for elevation-model surveys and hazard monitoring. Therefore, hang height, ice discharge contrast and tributary junction geometry should be interpreted jointly rather than from waterfall height alone. Field application requires only public elevation models, disciplined lip and gorge measurement, and explicit uncertainty ranges reported beside every reconstructed discharge contrast value.",
+      "keywords": [
+        "hanging valley",
+        "hang height",
+        "ice discharge",
+        "tributary junction",
+        "glacial erosion",
+        "valley profile"
+      ],
+      "code": "WMUD2GXjKE49"
+    },
+    {
+      "slug": "limestone-pavement-grike-widening-clint-lowering-soil-cover-geography",
+      "title": "Grike Widening, Clint Lowering and Soil Cover on Limestone Pavements",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:18:43Z",
+      "published_long": "27 December 2026, 02:18 UTC (GMT)",
+      "abstract": "The objective of this study is to compare grike widening and clint lowering on limestone pavements and to identify which controls explain observed fissure geometry. The method synthesises published dissolution rates into scenario calculations for bare, thin-soil and thick-soil cover over postglacial to long exposure durations, incorporating joint spacing, sediment fill and flow focusing. Results show that bare postglacial dissolution lowers clints by only decimetres and cannot produce metre-wide grikes without soil cover, inheritance or focused drainage, while thick soil buries pavement altogether. Findings indicate that soil thickness is the master control, with joint spacing and fill governing how rates become landscape character and hydrological behaviour. The conclusion contributes a diagnostic framework for conservation, water protection and field survey. Therefore, grike widening, clint lowering and soil cover must be interpreted as one coupled system rather than separate measurements. Field teams can apply the rules with tape, probe and water sampling, without specialised laboratory support, in a single survey season.",
+      "keywords": [
+        "limestone pavement",
+        "grike",
+        "clint",
+        "soil cover",
+        "karst dissolution",
+        "joint spacing"
+      ],
+      "code": "MFPBOIlPaouB"
+    },
+    {
+      "slug": "recurved-spit-hook-wave-angle-transport-neck-flux-tip-storage-geography",
+      "title": "Recurved spit hooks from wave-angle transport maxima, neck flux and tip storage",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:06:42Z",
+      "published_long": "27 December 2026, 02:06 UTC (GMT)",
+      "abstract": "The objective of this study is to explain recurved spit hooks through wave-angle transport maxima, neck flux, tip storage and shoreline turning. The method combines a one-line sediment balance, a transport law proportional to breaker height and the sine of twice the wave angle, refraction over shoaling water and elongation from net sediment supply. Wave angles from 5 to 80 degrees, breaker heights from 0.5 to 2.0 metres and annual supplies from 10000 to 200000 cubic metres define the analysis. The results show that transport peaks near 45 degrees and declines symmetrically beyond that angle. A shoreline segment past the maximum therefore deposits sediment when it turns farther from the incoming waves. Doubling breaker height multiplies transport capacity by about 5.7, so storm climates dominate annual budgets. Elongation equals net supply divided by active cross-sectional area, giving 12 to 125 metres per year for common scenario combinations. Refraction bends waves toward shore-normal over the spit shoal and helps feed the hook. The conclusion is that a recurved spit hook records a transport gradient, not simply a change in wind direction. This framework contributes testable predictions for neck erosion, hook growth and tip storage on sandy coasts.",
+      "keywords": [
+        "recurved spit",
+        "spit hook",
+        "alongshore transport",
+        "wave angle",
+        "sediment budget",
+        "shoreline change"
+      ],
+      "code": "bzWV7SdUDluI"
+    },
+    {
+      "slug": "solifluction-lobe-frost-creep-gelifluction-flux-riser-height-geography",
+      "title": "Solifluction lobe advance from frost creep, gelifluction flux and riser height",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:06:42Z",
+      "published_long": "27 December 2026, 02:06 UTC (GMT)",
+      "abstract": "The objective of this study is to explain solifluction lobe advance through frost creep, gelifluction flux, mobile-layer depth and riser height. The method combines a geometric frost-creep ceiling, a viscous gelifluction profile, a profile shape factor and a sediment-flux balance at the lobe front. Slope angles from 3 to 25 degrees, mobile depths from 0.2 to 0.8 metres and riser heights from 0.3 to 1.0 metres define the analysis. The results show that one annual heave of 5 centimetres yields only 0.88 centimetres of potential frost creep at 10 degrees. Repeated shallow cycles can raise that ceiling several-fold, although vegetation, cohesion and incomplete settlement reduce realised movement. Gelifluction flux rises with the cube of mobile depth, so depth errors matter more than small slope errors. A calibrated layer 0.4 metres thick carries about 0.011 square metres per year at 10 degrees. Dividing that flux by a 0.5 metre riser gives front advance near 2.1 centimetres per year. Surface velocity therefore overstates lobe advance whenever the riser is taller than the moving layer. The conclusion is that lobe advance, frost creep and gelifluction flux must be reported as separate quantities. This distinction contributes a testable framework for comparing monitored lobes across periglacial slopes.",
+      "keywords": [
+        "solifluction lobe",
+        "frost creep",
+        "gelifluction",
+        "periglacial slope",
+        "riser height",
+        "sediment flux"
+      ],
+      "code": "48bWq87S8YD3"
+    },
+    {
+      "slug": "tuff-ring-vent-distance-base-surge-deposit-thickness-geography",
+      "title": "Vent Distance, Base Surge Decay and Deposit Thickness around Basaltic Tuff Rings",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:18:43Z",
+      "published_long": "27 December 2026, 02:18 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how deposit thickness decays with vent distance around basaltic tuff rings and why simple circular footprints mislead hazard interpretation. The method combines published facies evidence from Korean, Vanuatu and English rings with transparent exponential and power-law scenario analysis, separating total thickness, single-bed thickness and maximum clast size. Results show steep proximal decline, a diagnostic medial flank at two to three crater radii, faster decay of single beds than stacked totals, and systematic residuals produced by crater widening, wind stretching, valley ponding and post-eruptive reworking. Findings indicate that dense surge hazard and dilute ash hazard require separate map layers rather than one radial zone. The conclusion contributes a field-ready diagnostic framework pairing thickness curves with bedding, componentry and paired valley-interfluve transects. Therefore, vent distance, base surge behaviour and deposit thickness should be interpreted together, because departures from smooth decay record landscape processes rather than noise.",
+      "keywords": [
+        "tuff ring",
+        "base surge",
+        "deposit thickness",
+        "vent distance",
+        "phreatomagmatic eruption",
+        "volcanic hazard"
+      ],
+      "code": "xRN95if2ZmFw"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "debris-fan-levees-below-dolomite-rock-walls.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'rock-glacier-creep-and-debris-supply-below-mattertal-cirques' title 'Rock glacier creep and debris supply below Mattertal cirques' (title word overlap 43%/25%, must be under 40%; shared words: ['below', 'debris', 'rock']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: debris-fan-levees-below-dolomite-rock-walls | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'rock-glacier-creep-and-debris-supply-below-mattertal-cirques' title 'Rock glacier creep and debris supply below Mattertal cirques' (title word overlap 43%/25%, must be under 40%; shared words: ['below', 'debris', 'rock']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "esker-ridges-and-meltwater-tunnels-in-finnish-lakeland.json",
+      "reasons": [
+        "theme already published or too similar to published 'esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla' title 'Esker ridges and kettle lakes in Finnish lake country near Jyvaskyla' (title word overlap 50%/25%, must be under 40%; shared words: ['esker', 'finnish', 'ridges']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: esker-ridges-and-meltwater-tunnels-in-finnish-lakeland | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla' title 'Esker ridges and kettle lakes in Finnish lake country near Jyvaskyla' (title word overlap 50%/25%, must be under 40%; shared words: ['esker', 'finnish', 'ridges']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-climate-resources-public-lectures-evidence-and-practice-522.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-climate-resources-public-lectures-evidence-and-practice-522 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-hydrography-resources-youth-programmes-evidence-and-practice-524.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-hydrography-resources-youth-programmes-evidence-and-practice-524 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-relief-resources-public-libraries-evidence-and-practice-523.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-relief-resources-public-libraries-evidence-and-practice-523 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-urbanisation-resources-project-weeks-evidence-and-practice-525.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text; weak/generic theme: title 'Urbanisation and Resources in Project Weeks: Evidence And Practice' uses a generic teaching mould ['in project weeks']; choose an unpublished, strong theme: specific, with a real anchor in the discipline (a named place, person, organism, mechanism, work, event or concrete problem), not a generic mould and not a repeated series)",
+        "abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-urbanisation-resources-project-weeks-evidence-and-practice-525 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text; weak/generic theme: title 'Urbanisation and Resources in Project Weeks: Evidence And Practice' uses a generic teaching mould ['in project weeks']; choose an unpublished, strong theme: specific, with a real anchor in the discipline (a named place, person, organism, mechanism, work, event or concrete problem), not a generic mould and not a repeated series)\n2. abstract too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "golden-mussel-fouling-of-water-intakes-on-the-parana-river.json",
+      "reasons": [
+        "theme already published or too similar to published 'river-confluence-bars-gravel-extraction-and-village-water-intakes' title 'River confluence bars gravel extraction and village water intakes' (title word overlap 43%/25%, must be under 40%; shared words: ['intakes', 'river', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: golden-mussel-fouling-of-water-intakes-on-the-parana-river | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'river-confluence-bars-gravel-extraction-and-village-water-intakes' title 'River confluence bars gravel extraction and village water intakes' (title word overlap 43%/25%, must be under 40%; shared words: ['intakes', 'river', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "high-speed-rail-station-regeneration-in-lyon.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'high-speed-rail-regional-effects' title 'High-Speed Rail and the Uneven Regional Effects of Faster Intercity Travel' (title word overlap 50%/25%, must be under 40%; shared words: ['high', 'rail', 'speed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: high-speed-rail-station-regeneration-in-lyon | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'high-speed-rail-regional-effects' title 'High-Speed Rail and the Uneven Regional Effects of Faster Intercity Travel' (title word overlap 50%/25%, must be under 40%; shared words: ['high', 'rail', 'speed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mine-tailings-dust-and-lead-exposure-in-broken-hill.json",
+      "reasons": [
+        "theme already published or too similar to published 'copper-tailings-ponds-and-dust-control-near-chuquicamata-mine' title 'Copper tailings ponds and dust control near Chuquicamata mine' (title word overlap 43%/25%, must be under 40%; shared words: ['dust', 'mine', 'tailings']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mine-tailings-dust-and-lead-exposure-in-broken-hill | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'copper-tailings-ponds-and-dust-control-near-chuquicamata-mine' title 'Copper tailings ponds and dust control near Chuquicamata mine' (title word overlap 43%/25%, must be under 40%; shared words: ['dust', 'mine', 'tailings']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "oyster-reef-breakwaters-and-shoreline-erosion-in-chesapeake-bay.json",
+      "reasons": [
+        "theme already published or too similar to published 'oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay' title 'Oyster reef restoration rebuilding shorelines in a subsiding delta bay' (title word overlap 43%/25%, must be under 40%; shared words: ['bay', 'oyster', 'reef']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: oyster-reef-breakwaters-and-shoreline-erosion-in-chesapeake-bay | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay' title 'Oyster reef restoration rebuilding shorelines in a subsiding delta bay' (title word overlap 43%/25%, must be under 40%; shared words: ['bay', 'oyster', 'reef']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 729716,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-NbvFnVCTiR07",
+    "Dragonfly-WMUD2GXjKE49",
+    "Dragonfly-MFPBOIlPaouB",
+    "Dragonfly-bzWV7SdUDluI",
+    "Dragonfly-48bWq87S8YD3",
+    "Dragonfly-xRN95if2ZmFw"
+  ]
 }
