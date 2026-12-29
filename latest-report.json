@@ -1,119 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "permeable-pavement-maintenance-interval-clogging-infiltration-runoff-geography",
-      "title": "Cleaning the sponge city: permeable pavement maintenance interval, clogging and runoff capture",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:16:00Z",
-      "published_long": "29 December 2026, 01:16 UTC (GMT)",
-      "abstract": "Objective: This study examines how the maintenance interval for permeable pavement trades cleaning cost against infiltration retained and stormwater runoff captured over a ten-year service life. Method: A transparent scenario analysis simulates monthly clogging and periodic vacuum cleaning at intervals of 0.5, 1, 2, 3 and 5 years, plus no maintenance, computing average infiltration, end-of-life infiltration and runoff capture. Result: Annual cleaning holds average infiltration at 87.8 percent of initial capacity and captures 88.9 percent of runoff, while cleaning every two years retains 77.1 percent infiltration and 82.7 percent capture at less than half the cleaning cost. Without maintenance, average infiltration falls to 35.7 percent and capture to 58.7 percent. Conclusion: A two-year maintenance interval therefore preserves most hydrologic function at modest cost for typical sediment loads. This contribution gives urban geography a measurable maintenance rule for permeable pavement programmes. Sensitivity checks show annual cleaning under heavy sediment load and three-year cleaning under light load.",
-      "keywords": [
-        "permeable pavement",
-        "clogging",
-        "maintenance interval",
-        "infiltration",
-        "runoff capture",
-        "sponge city"
-      ],
-      "code": "K3K9yf8pwnJb"
-    },
-    {
-      "slug": "rain-garden-area-ratio-runoff-capture-peak-flow-nutrient-removal-geography",
-      "title": "Sizing the garden that drinks the street: rain garden area ratio, runoff capture and nutrient removal",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:19:00Z",
-      "published_long": "29 December 2026, 01:19 UTC (GMT)",
-      "abstract": "Objective: This study examines how rain garden area, expressed as a percentage of its contributing catchment, trades land take against runoff capture, peak-flow reduction and nutrient removal. Method: A transparent scenario analysis models area ratios of 2, 4, 6, 8, 12 and 16 percent, computing annual runoff capture, peak-flow reduction and nitrogen and phosphorus removal for a residential street catchment. Result: Capture rises from 37.9 percent at a 2 percent ratio to 76.0 percent at 6 percent, 85.1 percent at 8 percent and 97.8 percent at 16 percent, while peak reduction reaches 57.5 percent at 8 percent. Nitrogen removal lags capture, reaching 42.7 percent at 8 percent, whereas phosphorus removal reaches 59.1 percent. Conclusion: An area ratio near 6 to 8 percent therefore captures most runoff before land costs dominate. This contribution gives urban geography a measurable sizing rule for rain garden programmes. Sensitivity checks widen the band on clay soils and credit media enhancement for nitrogen.",
-      "keywords": [
-        "rain garden",
-        "bioretention",
-        "area ratio",
-        "runoff capture",
-        "peak flow",
-        "nutrient removal"
-      ],
-      "code": "1iumRWAR24h0"
-    },
-    {
-      "slug": "wildfire-fuel-break-width-fire-intensity-ember-crossing-suppression-geography",
-      "title": "Cutting a line in the forest: fuel break width, fire intensity, ember crossing and suppression",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:34:00Z",
-      "published_long": "29 December 2026, 01:34 UTC (GMT)",
-      "abstract": "Objective: This study examines how fuel break width trades treatment cost and habitat fragmentation against fire intensity reduction, ember crossing and suppression success in a fire-prone forest landscape. Method: A transparent scenario analysis models widths of 10, 20, 30, 45, 60 and 90 metres, computing intensity reduction, probability of ember crossing, suppression success and treatment cost per kilometre. Result: Intensity reduction rises from 26.2 percent at 10 metres to 56.1 percent at 30, 67.5 percent at 45 and 79.4 percent at 90 metres, while ember crossing falls from 74.5 to 41.4, 26.6 and 7.1 percent respectively. Suppression success reaches 75.5 percent at 45 metres, whereas cost rises linearly with width. Conclusion: Fuel breaks near 30 to 45 metres therefore balance fire behaviour change against cost and fragmentation. This contribution gives fire geography a measurable width rule for landscape fuel treatment. Sensitivity checks state the fire-weather percentile breaks are designed to influence.",
-      "keywords": [
-        "fuel break",
-        "wildfire",
-        "fire intensity",
-        "ember spotting",
-        "suppression",
-        "landscape planning"
-      ],
-      "code": "tcO5lbamRXah"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "geography-coastlines-territory-university-classrooms-language-and-representation-919.json",
+      "file": "geography-rivers-territory-university-classrooms-language-and-representation-920.json",
       "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'geography-coastlines-territory-adult-education-history-and-development-78' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "repeated series theme: title starts with 'coastlines and' like 2 already published in this discipline ['geography-coastlines-territory-adult-education-history-and-development-78', 'geography-coastlines-landscape-online-courses-challenges-and-responses-107']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-coastlines-territory-university-classrooms-language-and-representation-919 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'geography-coastlines-territory-adult-education-history-and-development-78' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'coastlines and' like 2 already published in this discipline ['geography-coastlines-territory-adult-education-history-and-development-78', 'geography-coastlines-landscape-online-courses-challenges-and-responses-107']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-deforestation-territory-university-classrooms-language-and-representation-917.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-deforestation-territory-university-classrooms-language-and-representation-917 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-desertification-territory-university-classrooms-language-and-representation-918.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-desertification-territory-university-classrooms-language-and-representation-918 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "reservoir-algal-blooms-and-reef-fish-spawning-aggregations-in-the-ayeyarwady-wetlands.json",
-      "reasons": [
-        "abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: reservoir-algal-blooms-and-reef-fish-spawning-aggregations-in-the-ayeyarwady-wetlands | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "short-term-rental-density-and-basement-dwelling-legalisation-in-kingston.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'vacant-lot-stewardship-and-co-working-space-clustering-in-buenos-aires' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: short-term-rental-density-and-basement-dwelling-legalisation-in-kingston | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'vacant-lot-stewardship-and-co-working-space-clustering-in-buenos-aires' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-rivers-territory-university-classrooms-language-and-representation-920 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 378743,
+  "batch_inbox_bytes": 48213,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-K3K9yf8pwnJb",
-    "Dragonfly-1iumRWAR24h0",
-    "Dragonfly-tcO5lbamRXah"
-  ]
+  "code_check": []
 }
