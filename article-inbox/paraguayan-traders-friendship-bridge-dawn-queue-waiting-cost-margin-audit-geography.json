@@ -1,0 +1,257 @@
+{
+  "abstract": "The objective of this theoretical study is to audit dawn queues and vanishing margins for Paraguayan market traders crossing the Friendship Bridge. The research problem is that a short bridge can impose a long economic distance. Waiting before sunrise consumes the best selling hours in Foz do Iguacu. It also damages perishable stock and raises the cost of each unit sold. The method builds a declared composite model with three invented trader profiles. Each profile carries 120 units bought for 4 reais and priced at 7 reais. Fixed transport and stall costs equal 80 reais for every profile. The analysis varies waiting time, hourly value loss, and the remaining prime selling window. Results show that identical waits produce unequal losses across goods. At a 90 minute wait, leafy greens lose 75.60 reais of potential revenue. Fruit loses 37.80 reais, while dry goods lose only 6.30 reais. Net profit therefore falls from 273.70 reais for dry goods to 204.40 reais for greens. A 150 minute wait cuts the greens profit further to 154.00 reais. The conclusion is that border waiting operates as a selective tax. Its burden depends less on distance crossed than on perishability, timing, and market position. This contribution offers a new approach for reading dawn mobility as margin geography.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the three trader profiles, goods, prices, queues and loss rates are declared composite teaching constructions, and no real person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Potential revenue = 120 x 7.00 = 840.00 reais",
+    "Stock cost = 120 x 4.00 = 480.00 reais",
+    "Base net profit = 840.00 - 480.00 - 80.00 = 280.00 reais",
+    "Greens waiting loss at 90 minutes = 840.00 x 0.06 x 1.5 = 75.60 reais",
+    "Fruit waiting loss at 90 minutes = 840.00 x 0.03 x 1.5 = 37.80 reais",
+    "Dry goods waiting loss at 90 minutes = 840.00 x 0.005 x 1.5 = 6.30 reais",
+    "Greens net profit at 150 minutes = 840.00 - 126.00 - 480.00 - 80.00 = 154.00 reais",
+    "Greens hourly waiting cost = 840.00 x 0.06 = 50.40 reais per hour",
+    "Greens base profit lost at 90 minutes = 75.60 / 280.00 x 100 = 27.0 percent"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Paraguayan market traders",
+    "Friendship Bridge waiting",
+    "border queue margin",
+    "informal cross-border trade",
+    "perishable goods geography",
+    "dawn mobility Foz do Iguacu"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:18:45Z",
+  "references": [
+    {
+      "authors": "Rabossi, F.",
+      "database": "scielo",
+      "source": "Sociologia & Antropologia",
+      "source_site": "https://doi.org/10.1590/2238-38752015v523",
+      "title": "Tempo e movimento em um mercado de fronteira: Ciudad del Este, Paraguai",
+      "url": "https://doi.org/10.1590/2238-38752015v523",
+      "year": 2015
+    },
+    {
+      "authors": "Tucker, J. L.",
+      "database": "wiley",
+      "source": "Antipode",
+      "source_site": "https://doi.org/10.1111/anti.12656",
+      "title": "Outlaw capital: accumulation by transgression on the Paraguay-Brazil border",
+      "url": "https://doi.org/10.1111/anti.12656",
+      "year": 2020
+    },
+    {
+      "authors": "Pinheiro-Machado, R.",
+      "database": "wiley",
+      "source": "Global Networks",
+      "source_site": "https://doi.org/10.1111/glob.12187",
+      "title": "Rethinking the informal and criminal economy from a global commodity chain perspective: China-Paraguay-Brazil",
+      "url": "https://doi.org/10.1111/glob.12187",
+      "year": 2018
+    },
+    {
+      "authors": "Rabossi, F.",
+      "database": "lse",
+      "source": "Journal of Illicit Economies and Development",
+      "source_site": "https://doi.org/10.31389/jied.135",
+      "title": "Tourists, shoppers, and smugglers: Brazilian re-configurations of circuits of imported goods",
+      "url": "https://doi.org/10.31389/jied.135",
+      "year": 2021
+    },
+    {
+      "authors": "Benjamin, N., Golub, S. and Mbaye, A. A.",
+      "database": "taylor francis",
+      "source": "Journal of Borderlands Studies",
+      "source_site": "https://doi.org/10.1080/08865655.2015.1068203",
+      "title": "Informality, trade policies and smuggling in West Africa",
+      "url": "https://doi.org/10.1080/08865655.2015.1068203",
+      "year": 2015
+    },
+    {
+      "authors": "Hummels, D. L. and Schaur, G.",
+      "database": "american economic association",
+      "source": "American Economic Review",
+      "source_site": "https://doi.org/10.1257/aer.103.7.2935",
+      "title": "Time as a trade barrier",
+      "url": "https://doi.org/10.1257/aer.103.7.2935",
+      "year": 2013
+    },
+    {
+      "authors": "Djankov, S., Freund, C. and Pham, C. S.",
+      "database": "mit press",
+      "source": "Review of Economics and Statistics",
+      "source_site": "https://doi.org/10.1162/rest.2009.11498",
+      "title": "Trading on time",
+      "url": "https://doi.org/10.1162/rest.2009.11498",
+      "year": 2010
+    },
+    {
+      "authors": "Oberhofer, H., Pfaffermayr, M. and Sellner, R.",
+      "database": "wiley",
+      "source": "Review of International Economics",
+      "source_site": "https://doi.org/10.1111/roie.12547",
+      "title": "Revisiting time as a trade barrier: evidence from a panel structural gravity model",
+      "url": "https://doi.org/10.1111/roie.12547",
+      "year": 2021
+    },
+    {
+      "authors": "Roberts, B., Rose, A., Heatwole, N., Wei, D., Avetisyan, M., Chan, O. and Maya, I.",
+      "database": "elsevier",
+      "source": "Transport Policy",
+      "source_site": "https://doi.org/10.1016/j.tranpol.2014.05.010",
+      "title": "The impact on the US economy of changes in wait times at ports of entry",
+      "url": "https://doi.org/10.1016/j.tranpol.2014.05.010",
+      "year": 2014
+    },
+    {
+      "authors": "Walther, O., Dambo, L., Kona, M. and van Eupen, M.",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://doi.org/10.1016/j.jtrangeo.2019.102590",
+      "title": "Mapping travel time to assess accessibility in West Africa: the role of borders, checkpoints and road conditions",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2019.102590",
+      "year": 2020
+    },
+    {
+      "authors": "Golub, S. S.",
+      "database": "wiley",
+      "source": "The World Economy",
+      "source_site": "https://doi.org/10.1111/j.1467-9701.2012.01469.x",
+      "title": "Entrepot trade and smuggling in West Africa: Benin, Togo and Nigeria",
+      "url": "https://doi.org/10.1111/j.1467-9701.2012.01469.x",
+      "year": 2012
+    },
+    {
+      "authors": "Das, S. and Pohit, S.",
+      "database": "wiley",
+      "source": "The World Economy",
+      "source_site": "https://doi.org/10.1111/j.1467-9701.2006.00810.x",
+      "title": "Quantifying transport, regulatory and other costs of Indian overland exports to Bangladesh",
+      "url": "https://doi.org/10.1111/j.1467-9701.2006.00810.x",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Before sunrise, the Friendship Bridge is already a workplace. Paraguayan market traders cross toward Foz do Iguacu while the city still sleeps. They carry food, clothing, household goods, and other stock for morning sale. The bridge itself is short, yet the journey can become economically long. A queue at dawn does not merely delay arrival. It consumes the hours when customers are most numerous and stock looks freshest. Ethnographic work on Ciudad del Este shows that border commerce is organised through timing, movement, and territorial routines [1]. The present article starts from that insight. It asks how waiting converts a narrow river crossing into unequal losses. The question matters because identical minutes do not cost every trader the same amount. A crate of leafy greens, a box of fruit, and a bundle of dry goods age at different speeds. Their owners also face different possibilities for discounting, storing, or returning unsold stock.\n\nThe problem addressed here is a measurement gap in ordinary descriptions of border mobility. Maps show the Parana River, two cities, and a bridge between them. They rarely show the queue as part of the route. They also hide the selling window that shrinks while a trader waits. Research on Ciudad del Este demonstrates that legality, informality, and profit are produced through situated practices rather than fixed categories [2]. Commodity chains linking China, Paraguay, and Brazil likewise move through shifting regulatory and social classifications [3]. Those studies explain why the border is commercially attractive. They also show why small traders bear risks that larger operators can spread or avoid. This article adds a narrower geographical question. How large is the waiting penalty when it is expressed as lost margin rather than lost minutes? Answering that question requires separating time, perishability, fixed costs, and price. Without that separation, a queue looks like a neutral inconvenience shared by everyone.\n\nThe objective is therefore to audit the dawn queue as a selective economic filter. The audit is theoretical and uses declared composite data. No real trader was interviewed, observed, timed, or identified. Three invented profiles make the arithmetic transparent and fully checkable. Each trader carries the same number of units. Each buys at the same unit cost and sells at the same posted price. Each pays the same transport and stall charge. Only the hourly loss rate of the goods differs. That controlled contrast isolates perishability as the mechanism under examination. A second contrast then varies waiting time for the most perishable profile. Together, the two contrasts show how a border delay can widen inequality inside a seemingly common journey. The contribution is a novel margin based reading of dawn crossing. It extends border studies by translating waiting into reais, percentages, and remaining selling time.\n\nThis framing also avoids a common simplification about informal trade. Small cross border traders are often described only through evasion, informality, or price differences. Yet the reconfiguration of imported goods circuits around Ciudad del Este and Foz do Iguacu involves regulation, tourism, shopping, and contested labels [4]. A trader crossing at dawn may be legal, informal, or somewhere between administrative categories. The waiting cost exists in every case. It falls on the body that stands in line, the stock that wilts or bruises, and the stall that opens late. Geography should therefore treat the queue as a place, not as empty time between places. The queue has length, rhythm, exposure, and a position in the urban morning. It sorts traders by the durability of what they carry. It also sorts them by access to vehicles, helpers, storage, credit, and alternative routes.\n\nThree research questions guide the analysis. First, how much potential revenue disappears during a given dawn wait? Second, how does that loss change net profit after fixed daily costs? Third, at what point does waiting threaten the viability of a perishable load? These questions are deliberately modest and arithmetical. Their modesty is a strength because every input can be inspected. A reader can replace any assumption and recompute the result immediately. The article does not claim that the invented values describe an average trader. It claims that the structure reveals a mechanism that field research could measure. That distinction protects the argument from false precision. Composite numbers are a teaching and auditing device, not disguised field data. The unknown quantities are named openly, including real queue distributions and actual spoilage rates.\n\nThe argument proceeds in four moves. The theoretical background connects border markets, informal trade, and the economics of time. The approach then defines the composite profiles, selection criteria, and calculation protocol. The development section reports the audit results and tests their sensitivity. It also discusses policy and research implications without prescribing enforcement tactics. The conclusion restates the objective, method, results, and contribution. Throughout, citations support the concepts while invented inputs support only the illustrative arithmetic. That separation is essential for a theoretical paper. Literature can establish that time, informality, and border asymmetry matter. It cannot validate numbers that the author has deliberately invented for comparison. The audit therefore proves a conditional statement. If goods lose value at the stated rates, then equal waits produce unequal margins. Whether those rates match a particular market morning remains an empirical question."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Border markets are made by differences that can be crossed. Price, tax, currency, regulation, and demand differ between neighbouring jurisdictions. Traders convert those differences into livelihoods by moving goods and information. In West Africa, informal cross border trade grows where neighbouring policies diverge and movement remains feasible [5]. The same broad logic helps explain the commercial intensity around Ciudad del Este. Low import barriers on one side meet Brazilian demand and higher domestic prices on the other. Yet difference alone does not create profit. A trader must arrive while buyers are present and goods remain saleable. The bridge is thus both a connector and a bottleneck. Its economic meaning depends on the hour, the load, and the rules applied that morning. A line on a map cannot capture that temporal geography.\n\nRabossi's account of time and movement in Ciudad del Este is central here. It shows a market whose buyers, sellers, and workers are distributed across the frontier. Daily rhythms organise when people cross, open shops, load bags, and return [1]. Dawn is consequently not a neutral start to the working day. It is a strategic moment when early arrival can secure customers and display space. Waiting at that moment steals a scarce temporal advantage. The loss is larger than the same delay at midday for some goods. Morning demand may be concentrated around transport flows, breakfast purchases, and market opening. Fresh produce also looks and smells best early. A queue therefore attacks both demand and supply quality at once. This double effect is the theoretical core of the audit.\n\nTucker theorises outlaw capital through everyday illegalities and uneven development on the Paraguay Brazil border [2]. That perspective warns against treating small traders as the whole story of transgression. Elite and ordinary actors participate in gray economies under unequal exposure to enforcement. Waiting can be one form of that unequal exposure. A large operator may use warehousing, scheduled freight, employees, or multiple crossings. A small market trader often carries the risk personally and sells the same day. The queue then becomes a regressive cost. It is fixed in minutes but variable in consequence. Those with durable goods, cash reserves, or storage can absorb it. Those with perishable stock and daily rent cannot. The audit translates that structural insight into a simple margin calculation.\n\nPinheiro Machado shows that products oscillate between legal, informal, and criminal classifications along the China Paraguay Brazil chain [3]. Classification affects price, risk, and the places where goods can be sold. It also affects how long a trader can afford to wait. Goods that must move quickly because of fashion, freshness, or regulatory attention lose value faster. Dry and standardised products tolerate delay more easily. Perishability should therefore be understood broadly. It includes biological spoilage, bruising, wilting, melting, obsolescence, and missed demand peaks. A phone accessory does not rot, but a trend can pass. A leafy vegetable can become unsaleable within hours. Both cases involve time sensitive value, although the mechanisms differ. The composite profiles use hourly loss rates to represent that wider family of decay.\n\nTrade economics has long treated time as a barrier equivalent to a tariff. Hummels and Schaur estimate that each day in transit carries an ad valorem cost for traded goods [6]. Their setting involves international shipping choices, not a dawn bridge queue. The principle nevertheless travels well. Delay ties up capital, risks depreciation, and reduces willingness to pay. For a small trader, the relevant unit is not a shipping container. It is a crate whose entire margin may be a few hundred reais. A loss of 75.60 reais is therefore substantial. It equals more than one quarter of the base profit in the model. Expressing delay as a share of margin makes its distributional force visible. A tariff metaphor is useful only if the unequal incidence is kept in view.\n\nDjankov, Freund, and Pham find that additional days before shipment reduce trade, especially for time sensitive products [7]. Their gravity evidence operates at national scale and concerns standard cargo. The present audit works at the opposite scale, a single morning and a single load. That change of scale reveals a mechanism hidden inside aggregate trade flows. Aggregate delay can reduce total commerce. Micro level delay can also redistribute profit among traders who still cross. Both effects matter for geography. A bridge may remain busy while its queue quietly changes who can profit from crossing. Counting vehicles or pedestrians would miss that redistribution. Margin accounting catches it because fixed costs remain payable even when revenue decays. The trader pays for transport and the stall whether the greens arrive bright or wilted.\n\nMore recent structural gravity work confirms that border procedure time depresses trade [8]. Document preparation and procedural delay carry measurable tariff equivalents. A dawn queue is a procedural and spatial delay combined. It may arise from inspection, congestion, transport scheduling, or the synchronisation of many early departures. The cause matters for policy, but the margin effect begins before the cause is known. Waiting also creates uncertainty, not only average delay. A trader who cannot predict arrival must choose stock conservatively. She may carry less fresh produce, arrive even earlier, or accept discounting. Those adaptations are costs even on mornings when the queue moves quickly. Reliability therefore has economic value beyond mean waiting time. The model uses fixed scenarios for clarity, then discusses uncertainty as a limitation and extension.\n\nStudies of ports of entry show that wait times impose opportunity costs on passengers and freight [9]. Adding inspection capacity can save time and change trip volumes. That literature supports treating queues as economic infrastructure. Staffing, lane design, information, and opening hours shape the cost of crossing. For market traders, however, saved minutes have a specific morning value. Ten minutes saved before opening may preserve a customer peak. Ten minutes saved after the peak may matter much less. The value of time is therefore nonlinear across the day. A simple hourly wage would understate the loss when delay crosses a market threshold. The composite model partly captures this through revenue decay. It does not yet model a sudden cliff when prime selling time ends.\n\nAccessibility research in West Africa shows that border waiting reduces the population reachable from border cities [10]. Checkpoints and road conditions similarly reshape effective distance. That insight applies directly to a bridge queue. Foz do Iguacu may be physically adjacent to Paraguay, yet temporally distant at dawn. Effective distance expands when the queue lengthens. It expands more for perishable goods than for durable goods. Geography often measures accessibility with travel time surfaces. Those surfaces should include waiting distributions and commodity decay. Otherwise, two traders at the same coordinate appear equally connected. In reality, one arrives with saleable stock and the other arrives with discounted stock. Their market territories differ even though their routes coincide.\n\nInformal trade research also warns that formalisation does not automatically remove border costs. Traders weigh taxes, delays, corruption, transport, and market access together. Entrepot trade in West Africa illustrates how low barrier jurisdictions serve higher barrier neighbours [11]. Das and Pohit quantify delay and transaction costs for overland exports between India and Bangladesh [12]. Their shipment scale differs, but the accounting lesson is similar. Informal barriers can rival formal tariffs in importance. For the dawn trader, the queue may be the most visible barrier. It is paid in freshness and missed customers rather than at a cash desk. That payment is easy for policy to overlook because no receipt records it. The audit gives it a receipt in arithmetic form.\n\nThe theoretical claim can now be stated precisely. Waiting is a selective tax whose rate depends on value decay and fixed cost exposure. The tax is selective because identical minutes strike goods differently. It is a tax because the trader cannot recover the lost morning by working the same minutes later. It is geographical because the burden is produced at a specific crossing, hour, and market rhythm. This claim does not require romanticising informal trade. Nor does it require treating every crossing as illicit. It requires only that time, place, and commodity properties interact. That interaction is the novel approach of the article. It turns a queue from background congestion into a measurable mechanism of uneven development."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not field research. Step one defines the catalogue scene: Paraguayan market traders cross the Friendship Bridge at dawn to sell in Foz do Iguacu. Step two converts that scene into three comparable profiles. Step three applies identical prices, quantities, and fixed costs. Step four varies only the hourly value loss rate. Step five repeats the calculation across waiting times. Step six checks every result by hand through explicit equations. This protocol follows the theoretical purpose of the paper. It isolates a mechanism instead of estimating a population average. The selection criteria are transparency, comparability, and arithmetic reproducibility, following the temporal reading of border markets in the literature [1]. Any reader with a calculator can audit the tables.\n\nThe sample consists of three invented profiles, labelled greens, fruit, and dry goods. The greens profile represents leafy produce that wilts quickly in heat and handling. Its assumed value loss rate is 6 percent of potential revenue per waiting hour. The fruit profile represents bruising and quality downgrade at 3 percent per hour. The dry goods profile represents durable stock at 0.5 percent per hour. These rates are assumptions, not measurements from Foz do Iguacu. They are plausible orders of magnitude for a teaching model. Their exact values matter less than the contrast they create. Sensitivity analysis later shows how conclusions change when waiting lengthens. Future fieldwork could replace each rate with observed discount and spoilage data.\n\nEach profile carries 120 units. The purchase cost is 4.00 reais per unit, giving a stock cost of 480.00 reais. The posted selling price is 7.00 reais per unit. Potential revenue before waiting loss is therefore 840.00 reais. Gross trading margin before fixed costs equals 360.00 reais. Fixed transport and stall costs total 80.00 reais. Base net profit with no waiting loss is consequently 280.00 reais. These round numbers are intentional. They prevent arithmetic opacity and make percentage losses easy to verify. Currency conversion, taxes, credit interest, and family labour are excluded. Exclusion is declared so that the waiting effect is not mixed with other costs. A fuller livelihood account would include those items and likely reduce profit further.\n\nThe data structure has four variables for each scenario. Waiting time is measured in hours. Potential revenue is fixed at 840.00 reais. The hourly loss rate depends on the commodity profile. Net profit equals potential revenue minus waiting loss, stock cost, and fixed costs. Waiting loss equals potential revenue multiplied by the loss rate and waiting hours. This linear procedure is deliberately simple. It assumes that each additional hour destroys the same share of original potential revenue. Real spoilage may accelerate after heat exposure or slow after damaged units are removed. Linearity is acceptable for a first audit because it exposes the mechanism clearly. The discussion identifies nonlinear decay as the most important refinement. No hidden spreadsheet or proprietary software is required.\n\nThe first analysis compares profiles at a 90 minute wait. Ninety minutes equal 1.5 hours. Greens lose 840 multiplied by 0.06 multiplied by 1.5, which equals 75.60 reais. Fruit loses 840 multiplied by 0.03 multiplied by 1.5, which equals 37.80 reais. Dry goods lose 840 multiplied by 0.005 multiplied by 1.5, which equals 6.30 reais. Net profits are 204.40, 242.20, and 273.70 reais respectively. The gap between greens and dry goods is 69.30 reais. That gap arises from perishability alone. Quantity, price, purchase cost, transport, and stall fee are identical. This is the central controlled comparison of the article.\n\nThe second analysis varies waiting time for the greens profile. Scenarios use 30, 90, and 150 minutes. These correspond to 0.5, 1.5, and 2.5 hours. Waiting losses equal 25.20, 75.60, and 126.00 reais. Net profits equal 254.80, 204.40, and 154.00 reais. Each additional hour removes 50.40 reais from profit. That hourly amount equals 18 percent of the 280.00 reais base profit. The calculation shows why dawn reliability matters so much for fresh stock. A trader may still earn a positive profit after 150 minutes. Viability in accounting terms does not mean the morning was harmless. More than 45 percent of base profit has disappeared.\n\nA third calculation expresses waiting loss as a share of base profit. At 90 minutes, greens lose 27.0 percent of base profit. Fruit loses 13.5 percent, and dry goods lose 2.25 percent. These percentages are more informative than revenue shares alone. A small revenue loss can be large relative to the thin margin that supports a household. Fixed costs create that leverage. Stock and stall charges must be paid before the trader earns anything. The same logic explains why transport fare increases hurt small traders disproportionately. Margin based percentages reveal vulnerability that gross sales conceal. They also allow comparison across loads of different sizes. A future survey should therefore record margin, not only turnover.\n\nThe protocol includes three validity checks. First, every table value is recomputed from the equations. Second, profits decline monotonically as waiting or perishability rises. Third, no scenario produces revenue above the 840.00 reais potential. These checks catch sign errors and impossible results. They do not validate the assumed loss rates against reality. That limitation is explicit and unavoidable in a theoretical composite. The article's claim is conditional and structural. It should not be quoted as evidence that actual traders lose exactly these amounts. Its value lies in showing what must be measured. Queue duration, arrival time, discounting, spoilage, fixed costs, and unsold stock form the minimum data set.\n\nEthical boundaries shape the approach. The article does not provide tactics for evading inspection or customs rules. It does not identify real traders, routes, stalls, or enforcement patterns. It treats waiting as a public infrastructure and livelihood issue. That focus is compatible with legal market activity. It also avoids turning composite profiles into stereotypes about nationality or informality. Paraguayan traders are economic actors facing a temporal bottleneck. Their strategies, dignity, and constraints deserve measurement without sensationalism. The audit therefore asks how systems distribute time costs. It does not ask how individuals can defeat those systems unlawfully."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering at the 90 minute wait. Dry goods retain 273.70 reais of net profit. Fruit retains 242.20 reais. Leafy greens retain only 204.40 reais. All three traders crossed the same bridge and waited the same time. Their economic journeys nevertheless ended in different places. The 69.30 reais gap between dry goods and greens equals 24.75 percent of base profit. That is not a minor rounding difference. It could represent food, transport, school supplies, or the next day's stock purchase. The finding supports the selective tax interpretation. Waiting does not fall evenly across the dawn queue. It is filtered through commodity durability.\n\nThe mechanism becomes stronger as waiting lengthens. Greens profit falls from 254.80 reais after 30 minutes to 154.00 reais after 150 minutes. The decline is 100.80 reais across two additional hours. Each hour costs 50.40 reais under the assumed 6 percent loss rate. By contrast, dry goods would lose only 4.20 reais per hour. The ratio between hourly losses is twelve to one. That ratio follows directly from the assumed loss rates. It illustrates why queue management cannot be evaluated by average delay alone. A policy that saves 30 minutes helps every trader, but not equally. It rescues 25.20 reais for greens and only 2.10 reais for dry goods. Time savings are therefore distributional policy, whether intended or not.\n\nFixed costs amplify the waiting penalty. Without the 80.00 reais transport and stall charge, base margin would be 360.00 reais. The 75.60 reais greens loss would equal 21 percent of that margin. With fixed costs included, it equals 27 percent of base net profit. The trader cannot postpone the stall fee until stock recovers. Transport must also be paid regardless of arrival quality. This leverage is familiar in small trade. Thin margins and unavoidable daily charges make shocks feel larger than gross percentages suggest. Research on informal cross border trade similarly emphasises policy differentials and mobility constraints together [5]. A queue interacts with those constraints rather than replacing them. The audit adds fixed cost leverage to that established picture.\n\nThe selling window provides another interpretation of the same loss. Suppose prime morning selling lasts six hours after the intended arrival. A 90 minute wait consumes one quarter of that window. A 150 minute wait consumes almost 42 percent. Even if stock did not spoil, fewer prime customers would remain. The model's revenue decay can represent spoilage, discounting, and missed demand together. That combined interpretation is realistic for fresh market goods. Greens may be discounted because they wilt and because late buyers expect lower prices. Fruit may sell, but at a lower grade. Dry goods can wait for afternoon customers. Temporal flexibility is thus a form of capital. Traders who possess it can convert delay into inconvenience. Traders who lack it convert delay into lost income.\n\nUncertainty deepens the penalty beyond the scenarios shown. A trader who expects a possible 150 minute wait must plan before knowing the actual queue. She may leave earlier, sacrificing sleep and household time. She may buy hardier stock with lower margins. She may split the load with a partner or pay for faster transport. Each adaptation has a cost. If the queue then moves quickly, the adaptation cost remains. Reliability is therefore valuable even when average waiting is moderate. Border wait research recognises opportunity costs for passengers and freight [9]. For dawn traders, unpredictability also changes what can be carried. The most profitable fresh goods may be abandoned because their margin cannot survive variance. The queue thus shapes commodity choice before crossing begins.\n\nThis commodity selection effect has urban consequences. Markets may receive fewer delicate local products and more durable packaged goods. Consumers lose freshness and variety. Small producers who supply perishable goods lose a route to urban demand. Traders shift toward stock that tolerates delay, even if it earns less per unit. The bridge queue can therefore alter the composition of the morning market. Accessibility research shows that waiting shrinks reachable populations from border cities [10]. Here, waiting also shrinks the reachable product range. Effective distance is commodity specific. A city can be close for soap and far for lettuce at the same moment. That sentence captures the geographical contribution of the audit.\n\nThe results also clarify why price differences alone do not guarantee profit. A trader buys at 4.00 reais and posts a price of 7.00 reais. The apparent markup is 75 percent on purchase cost. Yet fixed costs and waiting reduce net profit sharply. At 150 minutes, greens profit is 154.00 reais on 560.00 reais of stock and fixed outlay. The return on outlay is 27.5 percent for the morning, before labour and other excluded costs. That may still look attractive in isolation. It is much less attractive after unpaid family labour, credit, losses on other days, and household needs. Outsiders who see only markup may overestimate trader earnings. Margin auditing corrects that perception. It shows how quickly a healthy gross margin becomes fragile.\n\nSensitivity checks support the direction of the finding. If the greens loss rate were halved to 3 percent, it would match the fruit profile. Profit at 90 minutes would rise to 242.20 reais. If the rate doubled to 12 percent, waiting loss would reach 151.20 reais. Profit would fall to 128.80 reais. The exact level changes, but the ordering remains. Any positive difference in perishability creates unequal waiting costs. Only if all goods lost value at the same rate would the queue be neutral. That condition is implausible across fresh and durable stock. The conclusion is therefore robust to moderate parameter error. Field measurement would refine magnitude, not erase the mechanism.\n\nNonlinear decay could make the penalty worse. Leafy greens may tolerate the first cool hour with limited damage. Damage may accelerate as sun, heat, and compression increase. A threshold model would then produce small early losses and severe later losses. The linear model may understate the cost of very long waits. Conversely, a trader may discount early and salvage part of the value. That behaviour would flatten the loss curve. Both possibilities argue for empirical observation of prices through the morning. Researchers should record arrival time, first price, discount time, final price, and unsold quantity. Those five data points would reveal the true decay shape. They would also respect trader knowledge about when quality becomes unsaleable.\n\nPolicy implications follow without requiring new enforcement claims. Predictable opening, clear queue information, shade, water, and safe waiting space reduce bodily and stock losses. Scheduling that spreads arrivals could protect the prime selling window. Dedicated pedestrian or small trader lanes, where lawful and feasible, could cut delay. The point is not to privilege one nationality. It is to recognise that dawn market flows have different time sensitivity from other crossings. Transport appraisal already values waiting differently from in vehicle time. Border management should likewise distinguish a tourist delay from a perishable livelihood delay. Even reliable information helps traders choose departure and stock. Uncertainty reduction is a low cost form of infrastructure.\n\nThe audit also suggests a research design for empirical follow up. Observers could record queue entry and exit times without identifying individuals. Market researchers could track prices and unsold stock by commodity class. Traders could keep voluntary diaries of costs, arrival, and discounting. Those data would replace composite rates with measured distributions. Analysis should report medians and upper quartiles, not only averages. The worst mornings may determine whether fresh trade remains viable. Comparison across weekdays, weather, and holidays would reveal rhythm. Such work must protect participants from enforcement or stigma. Aggregate reporting and informed consent are essential. The goal is to measure time costs, not expose individual strategies.\n\nSeveral limitations remain. The model excludes currency movements between guarani and real. It excludes taxes, fees beyond the fixed charge, and possible confiscation or spoilage inspection. It assumes all non decayed value can be sold at the posted price. It ignores competition from traders who arrived earlier. It also ignores the return journey and unsold stock transport. These exclusions mean the profit levels are optimistic. They do not weaken the comparison because exclusions apply across profiles. Still, real livelihoods include labour time before dawn and after sale. A fuller account would value that labour explicitly. The present audit isolates waiting so that its selective incidence can be seen.\n\nThe evidence aligns with wider trade research while adding a micro geographical lens. Time acts like a tariff in aggregate trade [6][8]. Delay reduces trade and harms time sensitive goods [7]. Border procedures and checkpoints reshape accessibility [10]. Informal traders respond to policy differentials and transaction costs [5][11][12]. The dawn queue audit connects those findings to a single market morning. It shows the tariff being paid in wilted leaves, bruised fruit, and missed customers. That concreteness is useful for teaching BNCC geography. Students can compute the tables, debate assumptions, and map effective distance. They learn that borders are processes, not only lines. They also learn to distinguish invented composite data from measured evidence.\n\nA final distributional point concerns who can wait elsewhere. A trader with a vehicle, cold box, helper, or nearby storage can protect stock during delay. A trader carrying goods by hand in sun or rain cannot. The same queue therefore interacts with assets accumulated before the morning begins. Wealth buys temporal resilience, while poverty exposes stock directly to time. That interaction can reproduce inequality day after day. Small losses prevent saving for the very equipment that would reduce future losses. The audit's simple arithmetic thus points to a cumulative mechanism. Waiting is not only a daily cost. It can become a barrier to investment, diversification, and safer working conditions for the smallest cross border traders [2][5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to audit dawn queues and vanishing margins for Paraguayan market traders crossing the Friendship Bridge. The method used three declared composite profiles with identical quantity, price, purchase cost, and fixed charges. Only perishability and waiting time varied. That design isolated the selective effect of delay. Results show that a 90 minute wait leaves dry goods with 273.70 reais of profit. Fruit retains 242.20 reais, while leafy greens retain 204.40 reais. A 150 minute wait reduces greens profit to 154.00 reais. The same bridge therefore produces unequal economic distances. Waiting operates as a selective tax on perishable livelihoods.\n\nThe contribution is a new approach to reading border mobility through margin geography. It extends research on Ciudad del Este, informal trade, and time as a trade barrier. The novel element is not the claim that delay costs money. It is the demonstration that identical minutes have radically different margin consequences. Fixed costs amplify those consequences for small traders. Uncertainty further shapes commodity choice before the crossing begins. A queue can thus change what a city eats, what producers can sell, and who can remain in trade. Those effects are geographical even when the physical distance is tiny.\n\nThe conclusion is conditional because the data are composite and declared. Actual loss rates, queue distributions, and market windows require field measurement. Future research should record arrival, discounting, spoilage, unsold stock, and fixed costs in aggregate. Policy should value reliability and morning time sensitivity, not only average throughput. Shade, information, predictable processing, and safe waiting conditions protect both people and stock. The Friendship Bridge will remain a connector between Paraguay and Brazil. Whether it also functions as a fair morning gateway depends on how its queue distributes time. For the trader carrying greens at dawn, every minute is already part of the price.\n\nFor teaching and future measurement, the audit leaves a compact checklist. Record when the trader joins the queue and when she reaches the stall. Record the commodity, quantity, purchase cost, first price, and final price. Record unsold units, discounts, transport, stall fees, and any storage used. Repeat the protocol across ordinary mornings, rainy mornings, and peak commercial days. Report the distribution of waiting losses rather than a single average. Compare fresh, intermediate, and durable goods within the same morning. That design would test the selective tax claim directly [1][6]. It would also show whether reliability improvements change commodity choice. Students can replicate the composite calculation first. They can then debate which assumptions a field protocol should replace. The exercise teaches geography, arithmetic, and evidence discipline together.\n\nThe wider lesson concerns how borders should be mapped. A bridge symbol suggests connection, but connection has a schedule and a price. Dawn queues convert sovereignty, infrastructure, and market rhythm into household income effects. Those effects are uneven because goods decay unevenly and fixed costs bind unevenly. Recognising that unevenness does not settle every policy question. It does prevent a false neutrality in which equal minutes are treated as equal burdens. It also directs attention to practical improvements that protect perishable trade. Predictability, shade, water, information, and humane waiting conditions are geographical interventions. They change effective distance without moving the river or the cities. For Paraguayan market traders crossing at dawn, that change can preserve the margin on which the day depends."
+    }
+  ],
+  "slug": "paraguayan-traders-friendship-bridge-dawn-queue-waiting-cost-margin-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite profiles at a 90 minute dawn wait: identical load, price and fixed costs, different hourly value loss.",
+      "rows": [
+        [
+          "Profile",
+          "Units",
+          "Potential revenue BRL",
+          "Loss rate per hour",
+          "Waiting loss BRL",
+          "Stock plus fixed BRL",
+          "Net profit BRL"
+        ],
+        [
+          "Leafy greens",
+          "120",
+          "840.00",
+          "6 percent",
+          "75.60",
+          "560.00",
+          "204.40"
+        ],
+        [
+          "Fruit",
+          "120",
+          "840.00",
+          "3 percent",
+          "37.80",
+          "560.00",
+          "242.20"
+        ],
+        [
+          "Dry goods",
+          "120",
+          "840.00",
+          "0.5 percent",
+          "6.30",
+          "560.00",
+          "273.70"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all traders, goods, prices and loss rates are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Waiting time sensitivity for the invented leafy greens profile and share of base profit lost.",
+      "rows": [
+        [
+          "Wait minutes",
+          "Wait hours",
+          "Waiting loss BRL",
+          "Net profit BRL",
+          "Base profit lost percent",
+          "Prime window consumed percent"
+        ],
+        [
+          "30",
+          "0.5",
+          "25.20",
+          "254.80",
+          "9.0",
+          "8.3"
+        ],
+        [
+          "90",
+          "1.5",
+          "75.60",
+          "204.40",
+          "27.0",
+          "25.0"
+        ],
+        [
+          "150",
+          "2.5",
+          "126.00",
+          "154.00",
+          "45.0",
+          "41.7"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; waiting scenarios and loss rate are invented assumptions, not observed queue data."
+    }
+  ],
+  "title": "Dawn Queues and Vanishing Margins: Waiting Costs for Paraguayan Market Traders Crossing the Friendship Bridge"
+}
