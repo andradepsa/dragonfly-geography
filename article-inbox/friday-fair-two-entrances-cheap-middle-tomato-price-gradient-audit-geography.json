@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how two entrances reshape tomato prices along one Friday street market. The research problem is that a single distance measure can hide the real price gradient. A stall near the northern gate looks distant from the south. Yet shoppers entering there meet it first. The method builds a declared composite street of 240 metres. Five tomato stalls stand at fixed positions between both entrances. Prices, quality scores, footfall, sales and stall fees are stated assumptions. The analysis compares distance from the south entrance with distance to the nearest entrance. Results show a near-zero gradient under the first measure. The slope is only minus 0.10 reais per 100 metres. Under the nearest-entrance measure, the slope becomes minus 1.70 reais per 100 metres. The centre stall is cheapest, at 7.80 reais per kilogram. Entrance stalls charge 9.60 and 9.40 reais per kilogram. Quality adjustment reduces the entrance premium from 23.1 percent to 13.8 percent. Walking to the centre still saves money for a two-kilogram basket. The conclusion is that entrance geometry, not street position alone, organises the cheap middle. This contribution offers a novel audit and a new approach for reading stall position, price and territoriality in temporary markets.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the Friday street, entrances, stalls, vendors and shoppers are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Nearest-entrance distance at 220 m = min(220, 240 - 220) = 20 m",
+    "South-distance slope = -25 / 25000 = -0.001 reais per metre = -0.10 reais per 100 m",
+    "Nearest-entrance slope = -119 / 7000 = -0.017 reais per metre = -1.70 reais per 100 m",
+    "Predicted centre price = 9.84 - 0.017 x 120 = 7.80 reais per kg",
+    "Raw entrance premium = (9.60 - 7.80) / 7.80 = 0.231 = 23.1 percent",
+    "Quality-adjusted premium = (1.20 - 1.054) / 1.054 = 0.138 = 13.8 percent",
+    "Extra centre round trip = 2 x (120 - 20) = 200 m; time = 200 / 70 = 2.86 minutes",
+    "Two-kilogram raw saving = 2 x (9.60 - 7.80) = 3.60 reais; break-even time value = 75.60 reais per hour",
+    "South stall net = (9.60 - 4.80) x 185 - 180 = 708 reais",
+    "Centre stall net = (7.80 - 4.80) x 105 - 70 = 245 reais"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "friday street market",
+    "entrance distance",
+    "tomato price gradient",
+    "stall position",
+    "food price audit",
+    "urban territoriality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:40:33Z",
+  "references": [
+    {
+      "authors": "Vedana, V.",
+      "database": "scielo",
+      "source": "Horizontes Antropológicos",
+      "source_site": "https://doi.org/10.1590/S0104-71832013000100003",
+      "title": "Fazer a feira e ser feirante: a construção cotidiana do trabalho em mercados de rua no contexto urbano",
+      "url": "https://doi.org/10.1590/S0104-71832013000100003",
+      "year": 2013
+    },
+    {
+      "authors": "Holloway, L., Kneafsey, M., Venn, L., Cox, R., Dowler, E. and Tuomainen, H.",
+      "database": "wiley",
+      "source": "Sociologia Ruralis",
+      "source_site": "https://doi.org/10.1111/j.1467-9523.2007.00427.x",
+      "title": "Possible food economies: a methodological framework for exploring food production-consumption relationships",
+      "url": "https://doi.org/10.1111/j.1467-9523.2007.00427.x",
+      "year": 2007
+    },
+    {
+      "authors": "Hotelling, H.",
+      "database": "jstor",
+      "source": "The Economic Journal",
+      "source_site": "https://doi.org/10.2307/2224214",
+      "title": "Stability in competition",
+      "url": "https://doi.org/10.2307/2224214",
+      "year": 1929
+    },
+    {
+      "authors": "Salop, S. C.",
+      "database": "jstor",
+      "source": "The Bell Journal of Economics",
+      "source_site": "https://doi.org/10.2307/3003323",
+      "title": "Monopolistic competition with outside goods",
+      "url": "https://doi.org/10.2307/3003323",
+      "year": 1979
+    },
+    {
+      "authors": "Sorensen, A. T.",
+      "source": "Journal of Political Economy",
+      "source_site": "https://doi.org/10.1086/316103",
+      "title": "Equilibrium price dispersion in retail markets for prescription drugs",
+      "url": "https://doi.org/10.1086/316103",
+      "year": 2000
+    },
+    {
+      "authors": "Sage, C.",
+      "database": "elsevier",
+      "source": "Journal of Rural Studies",
+      "source_site": "https://doi.org/10.1016/S0743-0167(02)00044-X",
+      "title": "Social embeddedness and relations of regard: alternative good food networks in south-west Ireland",
+      "url": "https://doi.org/10.1016/S0743-0167(02)00044-X",
+      "year": 2003
+    },
+    {
+      "authors": "Shi, R. and Hodges, A. W.",
+      "database": "cambridge university press",
+      "source": "Renewable Agriculture and Food Systems",
+      "source_site": "https://doi.org/10.1017/S1742170515000368",
+      "title": "Shopping at farmers' markets: does ease of access really matter?",
+      "url": "https://doi.org/10.1017/S1742170515000368",
+      "year": 2016
+    },
+    {
+      "authors": "Tong, D., Ren, F. and Mack, J.",
+      "database": "elsevier",
+      "source": "Socio-Economic Planning Sciences",
+      "source_site": "https://doi.org/10.1016/j.seps.2011.07.002",
+      "title": "Locating farmers' markets with an incorporation of spatio-temporal variation",
+      "url": "https://doi.org/10.1016/j.seps.2011.07.002",
+      "year": 2012
+    },
+    {
+      "authors": "Larsen, K. and Gilliland, J.",
+      "database": "elsevier",
+      "source": "Health & Place",
+      "source_site": "https://doi.org/10.1016/j.healthplace.2009.06.007",
+      "title": "A farmers' market in a food desert: evaluating impacts on the price and availability of healthy food",
+      "url": "https://doi.org/10.1016/j.healthplace.2009.06.007",
+      "year": 2009
+    },
+    {
+      "authors": "O'Hara, J. K., Dutton, N. and Stavely, N.",
+      "database": "wiley",
+      "source": "Agribusiness",
+      "source_site": "https://doi.org/10.1002/agr.21728",
+      "title": "The influence of farmers markets' characteristics on vendor sales",
+      "url": "https://doi.org/10.1002/agr.21728",
+      "year": 2022
+    },
+    {
+      "authors": "Hewawitharana, S. C., Webb, K., Strochlic, R. and Gosliner, W.",
+      "database": "pubmed central",
+      "source": "Nutrients",
+      "source_site": "https://doi.org/10.3390/nu14091842",
+      "title": "Comparison of fruit and vegetable prices between farmers' markets and supermarkets: implications for fruit and vegetable incentive programs for food assistance program participants",
+      "url": "https://doi.org/10.3390/nu14091842",
+      "year": 2022
+    },
+    {
+      "authors": "Thomson, J. L., Goodman, M. H., Landry, A. S. and Walls, T. I.",
+      "database": "taylor francis",
+      "source": "Journal of Hunger & Environmental Nutrition",
+      "source_site": "https://doi.org/10.1080/19320248.2021.1977207",
+      "title": "Farmers' market versus grocery store produce: results of the Delta Produce Sources Study",
+      "url": "https://doi.org/10.1080/19320248.2021.1977207",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every Friday, a residential street can become a market before breakfast. Trucks unload crates beside parked cars. Stall frames rise along both kerbs. By eight o'clock, shoppers thread between tomatoes, herbs, fish and flowers. By Saturday, the asphalt belongs to residents again. This weekly transformation is familiar in Brazilian cities. The free street market, or feira livre, joins food supply with sociability. Vendors build trust through repeated encounters with regular customers [1]. A price tag therefore carries more than a number. It also reflects pitch rights, reputation, credit and recognition [1][2].\n\nThis article asks a narrower geographical question. Why can the same tomato cost much more at both ends of one market street? Why is the cheapest stall often buried in the middle? The problem is not simply that entrance stalls are expensive. The problem is that auditors may measure distance from only one entrance. That choice can erase the gradient they hope to find. A northern stall is far from the southern gate. It is nevertheless the first tomato stall for northern shoppers. Which distance should explain its price?\n\nThe gap matters for shoppers, vendors and market managers. A shopper who stops at the first stall pays for convenience. A shopper who walks to the centre may save money. Yet the saving must be weighed against time, crowds and quality. A vendor in the centre faces thinner margins and lower footfall. A manager who allocates pitches by street position alone may misread value. Two stalls at opposite ends can both hold prime positions. One central stall can be remote from every entrance.\n\nFood geography warns against reducing markets to price alone [2]. Production, consumption, meaning and power are organised together. Still, price remains a useful tracer of spatial advantage. It reveals where passing trade is thickest. It also reveals where search becomes costly for shoppers. The contribution of this study is a two-entrance price audit. Its new approach replaces distance along the street with distance to the nearest entrance. Quality adjustment then separates fruit condition from positional advantage.\n\nThe setting is deliberately composite and theoretical. No real street, vendor or shopper was studied. A declared street of 240 metres holds five tomato stalls. Entrances open at both ends of the street. Stall positions, prices and quality scores are invented assumptions. Every calculation can be checked from the stated inputs. This transparency is the point of the exercise. The model shows what a field audit should measure before drawing conclusions.\n\nThree claims organise the argument that follows. First, nearest-entrance distance explains the composite prices almost perfectly. Second, quality differences explain part, but not all, of the entrance premium. Third, the centre remains attractive despite extra walking. The premium survives because many shoppers value a short search. It also survives because entrance vendors sell far more kilograms. Position therefore works through both price and volume. The cheap middle is not a mystery. It is the predictable shadow cast by two gates.\n\nA concrete morning scene shows why the question is easy to miss. A bus unloads passengers beside the southern gate at half past seven. Many passengers buy tomatoes before catching another bus. They rarely walk beyond the first bright pile of fruit. At the northern end, residents arrive on foot from side streets. Their first stall is equally convenient and equally expensive. Between those flows, centre vendors call out lower prices. Their voices reach shoppers who have already decided to explore. The market thus contains two beginnings and one overlooked middle.\n\nMunicipal records may describe the fair as a single line of pitches. Stall numbers increase from south to north on the official map. Fees and inspections follow that administrative order. Yet lived geography folds the line at its midpoint. Stall twenty and stall two hundred and twenty share a condition. Both stand beside a threshold between street and market. Stall one hundred and twenty stands beside no threshold at all. A map that ignores thresholds misstates advantage.\n\nThe argument also speaks to school geography and territoriality. Students can map entrances, prices and walking routes in one morning. They can test whether distance means distance from home, gate or bus stop. They can ask vendors why a pitch is valued. They can ask shoppers why they stopped or kept walking. Such fieldwork joins cartography with everyday economic life [1][2]. The composite model gives that exercise a safe rehearsal. Its numbers are invented, but its measurement lesson is transferable.\n\nThe stakes extend beyond tomatoes. Entrance premiums shape who can afford fresh food near home. They shape which vendors survive rising transport costs. They shape whether a weekly market feels welcoming or extractive. A fair can be socially warm and spatially unequal at once [1][2]. Recognising both truths avoids nostalgia and cynicism. The audit that follows keeps that double vision. It counts reais and metres without forgetting trust.\n\nOne further distinction guides the reading. Cheapness is not the same as fairness. A centre vendor may charge less and still earn too little. A gate vendor may charge more and still serve hurried neighbours well. The audit therefore separates price, margin and access. Each measure answers a different question about the same street."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Territoriality in a street market is temporary but real. A vendor claims a pitch for one morning each week. Regular customers know where to find that pitch. Neighbours tolerate blocked parking during market hours. Cleaners later restore the street for ordinary traffic. Ethnographic work on Brazilian street markets stresses these social bonds [1]. Making the market also makes the vendor, week after week. Skill lies in handling produce, people and suppliers together. A pitch is thus an economic asset and a social address.\n\nAlternative food networks add a second layer of interpretation. Holloway and colleagues reject a simple conventional-versus-alternative divide [2]. Food arrangements differ in organisation, meaning and power. A street market can shorten supply chains without removing inequality. Some vendors own trucks, cold boxes and several pitches. Others rent space and buy small lots at dawn. Position inside the market can reproduce those differences. The entrance stall captures hurried shoppers first. The centre stall must attract shoppers who keep walking.\n\nSpatial competition theory gives this intuition a formal shape. Hotelling modelled sellers choosing locations along a line [3]. Customers travel to a seller and bear transport costs. Location therefore softens or sharpens price competition. Salop extended spatial competition around a circle [4]. His model shows how distance creates local market power. A market street is neither a line of two sellers nor a circle. It is a short corridor with many stalls and two mouths. The relevant distance is distance from an entry point. Shoppers arrive at gates, not at an abstract street origin.\n\nSearch costs explain why identical goods keep different prices. Sorensen found wide price dispersion for prescription drugs [5]. Costly search allowed expensive sellers to survive beside cheaper ones. Tomatoes differ from medicines in obvious ways. They are visible, perishable and easy to compare by eye. Yet comparing five stalls still costs steps and attention. Crowds slow movement and bags grow heavier. Children, heat and time pressure raise the cost of search. A first-stall premium can persist without any collusion.\n\nEmbeddedness complicates a purely spatial reading. Sage described relations of regard in alternative food networks [6]. Buyers may pay more to a trusted vendor. They may value honest weights, ripe fruit or informal credit. A familiar entrance vendor can charge for assurance. A stranger in the centre must compete harder on price. Quality scores in this audit capture only visible fruit condition. They cannot capture trust, taste memory or kindness. The residual premium should therefore not be read as pure rent.\n\nAccess research also warns against measuring distance too crudely. Shi and Hodges found that market access shaped participation decisions [7]. More markets near home raised the probability of shopping there. Tong and colleagues added time constraints to market location models [8]. A market open for one morning is a space-time object. Its entrances matter only during trading hours. Bus stops, crossings and parking shape which gate shoppers use. A gate beside a bus stop may dominate a quieter gate. Equal geometry does not guarantee equal footfall.\n\nPrice comparisons across retail formats need similar care. Larsen and Gilliland tracked prices after a farmers market opened [9]. Neighbourhood grocery prices fell by almost 12 percent in three years. Their study shows that a market can discipline nearby shops. Inside the market, stalls discipline one another unevenly. Neighbouring stalls compete within sight of each other. Distant stalls compete through the shopper's willingness to walk. The centre stall is visible only after a committed stroll. Its low price rewards that commitment.\n\nTogether, these literatures suggest a layered explanation. Territory explains why pitches are defended and recognised [1]. Food-network theory explains why trust modifies price [2][6]. Spatial competition explains why gates create advantage [3][4]. Search theory explains why shoppers accept a premium [5]. Access studies explain why timing and arrival routes matter [7][8]. The audit below turns those ideas into measurable quantities. It asks how much gradient remains after quality adjustment. It also asks when walking to the centre stops paying.\n\nBid-rent thinking adds another useful lens. In classic urban models, accessible sites command higher rents. Users who gain most from access outbid other users. A market pitch is a miniature version of that contest. Entrance vendors gain passing trade without advertising. They can therefore pay higher fees and still profit. Centre vendors gain less exposure from the same frontage. Their lower fees only partly compensate. The composite margins suggest incomplete rent capture by managers. Where fees are fixed by tradition, incumbents keep the surplus. Where pitches are auctioned, the municipality may capture it instead. Either way, accessibility is converted into income.\n\nComparison shopping can nevertheless pull some trade inward. Shoppers may enjoy inspecting several piles before choosing. Variety, colour and vendor banter reward a longer stroll. Agglomeration benefits arise when many food stalls cluster together. A centre surrounded by cheese, herbs and cooked food may thrive. A centre isolated between clothing stalls may not. Product mix therefore modifies the pure distance effect. Tomato stalls beside complementary foods inherit extra footfall. The audit isolates tomatoes to reveal geometry. A fuller study would map neighbouring products as covariates.\n\nPerishability gives the gradient a clock. Tomatoes bruise, ripen and lose shine during the morning. Vendors prefer selling early at full price. Unsold stock may be discounted, donated or discarded. Entrance vendors clear volume before quality falls. Centre vendors carry more risk into the final hour. Their late markdowns are not simply generosity. They are inventory management under time pressure. Price, place and hour must consequently be read together [8]. A nine o'clock snapshot and a noon snapshot tell different stories.\n\nNeighbourhood context sets the outer boundary of the market. Larsen and Gilliland showed price effects beyond the market fence [9]. Inside the fence, similar spillovers occur between stalls. A cheap centre stall disciplines inner stalls nearby. It barely disciplines a gate stall selling to hurried arrivals. Competition is therefore local in walking time. Two stalls fifty metres apart may compete intensely. Two stalls two hundred metres apart may hardly compete. Market power grows with the shopper's remaining patience."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork. Every input is invented, stated and open to recalculation. The street runs 240 metres from south to north. Entrances open at position zero and position 240 metres. Five tomato stalls stand at 20, 70, 120, 170 and 220 metres. Each stall sells the same tomato cultivar by the kilogram. Prices are recorded in reais per kilogram at nine o'clock. That hour avoids dawn setup and late-morning markdowns.\n\nSelection criteria keep the comparison narrow and fair. Only stalls selling loose tomatoes enter the sample. Cherry tomatoes, sauces and mixed baskets are excluded. Each stall displays one price for one grade. Quality is scored from zero to ten by a simple rubric. Firmness contributes four points to the score. Colour contributes three points. Freedom from blemishes contributes three points. The rubric is a teaching device, not a laboratory test. Its purpose is to stop quality from hiding inside price.\n\nTwo distance variables are then compared. The first variable measures metres from the south entrance. The second measures metres to the nearest entrance. For a stall at 220 metres, south distance is 220 metres. Nearest-entrance distance is only 20 metres. For the centre stall, both measures equal 120 metres. This single coding decision drives the main result. An audit protocol should record every public entrance. It should also record informal gaps between stalls. Shoppers often enter through side alleys and driveways.\n\nThe analysis proceeds in five steps. Step one plots price against each distance measure. Step two fits a straight line by least squares. Step three divides price by quality score. That quotient gives reais per quality point. Step four compares walking time with basket savings. Step five tests stall margins after wholesale cost and fees. Each step uses only the declared composite data. No hidden dataset supports the conclusions.\n\nFootfall and sales complete the composite picture. Passers per hour are assumed for each stall frontage. Kilograms sold cover the whole market morning. Stall fees rise near the entrances. Wholesale cost is fixed at 4.80 reais per kilogram. That assumption isolates position from purchasing skill. Real vendors would differ in supply cost and spoilage. Sensitivity checks therefore vary the story in stated ways. One scenario closes the north entrance. Another applies late-morning markdowns by position.\n\nThe approach has clear limits. Five stalls cannot support statistical inference about real markets. A straight line may miss thresholds and plateaus. Quality scoring by eye is subjective. Footfall counts ignore shoppers who pass twice. Trust and credit remain outside the numbers [6]. The model is theoretical, so its value is diagnostic. It shows which measurements a real audit must collect. It also shows how a wrong distance variable manufactures a null result.\n\nA real replication would begin with an entrance census. Researchers would walk the perimeter before trading starts. They would mark formal gates, alleys, driveways and gaps. Each opening would receive an estimated flow share. Counters would tally arrivals in fifteen-minute intervals. That protocol prevents the two-gate assumption from becoming dogma. Some fairs truly have one dominant entrance. Others leak shoppers through many informal openings. The correct variable is distance to the nearest used entrance. Flow weights can refine it when gates are unequal.\n\nPrice recording needs equal discipline. Observers would visit stalls in a randomised order. They would photograph signs without identifying vendors. They would record cultivar, unit, grade and displayed price. A second observer would score quality independently. Disagreements above one point would trigger a joint rescore. Purchases could verify weights and hidden sorting practices. Ethical care matters because vendors may fear inspection. Consent, anonymity and aggregate reporting should be agreed in advance. A price audit must not become informal policing.\n\nSensitivity analysis protects the conclusion from fragile assumptions. Researchers can refit the line after removing each stall. They can try distance bands instead of a straight line. They can weight stalls by sales or footfall. They can compare morning, midday and closing prices. They can repeat the audit on rainy and dry Fridays. If the valley survives those checks, confidence grows. If it vanishes, the composite lesson still stands. Measurement must match the geometry shoppers actually use [7][8].\n\nData presentation should preserve the valley visually. A folded distance axis belongs beside the street map. Price points from both halves can share one graph. Colour can distinguish south-side from north-side stalls. Quality-adjusted prices deserve a second panel. Footfall bars can sit beneath the price curve. Such figures let readers see mechanism and magnitude together. Tables then supply exact values for recalculation. Transparency is stronger when graph and arithmetic agree.\n\nBenchmarks from earlier studies help calibrate expectations. Access measures predicted market participation in Florida [7]. Space-time constraints improved location planning in Tucson [8]. Price tracking revealed market effects on nearby groceries [9]. Vendor sales responded to market size and timing [10]. Basket composition reversed format rankings in California [11]. Delta comparisons warned against assuming market cheapness [12]. The composite audit borrows those cautions, not their datasets."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite prices form a clear valley shape. The south entrance stall charges 9.60 reais per kilogram. Prices fall to 8.70 and then 7.80 toward the centre. They rise again to 8.60 and 9.40 near the north gate. The centre is therefore the cheapest point on the street. Both gates hold expensive stalls. A shopper entering from either end meets a premium first. Only persistence reaches the low-price middle.\n\nDistance coding decides whether that pattern is visible. Against south distance, the fitted slope is minus 0.001 reais per metre. That equals minus 0.10 reais per 100 metres. The line explains about 1.2 percent of price variance. An auditor using that variable would report almost no gradient. The finding would be an artefact of measurement. Northern premium stalls cancel the southern decline. The valley folds into a flat line.\n\nAgainst nearest-entrance distance, the picture reverses. The fitted slope is minus 0.017 reais per metre. That equals minus 1.70 reais per 100 metres. The intercept is 9.84 reais per kilogram. Predicted prices are 9.50, 8.65, 7.80, 8.65 and 9.50 reais. Residuals stay within 0.10 reais of observed prices. The line explains about 98.8 percent of variance. Evidence of a gradient was present all along. It was hidden by the wrong origin point.\n\nQuality adjustment shrinks, but does not erase, the premium. Entrance fruit scores 8.0 and 7.9 out of ten. Centre fruit scores 7.4 out of ten. Price per quality point is 1.20 reais at the south gate. It falls to about 1.05 reais in the centre. The raw entrance premium over the centre is 23.1 percent. The adjusted premium is 13.8 percent. Better fruit explains roughly two-fifths of the gap. Position, trust and search costs explain the rest. This separation matters for fairness debates. Not every expensive stall is exploiting shoppers. Not every cheap stall offers equal value.\n\nVendor sales research supports the volume side of the story. O'Hara and colleagues linked market characteristics to vendor sales [10]. Market size, timing and vendor mix all shaped revenue. In the composite street, entrance stalls sell 185 and 175 kilograms. The centre stall sells only 105 kilograms. Its lower price does not fully compensate for thinner footfall. Passers per hour fall from 950 at the south gate to 520 centrally. Kilograms per hundred passers stay near twenty at every stall. Conversion is similar; exposure is not. Position mainly buys an audience.\n\nMargins show who captures the positional advantage. Wholesale cost is 4.80 reais per kilogram for every vendor. Gross margin per kilogram is 4.80 reais at the south gate. It is only 3.00 reais in the centre. After stall fees, the south vendor keeps 708 reais. The centre vendor keeps 245 reais. Fees already charge more for entrance pitches. They do not absorb the whole advantage. A manager could raise gate fees or rotate pitches. Rotation would spread advantage but weaken customer recognition [1]. That trade-off is territorial, not merely financial.\n\nFor shoppers, walking to the centre usually pays. The extra round trip from the south stall is 200 metres. At a crowded pace of 70 metres per minute, it takes 2.86 minutes. Two kilograms save 3.60 reais at raw prices. The break-even value of time is 75.60 reais per hour. Quality adjustment lowers the saving to about 2.34 reais. The adjusted break-even value is about 49.04 reais per hour. Many shoppers would gain by walking. Hurried shoppers, carers and people with pain may not. A premium can be rational for them and still be a premium.\n\nComparisons with supermarkets need the same care about baskets. Hewawitharana and colleagues found format rankings flipped by basket composition [11]. Organic baskets were cheaper at farmers markets in California. Mixed baskets cost more there than at supermarkets. Thomson and colleagues likewise found higher market prices in a Delta study [12]. Those results caution against romantic claims about market cheapness. Inside one market, basket composition matters too. A tomato-only trip rewards the walk to the centre. A full weekly shop may reward one trusted entrance vendor. Credit, advice and guaranteed ripeness enter that calculation [6].\n\nTwo scenarios test the robustness of the valley. If the north entrance closes, northern stalls lose their gate. The fitted line predicts 6.10 reais at 220 metres from the south. That prediction sits near a plausible price floor. Wholesale cost plus handling would resist deeper cuts. Some northern vendors would leave or change products. The valley would become a slope, but through exit and adaptation. Geometry would change the market, not just its prices.\n\nLate-morning markdowns deepen the valley instead. Assume cuts of 20 percent at both gates by half past twelve. Assume a 35 percent cut in the centre. Prices become 7.68, 6.53, 5.07, 6.45 and 7.52 reais. The centre bargain grows as unsold tomatoes age. Shoppers who can wait gain twice, from position and timing. Workers who must shop early cannot use that strategy. Temporal access therefore layers over spatial access [8]. A fair audit records the hour beside every price.\n\nThe results also expose a management blind spot. Pitch maps often number stalls from one end of the street. That numbering quietly assumes a single entrance. Fees, rotations and complaints then follow the wrong geography. A two-gate market needs a two-gate map. Distance bands should fold at the street midpoint. The centre should be recognised as the remote zone. That recognition could justify lower fees or better signage. Signs pointing to centre bargains would cut search costs. They might also raise centre prices by sending more shoppers there. Information changes the equilibrium it describes [5].\n\nNone of this proves that real Friday markets follow the same slope. The composite street was built to make the mechanism visible. Its contribution is a measurement warning with numbers attached. Record every entrance before regressing price on distance. Score quality before calling a premium unfair. Count footfall before blaming a vendor for low sales. Note the hour before comparing two price tags. Those four habits would improve most market audits. They cost little and prevent confident mistakes.\n\nGate asymmetry is the first likely complication in a real fair. Suppose the south gate receives twice the northern flow. Southern prices may then exceed northern prices by more. The valley floor may shift north of the midpoint. Shoppers from the busy gate penetrate deeper before stopping. Quiet-gate vendors compete harder for fewer arrivals. A flow-weighted distance measure would capture that tilt. Each stall would be scored by arrivals passing its frontage. Price would then follow exposure rather than metres alone. Geometry remains central, but people animate the geometry.\n\nSignage offers a low-cost intervention worth testing. Boards at both gates could list centre bargains by product. A simple arrow could promise lower tomato prices ahead. Search costs would fall for newcomers and occasional shoppers [5]. Centre footfall would rise, at least initially. Centre vendors might then raise prices toward entrance levels. The valley could flatten through information rather than relocation. That outcome would not prove the original gradient false. It would show that gradients respond to knowledge.\n\nPitch rotation raises a harder equity question. Rotating vendors through gate and centre positions spreads advantage. It also breaks the weekly address that regulars rely on [1]. Elderly shoppers may struggle to find a trusted vendor. Vendors may invest less in a pitch they soon surrender. A compromise is partial rotation within product zones. Another compromise is fee reform without moving anyone. Higher gate fees could fund cleaning, shade and toilets. Lower centre fees could recognise remoteness honestly. Policy should state which fairness it seeks.\n\nProduct differences should change the slope in predictable ways. Herbs are light, cheap and bought on impulse. Their price gradient may be small in absolute terms. Fish is expensive, perishable and trust-sensitive. Its gradient may reflect cold storage more than walking. Heavy watermelons punish long carries through the crowd. Shoppers may pay gate premiums to shorten the loaded walk. Tomatoes sit between those extremes. They are comparable, moderately heavy and bought weekly. That middle character makes them a good audit product.\n\nCounterexamples keep the claim honest. A fair inside a hall may funnel everyone through one door. A linear fair along a bus avenue may have continuous entry. A famous centre vendor may attract destination shoppers. A shaded centre may beat sunny gates in summer. Each case bends or breaks the valley. None rescues distance-from-one-end as a default measure. The auditor must first discover how shoppers arrive. Only then can price be regressed on meaningful distance [3][4].\n\nA weekly basket test adds realism to the tomato result. Imagine adding onions, bananas and leafy greens to the trip. Centre savings may accumulate across several products. Extra walking then pays even more clearly. But each added bag raises carrying cost on the return. Shoppers may buy heavy items last, near their exit gate. Smart route planning can exploit the valley without suffering it. Enter empty, walk to the centre, buy cheap light goods. Then shop outward, adding heavy goods near the gate. The market rewards choreography as well as thrift.\n\nWeather can redraw the map for a single Friday. Rain drives shoppers under the widest stall awnings. A flooded northern crossing can close one entrance informally. Heat makes shaded centre pitches suddenly desirable. Wind carries cooking smells toward one gate. Each shock changes footfall before it changes prices. Vendors adjust with calls, samples and quiet discounts. A one-day audit should record those conditions. Otherwise weather may be mistaken for permanent geography [8].\n\nThe valley also clarifies why averages can mislead policy. Mean tomato price across five stalls is 8.82 reais. No shopper necessarily pays that mean. Gate shoppers pay near 9.50 reais. Centre shoppers pay 7.80 reais. Reporting only the mean hides a 1.80 reais spread. Distributional reporting should show gate, inner and centre prices. Equity lives in that spread, not in the average.\n\nA final check concerns who bears the cost of bad measurement. If managers think prices are flat, they may set uniform fees. Centre vendors then subsidise a system that undervalues their remoteness. Gate vendors keep an unpriced advantage. Shoppers receive no signposting toward cheaper stalls. Researchers publish a null gradient and move on. Each error looks small in isolation. Together they entrench the valley while denying it exists. Correct distance coding is therefore not a technical nicety. It is the first act of fairness in the audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The cheap middle is produced by entrance geometry. In this composite Friday street market, tomato prices fall toward the centre. They rise again near the second gate. Distance from the south entrance hides that valley almost completely. Distance to the nearest entrance reveals a steep gradient. The slope changes from minus 0.10 to minus 1.70 reais per 100 metres. Measurement choice, not vendor behaviour, creates the difference.\n\nQuality explains part of the entrance premium. Adjusted prices still leave a 13.8 percent gap. Trust, search costs and hurried shopping plausibly fill the remainder. Entrance vendors also sell many more kilograms. Their advantage is audience as much as price. Centre vendors keep far less after fees. Pitch policy should therefore map both gates honestly.\n\nShoppers who can walk usually gain from the centre. A two-kilogram basket saves money even after quality adjustment. The saving survives a realistic value of walking time. Late-morning markdowns reward flexible shoppers further. Early and hurried shoppers pay for immediacy. That payment is understandable, but it should be visible. Market managers can publish centre bargains and fold fee bands at the midpoint.\n\nThe conclusion is modest and practical. Audit the entrances before auditing the vendors. A novel two-entrance approach turns a flat, misleading line into a clear valley. This contribution helps geography read temporary territory through prices. It also respects what prices cannot say about trust and care [1][2]. The street returns to residents on Saturday. Its Friday price map still teaches a lasting lesson. Position is measured from where people actually arrive.\n\nFor managers, the practical sequence is short. Map every used entrance and count its flow. Fold distance bands at the point farthest from entry. Set fees with that folded map in view. Publish a few centre bargains at each gate. Review the map after roadworks, bus changes or closures. Small cartographic honesty can prevent large distributive mistakes.\n\nFor shoppers, the lesson is equally direct. The first pile of tomatoes charges for arrival. Walking inward buys information and usually a lower price. Quality, trust and carrying weight still deserve attention. A cheap kilogram that spoils by Sunday is no bargain. The best stall is therefore not always the cheapest stall. It is the stall whose price, quality and position fit the trip.\n\nFor geography, the Friday fair remains a compact laboratory. Territory appears for a morning and then dissolves. Prices trace the thresholds where that territory begins. The cheap middle marks the point farthest from every beginning. Reading that valley correctly requires two entrances in the model. Once they are included, an apparent mystery becomes a mechanism.\n\nFuture audits can extend the design in several directions. They can compare products with different weights and perishability. They can track the same stalls across seasons and weather. They can interview shoppers about trust, credit and time pressure. They can test signage and fee reforms as interventions. Each extension should keep the entrance census at its centre. Without that census, richer data may still answer the wrong question.\n\nThe final image is simple. Two gates open, crowds enter, and prices form a valley. The cheapest tomatoes wait where arrival advantage runs out. That waiting place is not marginal or accidental. It is created by the market's own thresholds. Geography earns its keep by noticing such thresholds. It turns a familiar Friday walk into evidence about territory, access and fairness.\n\nThat is the audit in one sentence. Measure from the entrances people use, adjust for quality, and the cheap middle appears. Ignore the second gate, and the same market looks flat. Good geography begins by standing where shoppers actually arrive."
+    }
+  ],
+  "slug": "friday-fair-two-entrances-cheap-middle-tomato-price-gradient-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite base case: five tomato stalls, entrance distance, price, quality, footfall, sales and margin after fee.",
+      "rows": [
+        [
+          "Stall position m",
+          "Nearest entrance m",
+          "Price reais per kg",
+          "Quality score",
+          "Price per quality point",
+          "Passers per hour",
+          "Sales kg",
+          "Net after fee reais"
+        ],
+        [
+          "20 south gate",
+          "20",
+          "9.60",
+          "8.0",
+          "1.20",
+          "950",
+          "185",
+          "708"
+        ],
+        [
+          "70 south inner",
+          "70",
+          "8.70",
+          "7.7",
+          "1.13",
+          "700",
+          "145",
+          "455.50"
+        ],
+        [
+          "120 centre",
+          "120",
+          "7.80",
+          "7.4",
+          "1.05",
+          "520",
+          "105",
+          "245"
+        ],
+        [
+          "170 north inner",
+          "70",
+          "8.60",
+          "7.6",
+          "1.13",
+          "680",
+          "140",
+          "427"
+        ],
+        [
+          "220 north gate",
+          "20",
+          "9.40",
+          "7.9",
+          "1.19",
+          "920",
+          "175",
+          "635"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; street, stalls, prices, quality scores, footfall, sales and fees are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite scenarios: base prices, north entrance closure prediction and late-morning markdown prices by stall.",
+      "rows": [
+        [
+          "Stall position m",
+          "Base price reais",
+          "North gate closed prediction reais",
+          "Markdown percent",
+          "Half past twelve price reais"
+        ],
+        [
+          "20 south gate",
+          "9.60",
+          "9.50",
+          "20",
+          "7.68"
+        ],
+        [
+          "70 south inner",
+          "8.70",
+          "8.65",
+          "25",
+          "6.53"
+        ],
+        [
+          "120 centre",
+          "7.80",
+          "7.80",
+          "35",
+          "5.07"
+        ],
+        [
+          "170 north inner",
+          "8.60",
+          "6.95",
+          "25",
+          "6.45"
+        ],
+        [
+          "220 north gate",
+          "9.40",
+          "6.10",
+          "20",
+          "7.52"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article from the stated gradient and markdown assumptions; no real market was observed."
+    }
+  ],
+  "title": "The Cheap Middle: Two Entrances, Tomato Prices and Stall Position in a Friday Street Market"
+}
