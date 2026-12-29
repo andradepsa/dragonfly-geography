@@ -1,0 +1,298 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how photo clock offsets distort depth sequences in collaborative flood maps. The problem is that a truthful photograph can carry a false timestamp. The method builds a declared composite kerb observed every twenty minutes during an invented two-hour storm. Six correct depths rise from sixteen to fifty centimetres and then fall to thirty-two. Four images receive stated clock or upload offsets, and a separate sixty-pin scenario tests a remedy. Results show that naive sorting invents an early recession and a later second rise. The true peak at minute eighty appears fifty minutes early or forty minutes late. Mean absolute stamped-time depth error reaches thirteen centimetres. Anchoring eighteen of twenty-four displaced pins cuts unsafe sequencing from forty percent to ten percent. The conclusion is that flood maps should grade temporal claims, preserve original stamps, and display unresolved reports as intervals rather than exact points.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the kerb, storm, photographs, pins and offsets are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Stamped time = true event time + clock offset",
+    "Photo 1 stamped minute = 20 + 60 = 80",
+    "Naive minute-80 depth = (16 + 50) / 2 = 33 centimetres",
+    "True early rise rate = (32 - 16) / (40 - 20) = 0.8 centimetres per minute",
+    "False early rate = (32 - 44) / (40 - 30) = -1.2 centimetres per minute",
+    "Mean absolute stamped-time error = (34 + 0 + 20 + 0 + 12 + 12) / 6 = 13 centimetres",
+    "Displaced pin share = 24 / 60 = 0.40 = 40 percent",
+    "Unresolved pin share after anchoring = 6 / 60 = 0.10 = 10 percent",
+    "Depth displacement at 60 minutes = 0.6 x 60 = 36 centimetres",
+    "Session interval with shared offset = (40 + 60) - (20 + 60) = 20 minutes"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "collaborative flood map",
+    "photo timestamp",
+    "clock offset",
+    "flood depth sequence",
+    "volunteered geographic information",
+    "temporal accuracy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:34:00Z",
+  "references": [
+    {
+      "authors": "Goodchild, M. F.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-007-9111-y",
+      "title": "Citizens as sensors: the world of volunteered geography",
+      "url": "https://doi.org/10.1007/s10708-007-9111-y",
+      "year": 2007
+    },
+    {
+      "authors": "Fohringer, J., Dransch, D., Kreibich, H. and Schroter, K.",
+      "database": "copernicus",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/nhess-15-2725-2015",
+      "title": "Social media as an information source for rapid flood inundation mapping",
+      "url": "https://doi.org/10.5194/nhess-15-2725-2015",
+      "year": 2015
+    },
+    {
+      "authors": "Horita, F. E. A., Vilela, R. B., Martins, R. G., Bressiani, D. A., Palma, G. and Porto de Albuquerque, J.",
+      "database": "iscram",
+      "source": "Proceedings of the 15th ISCRAM Conference",
+      "source_site": "https://wrap.warwick.ac.uk/102615/",
+      "title": "Determining flooded areas using crowd sensing data and weather radar precipitation: a case study in Brazil",
+      "url": "https://wrap.warwick.ac.uk/102615/",
+      "year": 2018
+    },
+    {
+      "authors": "Porto de Albuquerque, J. et al.",
+      "database": "elsevier",
+      "source": "Global Environmental Change",
+      "source_site": "https://doi.org/10.1016/j.gloenvcha.2023.102730",
+      "title": "Dialogic data innovations for sustainability transformations and flood resilience: the case for waterproofing data",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2023.102730",
+      "year": 2023
+    },
+    {
+      "authors": "Goodchild, M. F. and Li, L.",
+      "database": "elsevier",
+      "source": "Spatial Statistics",
+      "source_site": "https://doi.org/10.1016/j.spasta.2012.03.002",
+      "title": "Assuring the quality of volunteered geographic information",
+      "url": "https://doi.org/10.1016/j.spasta.2012.03.002",
+      "year": 2012
+    },
+    {
+      "authors": "Tavra, M., Lisec, A., Galesic Divic, M. and Cetl, V.",
+      "database": "taylor francis",
+      "source": "Geomatics, Natural Hazards and Risk",
+      "source_site": "https://doi.org/10.1080/19475705.2023.2300825",
+      "title": "Unpacking the role of volunteered geographic information in disaster management: focus on data quality",
+      "url": "https://doi.org/10.1080/19475705.2023.2300825",
+      "year": 2024
+    },
+    {
+      "authors": "Hung, K.-C., Kalantari, M. and Rajabifard, A.",
+      "database": "elsevier",
+      "source": "Applied Geography",
+      "source_site": "https://doi.org/10.1016/j.apgeog.2016.01.005",
+      "title": "Methods for assessing the credibility of volunteered geographic information in flood response: a case study in Brisbane, Australia",
+      "url": "https://doi.org/10.1016/j.apgeog.2016.01.005",
+      "year": 2016
+    },
+    {
+      "authors": "Schnebele, E., Cervone, G. and Waters, N.",
+      "database": "copernicus",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/nhess-14-1007-2014",
+      "title": "Road assessment after flood events using non-authoritative data",
+      "url": "https://doi.org/10.5194/nhess-14-1007-2014",
+      "year": 2014
+    },
+    {
+      "authors": "Annis, A. and Nardi, F.",
+      "database": "taylor francis",
+      "source": "Geo-spatial Information Science",
+      "source_site": "https://doi.org/10.1080/10095020.2019.1626135",
+      "title": "Integrating VGI and 2D hydraulic models into a data assimilation framework for real time flood forecasting and mapping",
+      "url": "https://doi.org/10.1080/10095020.2019.1626135",
+      "year": 2019
+    },
+    {
+      "authors": "Le Coz, J. et al.",
+      "database": "elsevier",
+      "source": "Journal of Hydrology",
+      "source_site": "https://doi.org/10.1016/j.jhydrol.2016.07.036",
+      "title": "Crowdsourced data for flood hydrology: feedback from recent citizen science projects in Argentina, France and New Zealand",
+      "url": "https://doi.org/10.1016/j.jhydrol.2016.07.036",
+      "year": 2016
+    },
+    {
+      "authors": "Chow, T. E., Chien, J. and Meitzen, K.",
+      "database": "mdpi",
+      "source": "Hydrology",
+      "source_site": "https://doi.org/10.3390/hydrology10050113",
+      "title": "Validating the quality of volunteered geographic information (VGI) for flood modeling of Hurricane Harvey in Houston, Texas",
+      "url": "https://doi.org/10.3390/hydrology10050113",
+      "year": 2023
+    },
+    {
+      "authors": "Thomee, B., Moreno, J. G. and Shamma, D. A.",
+      "database": "acm",
+      "source": "Proceedings of the 22nd ACM International Conference on Multimedia",
+      "source_site": "https://doi.org/10.1145/2647868.2655066",
+      "title": "Who's time is it anyway? Investigating the accuracy of camera timestamps",
+      "url": "https://doi.org/10.1145/2647868.2655066",
+      "year": 2014
+    },
+    {
+      "authors": "Sandvik, J.-P. and Arnes, A.",
+      "database": "elsevier",
+      "source": "Digital Investigation",
+      "source_site": "https://doi.org/10.1016/j.diin.2018.01.003",
+      "title": "The reliability of clocks as digital evidence under low voltage conditions",
+      "url": "https://doi.org/10.1016/j.diin.2018.01.003",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A collaborative flood map looks alive during a storm. Pins appear on streets as residents report water at kerbs, doors, and crossings. Each pin seems to answer two questions at once. Where is the water, and when was it there? The first answer receives most of the attention. The second answer often arrives silently inside a photograph timestamp. If that clock is wrong, the map can place a true observation at a false moment. The street may really have flooded. The depth in the image may be honestly estimated. Yet the sequence built from several pins can still tell the wrong story.\n\nThis distinction matters because flood maps are read as movement. A reader follows pins from one half hour to the next. Rising depths suggest that a route is closing. Falling depths suggest that water is retreating and passage may return. A single displaced photograph can reverse that reading. It can make the peak appear before the rain has finished. It can also make a later recession look like a second rise. The problem is therefore not only whether a pin is genuine. The problem is whether its time can bear the weight placed on it.\n\nVolunteered geographic information made such reporting possible at a large scale. Citizens acting as sensors can observe places that official gauges never reach [1]. Photographs shared during floods can support rapid inundation mapping, including estimates of extent and water depth [2]. In Brazil, crowd sensing combined with weather radar has been used to identify flooded areas and improve situational awareness [3]. Participatory flood data can also change who produces knowledge about risk, rather than merely adding points to an official layer [4]. These gains are real, and this article does not argue against collaborative mapping. It argues that time quality deserves the same audit as location quality.\n\nThe research problem is narrow enough to test with arithmetic. Suppose six photographs show the same invented kerb during one invented storm. Every depth is correct at the moment the shutter opened. Four camera clocks, however, carry different offsets. One clock is sixty minutes ahead. Another is thirty minutes behind. A third image is stamped by a delayed upload rather than by capture. When the map sorts these truthful images by their stamps, what sequence does a reader see? How large are the errors in peak timing, apparent depth, and rate of change?\n\nThe objective of this theoretical study is to audit that transformation. It separates three things that collaborative maps often merge. The first is the event time, when water stood at a measured depth. The second is the stamped time, which a device or platform attaches to the image. The third is the display time, which the map uses for sorting, colouring, ageing, or animation. A contribution of this article is a small, fully declared audit in which those three times can be compared without pretending that invented data are field evidence. The contribution is methodological rather than empirical.\n\nA new approach follows from that separation. Instead of asking only whether a photograph is credible, the audit asks what temporal claim the photograph can support. Some images can support an exact place in a sequence. Others can support only an interval, such as sometime within one hour. A group of images from one device may support a reliable rate of change even when every absolute time is shifted. This graded use preserves local knowledge without forcing every pin into a false precision. It also gives map designers a practical alternative to deleting uncertain reports.\n\nThe article proceeds in four steps. First, it reviews how quality, credibility, and timing are treated in volunteered flood information. Second, it builds a declared composite kerb, storm, and set of sixty invented pins. Third, it calculates the false sequence produced by naive sorting and tests simple remedies. Finally, it states design rules for storing several times, flagging disagreement, anchoring sessions, and displaying uncertainty. The conclusion returns to the central claim. A flood pin without a trustworthy clock is still evidence, but it is not yet a point on a timeline.\n\nGeography has always depended on the date attached to an observation. A coastline, a land-use boundary, and a flooded street all change through time. Cartographic language therefore includes temporal language, even when the legend shows only colours and symbols. A pin coloured red for deep water makes a claim about the present. A pin fading with age makes a claim about elapsed time. An animation makes the strongest claim of all, because it turns separate reports into a moving process. Each of those claims should be traceable to a clock whose behaviour has been checked. Otherwise, the map borrows the authority of measurement for what may only be a device setting [2]. The Brazilian crowd-sensing experience shows that external references can support that check without discarding resident reports [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Goodchild described citizens as sensors in a world of volunteered geography [1]. That phrase captures both the strength and the weakness of collaborative flood maps. A resident standing at a flooded corner sees water that no distant instrument may record. The same resident may use a phone with a manually set clock, a camera left in another time zone, or an application that stamps upload rather than capture. Observation and instrumentation arrive together. Auditing only the visible water therefore leaves half of the sensor unexamined.\n\nPhotographs add detail that a text report may lack. Fohringer and colleagues showed that eyewitness images from social media can support rapid inundation mapping and depth estimation [2]. A kerb, step, wheel, or door threshold gives the reader a scale. Such visual evidence can be persuasive precisely because it looks direct. Yet the image file carries a second, invisible claim in its metadata. The depth belongs to the scene, while the timestamp belongs to a device configuration. Treating both as equally observed facts is a category error.\n\nBrazilian experience shows why local reports remain valuable despite that risk. Horita and colleagues combined crowd sensing with weather radar precipitation in a Brazilian case study [3]. Radar could help validate flooded areas identified from clusters of citizen reports. That combination is instructive for the present audit. An external time reference, such as a rain gauge, radar sequence, river sensor, or server receipt, can anchor reports whose own clocks are uncertain. Validation need not mean replacing community knowledge with official data. It can mean giving each report a defensible place in time.\n\nParticipatory approaches also warn against a purely technical idea of quality. Porto de Albuquerque and colleagues describe dialogic data innovations for flood resilience in Brazil [4]. Their work treats data production as a social and governance process, not only as extraction from residents. A timestamp audit should respect that lesson. Flagging a clock offset must not become a reason to silence a neighbourhood. The fair response is to preserve the report, show its temporal uncertainty, and help contributors correct the record. Quality control that deletes the least connected voices would reproduce the inequalities that participatory mapping tries to reduce.\n\nGeneral work on volunteered geographic information already separates several dimensions of quality. Goodchild and Li discuss crowd-sourcing, social, and geographic approaches to quality assurance [5]. Temporal accuracy belongs in that wider family, even when positional accuracy receives more attention. A pin can sit on the correct street and still be an hour wrong. Conversely, a pin with a modest location error may have an excellent timestamp. Quality is therefore not a single score attached to a contributor. It is a set of claims, each requiring its own evidence and its own tolerance.\n\nRecent reviews continue to place data quality at the centre of disaster use. Tavra and colleagues examine volunteered geographic information in disaster management with a focus on data quality [6]. That focus matters because emergency decisions compress time. A map used after an event for research can tolerate later correction. A map used during a storm may guide a driver, a health worker, or a rescue team within minutes. The same sixty-minute offset has different consequences in those settings. Audit thresholds should therefore depend on the decision that the sequence is meant to support.\n\nCredibility methods offer one partial response. Hung, Kalantari, and Rajabifard developed methods for assessing the credibility of volunteered geographic information in flood response [7]. Credibility can help rank reports when many arrive at once. However, a generally credible contributor can still carry a wrong clock. A new contributor with no history can carry a perfectly synchronised phone. Reputation and timestamp validity are related only weakly. The audit proposed here therefore checks the clock claim directly instead of inferring it from the person.\n\nRoad passability makes the stakes concrete. Schnebele, Cervone, and Waters used non-authoritative data for road assessment after flood events [8]. A road report is useful only if the reader knows whether it describes the present, the peak, or the recession. An old photograph displayed as current can close a road that has reopened. A future-stamped shallow image can also make a dangerous crossing look newly safe. In both cases, the photograph may be authentic. The harm comes from assigning it to the wrong phase of the event.\n\nHydraulic modelling raises the same issue in a more formal setting. Annis and Nardi integrated volunteered geographic information with two-dimensional hydraulic models for real-time flood forecasting and mapping [9]. Their framework explicitly manages uncertainty in quality, location, and timing. That triad is important. Timing is not a clerical detail added after modelling. An observation assimilated at the wrong hour can pull a model toward a state that the river has already left, or has not yet reached. The simple kerb audit below isolates that mechanism without requiring a hydraulic model.\n\nCitizen science projects in flood hydrology show that volunteers can produce useful observations when protocols are clear [10]. Le Coz and colleagues reported feedback from projects in Argentina, France, and New Zealand. A protocol that asks for a visible scale, a fixed viewpoint, and a repeated photograph can improve depth estimates. The present article adds a protocol question that is easy to overlook. Which clock will the platform trust, and what will happen when the available clocks disagree? Asking that question before the storm is cheaper than repairing a sequence during it.\n\nValidation studies also show that volunteered flood data can differ from modelled or authoritative references in patterned ways. Chow, Chien, and Meitzen examined volunteered data for flood modelling during Hurricane Harvey in Houston [11]. Their comparison reminds readers that agreement in extent does not settle every question of depth or timing. A map may identify the right flooded streets while misordering the rise and fall. For evacuation and return decisions, order can matter as much as extent. The sequence itself therefore needs validation, not only the final flooded area.\n\nCamera timestamp research explains why disagreement should be expected. Thomee, Moreno, and Shamma investigated the accuracy of camera timestamps and proposed metadata-based correction within photo sessions [12]. Their session idea is especially useful for flood mapping. Photographs taken by one device during one outing often share the same offset. Their intervals can remain reliable even when their absolute times are shifted. One trustworthy anchor can then move the whole session to its correct place. This is more respectful and more efficient than judging each image in isolation.\n\nClock reliability research adds a further caution. Sandvik and Arnes studied the reliability of clocks as digital evidence under low-voltage conditions [13]. Their setting differs from flood mapping, but the lesson transfers. A timestamp is produced by a device with a power supply, settings, and failure modes. It is not a direct reading of universal time. Phones usually synchronise well, yet travel, manual settings, dead batteries, offline capture, and platform processing can break the chain. A robust map should expect occasional disagreement and design for it in advance.\n\nFour concepts organise the audit that follows. Offset is the signed difference between stamped time and true event time. Sequence error is the false order or false rate created by sorting on stamped time. Anchoring is the use of an independent time reference to estimate and remove an offset. Temporal grading is the decision to display a report as a point, an interval, or a session-relative observation. Together, these concepts turn a vague worry about wrong clocks into quantities that can be calculated, compared, and improved."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is theoretical and uses declared composite data throughout. No real resident, street, storm, photograph, or municipality is studied. The invented setting is a single kerb on a flat residential street during a two-hour storm. Six photographs record water depth at that kerb every twenty minutes. Their true depths rise from sixteen centimetres to a peak of fifty centimetres. The water then falls to thirty-two centimetres by minute one hundred and twenty. These values are assumptions chosen for clear arithmetic, not measurements from any place.\n\nEach photograph receives a stated clock offset. Photo one is stamped sixty minutes late, so an image from minute twenty appears at minute eighty. Photo two has no offset. Photo three is stamped thirty minutes early. Photo four has no offset and records the true peak. Photo five is stamped twenty minutes late, as if upload time replaced capture time. Photo six is stamped sixty minutes early. The offsets are deliberately large enough to reveal the mechanism. Smaller offsets are tested separately in the sensitivity analysis.\n\nThe first calculation sorts the six images by stamped time, as a naive map animation would do. When two images share minute eighty, the naive display is assumed to average their depths. That assumption is stated openly because platforms differ. Some would show both pins, some would show the newest upload, and some would cluster them. Averaging is a useful stress test because it creates a single displayed depth. The alternative of showing both conflicting values is discussed as a remedy rather than hidden inside the baseline.\n\nTrue depth at each stamped minute is obtained by linear interpolation between the invented observations. This allows an error to be assigned to every photograph. For example, the true depth at minute thirty lies halfway between sixteen centimetres at minute twenty and thirty-two at minute forty. The interpolated value is therefore twenty-four centimetres. Photo three shows forty-four centimetres but carries a minute-thirty stamp. Its stamped-time depth error is twenty centimetres. The photograph is not false. Its position on the timeline is false, and that displacement creates the error.\n\nRates of change are calculated between neighbouring points in both sequences. The true sequence rises quickly, rises slowly, reaches a peak, and then falls. The stamped sequence is examined for sign reversals, flat intervals, and invented secondary rises. Sign matters because readers interpret direction before they interpret exact magnitude. A map that says water is falling invites a different decision from a map that says water is rising. The audit therefore treats a reversed sign as a serious error even when the depth values themselves are modest.\n\nA second composite set contains sixty invented pins from the same storm. Thirty-six pins have offsets within five minutes and are treated as trusted for sequencing. Ten pins are sixty minutes ahead. Six pins are sixty minutes behind. Eight pins carry upload stamps forty-five to ninety minutes after capture. Thus twenty-four of sixty pins, or forty percent, are displaced by at least thirty minutes. These proportions are scenario assumptions, not estimates for any real platform. Their purpose is to show how a remedy changes the share of pins that can be sequenced safely, treating timing as an explicit uncertainty rather than a clerical detail [9].\n\nThe remedy tested on the sixty pins has three parts. First, the platform stores capture time, device time zone, server receipt time, and any satellite or network time separately. Second, it flags a pin when those times disagree by more than ten minutes. Third, it anchors a flagged session when one image can be tied to a trusted reference. In the scenario, anchoring repairs eighteen of the twenty-four displaced pins. Six pins remain unresolved and are displayed as intervals rather than points. The calculation then compares unsafe sequencing before and after the remedy, following the session logic used in camera timestamp correction [12].\n\nSensitivity analysis varies the offset while holding the rate of rise fixed. A representative rise of zero point six centimetres per minute is used for that test. Offsets of ten, twenty, thirty, and sixty minutes then produce depth displacements of six, twelve, eighteen, and thirty-six centimetres. The same offsets are translated into thirty-minute map bins. This step prevents the six-photo example from being dismissed as an extreme case. It shows the offset at which a timing problem becomes a depth problem for a stated decision threshold.\n\nThree decision thresholds give the numbers meaning. A depth error below five centimetres is treated as minor for neighbourhood awareness. An error from five to fifteen centimetres is treated as material because it can change a passability judgement at a kerb. An error above fifteen centimetres is treated as severe for sequencing. These thresholds are audit conventions declared in advance, not universal safety standards. A vehicle, a child, a wheelchair user, and a rescue boat face different limits. The article therefore avoids presenting one depth as safe for everyone.\n\nReproducibility is deliberately simple. Every input appears in the text, tables, or equations. A reader with a pencil can sort the six stamps, average the conflicting pair, and recompute each rate. That simplicity is a feature of the theoretical design. It isolates clock offset from rainfall modelling, terrain, drainage, and human behaviour. The limitation is equally clear. Real floods do not rise in straight lines between observations, and real platforms rarely sort by one field alone. The audit proves a mechanism and sizes it under stated assumptions. It does not estimate how often the mechanism occurs in practice."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The true sequence is easy to read. Depth rises from sixteen centimetres at minute twenty to thirty-two at minute forty. It reaches forty-four at minute sixty and peaks at fifty at minute eighty. The water then falls to forty-four at minute one hundred. By minute one hundred and twenty, depth is thirty-two centimetres. The corresponding rates are plus zero point eight, plus zero point six, and plus zero point three centimetres per minute during the rise. During the fall, the rates are minus zero point three and minus zero point six. The story is a single rise, a clear peak, and a steady recession [2].\n\nNaive sorting by stamped time tells a different story. Photo three appears first at minute thirty with forty-four centimetres. Photo two follows at minute forty with thirty-two centimetres. Photo six appears at minute sixty, also with thirty-two centimetres. At minute eighty, photo one and photo four collide. Their depths are sixteen and fifty centimetres, so the assumed display average is thirty-three centimetres. Photo five appears last at minute one hundred and twenty with forty-four centimetres. The displayed sequence is forty-four, thirty-two, thirty-two, thirty-three, and forty-four centimetres [5].\n\nThat stamped sequence invents two events that never happened. First, it suggests that deep water arrived very early and then receded before minute forty. The calculated rate from minute thirty to minute forty is minus one point two centimetres per minute. In truth, water was still rising throughout that interval. Second, the stamped sequence suggests a renewed rise after minute eighty. The rate from the averaged minute-eighty value to minute one hundred and twenty is plus zero point two seven five centimetres per minute. In truth, the water was falling during the whole second half of the storm.\n\nThe peak is also displaced and diminished. The true peak is fifty centimetres at minute eighty. The highest stamped value is forty-four centimetres, appearing at minute thirty and again at minute one hundred and twenty. A reader who trusts the first appearance would place the peak fifty minutes too early. A reader who trusts the last appearance would place it forty minutes too late. Either reading understates peak depth by six centimetres, or twelve percent. For a household deciding when water entered a doorway, that timing error could matter as much as the depth error [8].\n\nIndividual stamped-time errors show why averaging hides the problem. Photo one shows sixteen centimetres at a stamped minute when the true depth is fifty. Its error is thirty-four centimetres. Photo three shows forty-four centimetres when the interpolated true depth is twenty-four. Its error is twenty centimetres. Photos five and six each carry a twelve-centimetre error. Photos two and four are exact. The mean absolute error across the six images is thirteen centimetres. That average already exceeds the material threshold declared in the approach.\n\nThe collision at minute eighty deserves special attention. Two truthful photographs claim the same minute at the same kerb. One shows sixteen centimetres and the other shows fifty. Their difference is thirty-four centimetres, which is itself diagnostic information. Averaging them into thirty-three centimetres destroys that signal and creates a depth that neither photograph observed. A better display would keep both values visible and mark the minute as contested. Conflict between pins should trigger a time audit, not be smoothed away by a clustering rule [7].\n\nThe sixty-pin scenario shows the same mechanism at platform scale. Twenty-four pins are displaced by at least thirty minutes. That is forty percent of the invented set. If those pins are animated by stamped time, two fifths of the evidence appears in the wrong half-hour or worse. The remaining thirty-six trusted pins may still outline the flooded streets correctly. Extent can therefore look convincing while the sequence is badly distorted. This separation explains why a final flood map can validate well even when its animation misleads [11].\n\nAnchoring changes the result without deleting local reports. In the scenario, eighteen of the twenty-four displaced pins belong to sessions that can be tied to a trusted reference. Their offsets are estimated and removed. Six pins remain unresolved and are shown as time intervals. The share that cannot be sequenced as exact points falls from forty percent to ten percent. That is a reduction of thirty percentage points. Relative to the original problem, three quarters of the unsafe sequencing has been removed. The unresolved pins still contribute location and depth evidence.\n\nSession-relative timing provides a second remedy. Suppose one resident photographs the kerb at true minutes twenty and forty. Both images carry the same sixty-minute offset, so they are stamped at minutes eighty and one hundred. Their absolute position is wrong, but their interval remains twenty minutes. The depth change is sixteen centimetres, so the rate remains plus zero point eight centimetres per minute. The offset cancels when the interval is calculated. A map can therefore use the session to say that water rose quickly, even before it knows exactly when that rise occurred [12].\n\nThis point changes how contributor feedback should be designed. A platform need not tell a resident that a photograph is wrong. It can say that the device clock appears to differ from server time. It can ask whether the image was taken before or after a known landmark event. It can also preserve the original stamp while storing a corrected estimate beside it. Transparency matters because silent correction would make later audit impossible. The original claim, the correction, and the reason for the correction should all remain in the record [6].\n\nSensitivity analysis shows that moderate offsets are already material. At a rise rate of zero point six centimetres per minute, a ten-minute offset displaces depth by six centimetres. A twenty-minute offset displaces it by twelve centimetres. A thirty-minute offset reaches eighteen centimetres and crosses the severe threshold. A sixty-minute offset reaches thirty-six centimetres. These are not exotic errors during a fast urban flood. They are the arithmetic consequence of multiplying a plausible rate by a plausible clock problem. The faster the water rises, the less timing error a map can afford.\n\nBinning can amplify or conceal the same error. Many public maps group reports into fifteen-minute or thirty-minute windows. A sixty-minute offset moves a pin by two thirty-minute bins. A thirty-minute offset moves it by one full bin. A twenty-minute offset may or may not cross a bin boundary, depending on where the true time falls. Designers sometimes treat binning as a cure for noise. In this case, binning only quantises the displacement. It does not remove it, and it can make a wrong sequence look cleaner than the evidence deserves.\n\nUpload delay requires separate handling from clock offset. A photograph taken at minute one hundred but uploaded at minute one hundred and twenty is not evidence about minute one hundred and twenty. If the platform stamps receipt time as event time, every delayed report drifts toward the recession. That drift can make the flood appear to persist longer than it did. Conversely, a photograph uploaded quickly from a clock set ahead can appear to predict water that has not yet arrived. Capture, receipt, and publication must therefore remain distinct fields [9].\n\nTime-zone and daylight-saving errors have a recognisable signature. They often produce offsets near sixty minutes, or near a whole number of hours after travel. Manual clock errors can produce almost any offset. A dead battery can produce a reset date that is obviously impossible. Each signature suggests a different repair. Whole-hour offsets can be tested against the device time-zone field. Impossible dates can be quarantined for sequencing while preserving the image. Arbitrary offsets need an anchor or an interval. One generic credibility score cannot express these distinct diagnoses [13].\n\nExternal anchors should be chosen for independence, not merely for authority. A server receipt time proves that capture happened no later than receipt, but it does not prove the exact capture minute. A rain gauge proves when rain fell at the gauge, not when a particular kerb flooded. A bus camera, school bell, call log, or neighbouring trusted photograph may provide a tighter bound. The audit should record the anchor type and its own uncertainty. Replacing a wrong exact time with an unjustified exact correction would repeat the original mistake in a more technical form [3].\n\nDisplay design can communicate the graded result honestly. A trusted pin can appear as a solid point on the timeline. An anchored pin can appear with a small correction marker. An unresolved pin can appear as a horizontal interval showing its possible window. A session with reliable intervals but uncertain absolute time can appear as a short rising or falling segment that floats within its window. These forms are more complex than a single animated dot. They are also more truthful, and they teach readers how collaborative evidence actually works [4].\n\nEducation is a natural setting for this audit. Students can photograph a ruler in a tray of water, offset one phone clock by thirty minutes, and sort the images naively. They can then repair the sequence using receipt times and session intervals. The exercise joins cartographic language, digital metadata, and proportional reasoning in one visible problem. It also shows why a map is an argument rather than a window. Every symbol rests on choices about location, depth, and time. Checking those choices is part of reading geography, not an optional technical extra.\n\nSeveral limitations bound the conclusion. The composite hydrograph is smooth, while real street flooding can surge with blocked drains and passing vehicles. The offsets are assigned rather than sampled from a real platform. The averaging rule for colliding pins is only one possible display choice. Depth reading from photographs introduces its own error, which this audit holds at zero to isolate timing. Those simplifications are appropriate for a mechanism test. They would not be appropriate for estimating prevalence, and no prevalence claim is made here.\n\nFuture empirical work could measure the quantities that this article only scenarios. A platform could publish the distribution of differences between capture and receipt times. It could report how often device time-zone fields disagree with pin location. It could test whether anchoring changes road-closure decisions during exercises. Such evidence would show whether the forty percent scenario is pessimistic or optimistic. Until then, the safe design principle does not depend on prevalence. If a wrong clock can reverse a sequence, the system should detect disagreement before it animates the result [10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit shows that truthful flood photographs can produce a false flood sequence. Six correct depths, sorted by four imperfect stamps, invented an early recession and a later second rise. The true peak of fifty centimetres at minute eighty became forty-four centimetres at minute thirty or minute one hundred and twenty. The mean absolute stamped-time error was thirteen centimetres. None of those failures required a dishonest contributor or a wrong location. They required only a map that trusted every timestamp as an event time [1].\n\nThe remedy is not to abandon collaborative mapping. Local photographs still reveal water where gauges are absent, and participatory data still widen who can produce geographic knowledge [4]. The remedy is to grade temporal claims. Trusted pins can be sequenced as points. Anchored sessions can be corrected with the original stamp preserved. Unresolved pins can be shown as intervals. Session intervals can support rates even when absolute time remains uncertain. Each grade preserves evidence at the strength that its clock can support.\n\nThree design rules follow directly. First, store capture, device, receipt, and publication times separately, and flag disagreement above a stated threshold. Second, never average conflicting depths at the same stamped minute without showing the conflict. Third, display uncertainty in the timeline itself, rather than burying it in metadata that readers never open. These rules are inexpensive compared with building a new sensor network. They mainly require platforms to admit that time is measured, not given.\n\nThe conclusion is therefore practical as well as theoretical. A collaborative flood map should audit the clock inside every pin with the same care that it audits the pin on the street. When that audit is done, resident evidence becomes stronger, not weaker. The map can show where the water was, how deep it stood, and how confidently its moment is known. That fuller honesty is what allows a reader to trust the sequence when the next storm arrives.\n\nA final implication concerns trust between map makers and contributors. People who report flooding often do so while protecting a home, helping neighbours, or deciding whether a street can be crossed. Their reports are acts of local care as much as data points. A platform that silently discards a report because its clock disagrees may lose both evidence and goodwill. A platform that explains the disagreement, preserves the image, and shows an honest time interval treats the contributor as a partner. That partnership is consistent with quality assurance that combines crowd, social, and geographic checks rather than relying on one gatekeeper [5]. It also produces better science, because the reason for every correction remains visible to later readers.\n\nSession anchoring offers the most constructive path forward. One trusted reference can repair a whole sequence of photographs from the same device, and their internal intervals may already describe the rise or fall correctly [12]. Map makers should therefore design for sessions, not only for isolated pins. They should ask for repeated views from a safe fixed point, store each available clock separately, and show corrected and original times side by side. With those habits, a wrong clock becomes a solvable measurement problem. Without them, even the most sincere collaborative map can move the flood to the wrong hour.\n\nThe standard proposed here is modest enough for a school project and strict enough for an emergency map. Record every clock, state every correction, and never let an animation claim more precision than its timestamps have earned. A reader who can see that discipline can also see why the sequence deserves belief. In flood geography, that visible chain from observation to symbol is not decoration. It is the difference between a moving picture of water and a trustworthy account of when the water moved [6]."
+    }
+  ],
+  "slug": "flood-photo-clock-offset-depth-sequence-collaborative-map-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite kerb photographs: true time, clock offset, stamped time and correct depth at capture.",
+      "rows": [
+        [
+          "Photo",
+          "True minute",
+          "Offset minutes",
+          "Stamped minute",
+          "Depth cm",
+          "True depth at stamped minute cm",
+          "Absolute error cm"
+        ],
+        [
+          "1",
+          "20",
+          "+60",
+          "80",
+          "16",
+          "50",
+          "34"
+        ],
+        [
+          "2",
+          "40",
+          "0",
+          "40",
+          "32",
+          "32",
+          "0"
+        ],
+        [
+          "3",
+          "60",
+          "-30",
+          "30",
+          "44",
+          "24",
+          "20"
+        ],
+        [
+          "4",
+          "80",
+          "0",
+          "80",
+          "50",
+          "50",
+          "0"
+        ],
+        [
+          "5",
+          "100",
+          "+20",
+          "120",
+          "44",
+          "32",
+          "12"
+        ],
+        [
+          "6",
+          "120",
+          "-60",
+          "60",
+          "32",
+          "44",
+          "12"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; the kerb, storm, photographs, depths and offsets are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Sensitivity of a flood depth sequence to clock offset at a rise rate of 0.6 centimetres per minute.",
+      "rows": [
+        [
+          "Offset minutes",
+          "Thirty-minute bins shifted",
+          "Depth displacement cm",
+          "Audit action"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "Sequence as a point"
+        ],
+        [
+          "10",
+          "0 to 1",
+          "6",
+          "Flag and check anchor"
+        ],
+        [
+          "20",
+          "0 to 1",
+          "12",
+          "Anchor before sequencing"
+        ],
+        [
+          "30",
+          "1",
+          "18",
+          "Show as an interval"
+        ],
+        [
+          "60",
+          "2",
+          "36",
+          "Exclude from sequence until anchored"
+        ]
+      ],
+      "source": "Declared composite sensitivity calculation in this article; offsets, bin width and rise rate are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "The Clock in the Pin: Photo Timestamp Offsets and False Depth Sequences in Collaborative Flood Maps"
+}
