@@ -1,12 +1,62 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "dropped-kerb-spacing-wheelchair-detour-route-access-geography",
+      "title": "The missing dropped kerb: spacing, wheelchair detour distance and equal route access",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T23:45:00Z",
+      "published_long": "28 December 2026, 23:45 UTC (GMT)",
+      "abstract": "Objective: This study examines how dropped kerb spacing shapes wheelchair detour distance, travel time and equal route access in a city street network. Method: A transparent geometric model compares usable dropped kerb spacing of 400, 300, 200, 100 and 50 metres. Crossing desire lines are assumed to fall uniformly between kerbs. Detour distance equals twice the distance to the nearest usable kerb. Extra time uses a wheelchair speed of 0.9 metres per second. Result: Mean detour falls from 200 metres at 400 metre spacing to 100 metres at 200 metres and 50 metres at 100 metres. At 400 metre spacing, 75 percent of crossings require a detour above 100 metres. At 100 metre spacing, no crossing exceeds that threshold. Conclusion: Dropped kerb spacing near 100 metres therefore offers a defensible access standard for priority routes. Cities should audit the longest kerb-free stretch, not only the share of intersections with ramps. This novel contribution turns a missing dropped kerb into a measurable detour budget for equal access.",
+      "keywords": [
+        "dropped kerb",
+        "wheelchair access",
+        "detour distance",
+        "kerb ramp spacing",
+        "route access",
+        "inclusive cities"
+      ],
+      "code": "hcIzVlTvIytm"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "bench-spacing-elderly-walking-route-rest-fatigue-completion-geography.json",
+      "reasons": [
+        "theme already published or too similar to published 'pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography' title 'Water Every Ten Kilometres: Auditing Rest, Shade and Spacing on a Three-Hundred-Kilometre Pilgrim Route' (title word overlap 45%/26%, must be under 40%; shared words: ['every', 'hundred', 'rest', 'route', 'spacing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bench-spacing-elderly-walking-route-rest-fatigue-completion-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography' title 'Water Every Ten Kilometres: Auditing Rest, Shade and Spacing on a Three-Hundred-Kilometre Pilgrim Route' (title word overlap 45%/26%, must be under 40%; shared words: ['every', 'hundred', 'rest', 'route', 'spacing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "gentrification-displacement-chains-and-graffiti-wall-management-in-dakar.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'gentrification-displacement-global-cities' title 'Gentrification and Displacement in Global City Neighbourhoods' (title word overlap 40%/20%, must be under 40%; shared words: ['displacement', 'gentrification']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'vacant-lot-stewardship-and-co-working-space-clustering-in-buenos-aires' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gentrification-displacement-chains-and-graffiti-wall-management-in-dakar | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'gentrification-displacement-global-cities' title 'Gentrification and Displacement in Global City Neighbourhoods' (title word overlap 40%/20%, must be under 40%; shared words: ['displacement', 'gentrification']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'vacant-lot-stewardship-and-co-working-space-clustering-in-buenos-aires' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "urban-soil-contamination-and-invasive-grass-fire-cycles-in-the-fiji-reef-coast.json",
+      "reasons": [
+        "theme already published or too similar to published 'kakadu-floodplain-grass-fire' title 'Kakadu Floodplains: Invasive Grass, Fire and Indigenous Management' (title word overlap 43%/21%, must be under 40%; shared words: ['fire', 'grass', 'invasive']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'pantanal-wetland-fire-drought-cycles' title 'Pantanal Wetland Fire and Drought Cycles' (title word overlap 40%/15%, must be under 40%; shared words: ['cycles', 'fire']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: urban-soil-contamination-and-invasive-grass-fire-cycles-in-the-fiji-reef-coast | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'kakadu-floodplain-grass-fire' title 'Kakadu Floodplains: Invasive Grass, Fire and Indigenous Management' (title word overlap 43%/21%, must be under 40%; shared words: ['fire', 'grass', 'invasive']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'pantanal-wetland-fire-drought-cycles' title 'Pantanal Wetland Fire and Drought Cycles' (title word overlap 40%/15%, must be under 40%; shared words: ['cycles', 'fire']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 174759,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-hcIzVlTvIytm"
+  ]
 }
