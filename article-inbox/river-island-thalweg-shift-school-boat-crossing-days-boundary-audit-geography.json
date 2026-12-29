@@ -1,0 +1,257 @@
+{
+  "abstract": "The objective of this theoretical study is to audit one river island claimed by two municipalities when the thalweg shifts between channels. The problem is that a fixed boundary map and a moving main channel assign the same homes to different authorities during one school year. The method builds a declared composite island, 2400 metres long and 600 metres wide, with 480 invented residents and 96 school pupils. Three seasonal channel states supply width, depth and velocity for the west and east branches around the island. Discharge shares identify the main channel, while crossing time, safety suspension, land change and service responsibility are calculated from stated assumptions. The results show the east branch carrying 90.3 percent of modelled discharge in the dry state. The west branch carries 60.7 percent in transition and 96.7 percent during flood capture. A thalweg rule therefore places the island with the west municipality for 110 of 200 school days and with the east municipality for 90 days. Flood current suspends the normal school boat on 28 days, putting 2688 pupil-days at risk without an alternative route. The conclusion is that boundary audits should report jurisdiction days, crossing days and erosion together, because channel migration changes public responsibility before any map is redrawn.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the island, municipalities, residents, pupils and boat route are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Island area = 2400 x 600 = 1440000 square metres = 144 hectares",
+    "Dry east discharge = 420 x 5 x 0.8 = 1680 cubic metres per second",
+    "Transition west share = 833 / 1373 = 0.607 = 60.7 percent",
+    "Flood west discharge = 520 x 6 x 0.9 = 2808 cubic metres per second",
+    "Thalweg shift = 510 + 560 = 1070 metres",
+    "Swept strip = 1070 x 2400 = 2568000 square metres = 256.8 hectares",
+    "Pupil-days at risk = 96 x 28 = 2688 pupil-days",
+    "Extra pupil time = 2688 x 43.8 / 60 = 1962.24 pupil-hours",
+    "Net land change = 2.64 - 4.32 = -1.68 hectares per year"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "river island",
+    "thalweg shift",
+    "channel migration",
+    "avulsion",
+    "school boat crossing",
+    "municipal boundary"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:54:05Z",
+  "references": [
+    {
+      "authors": "Osterkamp, W. R.",
+      "database": "springer",
+      "source": "Wetlands",
+      "source_site": "https://doi.org/10.1007/BF03161670",
+      "title": "Processes of fluvial island formation, with examples from Plum Creek, Colorado and Snake River, Idaho",
+      "url": "https://doi.org/10.1007/BF03161670",
+      "year": 1998
+    },
+    {
+      "authors": "Valenza, J. M., Edmonds, D. A. and Weissmann, G. S.",
+      "database": "openalex",
+      "source": "Journal of Sedimentary Research",
+      "source_site": "https://doi.org/10.2110/jsr.2021.038",
+      "title": "Quantifying river avulsion activity from satellite remote sensing: Implications for how avulsions contribute to floodplain stratigraphy in foreland basins",
+      "url": "https://doi.org/10.2110/jsr.2021.038",
+      "year": 2022
+    },
+    {
+      "authors": "Hernandez-Fontes, J. V., Maia, H. W. S., Chavez, V. and Silva, R.",
+      "database": "openalex",
+      "source": "Applied Sciences",
+      "source_site": "https://doi.org/10.3390/app11052077",
+      "title": "Toward more sustainable river transportation in remote regions of the Amazon, Brazil",
+      "url": "https://doi.org/10.3390/app11052077",
+      "year": 2021
+    },
+    {
+      "authors": "Wintenberger, C. L., Rodrigues, S., Breheret, J.-G. and Villar, M.",
+      "database": "elsevier",
+      "source": "Geomorphology",
+      "source_site": "https://doi.org/10.1016/j.geomorph.2015.06.026",
+      "title": "Fluvial islands: First stage of development from nonmigrating (forced) bars and woody-vegetation interactions",
+      "url": "https://doi.org/10.1016/j.geomorph.2015.06.026",
+      "year": 2015
+    },
+    {
+      "authors": "Marshall, A. and Wohl, E.",
+      "database": "wiley",
+      "source": "Earth Surface Processes and Landforms",
+      "source_site": "https://doi.org/10.1002/esp.5968",
+      "title": "Islands in the stream: Wood-induced deposition and erosion in the river corridor",
+      "url": "https://doi.org/10.1002/esp.5968",
+      "year": 2024
+    },
+    {
+      "authors": "Shaw, J. B., Miller, K. and McElroy, B.",
+      "database": "agu publications",
+      "source": "Journal of Geophysical Research: Earth Surface",
+      "source_site": "https://doi.org/10.1002/2017JF004464",
+      "title": "Island formation resulting from radially symmetric flow expansion",
+      "url": "https://doi.org/10.1002/2017JF004464",
+      "year": 2018
+    },
+    {
+      "authors": "Bernal, C., Christophoul, F., Darrozes, J., Laraque, A., Bourrel, L., Soula, J.-C. and Baby, P.",
+      "database": "elsevier",
+      "source": "Journal of South American Earth Sciences",
+      "source_site": "https://doi.org/10.1016/j.jsames.2012.11.009",
+      "title": "Crevassing and capture by floodplain drains as a cause of partial avulsion and anastomosis (lower Rio Pastaza, Peru)",
+      "url": "https://doi.org/10.1016/j.jsames.2012.11.009",
+      "year": 2012
+    },
+    {
+      "authors": "Detriche, S., Rodrigues, S., Macaire, J.-J., Bonte, P. and Breheret, J.-G.",
+      "database": "elsevier",
+      "source": "Geomorphology",
+      "source_site": "https://doi.org/10.1016/j.geomorph.2009.07.003",
+      "title": "Caesium-137 in sandy sediments of the River Loire (France): Assessment of an alluvial island evolving over the last 50 years",
+      "url": "https://doi.org/10.1016/j.geomorph.2009.07.003",
+      "year": 2010
+    },
+    {
+      "authors": "Cassiano, G. F. and Siegle, E.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Geofísica",
+      "source_site": "https://www.scielo.br/j/rbg/a/5gXbK4MdjRwKSkjJHj9j9RK/?lang=pt",
+      "title": "Migração lateral da desembocadura do Rio Itapocú, SC, Brasil: evolução morfológica e condicionantes físicas",
+      "url": "https://doi.org/10.1590/S0102-261X2010000400001",
+      "year": 2010
+    },
+    {
+      "authors": "Graves, B. P., Ralph, T. J., Helander, C. and Gore, D. B.",
+      "database": "elsevier",
+      "source": "Geomorphology",
+      "source_site": "https://doi.org/10.1016/j.geomorph.2023.109004",
+      "title": "Patterns and processes of channel and floodout adjustment in a discontinuous dryland river, semi-arid eastern Australia",
+      "url": "https://doi.org/10.1016/j.geomorph.2023.109004",
+      "year": 2024
+    },
+    {
+      "authors": "Xue, Q., He, L., Tang, Q., Xu, X., Chen, D. and Wright, N. G.",
+      "database": "crossref",
+      "source": "Remote Sensing",
+      "source_site": "https://doi.org/10.3390/rs17060944",
+      "title": "Planform change and its delayed response to discharge in an active braided river reach: Majuli Island reach of the Brahmaputra River",
+      "url": "https://doi.org/10.3390/rs17060944",
+      "year": 2025
+    },
+    {
+      "authors": "Santos, A. C. P. et al.",
+      "database": "plos one",
+      "source": "PLoS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0333408",
+      "title": "Understanding the health challenges of Amazonian riverine communities: A qualitative study on community perceptions amid climatic change",
+      "url": "https://doi.org/10.1371/journal.pone.0333408",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A river island can look settled on a printed map while its channels keep renegotiating the ground beneath that map. Houses, gardens, a landing stage and a school route may stay in one place for years. Water, sediment and the deepest thread of flow do not promise the same loyalty. When two municipalities face each other across a river, that contrast becomes an administrative problem as well as a geomorphological one. Which authority should enrol the children, maintain the landing, collect local charges and answer an emergency call? The question sounds legal, but its first evidence is physical. It depends on where the main channel runs, how fast each branch flows and whether a boat can cross safely [1][2].\n\nFluvial islands form through several interacting processes, including avulsion, channel migration, incision and deposition behind obstructions or vegetation [1]. Avulsion can reposition a channel across a floodplain and redirect water and sediment into a new course [2]. Those processes matter here because an island between two branches has two possible neighbours in hydraulic terms. In one season the eastern branch may carry almost all the discharge. In another season a flood may capture flow into the western branch. The island itself has not moved, yet the line of deepest water has crossed from one side to the other. A boundary rule tied to that line would move jurisdiction without moving a single household.\n\nThe practical stakes are easiest to see in school transport. In remote Amazonian riverine communities, small boats carry children to school and often provide the only practical access to islands and other settlements [3]. A route that is short on a map can still fail when current speed, floating debris or a shifting landing makes crossing unsafe. Distance alone therefore understates educational access. The number of operable crossing days, the availability of an alternative landing and the extra travel time on diverted days all belong in the audit. A boundary dispute that ignores those days may settle territory while leaving pupils stranded between authorities.\n\nThis article asks a narrow question with wider geographic value. How much public responsibility changes when a composite river island is governed by a moving thalweg rule instead of a fixed surveyed line? The contribution is a transparent audit that joins channel discharge shares, jurisdiction days, school boat crossing days, land erosion and service budgets in one set of checkable calculations. It is a novel combination for this catalogue theme because the island is not treated only as disputed land. It is treated as a lived place whose children, clinic visits and municipal costs move between ledgers as water moves between channels. The new framework can be reused wherever a boundary follows a river that refuses to stay still.\n\nThe study is theoretical and every local number is declared as invented. No real island, municipality, pupil or boat operator is described. That declaration is a strength for an audit exercise, because each assumption can be inspected and replaced. Readers can change the island length, the channel widths or the safety threshold and repeat the arithmetic. What cannot be replaced without changing the conclusion is the distinction between gradual migration and sudden capture. Slow bank retreat, seasonal discharge switching and abrupt avulsion create different problems for maps, services and fairness. The sections that follow separate those problems before combining them into a single responsibility account. [1][2][3]\n\nMaps also carry a quiet authority that can outlive the river they depict. A coloured polygon suggests that responsibility has been settled once and for all. Residents experience something less tidy when the landing silts up, the current strengthens or a new channel opens behind the gardens. Their address may remain unchanged while the practical route to school, clinic and market changes side. Geography is useful precisely because it refuses to separate those experiences from the physical system. Channel form, sediment movement, settlement location and public service belong to one connected territory. The island dispute is therefore not an odd legal curiosity. It is a clear case of a general problem wherever infrastructure is fixed and rivers are mobile. [1][2]"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "An island is not simply land surrounded by water at the moment a photograph is taken. Osterkamp defines a fluvial island as a landform elevated above surrounding channel branches and persistent enough to support permanent vegetation [1]. Persistence separates an island from a temporary bar that appears at low water and vanishes in the next flood. Vegetation also feeds back into persistence by trapping sediment and increasing roughness. Work on forced bars shows that pioneer trees and woody vegetation can help a mid-channel bar accrete vertically toward island form [4]. The composite island in this audit is therefore assumed to be vegetated and inhabited, not a bare sandbank awaiting its first plants.\n\nLarge wood adds another pathway from obstruction to island. Marshall and Wohl describe wood-induced deposition and erosion in river corridors, including islands that form where sediment accumulates in the lee of a jam [5]. Their account warns against a single origin story for every island. Some islands are cut from a floodplain by avulsion. Others grow upward from bars, or persist because vegetation and wood slow the water that would otherwise remove them. For a boundary audit, origin matters less than present behaviour. A floodplain fragment may have old soils and established homes, while a young bar island may change shape every year. Both can host people, but the risk attached to fixed infrastructure differs sharply.\n\nIsland position can also reflect how flow expands and loses competence to carry sediment. Shaw, Miller and McElroy tested a theory in which island formation follows radial flow expansion on deltas, with location related to discharge, depth and grain size [6]. A river island between municipalities is not a delta island, yet the underlying lesson transfers. Deposition occurs where transport capacity falls, and erosion concentrates where flow is confined and fast. When one branch captures more discharge, it tends to deepen and widen, which can capture still more flow. That positive feedback explains why a modest seasonal advantage can become a decisive main channel during flood. It also explains why equal-looking branches on a map may carry very unequal shares of water.\n\nAvulsion is the abrupt end of that spectrum. Bernal and colleagues describe partial avulsion and anastomosis on the lower Rio Pastaza, where crevassing and capture by floodplain drains reorganised flow [7]. Valenza, Edmonds and Weissmann used satellite remote sensing to quantify avulsion activity and distinguish styles of channel switching [2]. A sudden capture can leave an old channel partly abandoned while a new route takes the current. For residents, the change may arrive in days rather than decades. A landing that faced calm water can face the main current after one flood season. Any governance rule must therefore state whether it follows gradual change only, sudden change as well, or neither.\n\nGradual lateral movement leaves a different archive. On the River Loire, caesium-137 in sandy sediments helped assess an alluvial island evolving over fifty years, with lateral erosion upstream and weaker accretion downstream [8]. The island centre remained comparatively stable while its margins migrated. That pattern is important for inhabited islands, because homes near the centre may feel secure even while gardens, paths and landings at the edge are lost. A single island area figure can hide that uneven exposure. Bank retreat on the eroding side and accretion on the sheltered side should be reported separately, since new sediment does not compensate a family whose plot has fallen into the channel.\n\nBrazilian examples show that channel migration can also move a municipal divide in practice. Cassiano and Siegle studied lateral migration of the Itapocu inlet in Santa Catarina, where the river mouth forms the boundary between Barra Velha and Araquari [9]. Their setting is coastal rather than a mid-river island, but the geographic principle is shared. A line described by a moving watercourse inherits the mobility of that watercourse. Graves and colleagues add a dryland warning from eastern Australia, where channel and floodout adjustment redistributed water and sediment across a floodplain over roughly thirty years [10]. Adjustment there was episodic, driven by floods and sediment accumulation rather than smooth annual change. Municipal planning that assumes a constant rate will miss those pulses.\n\nLarge braided rivers show how strong planform change can become. Around Majuli Island on the Brahmaputra, Xue and colleagues found intense channel change, migrating bars and riparian area loss linked to discharge with a delayed response [11]. The composite island here is far smaller and simpler than Majuli. Still, the comparison sets a scale of caution. If a major island reach can lose substantial riparian land while channels reorganise, a small island should not be governed as if its outline were permanent. Remote sensing can measure planform change, but a boundary audit must translate pixels into days of service and metres of bank. That translation is the gap this article addresses.\n\nService access completes the theoretical frame. Hernandez-Fontes and colleagues examine river transport for schoolchildren in remote Amazonian communities, noting that boats may be slow and exposed to rain, wind and currents [3]. Santos and colleagues, studying Amazonian riverine health perceptions, describe seasonality that alternates boat access with isolation when water levels change [12]. Together, those studies shift attention from territory as coloured polygons to territory as reachable care. A municipality that formally owns an island but cannot reach it during flood does not deliver the same service as a neighbour with a calm landing. Conversely, the neighbour that runs the boat may carry costs for residents counted in another ledger. The audit therefore tracks jurisdiction, reachability and cost as three separate variables. [4][5][6][7][8][9][10][11][12]\n\nTerritory, in this reading, has a temporal dimension that static choropleth maps rarely show. A place can belong to one authority in the dry season and another during flood, or belong formally to one while depending daily on the other. Seasonal belonging is familiar to riverine households even when administrative forms demand a single municipality. School enrolment, health registration and electoral rolls usually freeze that fluidity into one entry. The freeze is administratively convenient, yet it can misdirect money and accountability. An audit that counts days restores time to territory. It asks not only where the island is, but when each authority can reach it and when each should pay. [3][12]"
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with three seasonal states and two boundary rules. The island is a rectangle for calculation, 2400 metres long and 600 metres wide. Its area is therefore 1.44 square kilometres, or 144 hectares. The population is set at 480 residents in 120 households, giving four residents per household. Ninety-six pupils need the school boat, exactly one fifth of the population. These round numbers are invented assumptions, chosen so that every later percentage can be checked by hand. They are not estimates for any named place in Brazil or elsewhere. [1][3]\n\nEach seasonal state describes a west branch and an east branch. Width, mean depth and mean velocity are stated for both branches in dry, transition and flood conditions. Discharge is approximated as width multiplied by depth multiplied by velocity. That rectangular approximation ignores bank shape, bends and vertical velocity profiles. It is adequate for comparing shares between branches, which is the audit question. The branch with more than half of total modelled discharge is classed as the main channel. The thalweg is placed at the centre of that branch for boundary calculations. Sensitivity tests later move the share threshold to see whether the classification is fragile.\n\nThe school year contains 200 days, divided into 110 dry days, 55 transition days and 35 flood days. The normal school is on the west bank, reached by crossing the west branch. Boat speed through the water is set at 12 kilometres per hour, equal to 200 metres per minute. Boarding, landing and safety checks add a fixed 10 minutes to each one-way trip. A declared safety rule suspends the west crossing when mean current exceeds 0.85 metres per second. Under the stated velocities, only the flood state crosses that threshold. The audit assumes suspension on 28 of the 35 flood days, allowing seven operable days when local conditions are judged calmer than the seasonal mean.\n\nAn alternative route uses the east branch to a landing in the east municipality, then a road vehicle to a transfer point and onward connection. During flood the east branch is 160 metres wide, so the boat leg is short. The road leg is 4.8 kilometres at 24 kilometres per hour, which takes 12 minutes. Transfer waiting adds 10 minutes, and the same 10 minute boarding allowance applies. The alternative is therefore slower but available when the west current is unsafe. Its cost is measured in extra pupil-minutes rather than money, because time lost by children is visible even when no fare is charged. Fuel and crew costs would require local prices that this theoretical audit deliberately does not invent.\n\nTwo boundary rules are compared without asserting that either states current Brazilian law. The fixed-line rule keeps the surveyed boundary through the island centre, splitting area and population equally under the uniform-density assumption. The thalweg rule assigns the whole island to the municipality on the opposite side of the main channel. When the east branch is main, the boundary lies east of the island and the west municipality governs it. When the west branch is main, the boundary lies west of the island and the east municipality governs it. This whole-island assignment is intentionally stark. It exposes the maximum swing that a moving-line rule can create, before any negotiated sharing softens it.\n\nService responsibility is valued in neutral budget units to avoid pretending to know a real transfer formula. Each resident carries 1200 units of annual municipal service responsibility. For 480 residents, the island total is 576000 units per year. Under the thalweg rule, that total is split in proportion to school days in each jurisdiction. Under the fixed rule, each municipality carries half. Clinic demand is set at two visits per resident per year, or 960 visits. Visits are spread uniformly across the 200 school days for a simple exposure estimate, even though real illness and river seasons may coincide. The simplification is stated so that its direction of bias can be debated.\n\nLand change is calculated from bank movement along the full 2400 metre island length. The west bank retreats 18 metres per year, while the east bank accretes 11 metres per year. Multiplying rate by length gives annual area loss and gain. A ten-year linear projection is shown only as an audit stress test, not as a forecast. Real migration may accelerate after capture, pause during dry years or reverse if sediment supply changes [8][10][11]. Inclusion criteria for references required a direct link to island formation, channel migration, avulsion, riverine transport or seasonal access. Exclusion removed general boundary commentary without a physical channel process or a service consequence. The search, selection and analysis steps are reported here so that another reader can repeat the protocol with different inputs. [2][7][9][12]\n\nThree checks guard the arithmetic against silent inconsistency. First, branch discharges are summed before shares are calculated, so percentages always refer to the same seasonal total. Second, jurisdiction days are summed across dry, transition and flood states and must equal the 200 day school year. Third, pupil-days, pupil-minutes and pupil-hours are converted in sequence, with each unit named before the next conversion. Tables repeat the key inputs beside the outputs so that a reader can trace every figure. Equations isolate the multiplications that carry the conclusion. If a future field study replaces the invented geometry, the same checks should be retained. They prevent a common audit failure in which a correct percentage is applied to the wrong denominator."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that equal branches do not exist in any season of the composite model. In the dry state, the west branch carries 180 cubic metres per second, from 180 metres width, 2 metres depth and 0.5 metres per second velocity. The east branch carries 1680 cubic metres per second, from 420 metres, 5 metres and 0.8 metres per second. Total modelled discharge is 1860 cubic metres per second. The east share is 90.3 percent, so the main channel and thalweg lie east of the island. Under the thalweg rule, the west municipality governs the island in the dry season. That assignment matches the school location on the west bank, which makes administration and daily travel point in the same direction. [1][6]\n\nTransition reverses the advantage without any dramatic flood. The west branch, at 340 metres wide, 3.5 metres deep and 0.7 metres per second, carries 833 cubic metres per second. The east branch carries 540 cubic metres per second from 300 metres, 3 metres and 0.6 metres per second. Total discharge is 1373 cubic metres per second, lower than in the dry state because the invented geometry is not a hydrological forecast. The west share is nevertheless 60.7 percent. A simple majority rule therefore moves the main channel to the west branch. Jurisdiction flips to the east municipality even though the west crossing remains operable and the school remains on the west bank. This is the audit's most instructive state, because responsibility and reachability separate before danger appears.\n\nFlood capture makes the reversal decisive. The west branch widens to 520 metres, deepens to 6 metres and accelerates to 0.9 metres per second, carrying 2808 cubic metres per second. The east branch shrinks to 160 metres, 1.5 metres and 0.4 metres per second, carrying only 96 cubic metres per second. Total discharge reaches 2904 cubic metres per second, with 96.7 percent in the west branch. Such capture resembles the reorganisation described in avulsion studies, although the composite model does not claim a single overnight event [2][7]. Whether capture is sudden or seasonal, the thalweg now lies west of the island. The east municipality governs on paper, while the normal boat route to the west school faces the strongest current of the year.\n\nCounting days converts that physical switch into an administrative calendar. The island sits with the west municipality for 110 dry school days, or 55 percent of the school year. It sits with the east municipality for 55 transition days plus 35 flood days, totalling 90 days or 45 percent. A family could therefore begin the year under one authority and finish under another without changing address. Enrolment records, school meal funding, boat contracts and clinic referrals would need a handover date that the river, not the school office, selects. If the handover is ignored, each municipality can plausibly claim that the other was responsible during a disputed week. The audit shows that ambiguity is not a rare edge case. It occupies almost half the modelled year.\n\nThe fixed-line rule avoids that calendar flip by splitting the island through its centre. Each municipality receives 72 hectares and, under uniform density, 240 residents. Stability is the benefit. The cost is that a line through homes, paths and gardens may separate neighbours who share one landing and one boat. It also freezes a survey moment while banks continue to move. After a decade of stated bank change, the fixed line would no longer divide the remaining land equally. The west side loses more ground than the east side gains, so the western share shrinks even though the legal line has not moved. A fixed boundary is therefore stable in coordinates, not necessarily stable in lived territory. [8][9]\n\nThalweg movement can be measured as a distance, not only as a change of label. The island centre is coordinate zero and its edges lie 300 metres west and east. In the dry state, the east thalweg sits at the centre of the 420 metre east branch, which is 510 metres east of the island centre. In flood, the west thalweg sits at the centre of the 520 metre west branch, which is 560 metres west of the centre. The boundary line has shifted 1070 metres across the island. Multiplied by the 2400 metre island length, the swept strip covers 256.8 hectares. That strip is 178 percent of the island area itself. Few maps communicate that scale, because they draw one line at a time and hide the corridor swept between seasons.\n\nSchool crossing time tells a different story from boundary distance. At 200 metres per minute, the dry west crossing of 180 metres takes 0.9 minutes on the water. Adding the fixed 10 minutes for boarding and landing gives 10.9 minutes one way. Transition width of 340 metres raises water time to 1.7 minutes and total time to 11.7 minutes. Flood width of 520 metres gives 2.6 minutes on water and 12.6 minutes in total, if the boat runs. Width alone therefore adds less than two minutes between dry and flood states. The real flood penalty is not distance. It is suspension, because current speed passes the declared safety threshold and removes the route altogether on 28 days. [3][12]\n\nThose 28 suspended days put 2688 pupil-days at risk, from 96 pupils multiplied by 28 days. The loss equals 14 percent of the 200 day school year for each affected pupil. If no alternative route exists, the island's formal jurisdiction during flood matters less than the absence of transport. Children assigned to the east municipality still cannot reach the west school, and children assigned to the west cannot cross the current that made the west branch dominant. Research on Amazonian school boats shows why such days cannot be treated as minor inconvenience, since the boat may be the only link to education [3]. A boundary settlement that funds buildings but not flood-season transport would miss the binding constraint.\n\nThe east alternative route converts absence into delay. Its flood boat leg crosses 160 metres in 0.8 minutes. Boarding adds 10 minutes, transfer waiting adds 10 minutes and the 4.8 kilometre road leg adds 12 minutes. One-way travel totals 32.8 minutes, compared with 10.9 minutes on the normal dry route. The extra burden is 21.9 minutes each way, or 43.8 minutes per round trip. Across 2688 pupil-days, the added time reaches 117734 pupil-minutes, equal to about 1962 pupil-hours. That figure is large enough to justify a formal agreement before flood season. It also shows why the east municipality, as flood-season governor under the thalweg rule, should help fund a route that ends at a west-bank school.\n\nLand change adds a slower pressure beneath the seasonal switch. West bank retreat of 18 metres per year along 2400 metres removes 43200 square metres annually, or 4.32 hectares. East accretion of 11 metres per year adds 26400 square metres, or 2.64 hectares. Net island area falls by 1.68 hectares per year. A ten-year linear stress test removes 16.8 hectares, which is 11.7 percent of the original 144 hectares. The new eastern sediment may be low, wet and unsuitable for houses, while the lost western land may contain gardens and the landing approach. Area accounting that nets loss against gain therefore understates harm, echoing island studies where margins migrate while centres persist [8]. Compensation, if any, should follow usable land and access, not hectares alone.\n\nService money follows the same split as jurisdiction days. The island carries 576000 budget units of annual responsibility. Pro-rata thalweg accounting assigns 316800 units to the west municipality for 110 days and 259200 units to the east for 90 days. Fixed-line accounting assigns 288000 units to each. The difference between rules is 28800 units for each municipality, or 5 percent of the island total. That difference is modest beside the pupil-time burden, yet it can decide who signs the boat contract. A contract signed for a full year by one authority creates a free-rider problem during the other authority's season. A joint contract, split 55 to 45 under the modelled calendar, matches payment to the audit evidence better than either sole-owner claim.\n\nClinic exposure shows why health cannot wait for a boundary court. At two visits per resident per year, the island generates 960 visits. Spread uniformly over 200 school days, the 28 suspended crossing days contain an expected 134.4 visits. The fractional visit is an expectation, not a person, and real demand may cluster in flood season. Santos and colleagues report that Amazonian seasonality can intensify isolation and delay care when river conditions change [12]. Even if the true number were half the modelled expectation, dozens of journeys would need an east-side referral path. The alternative route should therefore be planned as a health corridor as well as a school route, with priority rules for urgent cases.\n\nSensitivity tests show which conclusions are robust and which depend on thresholds. If the main-channel share threshold rises from 50 to 60 percent, transition still counts as west-dominant at 60.7 percent, so the 90 day east jurisdiction remains. If the threshold rises to 65 percent, transition no longer qualifies and east jurisdiction falls to the 35 flood days alone. The flood result is robust under any plausible threshold because the west share reaches 96.7 percent. Safety is similarly threshold-sensitive. A limit of 0.75 metres per second still suspends only flood crossings, since transition current is 0.7. A stricter limit of 0.65 would also suspend transition crossings, raising suspended days from 28 to as many as 83. Policy should therefore publish both thresholds and review them with boat operators, not hide them inside a map legend.\n\nComparison with larger river systems keeps the composite honest. Majuli's braided reach changes through migrating bars and delayed discharge response, at a scale far beyond this island [11]. The Itapocu inlet migrates under coastal forcing while marking a municipal boundary [9]. Dryland channel adjustment in Australia proceeds through episodic floodout and sediment redistribution [10]. None of those cases supplies numbers for the composite island. Together they support the mechanism that boundaries tied to channels inherit mobility, episodicity and lag. The evidence indicates that a one-date survey is a snapshot of a moving system. Findings from the model demonstrate how that snapshot can misallocate almost half a school year of responsibility.\n\nA fair settlement would separate three decisions that disputes often merge. First, legal title to land needs a rule that residents can predict, which argues for a fixed line or a thalweg line revised only at stated intervals. Second, service delivery needs a calendar that follows reachability, which argues for joint funding of the boat and clinic route across both seasons. Third, erosion loss needs compensation or relocation support tied to usable plots, not to the winning side of a boundary argument. Mixing those decisions lets a municipality win territory while avoiding transport costs. Separating them allows each authority to pay for the days and services the audit assigns to it. Geography contributes by making those days, metres and minutes visible before lawyers or mayors bargain over them. [2][3][7][9][12]"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing one river island claimed by two municipalities when the thalweg shifts between channels. The method used a declared composite island with 480 residents, 96 pupils and three seasonal channel states. Width, depth and velocity produced discharge shares for the west and east branches. Those shares identified the main channel, while crossing time, safety suspension, erosion and service responsibility were calculated from stated assumptions. The audit therefore joins physical channel migration to the public calendar of school days, clinic visits and municipal budgets. That combination is the contribution offered to boundary geography.\n\nThe main results are stark enough to guide negotiation. The east branch carries 90.3 percent of modelled discharge in the dry state, placing the island with the west municipality. The west branch carries 60.7 percent in transition and 96.7 percent during flood, placing the island with the east municipality for 90 of 200 school days. The thalweg shifts 1070 metres and sweeps a strip larger than the island itself. Flood current suspends the normal school boat on 28 days, putting 2688 pupil-days at risk. An east alternative route prevents absence but adds about 1962 pupil-hours of travel across those days. Net land loss reaches 1.68 hectares per year under the stated bank rates.\n\nTherefore, a boundary audit should never report only a line and an area. It should report jurisdiction days under each rule, operable crossing days in each season and the extra time imposed by diversion. It should state the discharge share threshold and the boat safety threshold in plain language. It should separate legal title, service funding and erosion compensation, because each follows a different clock. Title needs predictability, transport needs seasonal reachability and eroding households need timely support. A fixed line can supply the first, while a joint 55 to 45 service split can supply the second under the modelled calendar. [1][2][3]\n\nThe composite numbers must not be mistaken for field evidence. Real decisions need surveyed channel cross-sections, gauged discharge, boat operator judgement, household locations and the actual legal instruments governing the municipalities. Vegetation, wood jams, sediment supply and flood history can all change the rates used here [4][5][8]. Future work could replace each invented input with measured values and repeat the same calculations. It could also add night-time emergency travel, disability access at landings and the cost of maintaining both banks. Those additions would refine the audit without changing its central lesson.\n\nOne island and two municipalities is not a puzzle with a single winning colour on a map. It is a moving channel, a school route that fails under strong current and a population whose responsibility changes with the season. When the thalweg crosses from east to west, public duty crosses with it unless institutions agree otherwise in advance. Counting jurisdiction days, crossing days and erosion together makes that duty visible. The river will keep moving after any agreement is signed. A good agreement is one that expects the movement, funds the boat in flood season and leaves no child waiting for two authorities to decide whose island it is today. [7][9][11][12]\n\nThe policy test is practical rather than rhetorical. Before the next flood season, both municipalities should be able to name the boat operator, the suspension threshold, the alternative landing and the budget split. They should know which clinic receives urgent cases when the west crossing stops. They should also know which households lose usable land first as the west bank retreats. If those answers exist, the boundary line can be argued calmly without holding services hostage. If they do not exist, the dispute is already harming residents, whatever the map says. Preparedness, in other words, is the visible proof that geography has been taken seriously. [3][12]"
+    }
+  ],
+  "slug": "river-island-thalweg-shift-school-boat-crossing-days-boundary-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite channel states: discharge shares and main channel around the invented river island.",
+      "rows": [
+        [
+          "State",
+          "West discharge m3/s",
+          "East discharge m3/s",
+          "Total m3/s",
+          "Main channel",
+          "School days"
+        ],
+        [
+          "Dry",
+          "180",
+          "1680",
+          "1860",
+          "East 90.3 percent",
+          "110"
+        ],
+        [
+          "Transition",
+          "833",
+          "540",
+          "1373",
+          "West 60.7 percent",
+          "55"
+        ],
+        [
+          "Flood capture",
+          "2808",
+          "96",
+          "2904",
+          "West 96.7 percent",
+          "35"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; island, channels, seasons and inputs are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite consequences: jurisdiction, school boat suspension, alternative route and service split.",
+      "rows": [
+        [
+          "Indicator",
+          "West municipality",
+          "East municipality",
+          "Island total"
+        ],
+        [
+          "Jurisdiction days",
+          "110",
+          "90",
+          "200"
+        ],
+        [
+          "Service units pro-rata",
+          "316800",
+          "259200",
+          "576000"
+        ],
+        [
+          "Suspended west crossing days",
+          "28",
+          "0",
+          "28"
+        ],
+        [
+          "Pupil-days at risk",
+          "2688",
+          "0",
+          "2688"
+        ],
+        [
+          "Extra pupil-hours on alternative",
+          "0",
+          "1962",
+          "1962"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article from the stated population, thresholds, travel times and budget units."
+    }
+  ],
+  "title": "One River Island, Two Municipalities: Thalweg Shift, Channel Migration and School Boat Crossing Days"
+}
