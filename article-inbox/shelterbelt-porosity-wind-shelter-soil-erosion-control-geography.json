@@ -1,0 +1,198 @@
+{
+  "abstract": "Objective: This study examines how shelterbelt porosity controls the depth and length of wind shelter over farmland, and therefore protection against wind erosion. Method: A transparent scenario model compares porosity of 0, 20, 40, 60 and 80 percent for a 10 metre tree belt across a flat field. Minimum relative wind speed rises with porosity, while sheltered length follows a curve that peaks at intermediate openness. Result: A solid belt cuts wind to 22 percent of open-field speed but shelters only about 8 tree heights. Porosity of 40 percent gives a minimum of 46 percent and shelters about 25 tree heights. At 80 percent porosity the minimum rises to 75 percent and shelter shrinks again. Conclusion: Porosity near 40 to 50 percent therefore balances wind reduction, sheltered area, turbulence and land taken by trees. Farm plans should measure optical porosity in winter and summer, not only count tree rows. This novel contribution turns shelterbelt design into a measurable porosity choice for agricultural geography.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Agricultural geography",
+    "Aeolian processes",
+    "Soil conservation"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scenarios, defined the model, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a scenario analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "U_{min} = 0.22 + 0.68 \\times Porosity^{1.15}",
+    "ShelterLength = 5 + 83.6 \\times Porosity \\times (1-Porosity)"
+  ],
+  "keywords": [
+    "shelterbelt porosity",
+    "wind erosion",
+    "windbreak",
+    "sheltered length",
+    "soil protection",
+    "farmland"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:05:00Z",
+  "references": [
+    {
+      "authors": "Van Thuyet, Dang; Van Do, Tran; Sato, Tamotsu; Thai Hung, Trieu",
+      "database": "springer",
+      "doi": "10.1007/s10457-013-9671-4",
+      "source": "Agroforestry Systems",
+      "title": "Effects of species and shelterbelt structure on wind speed reduction in shelter",
+      "year": 2014
+    },
+    {
+      "authors": "Řeháček, David; Khel, Tomáš; Kučera, Josef; Vopravil, Jan; Petera, Martin",
+      "database": "crossref",
+      "doi": "10.17221/45/2016-swr",
+      "source": "Soil and Water Research",
+      "title": "Effect of windbreaks on wind speed reduction and soil protection against wind erosion",
+      "year": 2017
+    },
+    {
+      "authors": "Bartus, Máté; Barta, Károly; Szatmári, József; Farsang, Andrea",
+      "database": "crossref",
+      "doi": "10.1127/zfg/2017/0406",
+      "source": "Zeitschrift für Geomorphologie",
+      "title": "Modeling wind erosion hazard control efficiency with an emphasis on shelterbelt system and plot size planning",
+      "year": 2017
+    },
+    {
+      "authors": "Wilson, J. D.",
+      "database": "springer",
+      "doi": "10.1007/bf00121553",
+      "source": "Boundary-Layer Meteorology",
+      "title": "On the choice of a windbreak porosity profile",
+      "year": 1987
+    },
+    {
+      "authors": "Kenney, W. A.",
+      "database": "elsevier",
+      "doi": "10.1016/0168-1923(87)90028-1",
+      "source": "Agricultural and Forest Meteorology",
+      "title": "A method for estimating windbreak porosity using digitized photographic silhouettes",
+      "year": 1987
+    },
+    {
+      "authors": "Středová, Hana; Podhrázská, Jana; Litschmann, Tomáš; Středa, Tomáš; Rožnovský, Jaroslav",
+      "database": "crossref",
+      "doi": "10.2478/v10126-012-0008-5",
+      "source": "Contributions to Geophysics and Geodesy",
+      "title": "Aerodynamic Parameters of Windbreak Based on its Optical Porosity",
+      "year": 2012
+    },
+    {
+      "authors": "Zhu, Jiaojun; Gonda, Yutaka; Matsuzaki, Takeshi; Yamamoto, Masashi",
+      "database": "crossref",
+      "doi": "10.14214/sf.501",
+      "source": "Silva Fennica",
+      "title": "Modeling relative wind speed by optical stratification porosity within the canopy of a coastal protective forest at different stem densities",
+      "year": 2003
+    },
+    {
+      "authors": "Lee, Sang-Hyun; Kim, Hyun; Moon, Hyunshik; Kim, Hyun-Soo; Han, Sang-Sub",
+      "database": "crossref",
+      "doi": "10.3390/app13148310",
+      "source": "Applied Sciences",
+      "title": "Effects of Wind Barrier Porosity and Inclination on Wind Speed Reduction",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Wind moves soil one grain at a time, then suddenly all at once. On a dry, bare field, a strong wind lifts fine particles, rolls sand grains along the surface and sandblasts young seedlings. The lost material is the richest part of the soil, rich in organic matter and nutrients. What remains is coarser, poorer and harder to farm. Shelterbelts, rows of trees or shrubs planted across the prevailing wind, are one of the oldest answers to that loss. They slow the air, drop its load and give crops a calmer place to grow.\n\nA shelterbelt is not a solid wall, and that is the heart of this paper. A wall stops wind abruptly, creates turbulence behind it and shelters only a short strip. A belt with gaps lets some air filter through, which sounds like weakness but often protects a much longer stretch of field. The share of open space in the belt silhouette is called porosity. A dense conifer row may have porosity near 20 percent in summer. A leafless deciduous row in winter may exceed 60 percent. The same belt can therefore protect well in one season and poorly in another, a problem that row counting alone cannot see.\n\nResearch has long connected shelterbelt structure with wind reduction. Van Thuyet and colleagues showed that species and shelterbelt structure changed wind speed reduction in the sheltered zone [1]. Řeháček and co-authors measured windbreak effects on wind speed and soil protection against wind erosion in Czech conditions [2]. Bartus and colleagues modelled wind erosion hazard control with attention to shelterbelt systems and plot size, linking belt layout to the fields they protect [3]. The question left open for a farm planner is practical: how open should a belt be, and what is lost at each extreme?\n\nThe objective of this study is to compare five porosity scenarios for one representative belt. The belt is 10 metres tall and crosses a flat field at right angles to the prevailing erosive wind. Porosity varies from a solid barrier to a very open row. Two outcomes are modelled: the minimum relative wind speed in the lee, and the length of field sheltered below a threshold that matters for erosion. Together they describe both the depth and the reach of protection. A belt that is deep but short, or long but shallow, may fail the farmer in different ways.\n\nThis paper makes a novel contribution by putting depth and reach on the same page. Advice often says that medium porosity is best, without showing the trade-off in numbers a planner can test. The scenario model below makes the trade-off explicit and states its assumptions. It also treats porosity as a seasonal, manageable property. Pruning, species choice, understorey shrubs and gap repair all change porosity. A belt is therefore not finished when it is planted. It is a living structure whose openness must be steered over decades, through growth, storm damage and renewal.\n\nThe stakes extend beyond one field. Wind erosion exports dust to roads, houses and watercourses, and it strips carbon from soils that need it for water holding. Shelterbelts also store carbon in timber, shelter livestock, connect habitats and mark field boundaries in cultural landscapes. Those benefits argue for planting belts, but they do not remove the design question. A badly porous belt still takes land out of cropping. Getting porosity right is how a belt earns its place in a tight farm budget.\n\nHistorical shelterbelt programmes show what happens when planting outruns design. In several countries, belts were planted in great campaigns to fight dust storms, sometimes with species poorly matched to local water or soils. Where belts survived, they transformed landscapes and farm practice. Where they were too dense, too thirsty or unmaintained, they became lines of dead trees that farmers removed. The lesson is not that shelterbelts fail. It is that a belt is infrastructure with a design life, and porosity is one of its engineering parameters, as real as height or spacing.\n\nDust itself has a geography beyond the field gate. Fine particles travel far, affecting air quality in towns, depositing nutrients or contaminants on water, and reducing visibility on roads. A belt that keeps soil in place prevents those exports at source. That public benefit may justify public support for planting and maintenance, especially where the farmer bears land cost while neighbours gain cleaner air. Porosity evidence helps target such support: money follows belts that demonstrably shelter area, not merely belts that exist.\n\nSoil carbon ties the story back to climate. Wind erosion preferentially removes light, carbon-rich fractions, leaving heavier mineral material behind. Protecting the surface therefore protects a carbon store that took decades to build. Shelterbelts add their own biomass carbon, but the avoided soil loss may be the larger term on erodible land. A medium-porosity belt that shelters the widest area protects the most soil carbon per hectare of trees. That framing strengthens the case for managing existing belts before planting new ones on better soil."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Wind erosion begins when wind shear at the surface exceeds the threshold that soil particles can resist. Dry, loose, fine soil with little cover has a low threshold. Moist, cloddy or residue-covered soil resists much stronger winds. Once movement starts, saltating grains bombard the surface and eject more particles, so erosion feeds on itself along a long bare fetch. Shelterbelts interrupt that fetch. By cutting wind speed in their lee, they keep shear below threshold over part of the field and force saltating grains to drop. Protection is therefore measured in area kept below threshold, not only in the calmest point behind the trees.\n\nPorosity governs how air negotiates the belt. A solid barrier forces all air upward, creating a separated wake with strong turbulence and a rapid return of fast air to the surface. A porous barrier bleeds air through its gaps, reducing the pressure difference across it and letting the sheltered zone extend farther downwind. Wilson analysed the choice of windbreak porosity profile and showed that how openness is distributed with height matters, not only its average [4]. Kenney proposed estimating windbreak porosity from digitised photographic silhouettes, giving managers a practical way to measure optical porosity [5]. Those two ideas, profile and measurement, turn porosity from a vague adjective into a design variable.\n\nOptical porosity and aerodynamic porosity are related but not identical. A photograph records gaps against the sky. Airflow responds also to branch flexibility, leaf flutter and the drag of fine twigs that a photograph may miss. Středová and colleagues derived aerodynamic parameters of a windbreak from its optical porosity, bridging the photograph and the wind field [6]. Zhu and co-authors modelled relative wind speed using optical stratification porosity inside a coastal protective forest at different stem densities [7]. The lesson is that a single porosity number is a summary. Where the gaps sit, near the ground or in the crown, changes shelter at crop height.\n\nSpecies and structure carry the same message. Van Thuyet and colleagues found that species and shelterbelt structure altered wind speed reduction [1]. A belt with a shrub understorey closes the trunk space where wind would otherwise jet through at crop height. A belt of tall trees with bare trunks can look dense from a distance yet leak fast air exactly where seedlings stand. Řeháček and colleagues linked windbreaks to soil protection in field conditions, where such structural details decide whether measured wind reduction becomes saved soil [2]. Design must therefore specify vertical profile, not only species list and row count.\n\nPlot size and belt spacing complete the theory. Bartus and colleagues emphasised shelterbelt systems and plot size in wind erosion hazard control [3]. A belt shelters a multiple of its height, so field width between belts should be planned in tree heights. If fields are far wider than the sheltered length, the middle remains exposed and erosion continues there. If belts are too close, land loss and shading outweigh protection. Porosity lengthens shelter, which allows wider spacing between belts for the same protected share. That link between openness and land economics is central to the results below.\n\nSeasonality is the final theoretical thread. Deciduous belts lose leaves in the season when many temperate fields lie bare and erosive winds blow. Evergreen belts keep winter density but may be too solid in summer, with turbulence and snow drifting where it is not wanted. Mixed belts can balance the year. Lee and colleagues tested wind barrier porosity and inclination effects on wind speed reduction, showing how sensitive shelter is to barrier geometry [8]. A farmer who measures porosity only in July may misjudge February protection completely. The model therefore treats porosity as a stated condition, and the discussion returns to seasonal measurement.\n\nThe theoretical expectation is an interior optimum. Shelter depth should improve as porosity falls, while shelter length should peak at intermediate openness. Erosion protection, which needs both depth and length, should therefore be best somewhere in the middle. The method tests that expectation with explicit curves and thresholds.\n\nSnow redistribution is a second service that porosity steers. In cold continental farming, a porous belt spreads snow evenly over the lee field, adding spring moisture where crops can use it. A solid belt dumps a deep drift immediately behind it, delaying fieldwork on that strip while leaving the rest of the field bare. The same peaked logic applies: medium porosity distributes, extremes concentrate or fail to catch. Where snow moisture matters as much as erosion, the recommended band gains another justification, and winter porosity measurement becomes doubly important.\n\nCrop yield responses follow the shelter pattern with a competition penalty near the trees. Within about one tree height, shade and root competition often depress yield. Farther downwind, reduced wind stress, lower evaporation and less sandblasting can raise yield above the open field. The net benefit depends on how much field sits in the gain zone relative to the loss zone. Longer shelter from medium porosity enlarges the gain zone without enlarging the loss zone, which is another route to the same optimum. Yield mapping across the lee, over several seasons, can test whether a particular belt earns its land.\n\nWater competition deserves a hearing in dry regions. Trees transpire, and a belt can dry soil near its roots while saving evaporation farther away. Species choice, root pruning and belt orientation relative to slope all mediate that balance. Porosity interacts because a very dense belt usually carries more leaf area and transpires more, while a medium belt may protect soil with less water cost. In semi-arid farming, that difference can decide whether shelter is a net gain. The model does not price water, but it warns against assuming denser is always safer."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a scenario analysis of one shelterbelt on flat farmland. The belt is 10 metres tall, continuous, and perpendicular to the prevailing erosive wind. Five optical porosity scenarios are compared: 0, 20, 40, 60 and 80 percent. The zero case represents a solid fence or wall for comparison, not a recommended planting. The field downwind is long enough that shelter length is not truncated by the next belt. Soil is assumed dry and erodible, so wind speed relative to the open field is the controlling variable.\n\nMinimum relative wind speed in the lee is modelled as 0.22 plus 0.68 multiplied by porosity raised to the power 1.15, with porosity expressed as a fraction. The curve gives 22 percent of open-field speed behind a solid belt and 75 percent behind a very open one. Sheltered length, defined as the downwind distance where relative wind speed stays below 80 percent, follows a peaked curve. It equals 5 plus 83.6 multiplied by porosity times one minus porosity, expressed in tree heights, with the solid case set to 8 tree heights to reflect its turbulent wake. These are scenario assumptions informed by the published behaviour of porous barriers [4][6][7], not measurements from a named farm.\n\nTwo protection summaries are derived. The first is sheltered length in metres, obtained by multiplying tree heights by the 10 metre belt height. The second is a simple erosion protection index: sheltered length multiplied by the fractional wind reduction at the minimum. The index rewards belts that are both deep and long, and it penalises extremes. It is a comparison device, not a soil loss prediction. Real erosion also depends on soil moisture, residue, crusting and the wind speed distribution through the season, none of which a single-belt scenario can know.\n\nSensitivity checks vary the shelter threshold and the curve shapes. Raising the threshold to 90 percent of open-field speed lengthens every sheltered zone but keeps the ranking. Lowering it to 70 percent shortens all zones and favours denser belts. A second check shifts the porosity of peak shelter length from 50 percent toward 35 percent, representing belts whose gaps are concentrated near the ground. The analysis reports whether the practical recommendation survives those changes. Inclusion criteria for literature were exact relevance to porosity, wind speed reduction or wind erosion protection. Studies of shelter for buildings or snow fences were used only where their aerodynamics transferred clearly.\n\nLand cost is handled in relative terms. A belt occupies a strip perhaps 6 to 12 metres wide, plus a shaded and root-competed margin. That cost is roughly fixed for a given belt, while protected area grows with sheltered length. Porosity that lengthens shelter therefore spreads the same land cost over more protected hectares. The method does not price timber, carbon or habitat, because those values vary by farm and policy. It shows the physical trade-off that any valuation must start from.\n\nLimitations are declared plainly. Real belts have gaps at gateways, uneven height and ends where wind curls around. Wind rarely blows exactly perpendicular, and oblique winds shorten effective shelter. Terrain, neighbouring belts and farm buildings all disturb the flow. The model is a planning comparison for the common case, designed to rank porosity choices before planting or restructuring a belt.\n\nMeasurement protocol can be simple enough for a farm notebook. Photograph the belt from a fixed point, at a fixed distance, against the sky, in the erosive season and again in full leaf. Estimate gap share by height band, record dead trees and gateways, and note understorey condition. Repeat after pruning, storm damage or replanting. Kenney's photographic approach makes that feasible without instruments [5], and Středová and colleagues show how such measures connect to aerodynamic behaviour [6]. A decade of dated photographs is a management record that no memory can match.\n\nOblique winds and belt ends limit every idealised result. When wind crosses at an angle, effective shelter shortens and flow concentrates at gaps and ends. A network of belts, rather than one heroic row, handles shifting wind directions. Ends should overlap with hedges, buildings or the next belt where possible, so wind cannot curl around and scour the corner. The scenario model assumes perpendicular flow, so its shelter lengths are best-case values. Planning with a safety margin, and checking erosion scars after storms, keeps the idealisation honest.\n\nRenewal timing is the last management lesson. Belts age: trees die, crowns lift, understorey thins and porosity drifts upward. A belt planted at the optimum will not stay there unaided. Planned renewal, a section at a time, keeps shelter continuous while young trees establish. Leaving renewal until the belt collapses creates years of exposure that no emergency planting can fill. The porosity band gives renewal a trigger: when winter measurement drifts beyond the band and gap repair cannot restore it, restructuring is due."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results confirm the interior optimum. Behind a solid belt, minimum relative wind speed falls to 22 percent of the open field, the deepest calm of any scenario. Yet sheltered length is only about 8 tree heights, or 80 metres, because the turbulent wake brings fast air back to the surface quickly. At 20 percent porosity, the minimum rises to 33 percent and shelter extends to about 18 tree heights. At 40 percent porosity, the minimum is 46 percent and shelter reaches about 25 tree heights, or 250 metres. At 60 percent, the minimum is 60 percent with a similar sheltered length. At 80 percent, the minimum reaches 75 percent and shelter shrinks to about 18 tree heights, because the belt no longer slows air enough to matter.\n\nThe erosion protection index peaks in the middle of that range. The solid belt scores low despite its deep calm, because so little field is covered. The 80 percent belt also scores low, because its calm is too shallow to keep shear below threshold on erodible soil. Porosity near 40 percent gives the strongest combination: wind more than halved at the minimum, and a quarter of a kilometre of field held below the shelter threshold. Porosity of 60 percent protects a similar length but with less depth, which may suffice on soils with residue cover or higher threshold. The practical band is therefore 40 to 50 percent for bare, erodible fields, widening toward 60 percent where soil cover helps.\n\nThese numbers are scenario values, and their ranking matters more than their decimals. Sensitivity checks support the ranking. With a stricter shelter threshold of 70 percent, denser belts gain relative value, but the solid belt still wastes its depth on a short wake. With a looser threshold of 90 percent, open belts look better on length while still failing on depth where soil is bare. Shifting peak shelter toward 35 percent porosity moves the recommended band slightly denser without changing the conclusion. In every check, both extremes underperform the middle. That robustness is the finding a planner can rely on.\n\nField evidence aligns with the modelled shape. Řeháček and colleagues found windbreaks reduced wind speed and protected soil, with performance depending on belt structure [2]. Van Thuyet and colleagues showed species and structure changed wind speed reduction, which in this framework means they changed effective porosity and profile [1]. Bartus and colleagues, modelling shelterbelt systems and plot size, underline that protected area, not calm at a point, is the planning unit [3]. A belt judged by a single anemometer in its lee could be praised for depth while most of the field erodes. Judged by sheltered hectares, the porous belt wins.\n\nVertical profile can move a belt between scenarios without changing its species. Closing the trunk space with shrubs reduces near-ground porosity where crops and soil need shelter, while leaving the crown more open to bleed air and limit turbulence. Wilson's analysis of porosity profile supports that design instinct [4]. Conversely, a belt lifted by pruning for machinery access may develop a jet beneath the crown. Photographic measurement, as Kenney proposed, should therefore be reported by height band, not only as one average [5]. Středová and colleagues show optical measures can be tied to aerodynamic behaviour [6], and Zhu and colleagues show stratification inside the canopy matters [7]. A manager who photographs the belt in winter and summer, by height band, knows which scenario the farm actually owns.\n\nSeasonal drift is the most common way a good belt becomes a poor one. A deciduous belt at 40 percent porosity in July may stand at 65 percent in February, exactly when bare soil and strong winds coincide. The model suggests that drift costs depth first: minimum wind speed rises from 46 toward 65 percent, and erosion protection falls even though shelter length stays similar. Mixed planting with evergreen understorey, or a shrub row that keeps winter structure, defends the band. Lee and colleagues demonstrate how barrier geometry changes wind reduction [8]; seasonal leaf loss is geometry changing on a calendar. Design for the erosive season, not for the prettiest photograph.\n\nGaps deserve the same attention as average porosity. A gateway, a dead tree or a missing shrub creates a local jet where wind accelerates through the opening. Erosion often starts at such gaps and spreads downwind as saltation builds. Repairing gaps is usually cheaper than planting a new belt, and it moves the whole system back toward its designed porosity. The scenario model assumes continuity, so its protection values are an upper bound for a gappy belt. Walking the belt each winter, photographing gaps and replanting promptly is maintenance with a measurable payoff.\n\nLand economics favour the porous optimum more than intuition suggests. A belt 10 metres wide sheltering 250 metres of field protects twenty-five times its own width. The same belt, if solid, shelters 80 metres, only eight times its width, while still taking the same land and casting similar shade. Porosity is thus a land-efficiency variable. Where belts must be spaced across a large field, longer shelter per belt means fewer belts, less land out of cropping and fewer headland turns for machinery. Bartus and colleagues' attention to plot size speaks directly to that arithmetic [3]. The cheapest hectare of protection is often the one gained by restructuring an existing belt toward medium porosity.\n\nCo-benefits should be counted, but not used to excuse poor aerodynamics. Timber, carbon storage, pollinator habitat, livestock shelter and landscape character all add value. A very dense conifer belt may score well on carbon and winter livestock shelter while scoring poorly on field-scale erosion control. A very open native row may delight ecologists while letting soil blow. The porosity band offers a compromise that keeps the primary job, soil protection, intact while leaving room for species mixes that serve other goals. Naming the primary job honestly prevents a belt from failing at everything by trying to be everything.\n\nClimate change raises the value of getting this right. More intense dry spells leave soil bare and erodible for longer, while storm winds deliver the energy to move it. At the same time, belts themselves face drought, pests and storm damage that open gaps. A porosity target with seasonal monitoring gives managers an early warning: when winter porosity drifts above the band, replanting or understorey work is due. Without a target, decline is noticed only after soil has left the field. Measurement turns shelter from a hope into a managed system.\n\nFuture work should pair photographic porosity with downwind anemometer transects and soil loss traps across many farms. That dataset would replace the assumed curves with estimated ones and show how soil cover shifts the optimum. It would also test whether the protection index predicts measured erosion better than minimum wind speed alone. Until then, transparent scenarios give planners a defensible starting point and a clear statement of what to measure next.\n\nLivestock shelter pulls in the opposite direction and must be negotiated honestly. Animals in winter want deep calm close to the belt, which favours density. Crops downwind want long, moderate shelter, which favours openness. A farm can serve both by zoning: a denser belt or added fence near yards and wintering areas, and medium-porosity belts across arable fields. Trying to make one belt maximise both usually compromises both. Naming the primary job of each belt, field by field, is a planning discipline that the porosity numbers make easier to defend.\n\nPests, disease and weeds also read belt structure. Dense, humid belts can harbour fungal inoculum or shelter pests that move into crops. Open, diverse belts can support predators and pollinators that move the other way. Neither effect follows porosity alone; species composition matters more. Still, a manager restructuring a belt toward the porosity band has a chance to choose species with these interactions in mind, rather than inheriting whatever was planted a generation ago. Renewal is an ecological decision as well as an aerodynamic one.\n\nFire risk completes the risk register in dry landscapes. A continuous belt can carry fire along a field edge, while a belt with gaps and green understorey may slow it. Porosity alone does not predict flammability, but structure does: dead material, ladder fuels and species oils matter. Where fire is a serious hazard, belt design must satisfy the fire officer as well as the erosion model. That constraint may push species choice without moving the porosity target, which is reassuring: the band is wide enough to accommodate other duties.\n\nBiodiversity corridors need continuity that erosion design also values. A gappy belt is a broken corridor for species that move along cover, and a leaky barrier for wind. Gap repair serves both. Species diversity inside the belt supports insects and birds, while varied height structure supports the vertical porosity profile that aerodynamics prefers. Ecology and wind engineering, often treated as separate briefs, converge on the same structure: mixed, layered, continuous and moderately open. That convergence is worth stating in funding applications, where one budget may serve several public goals.\n\nThe economics of maintenance decide whether any of this survives contact with a farm calendar. Pruning, replanting and fence repair compete with every other job. A belt designed to hold its porosity with little intervention, through self-thinning species and a persistent shrub layer, beats a theoretically perfect belt that needs annual work nobody does. Design for the management actually available. The porosity band is forgiving enough to allow that realism, which is part of its practical value."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Shelterbelt porosity controls wind shelter in a peaked, nonlinear way. In the modelled 10 metre belt, a solid barrier cuts wind to 22 percent but shelters only about 8 tree heights. At forty percent openness, lee wind falls below half the open-field value across roughly twenty-five tree heights. Very open belts at 80 percent porosity lose both depth and length. The strongest erosion protection therefore sits near 40 to 50 percent porosity for bare, erodible fields.\n\nThe objective was to find where openness helps rather than harms. The method compared depth and reach together, with sensitivity checks on thresholds and curve shape. The result is a band, not a single magic number. Soil cover, vertical profile, season and field size all shift the best point inside or near that band. What does not shift is the penalty at both extremes: walls shelter too little land, and sieves shelter too weakly.\n\nThree recommendations follow for practice. First, measure optical porosity by height band in the erosive season, and record it beside the belt on the farm map. Second, manage toward the band with understorey shrubs, gap repair and species mixes that hold winter structure. Third, space belts by sheltered length in tree heights, so protected area, not tree count, drives the layout. Those steps turn a row of trees into a designed wind system.\n\nFor agricultural geography, the contribution is a porosity rule that links tree structure to protected hectares. Shelterbelts are often praised in general terms and planted by habit. A stated porosity, a predicted shelter length and a seasonal photograph make the praise testable. The wall that breathes protects more soil than the wall that does not, and now that claim carries numbers a farmer can check against the next dusty wind.\n\nReaders who manage farmland should take one sentence from this paper: measure the gaps. Height and species are visible at a glance, but porosity decides how much field the belt actually protects. A winter photograph, a height-band estimate and a shelter length in tree heights convert a familiar row of trees into managed infrastructure. That conversion is cheap, repeatable and directly tied to soil staying in the field.\n\nThe wider lesson mirrors other spaced interventions in geography. Objects are easy to count: trees planted, belts fenced, hectares enrolled. Patterns are harder and more important: hectares sheltered, soil retained, dust not exported. Porosity is the bridge between the countable object and the valuable pattern. Managing that bridge, season after season, is how a shelterbelt keeps earning its land through drought, storm and renewal.\n\nFuture planting should therefore specify porosity at maturity, in the erosive season, by height band, alongside species and spacing. Existing belts should be audited against the same specification before new planting is funded. That order, audit then plant, directs money to the cheapest protected hectares first. It also respects the farmers who maintained belts through decades when policy attention wandered. Their rows of trees, measured honestly, may already shelter more soil than a new plantation will for years.\n\nNone of this requires exotic equipment. A camera, a tape, a notebook and a walk in the erosive season start the record. Anemometers and soil traps can refine it where research budgets allow. The essential step is conceptual: treat openness as a design choice with an optimum, not as a defect to be eliminated. Once that step is taken, pruning, understorey planting and gap repair stop being cosmetic jobs. They become adjustments to a measured system whose output is protected soil.\n\nThat is the contribution this study offers to agricultural geography. It connects tree structure to wind field, wind field to erosion threshold, and threshold to protected hectares and land economics. Each link is stated with assumptions that fieldwork can replace. The wall that breathes is not a metaphor for weakness. It is a precise description of how the best shelterbelts work, and why their gaps are as important as their trees.\n\nA last word belongs to time. Trees grow slowly and soil can leave in an afternoon. The asymmetry argues for protecting existing belts first, measuring them honestly, and restructuring toward the porosity band before the next erosive season rather than after it. New planting matters for the next generation of fields. Managed openness matters for this year's soil. Geography, which studies how pattern and process meet in place, should keep both timescales in view and insist that the gaps in the belt receive the same respect as the trees themselves.\n\nThe numbers in this paper are deliberately modest in their claims. They rank porosity choices for one belt, one wind and one soil condition. Their modesty is their strength, because a farmer can replace each assumption with a local measurement and rerun the comparison on a single page. Shelter design does not need false precision. It needs a clear optimum, an honest threshold and a habit of seasonal measurement. With those three, the belt becomes part of the farm system rather than scenery at its edge.\n\nSoil that stays in the field feeds crops, holds water and stores carbon. Soil that leaves becomes dust, cost and complaint. Porosity management is one of the cheapest ways to choose the first future over the second, and it begins with looking carefully at the gaps in a familiar row of trees.\n\nThat careful look, repeated each erosive season, is the real recommendation. Models rank choices, but management keeps a living belt inside the band where shelter is deepest over the longest field. Trees, gaps and wind together decide whether soil stays home.\n\nPorosity near forty percent, measured in winter, repaired at gaps and spaced by tree heights: that compact rule carries the paper into practice. It respects the physics of wakes, the economics of land and the patience of trees. Farmers who adopt it protect more soil with the belts they already own, which is the fastest erosion control available anywhere."
+    }
+  ],
+  "slug": "shelterbelt-porosity-wind-shelter-soil-erosion-control-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Shelterbelt porosity scenarios for a 10 metre belt",
+      "rows": [
+        [
+          "Porosity (%)",
+          "Minimum wind (%)",
+          "Sheltered length (tree heights)"
+        ],
+        [
+          "0",
+          "22",
+          "8"
+        ],
+        [
+          "20",
+          "33",
+          "18"
+        ],
+        [
+          "40",
+          "46",
+          "25"
+        ],
+        [
+          "60",
+          "60",
+          "25"
+        ],
+        [
+          "80",
+          "75",
+          "18"
+        ]
+      ],
+      "source": "Scenario assumptions defined in the Method section"
+    },
+    {
+      "caption": "Table 2. Sheltered field length by porosity",
+      "rows": [
+        [
+          "Porosity (%)",
+          "Sheltered length (m)",
+          "Protection index"
+        ],
+        [
+          "0",
+          "80",
+          "62"
+        ],
+        [
+          "20",
+          "184",
+          "123"
+        ],
+        [
+          "40",
+          "251",
+          "136"
+        ],
+        [
+          "60",
+          "251",
+          "100"
+        ],
+        [
+          "80",
+          "184",
+          "46"
+        ]
+      ],
+      "source": "Author calculations from the shelter curves"
+    }
+  ],
+  "title": "A wall that breathes: shelterbelt porosity, wind shelter and soil erosion control"
+}
