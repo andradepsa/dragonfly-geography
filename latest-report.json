@@ -1,29 +1,56 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "geography-biomes-inequality-university-classrooms-history-and-development-1126.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'geography-coastlines-territory-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "landslide-early-warning-sirens-in-the-favelas-of-petropolis-hillsides",
+      "title": "Landslide early warning sirens in the favelas of Petropolis hillsides",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This review examines landslide early warning sirens in the favelas of Petropolis hillsides through rain gauge telemetry and risk area maps. The objective is to explain how civil defence siren operators and hillside residents associations connected rainfall gauges with warning sirens in the hillside favelas of Petropolis in Brazil. The method compares siren activation logs, household registration lists and published scholarship, checking scale, failure modes and interaction. Evidence shows that sirens buy minutes, and those minutes matter only where evacuation routes and support points are rehearsed. Results also indicate that threshold tuning balances missed events against alarm fatigue in neighbourhoods that cannot leave lightly. A further finding is that risk maps without nearby housing options describe danger without reducing exposure. The conclusion is that Petropolis warning works when rainfall science is joined to neighbourhood organisation and credible shelter. This contribution extends debate by joining retaining walls, warning lead time against false alarms and the routines of geotechnical survey teams. Attention to evacuation lists in the hillside favelas of Petropolis in Brazil connects warning sirens with siren coverage against steep terrain and routines of geotechnical survey teams. Attention to support points in the hillside favelas of Petropolis in Brazil connects rainfall gauges with warning lead time against false alarms and routines of hillside residents associations.",
+      "keywords": [
+        "landslide warning",
+        "Petropolis",
+        "rainfall thresholds",
+        "hillside housing"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-biomes-inequality-university-classrooms-history-and-development-1126 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'geography-coastlines-territory-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "3HqYPPdkDcwG",
+      "republished": true
     },
     {
-      "file": "geography-resources-inequality-university-classrooms-history-and-development-1127.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'geography-coastlines-territory-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "lava-tube-skylights-and-ohia-roots-on-the-kau-basalt-slopes",
+      "title": "Lava tube skylights and ohia roots on the Kau basalt slopes",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "How should lava tube skylights and ohia roots on the Kau basalt slopes be understood? This review answers through heritage conservation debates and placed evidence. The objective is to explain how collapsed tube segments forming trenches connect coffee farming households with grazing element and with wider obligations. A structured analysis of seedling survival counts in fenced plots, set against limestone cave systems in Kentucky with river passages and bat colonies, structures the argument that follows. Evidence of shock absorption through maintaining pig exclusion fences recurs across cave survey maps by volunteer teams and local testimony. Selection privileged dated, hidden and quantified evidence about harvesting coffee on ash soil plots and about invasive grasses raising fire risk. Findings show coffee farming households using skylight openings into lava tubes to mediate lowland compromise during periods of strain. Findings expose equipped effects linked to tin streaming works beyond the reach of sectoral summaries. Contested claims about observations remain visible because fire history maps for grass invaded flows preserve routine detail. The review concludes that transformed causality around kipuka forest islands in lava flows explains plastered persistence better than design alone. A novel new approach is offered for comparing lava tubes across regions through festival and ritual calendars, an original contribution to debate.",
+      "keywords": [
+        "lava tubes",
+        "ohia forest",
+        "Kau slopes",
+        "kipuka islands"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-resources-inequality-university-classrooms-history-and-development-1127 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'geography-coastlines-territory-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "5ofwZCZjxdt1",
+      "republished": true
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95905,
+  "batch_inbox_bytes": 100875,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-3HqYPPdkDcwG",
+    "Dragonfly-5ofwZCZjxdt1"
+  ]
 }
