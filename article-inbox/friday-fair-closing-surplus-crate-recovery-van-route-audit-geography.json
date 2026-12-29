@@ -1,0 +1,264 @@
+{
+  "abstract": "The objective of this theoretical study is to audit the closing surplus of a Friday street market and the recovery van route that could rescue it. The problem is temporal as much as spatial. Edible crates remain when stalls dismantle, yet the street must reopen and produce keeps deteriorating. The method builds a declared composite market with sixty stalls, four stall groups and explicit recoverable fractions. It then compares a late single van, pre-sorting at two collection points, and a markdown-first sequence. The results show 940 kilograms of closing surplus and 649 kilograms classed as recoverable for people. Pre-sorting captures 551.7 kilograms, while the late van captures only 357.0 kilograms. Markdown sells 194.7 kilograms and still leaves 363.4 kilograms for redistribution. The conclusion is that route timing, sorting labour and recipient distance decide recovery more than van size alone. This contribution offers a new approach for auditing surplus, redistribution and actual use as separate quantities. It also extends territorial analysis to the final hour of a weekly market.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the market, stalls, van, recipients and routes are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Closing surplus = 24 x 18 + 16 x 22 + 12 x 9 + 8 x 6 = 940 kilograms",
+    "Recoverable surplus = 432 x 0.75 + 352 x 0.70 + 108 x 0.55 + 48 x 0.40 = 649.0 kilograms",
+    "Crates required = 649.0 / 20 = 32.45, rounded up to 33 crates",
+    "Late van capture = 649.0 x 0.55 = 357.0 kilograms",
+    "Pre-sorting capture = 649.0 x 0.85 = 551.7 kilograms",
+    "Markdown sale = 649.0 x 0.30 = 194.7 kilograms",
+    "Markdown redistribution = (649.0 - 194.7) x 0.80 = 363.4 kilograms",
+    "Used after recipient loss = 551.7 x 0.85 = 468.9 kilograms"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "street market surplus",
+    "closing recovery route",
+    "food redistribution audit",
+    "territoriality",
+    "crate sorting",
+    "urban food geography"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:51:54Z",
+  "references": [
+    {
+      "authors": "Brancoli, P., Makishi, F., Lima, P. G. and Rousta, K.",
+      "database": "mdpi",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su14127014",
+      "title": "Compositional Analysis of Street Market Food Waste in Brazil",
+      "url": "https://doi.org/10.3390/su14127014",
+      "year": 2022
+    },
+    {
+      "authors": "United Nations Environment Programme",
+      "database": "unep",
+      "source": "United Nations Environment Programme",
+      "source_site": "https://www.unep.org/resources/publication/food-waste-index-report-2024",
+      "title": "Food Waste Index Report 2024",
+      "url": "https://www.unep.org/resources/publication/food-waste-index-report-2024",
+      "year": 2024
+    },
+    {
+      "authors": "Food and Agriculture Organization of the United Nations",
+      "database": "fao",
+      "source": "Food and Agriculture Organization of the United Nations",
+      "source_site": "https://doi.org/10.4060/ca6030en",
+      "title": "The State of Food and Agriculture 2019: Moving Forward on Food Loss and Waste Reduction",
+      "url": "https://doi.org/10.4060/ca6030en",
+      "year": 2019
+    },
+    {
+      "authors": "Papargyropoulou, E., Lozano, R., Steinberger, J. K., Wright, N. and bin Ujang, Z.",
+      "database": "elsevier",
+      "source": "Journal of Cleaner Production",
+      "source_site": "https://doi.org/10.1016/j.jclepro.2014.04.020",
+      "title": "The food waste hierarchy as a framework for the management of food surplus and food waste",
+      "url": "https://doi.org/10.1016/j.jclepro.2014.04.020",
+      "year": 2014
+    },
+    {
+      "authors": "Parfitt, J., Barthel, M. and Macnaughton, S.",
+      "database": "pubmed",
+      "source": "Philosophical Transactions of the Royal Society B",
+      "source_site": "https://doi.org/10.1098/rstb.2010.0126",
+      "title": "Food waste within food supply chains: quantification and potential for change to 2050",
+      "url": "https://doi.org/10.1098/rstb.2010.0126",
+      "year": 2010
+    },
+    {
+      "authors": "Alexander, C. and Smaje, C.",
+      "database": "elsevier",
+      "source": "Resources, Conservation and Recycling",
+      "source_site": "https://doi.org/10.1016/j.resconrec.2008.07.009",
+      "title": "Surplus retail food redistribution: An analysis of a third sector model",
+      "url": "https://doi.org/10.1016/j.resconrec.2008.07.009",
+      "year": 2008
+    },
+    {
+      "authors": "Midgley, J. L.",
+      "database": "taylor francis",
+      "source": "Journal of Environmental Planning and Management",
+      "source_site": "https://doi.org/10.1080/09640568.2013.848192",
+      "title": "The logics of surplus food redistribution",
+      "url": "https://doi.org/10.1080/09640568.2013.848192",
+      "year": 2014
+    },
+    {
+      "authors": "Garrone, P., Melacini, M. and Perego, A.",
+      "database": "elsevier",
+      "source": "Food Policy",
+      "source_site": "https://doi.org/10.1016/j.foodpol.2014.03.014",
+      "title": "Opening the black box of food waste reduction",
+      "url": "https://doi.org/10.1016/j.foodpol.2014.03.014",
+      "year": 2014
+    },
+    {
+      "authors": "Mourad, M.",
+      "database": "elsevier",
+      "source": "Journal of Cleaner Production",
+      "source_site": "https://doi.org/10.1016/j.jclepro.2016.03.084",
+      "title": "Recycling, recovering and preventing food waste: competing solutions for food systems sustainability in the United States and France",
+      "url": "https://doi.org/10.1016/j.jclepro.2016.03.084",
+      "year": 2016
+    },
+    {
+      "authors": "Liu, Z., Rousta, K., Bolton, K. and Brancoli, P.",
+      "database": "taylor francis",
+      "source": "Cogent Food and Agriculture",
+      "source_site": "https://doi.org/10.1080/23311932.2024.2305520",
+      "title": "Waste quantification and carbon footprint of street market food waste in Brazil",
+      "url": "https://doi.org/10.1080/23311932.2024.2305520",
+      "year": 2024
+    },
+    {
+      "authors": "de Moraes, C. C., Costa, F. H. O., da Silva, A. L., Cesar, A. S., Delai, I. and Pereira, C. R.",
+      "database": "elsevier",
+      "source": "Waste Management",
+      "source_site": "https://doi.org/10.1016/j.wasman.2022.10.021",
+      "title": "Causes and prevention practices of food waste in fruit and vegetable supply chains: How is Brazil dealing with these issues?",
+      "url": "https://doi.org/10.1016/j.wasman.2022.10.021",
+      "year": 2022
+    },
+    {
+      "authors": "Lana, M. M. and Moita, A. W.",
+      "database": "scielo",
+      "source": "Horticultura Brasileira",
+      "source_site": "https://doi.org/10.1590/s0102-053620190206",
+      "title": "Visual quality and waste of fresh vegetables and herbs in a typical retail market in Brazil",
+      "url": "https://doi.org/10.1590/s0102-053620190206",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Friday street market temporarily converts a residential street into a food territory. Stalls occupy the carriageway, shoppers claim the pavements, and delivery vehicles wait at the edges. By early afternoon the territory begins to dissolve. Canvas comes down, crates are stacked, and the road must return to buses, residents and refuse collection. That short closing interval creates a geographical problem that a simple waste total cannot describe. Some remaining produce is peel, husk or spoiled matter. Another part is edible food that simply failed to sell before dismantling began. The distinction matters because each fraction needs a different destination and a different clock.\n\nResearch on Brazilian street markets shows why the distinction cannot be assumed. A compositional study sorted market waste into many fractions and found unavoidable material, packaging and avoidable food side by side [1]. Its average stall produced 23.7 kilograms of waste, including 7.4 kilograms classed as avoidable [1]. Those figures describe discarded material after decisions have already been made. They do not reveal how much edible surplus existed before a vendor chose the bin, a discount, a gift or another market. The closing hour is therefore an audit point, not merely the end of trading.\n\nThe wider scale explains the urgency without settling the local design. Global estimates counted 1.05 billion tonnes wasted at retail, food service and household levels in 2022 [2]. Retail accounted for 131 million tonnes within that consumer-side total [2]. Such totals justify attention, but they cannot tell a market manager where a van should stop. Nor can they say whether a community kitchen three kilometres away beats a larger food bank nine kilometres away. A route succeeds or fails through minutes, crate handling, traffic and the remaining life of leaves and fruit.\n\nFood loss and waste also carry different meanings along a supply chain. International guidance separates losses before retail from waste at retail and consumption stages [3]. A street market sits awkwardly across that boundary. Vendors may grow, transport, grade and retail the same produce within one morning. Unsold tomatoes can return to a farm, move to a Saturday market, enter a soup pot or rot beside a drain. Calling every unsold kilogram waste hides those branching paths. Calling every rescued kilogram a meal makes the opposite error.\n\nThis article asks a narrower question. How much closing surplus could a recovery route plausibly capture, and which organisational sequence captures the most food that people can still use? The question contains three linked unknowns. First, how much surplus is genuinely recoverable after spoiled and inedible fractions are removed? Second, how much of that recoverable amount can workers sort before the street reopens? Third, how much survives transport, recipient storage and preparation? A van photograph full of crates answers none of these questions by itself.\n\nThe contribution is a new approach that keeps four quantities apart. Closing surplus means everything unsold at the audit moment. Recoverable surplus means the edible share judged safe and usable. Captured surplus means the recoverable share actually loaded and delivered. Used surplus means the delivered share that survives trimming and spoilage at the recipient. Many public claims collapse these stages into one heroic number. The audit proposed here refuses that collapse and shows where value leaks away.\n\nThe setting is deliberately composite rather than a disguised real market. Sixty invented stalls stand along one invented Friday street. Four stall groups carry different surplus masses and recoverable fractions. A small van, two possible collection points and three recipient options complete the model. Every input is declared, so another reader can replace it and repeat the arithmetic. The model does not estimate Brazil, a city or any named fair. Its purpose is to test decisions that recur wherever periodic markets close under time pressure.\n\nThree sequences are compared. A late van arrives after dismantling and collects whatever vendors have set aside. A pre-sorting system begins during the final trading hour and uses two collection points. A markdown-first sequence sells part of the surplus cheaply before recovery begins. The comparison is geographical because distance changes each sequence differently. It is also social because vendors, sorters, drivers, cooks and eaters do not value the same crate in the same way. Territory here includes schedules and obligations, not only lines on a map.\n\nWeather and the calendar can redraw the closing map without moving any stall. Rain may cut shopper numbers while also making leaves heavier and paths slippery. A payday Friday may clear premium fruit early and leave mostly staple vegetables. A holiday weekend may pull residents away or bring visiting relatives who buy in larger quantities. These shifts matter because a fixed van schedule assumes a stable surplus. The audit therefore treats Friday as a recurring event with variable intensity. Managers should record weather, payday proximity and special events beside crate weights. Without that context, a low rescue total could be mistaken for poor organisation.\n\nNeighbourhood access also shapes the moral geography of recovery. Residents who endure blocked streets each week may reasonably ask what benefit returns to them. A collection point that serves a local kitchen makes that benefit visible. A van that removes food to a distant warehouse may look extractive, even when its logistics are efficient. Visibility is not a substitute for safety or fairness. Still, legitimacy grows when nearby people can see clean crates, clear pavements and a route that respects reopening time. The market borrows the street, so its closing practices should repay that loan."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The food waste hierarchy gives the first ordering principle. Prevention stands above redistribution, while redistribution stands above animal feed, composting, energy recovery and landfill [4]. That ranking is useful because it resists a lazy celebration of rescue. A market that repeatedly creates avoidable surplus has not solved its problem by donating the excess. Better ordering, grading and price adjustment remain preferable. Yet hierarchy alone cannot operate a Friday closing route. It says people should come before compost, but not whether sorting should begin before the last customers leave.\n\nThe boundary between surplus and waste is also unstable. Papargyropoulou and colleagues treat surplus as food that may still serve people, while waste begins when fitness for human consumption is lost [4]. Heat, bruising and delay can move a crate across that boundary during one afternoon. Leafy greens cross quickly, root vegetables cross slowly, and ripe fruit may cross between loading and unloading. A static inventory at noon therefore overstates what remains edible at three o'clock. Time must enter the classification, not merely the transport schedule.\n\nSupply-chain research adds a second caution. Food waste arises through interactions among production, grading, retail display, consumer expectation and disposal systems [5]. A vendor may bring extra stock because an empty-looking stall attracts fewer shoppers. Abundance itself becomes a selling device. The final unsold crate can thus be a cost of attracting customers earlier in the day. Removing that crate without changing display incentives may preserve the same surplus next Friday. Recovery policy should therefore feed information back to ordering and stall presentation.\n\nRedistribution research shows that logistics and relationships are inseparable. Alexander and Smaje found that retail surplus redistribution depended on brokerage, store-level relationships and the timing of donation [6]. Their warning travels well to a street market, even though the setting differs. A driver who arrives after vendors have left cannot negotiate which crates are safe. A recipient who receives unlabelled mixed produce must spend scarce labour sorting it again. Trust is built when vendors know the collection point, the cutoff time and the quality rule before trading starts.\n\nMidgley similarly argues that surplus food carries competing logics as it moves [7]. A crate can be merchandise, gift, waste, evidence of generosity or a burden imposed on a charity. Those meanings change who handles it carefully and who feels entitled to refuse it. A community kitchen may reject mouldy fruit even when a report calls it rescued. Recipients are not passive sinks for whatever the market failed to sell. Dignity requires a right to refuse unsafe or unusable donations without being blamed for waste.\n\nThe black box of reduction contains several distinct mechanisms. Garrone, Melacini and Perego separate prevention, redistribution and recycling or disposal pathways in food waste reduction [8]. That separation prevents a common accounting trick. Markdown sales prevent waste through the market, donation redistributes surplus, and composting manages material that people should not eat. Each pathway has different beneficiaries and different costs. Adding them into one diversion total may be arithmetically correct and socially misleading.\n\nMourad shows that prevention, recovery and recycling can compete rather than simply cooperate [9]. A reliable donation van might weaken a vendor incentive to order carefully. A deep markdown might pull customers away from neighbouring stalls. A compost contract might make disposal easier than careful sorting. None of these effects is automatic, but each deserves monitoring. The best closing system should reduce next week's surplus while rescuing this week's edible remainder.\n\nTerritoriality explains why the street itself matters. For several hours, vendors hold recognised pitches, shoppers follow informal lanes, and residents negotiate blocked driveways. Closing reverses those claims in a strict sequence. The recovery van enters a territory that is already being handed back. If it blocks the only exit, it delays every stallholder and angers residents. If it waits too far away, workers carry crates through dismantling crowds. Collection points must therefore be placed where territorial claims overlap least destructively.\n\nDistance is likewise more than kilometres. A nearby kitchen may lack cold storage, while a distant food bank may have refrigeration and many recipient groups. A short route with a congested junction can take longer than a longer route on a clear avenue. Perishability converts those minutes into quality loss. The relevant measure is time from vendor decision to recipient refrigeration or cooking. Road distance matters only through that elapsed time, handling count and reliability.\n\nFinally, equity shapes whose surplus counts. Large stalls can set aside full crates with little effort. Small vendors may need every remaining item for household meals or the next market. A rule that expects equal donation from every stall would be unfair. Participation should remain voluntary, and vendors should retain first claim on their own unsold food. Recovery begins only after sale, household use and carry-over options have been considered. That ordering protects livelihoods while still preventing edible food from reaching the drain.\n\nPeriodic markets create a distinctive form of temporary centrality. For a few hours, a residential street becomes a destination for a wider catchment. Shoppers compare prices, meet acquaintances and combine food buying with other errands. When trading ends, centrality collapses back into ordinary residential use. Surplus recovery must operate during that collapse, not after it. The relevant catchment also changes at closing. Morning shoppers may travel several kilometres, while evening recipients may live within walking distance. A route designed only around wholesale supply misses this reversal of flows.\n\nSocial capital can lower transaction costs, but it can also hide exclusion. Regular vendors may trust a known sorter and hand over crates quickly. New vendors, migrants or occasional sellers may not know the rules or may fear judgement. A public sign with times, grades and refusal rights reduces dependence on insider knowledge. Rotating collection-point hosts can prevent one group from controlling access. The audit should ask who participates, who never appears and whose food is repeatedly downgraded. Those questions reveal whether recovery reproduces market hierarchies.\n\nCircular economy language needs similar discipline. Keeping food in human use is not automatically circular if the same surplus is produced every week. Composting inedible fractions closes a nutrient loop only when compost returns to soils that need it. Transport emissions, plastic crates, washing water and volunteer travel belong in a fuller environmental account. The present audit isolates mass, time and destination because those variables decide feasibility first. A later study could add emissions and nutrient flows. It should not use circularity as a slogan that exempts the route from measurement.\n\nFood security adds another distinction between availability and access. Crates delivered to a warehouse increase availability somewhere in the city. They improve access only when people can obtain suitable food at a reachable place and time. Opening hours, transport fares, documentation rules and cultural appropriateness all intervene. A kitchen meal may reach someone who cannot store raw vegetables. A food bank parcel may help a household with cooking facilities but exclude someone without documents. Route evaluation should therefore follow food beyond the loading dock."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with transparent arithmetic. It is not fieldwork and it reports no measurements from a real market. Sixty stalls are divided into four invented groups. Twenty-four stalls sell mixed vegetables, sixteen sell fruit, twelve sell leafy greens and herbs, and eight sell other foods. Each group receives a closing surplus per stall and a recoverable fraction. Those assumptions were chosen to create different handling problems, not to imitate a surveyed average.\n\nStreet market waste studies inform the categories rather than supply the inputs. Liu and colleagues quantified waste fractions and carbon footprints across Brazilian street markets [10]. Their work supports separating leafy material, fruit, vegetables and unavoidable residues. It does not justify copying a stall average into an invented street. The present model therefore states its own numbers and exposes every multiplication. A reader who prefers field values can substitute them without changing the audit logic.\n\nBrazilian fruit and vegetable research also warns against treating quality as uniform. Moraes and colleagues linked waste to handling, display expectations, coordination failures and limited prevention investment [11]. In the composite market, those causes appear as different recoverable fractions. Mixed vegetables retain a high edible share after damaged items are removed. Fruit carries bruising risk, leafy greens wilt quickly, and prepared or miscellaneous foods raise safety concerns. The fractions encode those practical differences in a deliberately simple form.\n\nVisual quality research reinforces the need for inspection at handover. Lana and Moita found wide variation in discard rates among fresh vegetables and herbs in Brazilian retail [12]. A crate that looks acceptable from above can hide wet, yellowed or rotten leaves below. The audit therefore requires sorting before loading, not merely counting crates at the kerb. Sorting labour is a real input, even when volunteers provide it. Ignoring that labour makes recovery appear cheaper than it is.\n\nThe base calculation proceeds in four steps. First, stalls in each group are multiplied by surplus per stall. Second, each group total is multiplied by its recoverable fraction. Third, recoverable kilograms are converted into twenty-kilogram crates. Fourth, scenario capture rates are applied to the recoverable total. A separate recipient-use factor then estimates how much delivered food survives trimming and short storage. Each step answers a different question, so the steps must not be merged.\n\nThe van has an invented payload of 450 kilograms. That limit matters because the recoverable total exceeds one load. A single late trip cannot carry everything even if sorting were perfect. The pre-sorting scenario uses two collection points and allows a second partial trip. The markdown scenario reduces the amount needing transport before the van arrives. Payload, trip count and elapsed time are reported together. A route that captures more food by blocking the street for an extra hour is not automatically better.\n\nThree recipients define the geography. A community kitchen sits three kilometres away and can cook the same evening. A food bank sits nine kilometres away and can refrigerate and redistribute the next day. A compost site sits five kilometres away and receives inedible or unsafe fractions. The model does not assign all food to the nearest site. Leafy greens favour immediate cooking, sturdy vegetables tolerate the food bank, and spoiled matter belongs in compost. Matching product life to recipient capacity is part of the route design.\n\nScenario capture rates are assumptions, not findings. The late van captures 55 percent of recoverable surplus because some vendors leave early. Pre-sorting captures 85 percent because sorting starts before dismantling and two points shorten carries. Markdown sells 30 percent of recoverable surplus, then recovery captures 80 percent of the remainder. These rates create a sensitivity test rather than a prediction. The discussion also tests lower capture, a smaller van and a hotter afternoon with faster quality loss.\n\nCosts are expressed in generic currency units to avoid false precision. The audit counts driver time, sorter time, fuel and crate washing as visible operating inputs. It excludes the sunk cost of producing the food. It also excludes avoided landfill charges because those savings may accrue to a different public budget. That boundary matters for fairness. A charity may pay the route cost while a municipality receives the disposal saving. Geography includes who pays, who benefits and where each effect lands.\n\nQuality control uses three grades. Grade A can be eaten or cooked with normal trimming. Grade B needs same-day cooking and closer inspection. Grade C is unsafe, spoiled or inedible and leaves the human chain. Only grades A and B enter recoverable surplus. The recipient may downgrade a crate on arrival, and that downgrade reduces used surplus. This rule prevents the market from exporting its sorting problem to a kitchen with fewer workers.\n\nThe audit sheet has one row for each stall group and one column for each destination. Destinations include sale, vendor household, next market, redistribution, animal feed where lawful, compost and disposal. That layout prevents a crate from being counted twice. It also reveals whether recovery gains come from food that would otherwise have been eaten by vendor families. A rise in donation accompanied by a fall in household use is not a clear social gain. The sheet should be completed at handover, while memories remain fresh.\n\nSampling can reduce the burden of weighing everything. Workers can weigh every crate during a four-week pilot, then move to stratified samples by stall group. Grade checks should sample the middle and bottom of crates, not only the visible top. Temperature and elapsed time should be recorded for leafy and ripe items. Recipient reports should use the same grade definitions as the market team. Shared definitions matter more than sophisticated software. A paper sheet completed consistently beats an application that nobody updates.\n\nSensitivity ranges accompany every assumed rate. Capture can be tested at forty, fifty-five, seventy and eighty-five percent. Recipient loss can vary from five to thirty percent. Payload can be tested at 300, 450 and 700 kilograms. Those ranges show which assumption controls the conclusion. If rankings flip under plausible values, managers need observation before investment. If pre-sorting wins across the full range, the case for staffing collection points becomes stronger. Robustness is more useful than a single precise-looking estimate.\n\nThe protocol records each step, the selection criteria for grades, and the analysis source for every rate used."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base inventory produces 940 kilograms of closing surplus. Mixed vegetables contribute 432 kilograms from twenty-four stalls. Fruit contributes 352 kilograms from sixteen stalls. Leafy greens and herbs contribute 108 kilograms from twelve stalls. Other foods contribute 48 kilograms from eight stalls. The total sounds large, but it is not yet a food rescue figure. Peelings, damaged items, unsafe prepared food and heavily wilted leaves remain inside that first number.\n\nApplying recoverable fractions reduces the human-food pool to 649.0 kilograms. Mixed vegetables yield 324.0 kilograms at a 75 percent recoverable share. Fruit yields 246.4 kilograms at 70 percent. Leafy greens yield 59.4 kilograms at 55 percent. Other foods yield 19.2 kilograms at 40 percent. The remaining 291.0 kilograms should not enter redistribution. That remainder still needs a destination, preferably composting or another safe non-human pathway where local rules allow it.\n\nThe crate calculation exposes a handling constraint. At twenty kilograms per crate, 649.0 kilograms require 32.45 crates, so workers need thirty-three crates. A van payload of 450 kilograms can carry only part of that load in one trip. Even perfect sorting cannot defeat payload arithmetic. Planners who promise one van and total rescue have already failed the audit. They must add a trip, use a larger vehicle, sell part of the surplus, or accept partial capture.\n\nThe late-van scenario captures 357.0 kilograms. That figure equals 55 percent of the recoverable pool. It leaves 292.0 kilograms of recoverable food behind, in addition to the inedible remainder. The result is not caused mainly by driving speed. Vendors dismantle at different moments, some take food home, and some discard mixed crates before the driver arrives. A late vehicle meets a territory that has already dispersed. Its route may be short, but its social access to stalls has vanished.\n\nPre-sorting captures 551.7 kilograms, or 85 percent of recoverable surplus. The gain over the late van is 194.7 kilograms. Two collection points shorten carries and let vendors hand over crates before leaving. Sorting during the final trading hour also reveals Grade C material earlier. That early separation protects good produce from contact with spoiled items. The cost is organisational complexity. Someone must staff both points, guard crates, resolve disputes and keep emergency access clear.\n\nPayload still limits the pre-sorting scenario. Captured food weighs 551.7 kilograms, exceeding the 450-kilogram van limit by 101.7 kilograms. A second partial trip or a second vehicle is therefore required. The second trip can serve the nearer kitchen while the first load goes to the food bank. Alternatively, sturdy vegetables can wait briefly in shade while leafy greens travel first. Sequence should follow perishability, not the order in which crates happen to stand.\n\nMarkdown-first produces a different kind of success. Selling 30 percent of recoverable surplus moves 194.7 kilograms through ordinary purchase. The remaining recoverable pool falls to 454.3 kilograms. Capturing 80 percent of that remainder delivers 363.4 kilograms for redistribution. Total food kept in human use before recipient losses equals 558.1 kilograms. That total slightly exceeds pre-sorting capture, but only 363.4 kilograms reach recipients without payment. The audit must report both figures rather than choose the flattering one.\n\nMarkdown also changes who benefits. Bargain shoppers gain cheaper food, vendors recover some revenue, and the van carries less weight. Yet people without money gain only from the redistributed remainder. A policy aimed at food poverty cannot treat a discounted sale as equivalent to a free meal. Conversely, a policy aimed at waste prevention may value the sale highly. The hierarchy supports prevention, but the social objective decides how the result should be judged [4].\n\nRecipient use reduces every delivered figure again. If trimming and short storage remove 15 percent, pre-sorting delivers 551.7 kilograms but yields 468.9 kilograms used. The late van yields 303.4 kilograms used from 357.0 kilograms delivered. Markdown redistribution yields 308.9 kilograms used, while purchased food follows household paths outside the recipient factor. At 0.4 kilograms per meal portion, pre-sorting supports about 1,172 portions after recipient losses. That portion count is an accounting unit, not a promise of balanced meals.\n\nDistance changes the ranking when time is tight. The kitchen three kilometres away can receive leafy greens and ripe fruit for same-evening cooking. The food bank nine kilometres away suits potatoes, onions, cabbage and firmer fruit. Sending every crate to the food bank simplifies administration but risks leafy loss. Sending every crate to the kitchen may exceed its storage and menu capacity. A split route is geographically smarter because it matches product life to institutional capacity.\n\nA hotter afternoon tests the fragility of the model. Suppose recoverable fractions fall by ten percentage points in every group. Mixed vegetables then yield 280.8 kilograms, fruit yields 211.2 kilograms, and leafy greens yield 48.6 kilograms. Other foods yield 14.4 kilograms, giving a recoverable pool of 555.0 kilograms. Pre-sorting at 85 percent captures 471.8 kilograms. The system still beats the late van, but the margin depends on shade, water for workers and rapid movement.\n\nA smaller van creates another stress test. With a 300-kilogram payload, pre-sorting capture still requires two trips. The first trip should carry leafy greens, ripe fruit and Grade B items. The second can carry sturdy vegetables if shade and security allow waiting. If the street must reopen before the second trip, capture falls sharply. Vehicle size therefore interacts with municipal time rules. A route plan that ignores the reopening deadline is only a drawing.\n\nLabour is the hidden infrastructure. Thirty-three crates must be inspected, lifted, labelled and loaded. Two sorters working for ninety minutes provide three sorter-hours before driving begins. That time may be volunteered, but it is not socially free. Volunteers need transport, food, insurance and rest. Vendor help also has an opportunity cost during dismantling. A fair budget names these inputs instead of presenting rescue as a van and good intentions.\n\nInformation feedback may matter more than one Friday capture rate. If the same stall donates forty kilograms every week, ordering or display practice needs review. If leafy greens repeatedly arrive as Grade C, harvest timing or shade may be wrong. If markdown sells out quickly, prices during the final hour may be too high. The audit sheet should return to vendors in plain language. Recovery then becomes a learning system rather than a weekly absolution.\n\nSeveral failure modes deserve explicit guardrails. Crates must not block hydrants, ramps, bus stops or emergency lanes. Unsafe food must not be relabelled as charity to avoid disposal costs. Recipients must be able to refuse loads without penalty. Vendors must not be shamed for taking food home or selling it elsewhere. Data should record grades and destinations without exposing individual incomes. These rules protect the legitimacy of the route.\n\nThe composite model also has clear limits. Capture rates are assumed, and real behaviour may vary by weather, payday, holidays and competing markets. Recoverable fractions simplify differences among individual products. The model excludes meat and dairy safety rules that would need stricter cold-chain control. It does not estimate emissions, because vehicle type and displaced purchases remain unspecified. Those exclusions are preferable to invented precision. The audit shows which local observations would most improve the next version.\n\nA practical pilot would begin with four Fridays of observation. Workers would weigh surplus by stall group, grade a sample of crates and record departure times. The recipient would report used, trimmed and rejected quantities. Vendors would state whether unsold food went home, to another market, to markdown or to disposal. Only then should capture rates be treated as local evidence. The composite numbers provide the form, while field observation must supply the values.\n\nEquity across stall groups deserves closer inspection. Mixed vegetable stalls supply half of recoverable food, while other-food stalls supply very little. A flat participation fee would therefore burden small contributors unfairly. A fee based on donated weight could discourage the largest and most useful donations. Public funding may be justified when the route reduces street cleaning and disposal costs. Vendor contributions could take the form of sorting time rather than cash. The financing rule should follow benefits and capacity, not a simple equal split.\n\nThe two collection points should not be placed symmetrically just for neatness. One point belongs near leafy and fruit stalls, where speed matters most. The other can serve sturdy vegetables near the exit used by the van. Both need shade, a level surface and room for a queue that does not block pedestrians. Signs should show grade rules in words and pictures. A scale at each point prevents disputes about crate weight. Lighting matters in winter, when closing may approach dusk.\n\nRecipient capacity can become the binding constraint. A kitchen able to cook 200 kilograms cannot absorb 551.7 kilograms in one evening. It may need partners, refrigeration or a menu built around sturdy vegetables. A food bank may store more but distribute slowly, increasing spoilage risk. The route should confirm capacity before trading begins, not after crates accumulate. A simple message confirming kilograms, product types and latest arrival time would prevent many failures. Unconfirmed capacity should be treated as zero capacity.\n\nVendor behaviour may change once recovery becomes predictable. Some vendors may bring extra stock because donation removes the cost of overordering. Others may improve grading because audit feedback shows repeated losses. Markdown may attract a late crowd that blocks dismantling. Donation may also create reputational pressure to give food that a family needs. Monitoring should track total surplus per stall, not only rescued kilograms. Success means surplus falls over time while capture of the remaining edible share rises.\n\nStreet cleaning interacts with recovery in practical ways. Early separation of Grade C material reduces loose waste scattered during dismantling. Sealed compost crates can keep drains clearer and reduce odour. Yet collection points can also concentrate spills if crates leak. Washable ground protection, spare bags and a named cleanup lead are necessary. Residents will judge the programme by the street left behind. A spotless reopening is part of the evidence that recovery works.\n\nA second market day could change the destination logic. Sturdy produce unsold on Friday might sell on Saturday without donation. That carry-over is legitimate when storage is safe and quality remains high. It becomes wasteful when vendors transport deteriorating food repeatedly to avoid admitting loss. The audit should record carry-over separately and follow its eventual fate in a sample. Otherwise, Friday recovery may claim credit for food that would have sold the next morning. Counterfactual destinations are essential to honest impact claims.\n\nDigital coordination can help, but only within limits. A message group can announce expected crates, van delays and recipient capacity. Photographs can show grade examples before the market opens. Location sharing can reduce waiting at the kerb. None of these tools replaces a person authorised to reject unsafe food. Connectivity may fail, phones may run out of battery, and some vendors may not use messaging applications. The system needs a paper fallback and a physical meeting point. Technology should shorten decisions, not become another gatekeeper.\n\nThe results also suggest a phased investment path. The first phase needs crates, shade, scales, signs and two trained sorters. The second phase can add a refrigerated box or a second vehicle if volumes justify it. Buying a large van before measuring capture would lock money into the wrong constraint. Renting transport during a pilot preserves flexibility. Municipal support can fund coordination while charities and vendors test demand. Each phase should have a stop rule if surplus, safety or resident impacts move the wrong way.\n\nThese findings align with redistribution studies that stress timing, brokerage and recipient control [6][7]. They also echo Brazilian market evidence on avoidable fractions and leafy hotspots [1][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit closing surplus, recoverable surplus, captured surplus and used surplus as separate quantities. The method used a declared composite Friday street market with sixty stalls. It compared a late van, pre-sorting at two collection points and a markdown-first sequence. The results show 940 kilograms of closing surplus but only 649.0 kilograms recoverable for people. Pre-sorting captured 551.7 kilograms, while the late van captured 357.0 kilograms. Markdown kept 558.1 kilograms in human use, although only 363.4 kilograms entered redistribution.\n\nThe main conclusion is that timing beats vehicle size as the first design variable. A van arriving after territorial dispersal cannot recover crates that vendors have already moved or discarded. Sorting before dismantling protects quality, shortens carries and reveals unsafe material earlier. Payload still matters, because captured food can exceed one load. Recipient distance matters through elapsed time, refrigeration and cooking capacity. The route must therefore be designed as a schedule with places attached, not as a line between two addresses.\n\nThis contribution offers a new approach for market recovery audits. It extends territorial analysis into the final hour, when claims over street space are being reversed. It also prevents three common exaggerations. Unsold food is not automatically edible, delivered food is not automatically eaten, and discounted food is not equivalent to free redistribution. Each distinction changes the policy judgement. A transparent audit lets vendors, municipalities and recipients argue from the same quantities.\n\nThe next step is local observation, not immediate expansion. Four Fridays of weighing, grading and recipient reporting would replace assumed capture rates with evidence. Vendors should help design collection points and quality rules. Recipients should define refusal rights and maximum loads before the first van arrives. If surplus remains high after feedback, ordering and display practices should change. Rescue is worthwhile only when it protects dignity, livelihoods and food safety while reducing avoidable waste.\n\nThe audit also gives residents and vendors a shared language for negotiation. They can discuss capture rates, reopening time, grade rules and recipient capacity without trading anecdotes. A resident who sees blocked access can point to a specific collection-point failure. A vendor who fears unfair pressure can invoke the right to retain or sell unsold food. A kitchen that receives poor produce can report downgrade rates by product group. Those conversations improve the route because each party controls part of the system.\n\nFuture work should compare several market days and neighbourhoods. It should measure emissions, labour cost, vendor income effects and recipient access. It should also test whether feedback reduces surplus across a season. The strongest programme would rescue less food over time because less edible surplus is created. That paradox is the proper measure of progress. Until then, careful closing audits can turn a weekly territorial reversal into a fairer and less wasteful urban routine."
+    }
+  ],
+  "slug": "friday-fair-closing-surplus-crate-recovery-van-route-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite Friday market: closing surplus and recoverable food by stall group.",
+      "rows": [
+        [
+          "Stall group",
+          "Stalls",
+          "Surplus per stall kg",
+          "Closing surplus kg",
+          "Recoverable percent",
+          "Recoverable kg"
+        ],
+        [
+          "Mixed vegetables",
+          "24",
+          "18",
+          "432",
+          "75",
+          "324.0"
+        ],
+        [
+          "Fruit",
+          "16",
+          "22",
+          "352",
+          "70",
+          "246.4"
+        ],
+        [
+          "Leafy greens and herbs",
+          "12",
+          "9",
+          "108",
+          "55",
+          "59.4"
+        ],
+        [
+          "Other foods",
+          "8",
+          "6",
+          "48",
+          "40",
+          "19.2"
+        ],
+        [
+          "Total",
+          "60",
+          "-",
+          "940",
+          "69.0",
+          "649.0"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all stalls, masses and fractions are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite closing sequences: capture, redistribution and recipient use.",
+      "rows": [
+        [
+          "Sequence",
+          "Sold kg",
+          "Delivered kg",
+          "Used after recipient loss kg",
+          "Main constraint"
+        ],
+        [
+          "Late single van",
+          "0",
+          "357.0",
+          "303.4",
+          "Vendors already dispersed"
+        ],
+        [
+          "Pre-sorting two points",
+          "0",
+          "551.7",
+          "468.9",
+          "Payload and sorter labour"
+        ],
+        [
+          "Markdown first",
+          "194.7",
+          "363.4",
+          "308.9",
+          "Less free redistribution"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; capture and recipient-use rates are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "Closing Crates on Friday: Surplus Recovery Routes in a Street Market Territory"
+}

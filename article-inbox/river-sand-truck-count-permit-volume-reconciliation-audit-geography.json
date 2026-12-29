@@ -1,0 +1,302 @@
+{
+  "abstract": "The objective of this theoretical study is to audit river sand extraction by counting sand trucks against a permit volume for an invented river bridge reach. The method is a declared composite reconciliation, not field measurement. It expands 1,000 loaded trucks counted on 20 days to a 25 day working month. Box capacity, heaped loads, stockpile change and bulking then convert loose truck volume into in situ riverbed volume. Results show central extraction of 10,944 cubic metres, which is 21.6 percent above the 9,000 cubic metre permit. A deliberately low bound still gives 9,126 cubic metres, so the excess survives unfavourable conversion choices. The same deficit equals 6.20 centimetres of uniform bed lowering after an assumed natural supply. Concentrated near the bridge, the excess alone equals 0.243 metres over a smaller pit footprint. The conclusion is that truck counts can discipline permit claims when every conversion is exposed. The contribution is a new approach that separates outbound loads, stockpile drawdown and riverbed removal. It also states exactly which recount, weighbridge record or bathymetric survey could overturn the verdict.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the river reach, bridge, trucks, permit and stockpiles are declared composite teaching constructions, and no real place, operator or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Observed box volume = 520 x 8 + 480 x 14 = 10880 cubic metres",
+    "Central outbound loose volume = 10880 x 1.05 x 25 / 20 = 14280 cubic metres",
+    "Fresh loose extraction = 14280 - (1800 - 1200) = 13680 cubic metres",
+    "Central in situ extraction = 13680 / 1.25 = 10944 cubic metres",
+    "Permit excess = 10944 - 9000 = 1944 cubic metres = 21.6 percent of permit",
+    "Low bound extraction = (10880 x 1.25 x 0.95 - 600) / 1.35 = 9126 cubic metres",
+    "Net sediment deficit = 10944 - 3500 = 7444 cubic metres",
+    "Uniform deficit depth = 7444 / 120000 = 0.0620 metres = 6.20 centimetres",
+    "Bridge pit excess depth = 1944 / 8000 = 0.243 metres",
+    "Allowable loaded departures = (9000 x 1.25 + 600) / 11.424 = 1037 loads"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "river sand mining",
+    "truck count",
+    "permit volume",
+    "sediment budget",
+    "bridge scour",
+    "volume reconciliation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:54:22Z",
+  "references": [
+    {
+      "authors": "Bendixen, M., Best, J., Hackney, C. and Iversen, L. L.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/d41586-019-02042-4",
+      "title": "Time is running out for sand",
+      "url": "https://doi.org/10.1038/d41586-019-02042-4",
+      "year": 2019
+    },
+    {
+      "authors": "Park, E. et al.",
+      "database": "agu publications",
+      "source": "Reviews of Geophysics",
+      "source_site": "https://doi.org/10.1029/2024RG000868",
+      "title": "River sand and gravel mining: global drivers, impacts, and pathways for sustainable management",
+      "url": "https://doi.org/10.1029/2024RG000868",
+      "year": 2026
+    },
+    {
+      "authors": "Rentier, E. S. and Cammeraat, L. H.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "https://doi.org/10.1016/j.scitotenv.2022.155877",
+      "title": "The environmental impacts of river sand mining",
+      "url": "https://doi.org/10.1016/j.scitotenv.2022.155877",
+      "year": 2022
+    },
+    {
+      "authors": "Kondolf, G. M.",
+      "database": "springer",
+      "source": "Environmental Management",
+      "source_site": "https://doi.org/10.1007/s002679900048",
+      "title": "Hungry water: effects of dams and gravel mining on river channels",
+      "url": "https://doi.org/10.1007/s002679900048",
+      "year": 1997
+    },
+    {
+      "authors": "Koehnken, L., Rintoul, M. S., Goichot, M., Tickner, D., Loftus, A. C. and Acreman, M. C.",
+      "database": "wiley",
+      "source": "River Research and Applications",
+      "source_site": "https://doi.org/10.1002/rra.3586",
+      "title": "Impacts of riverine sand mining on freshwater ecosystems: a review of the scientific evidence and guidance for future research",
+      "url": "https://doi.org/10.1002/rra.3586",
+      "year": 2020
+    },
+    {
+      "authors": "Hackney, C. R., Darby, S. E., Parsons, D. R., Leyland, J., Best, J. L., Aalto, R., Nicholas, A. P. and Houseago, R. C.",
+      "database": "nature",
+      "source": "Nature Sustainability",
+      "source_site": "https://doi.org/10.1038/s41893-019-0455-3",
+      "title": "River bank instability from unsustainable sand mining in the lower Mekong River",
+      "url": "https://doi.org/10.1038/s41893-019-0455-3",
+      "year": 2020
+    },
+    {
+      "authors": "Jordan, C., Tiede, J., Lojek, O., Visscher, J., Apel, H., Nguyen, H. Q., Quang, C. N. X. and Schlurmann, T.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-019-53804-z",
+      "title": "Sand mining in the Mekong Delta revisited: current scales of local sediment deficits",
+      "url": "https://doi.org/10.1038/s41598-019-53804-z",
+      "year": 2019
+    },
+    {
+      "authors": "Hackney, C. R., Vasilopoulos, G., Heng, S., Darbari, V., Walker, S. and Parsons, D. R.",
+      "database": "copernicus publications",
+      "source": "Earth Surface Dynamics",
+      "source_site": "https://doi.org/10.5194/esurf-9-1323-2021",
+      "title": "Sand mining far outpaces natural supply in a large alluvial river",
+      "url": "https://doi.org/10.5194/esurf-9-1323-2021",
+      "year": 2021
+    },
+    {
+      "authors": "Bendixen, M., Iversen, L. L., Best, J., Franks, D. M., Hackney, C. R., Latrubesse, E. M. and Tusting, L. S.",
+      "database": "elsevier",
+      "source": "One Earth",
+      "source_site": "https://doi.org/10.1016/j.oneear.2021.07.008",
+      "title": "Sand, gravel, and UN Sustainable Development Goals: conflicts, synergies, and pathways forward",
+      "url": "https://doi.org/10.1016/j.oneear.2021.07.008",
+      "year": 2021
+    },
+    {
+      "authors": "Lade, A. D., Deshpande, V., Kumar, B. and Oliveto, G.",
+      "database": "mdpi",
+      "source": "Water",
+      "source_site": "https://doi.org/10.3390/w11081676",
+      "title": "On the morphodynamic alterations around bridge piers under the influence of instream mining",
+      "url": "https://doi.org/10.3390/w11081676",
+      "year": 2019
+    },
+    {
+      "authors": "Barman, B., Kumar, B. and Sarma, A. K.",
+      "database": "wiley",
+      "source": "Earth Surface Processes and Landforms",
+      "source_site": "https://doi.org/10.1002/esp.4355",
+      "title": "Turbulent flow structures and geomorphic characteristics of a mining affected alluvial channel",
+      "url": "https://doi.org/10.1002/esp.4355",
+      "year": 2018
+    },
+    {
+      "authors": "Akuria, M. and Sinha, R.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "https://doi.org/10.1016/j.scitotenv.2025.178526",
+      "title": "Spatiotemporal morphodynamics of an ephemeral Himalayan River impacted by sand mining: a process-response framework",
+      "url": "https://doi.org/10.1016/j.scitotenv.2025.178526",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A loaded sand truck crossing a small bridge looks administratively harmless. Its box has a rated capacity, its driver may carry a dispatch note, and the river below still appears wide. Yet each departure removes part of a bed that also supports banks, piers, intakes and habitats. Sand and gravel extraction now proceeds faster than many rivers replace the material [1]. A global synthesis likewise warns that local removal is often poorly reported while consequences travel beyond the excavation site [2]. The problem addressed here is therefore a measurement problem before it becomes an accusation. How can an observer test a monthly permit when the only visible evidence is a stream of trucks?\n\nThe research question is narrow by design. Can truck counts, converted transparently, show whether extraction from one reach exceeded its authorised volume? The gap is familiar in aggregate governance. Permits are usually written as volumes or masses for a period. Enforcement, by contrast, sees vehicles, stockpiles, pits and complaints at particular moments. Those observations do not speak the same unit language. A loose cubic metre heaped in a truck is not a cubic metre in the riverbed. A load leaving a yard may also come from an old stockpile rather than fresh digging. Without explicit conversion, both operator and inspector can select the arithmetic that favours them.\n\nThis article builds a declared composite case to close that unit gap. Every place, count, permit and density is invented for audit training. No real operator is described, and no field claim is made. The invented reach nevertheless follows mechanisms documented in the literature. Reviews connect river sand mining with bed lowering, bank damage, biodiversity loss and harmed infrastructure [3]. The bridge in the scene matters because local scour and reach incision can interact near foundations. A volume excess spread thinly across a long channel has one meaning. The same excess taken beside a pier has another.\n\nThe challenge is to avoid two opposite errors. The first error treats a truck tally as proof by itself. Vehicle size, fill level, working days and stockpile movement can all change the result. The second error dismisses counting because those factors are uncertain. Uncertainty can be bounded instead of used as a reason for silence. If even a low conversion exceeds the permit, the burden shifts to better records. If the bounds straddle the limit, the honest verdict is unresolved. That distinction gives communities and regulators a practical next step.\n\nThree ledgers must therefore be kept apart. The gate ledger records loaded departures by vehicle class. The yard ledger records whether stockpiles grew or shrank during the month. The river ledger converts the remaining loose material into in situ bed volume. Only the third ledger should be compared with a permit written for extraction. Many disputes collapse all three into one number. They then argue about the total without locating the disagreement. Separating the ledgers makes each assumption visible and contestable.\n\nA small river crossing makes the accounting unusually visible. Residents can see whether trucks arrive before dawn, queue at a ford or leave with heaped loads. They may also notice a falling waterline against bridge masonry. Such observations are often dismissed as impressions because they lack a formal denominator. Counting converts them into rates, classes and dates. The denominator comes from the permit and the working calendar. Once those pieces share a table, local observation can challenge or confirm official paperwork. That democratic function is part of the audit value [2][3].\n\nThe invented setting also avoids a common scale mistake. National aggregate statistics cannot tell whether one bridge reach is being mined responsibly. Conversely, one dramatic pit cannot describe an entire basin. Geography requires the scale of claim to match the scale of evidence. Here the claim concerns one gate, one yard, one permit month and one channel reach. Wider literature supplies mechanisms and warnings, not substitute measurements. Keeping those levels distinct prevents both exaggeration and complacency. It also explains why the conclusion is framed as a screening verdict.\n\nThe bridge also concentrates social observation. Farmers, schoolchildren, fishers and drivers all cross the same narrow point. Their repeated view of the channel forms an informal monitoring network. Formalising a small part of that attention can improve evidence without turning neighbours into police. A rotating count roster, shared tally sheet and dated photographs would suffice. The method must still protect observers from confrontation. Counting from a public viewpoint and reporting aggregates rather than names reduces risk. Good audit design considers safety as carefully as arithmetic.\n\nThe contribution of this study is a new approach to that separation. It combines class based truck counting with stockpile correction, bulking conversion, low and high bounds, and a sediment supply check. It also translates the excess into equivalent bed lowering over two footprints. Those translations prevent a percentage from floating free of geography. A 21.6 percent excess may sound modest in an office. Spread over a pit near a bridge, it can represent a substantial local depth. The sections below develop the theory, state the method, test sensitivities and identify evidence capable of reversing the conclusion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Rivers move sediment as well as water, so extraction belongs inside a sediment budget. Material enters a reach from upstream, tributaries, banks and bed erosion. It leaves through downstream transport, floodplain deposition and human removal. Storage rises or falls according to the balance among those terms. Kondolf described sediment starved flow as hungry water when dams or gravel mining interrupt continuity [4]. Such flow can erode bed and banks because its transport capacity exceeds its load. The concept matters here because a permit is not merely a commercial allowance. It is an authorised withdrawal from storage and future supply.\n\nChannel incision is a recurring response when removal persistently exceeds replenishment. Koehnken and colleagues found incision to be the most common physical impact in their structured review of riverine sand mining [5]. They also noted that responses vary with river character and extraction setting. That caution prevents a universal depth prediction from volume alone. Width, slope, grain size, cohesion and flood history mediate the outcome. Equivalent uniform lowering in this article is therefore an accounting scale, not a forecast. It answers how much depth the removed volume would represent if spread evenly. Real pits and migrating knickpoints will distribute change unevenly.\n\nBank stability adds a threshold dimension to the budget. Hackney and coauthors showed that bed lowering in the lower Mekong could make banks seasonally unstable [6]. Their setting was a very large river, unlike the invented small reach examined here. The mechanism still illustrates why averages can hide danger. A modest reach mean may coexist with a deep pit beside a vulnerable bank. Vegetation, bank angle and saturation also modify resistance. Consequently, a compliance audit should report both total excess and plausible concentration. Volume tells how much material left the system. Location tells where the geomorphic debt may be collected.\n\nOfficial extraction statistics can understate removal when informal activity is dispersed. Jordan and colleagues used bathymetric surveys in the Mekong Delta and found local extraction above reported patterns [7]. Their work demonstrates the value of an independent physical measurement. Bathymetry observes the bed directly, although refilling and survey timing complicate interpretation. Truck counting observes the transport outlet instead. Neither method is complete alone. Agreement between bed change and outbound loads would strengthen an enforcement case. Disagreement would direct attention to stockpiles, uncounted exits, deposition or survey error.\n\nCounting carriers is an established estimation strategy when direct extraction records are weak. Hackney and colleagues tracked sand barges in satellite imagery to estimate Mekong extraction volumes [8]. They combined vessel counts with hold dimensions and reported uncertainty bounds. The present audit applies the same logic at a road gate. Trucks replace barges, box capacity replaces hold capacity, and working day expansion replaces image sampling. The analogy is useful but imperfect. A barge observed on a river is closely tied to extraction location. A truck may carry material from several sources unless gate origin is controlled. Hence the stockpile ledger and single exit assumption are essential.\n\nThe social stakes extend beyond channel form. Bendixen and coauthors linked aggregate mining to conflicts and synergies across the Sustainable Development Goals [9]. Construction sand supports housing, roads and public works. Its removal can simultaneously damage water access, livelihoods, ecosystems and infrastructure. A permit system is meant to balance those competing claims in a specific place. If authorised limits are not measurable, the balance becomes rhetorical. Transparent reconciliation protects lawful operators as well as residents. It can show compliance when counts and conversions genuinely fit the permit. It can also prevent an operator from hiding behind unit confusion.\n\nSediment continuity can be expressed as a storage change rather than a moral judgement. Inputs minus outputs determine whether the bed gains or loses material. Extraction is an output that managers can directly limit. Flood transport is an output they can only anticipate. Bank erosion is both a loss from land and an input to the channel. This dual identity complicates simple claims about natural supply. Material eroded from a collapsing bank may refill a pit while still representing damage. A balanced volume budget can therefore hide an unacceptable transfer of harm [4][5].\n\nGrain size further separates replenishment from replacement. A river may deliver abundant silt while miners remove the sand fraction needed for bed structure. Fine sediment can drape a pit without restoring its former elevation or habitat. Coarse lag deposits may armour the surface and slow further incision. Armouring can look like recovery in a photograph while the bed remains lowered. For that reason, volume, elevation and texture should be monitored together. The present audit uses volume because permits usually do. Its geographic translations flag where elevation surveys should follow [6].\n\nGovernance theory adds a distinction between authorisation and verification. A permit allocates a right under stated conditions. Verification asks whether observed behaviour stayed inside those conditions. Weak verification converts a precise limit into a vague expectation. Strong verification need not mean constant surveillance. It can combine random counts, dated tickets, periodic surveys and public monthly totals. Predictability should apply to rules, not to inspection timing. Operators then gain certainty about the standard while losing opportunities to schedule around observers. That balance is central to credible aggregate management [8][9].\n\nInfrastructure introduces a memory into the channel. A bridge fixes crossing elevation while the bed beneath it can move. Approaches, culverts and bank protection also constrain adjustment. Incision that a mobile channel might absorb can become damage at a fixed structure. The structure may then transfer erosion to neighbouring banks. This feedback explains why reach averages are insufficient near crossings. Local bed level relative to foundations is a separate state variable. Volume accounting should trigger, not replace, structural inspection [10][11].\n\nThree theoretical expectations follow. First, extraction above replenishment should create a storage deficit, even if one flood later masks it. Second, concentrated removal near structures deserves more scrutiny than the same volume dispersed. Third, independent ledgers should converge within stated uncertainty if records are complete. Failure to converge is itself information. It may reveal night work, another exit, inaccurate box ratings or an unrecorded stockpile. The audit below therefore treats arithmetic as a diagnostic instrument. Its purpose is not to manufacture certainty from invented numbers. Its purpose is to show what evidence would make a real verdict defensible."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses a declared composite month with 25 working days. Observers count loaded departures at one gate on 20 of those days. They record 520 smaller trucks and 480 larger trucks, giving 1,000 loaded departures. Empty returns, through traffic and vehicles carrying other materials are excluded by assumption. The permit allows 9,000 cubic metres of in situ sand during the month. That unit choice is central to the audit. If a real permit instead specified loose volume or wet tonnes, the comparison would need a different final conversion. The method begins by reading the permit unit before counting anything.\n\nVehicle classes are kept separate because a single average truck can conceal fleet change. The smaller box is rated at 8 cubic metres and the larger at 14 cubic metres. Their observed box total is therefore 10,880 cubic metres before fill adjustment. The central fill factor is 1.05, representing a modest heap above the side boards. Low and high fill factors are 0.95 and 1.15. These are stated assumptions, not measurements from the invented scene. In field use, photographed load profiles or weighbridge samples should replace them. Class separation also lets an auditor test whether larger vehicles arrived mainly on unobserved days.\n\nSampling expansion is the next step. Counting 20 days from a 25 day month gives an expansion factor of 1.25. Central loose outbound volume is thus 14,280 cubic metres for the month. This step assumes that uncounted days resemble counted days in fleet mix and intensity. That assumption could fail during rain, holidays, breakdowns or deliberate schedule shifting. A robust field design would randomise count days and include some nights. It would also record dates rather than only a monthly tally. Here, sensitivity tests examine missed and falsely included loads. The expansion remains visible so another analyst can replace it.\n\nStockpile correction converts outbound material into fresh river extraction. The invented yard begins with 1,800 loose cubic metres and ends with 1,200. The 600 cubic metre drawdown supplied part of the outbound flow. Subtracting it from central outbound volume leaves 13,680 loose cubic metres attributable to current extraction. If the stockpile had grown, the correction would move in the opposite direction. Surveying piles by drone or measured geometry would improve this term. Ignoring it would overstate fresh digging in the present case. Including it makes the audit more favourable to the operator and therefore more credible.\n\nBulking conversion then relates loose sand to its former in situ volume. Excavated grains occupy more space because packing loosens and voids increase. The central bulking factor is 1.25, with low and high volume scenarios using 1.35 and 1.15 respectively. Dividing 13,680 by 1.25 gives 10,944 in situ cubic metres. The low scenario combines low fill with high bulking, deliberately minimising estimated extraction. The high scenario combines high fill with low bulking. These paired bounds are intentionally wide. They test whether the verdict depends on optimistic conversion choices.\n\nDate integrity is treated as a separate data field. Each counted day should retain its own class totals rather than being merged immediately. Daily records reveal weekend work, weather interruptions and sudden fleet changes. They also allow expansion to use comparable days instead of a flat monthly factor. If five missing days included two holidays, the denominator would change. If they included a construction deadline, intensity might rise. Preserving dates lets the auditor model those alternatives openly. A single monthly tally destroys that diagnostic information.\n\nLoad photographs provide a low cost check on fill factors. A side profile against marked boards can distinguish level, heaped and partly empty boxes. Photographs should include the vehicle class and a timestamp, not driver identity. Sampling every tenth load would reduce observer burden. The sample must be systematic enough to avoid choosing only dramatic heaps. In the composite, fill factors are assumptions awaiting such evidence. Their low and high values show how much photographic sampling could matter. Even a rough profile census would narrow the interval.\n\nA second checkpoint can test source attribution where several yards share a road. Observers compare loaded departures from the river gate with arrivals at a junction. Number plates can be hashed or recorded only as matching codes. Privacy protection matters because drivers are not the audit target. The aim is to count material flows, not track individuals beyond the study window. If matching is impossible, dispatch tickets can identify origin by load. Either method would test the foreign load sensitivity used below. It would also reveal an uncounted side exit.\n\nObserver calibration should precede counting. Two people independently classify the same twenty vehicles and compare box assignments. Disagreements reveal whether side extensions or similar cab shapes cause confusion. A simple photographic catalogue of local truck classes can settle most cases. The catalogue should show empty and loaded profiles from the counting viewpoint. Calibration records belong with the raw tally. They demonstrate that class separation was reproducible rather than improvised. In the composite, perfect classification is assumed and then challenged by sensitivity tests.\n\nTwo geographic translations follow the compliance comparison. The full reach is 2,000 metres long and 60 metres wide, or 120,000 square metres. Dividing a volume by that area gives equivalent uniform lowering. A smaller pit footprint near the bridge measures 200 by 40 metres, or 8,000 square metres. Dividing only the excess by that footprint shows possible concentration. Natural replenishment is assumed to supply 3,500 in situ cubic metres during the month. Subtracting supply from extraction gives a storage deficit. Bridge and pit flow studies justify attention to local effects, although they do not calibrate this invented reach [10][11]. All calculations are reproducible from the tables and equations."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central result is an extraction estimate of 10,944 cubic metres against a 9,000 cubic metre permit. The excess is 1,944 cubic metres, or 21.6 percent of the authorised amount. This finding already includes a 600 cubic metre stockpile drawdown in the operator favour. Without that correction, estimated extraction would be 11,424 cubic metres. The difference shows why yard inventories belong in enforcement. A gate count alone would have overstated fresh river removal by 480 in situ cubic metres. Conversely, a growing stockpile could hide extraction that had not yet left the site. Compliance depends on the boundary and timing of the ledger.\n\nThe low bound is the decisive robustness test. It assumes loads filled to only 0.95 of rated box capacity. It also assumes a high bulking factor of 1.35, which shrinks loose volume more strongly during conversion. Even then, extraction equals about 9,126 cubic metres. That remains 126 cubic metres, or 1.4 percent, above the permit. The margin is narrow, so the low bound should not be dramatised. It does show that the central verdict is not created solely by heaped load assumptions. Better fill measurement could still move the true value across the line. The proper conclusion is probable excess requiring records, not automatic proof of intent.\n\nThe high bound reaches about 13,078 cubic metres, which is 45.3 percent above the permit. It pairs a 1.15 fill factor with a 1.15 bulking factor. Such pairing may be unlikely if heaped wet sand also packs differently in the truck. Bounds are nevertheless useful because they reveal the range created by conversion ignorance. A regulator should not fine on the high bound alone. An operator should not claim compliance from the low bound alone either. The interval identifies which measurements deserve priority. Load profiling and density sampling would narrow it faster than another month of undifferentiated counting.\n\nCount completeness changes the estimate in predictable ways. If observers missed 5 percent of loaded departures, central extraction rises to about 11,545 cubic metres. That calculation divides the central estimate by 0.95 before rounding. If 5 percent of counted vehicles actually carried material from elsewhere, extraction falls to about 10,373 cubic metres. Both adjusted values remain above the permit. The second test is especially important where a gate serves several yards. Origin tickets, number plate matching or a second checkpoint could resolve it. Until then, the audit should report source attribution as an uncertainty rather than bury it.\n\nWorking day expansion is another possible weakness. The model multiplies 20 counted days by 1.25 to represent 25 working days. If the five uncounted days were completely idle, outbound loose volume would stay at 11,424 cubic metres. After stockpile correction and central bulking, extraction would be about 8,659 cubic metres. That hypothetical value would comply with the permit. The audit therefore depends on knowing whether the site actually worked on unobserved days. Gate logs, electricity use, excavator hours and dated dispatch notes could settle the point. Randomised observation would prevent an operator from shifting work into predictable gaps. This is the easiest route by which better evidence could overturn the verdict.\n\nMass conversion provides a cross check but also a common trap. The central loose extraction volume is 13,680 cubic metres. At an assumed dry loose bulk density of 1.44 tonnes per cubic metre, its dry mass is 19,699 tonnes. The in situ calculation gives the same result because 10,944 multiplied by 1.80 equals 19,699 tonnes. A permit expressed as 16,200 dry tonnes would match the 9,000 cubic metre in situ limit. Wet weighbridge tonnes would be higher if moisture were included. Comparing wet mass directly with a dry limit would create a false excess. Moisture sampling is therefore not bureaucratic decoration. It protects the unit integrity of the whole reconciliation.\n\nThe sediment budget places the permit itself under scrutiny. Assumed natural supply is 3,500 in situ cubic metres for the month. Central extraction exceeds that supply by 7,444 cubic metres. Even full compliance at 9,000 cubic metres would withdraw 5,500 cubic metres beyond monthly replenishment. A legal month can thus still be geomorphically expensive. Seasonal floods may deliver much larger pulses later, so one month does not prove annual unsustainability. It does show that permit compliance and river sustainability are different questions. Recent morphodynamic research likewise emphasises feedbacks among mining, channel form and sediment connectivity [12]. Annual supply variability must enter any durable extraction cap.\n\nEquivalent lowering translates the deficit into spatial terms. Central extraction over the 120,000 square metre reach equals 9.12 centimetres if spread uniformly. After assumed supply, the net deficit equals 6.20 centimetres. The permit excess alone equals 1.62 centimetres over the full reach. Those depths sound small beside a bridge deck. They are not predictions of a smooth bed surface. Extraction usually concentrates in pits, bars and access points. Local lowering can therefore be much deeper while nearby areas change little. Reporting only the reach average would understate the places where people and structures encounter change.\n\nConcentration near the bridge sharpens the concern. If the 1,944 cubic metre excess came from an 8,000 square metre pit footprint, its equivalent depth is 0.243 metres. That is roughly the height of a standard step, removed from beneath or beside a crossing. It does not by itself prove pier exposure. Foundation depth, bed armouring, flow alignment and flood scour determine structural risk. Experimental work shows that an upstream mining pit can intensify turbulence and scour around piers [10]. Pit migration can also alter downstream bed levels and flow structure [11]. The audit result should therefore trigger a bed survey near foundations. Volume compliance and infrastructure safety need linked but distinct inspections.\n\nThe allowable traffic calculation turns the verdict into an operational limit. Under central assumptions, the permit corresponds to 11,250 loose cubic metres of fresh extraction. Adding the 600 cubic metre stockpile drawdown allows 11,850 loose cubic metres outbound. Average outbound load size is 11.424 loose cubic metres after expansion. Dividing gives about 1,037 loaded departures for the month. The expanded count is 1,250, so roughly 213 fewer loads would have been required. That equals about 41.5 loads per working day instead of 50. A daily gate cap would be easier to monitor than a monthly reconstruction. It would still need class weighting because one large truck is not equivalent to one small truck.\n\nSeveral rival explanations remain open. Box ratings may be nominal rather than measured internal volumes. Side extensions could make actual capacity larger than the rating plate. The stockpile survey could confuse compacted old material with loose fresh sand. Natural supply could arrive as a short flood pulse rather than a smooth monthly input. Each rival explanation points to a specific observation. Measure boxes, photograph heaps, survey piles, sample moisture and repeat channel cross sections. The strength of the reconciliation is that disagreement becomes localised. Instead of exchanging global claims about honesty, both sides can inspect the term that changes the result.\n\nFleet composition deserves attention because averages can shift quietly. In the counted sample, larger trucks provide 6,720 of 10,880 box cubic metres. They are 48 percent of vehicles but about 62 percent of nominal capacity. A rule limiting only vehicle numbers would invite substitution toward larger boxes. A class weighted cap avoids that loophole. It also explains why residents may perceive traffic as unchanged while extraction rises. Ten small loads and ten large loads look similar at a bridge. Their riverbed consequences differ by 60 box cubic metres before fill adjustment. Permit monitoring should therefore weight capacity, not merely count axles [8].\n\nTiming within the month creates another compliance dimension. Extraction concentrated before a flood may be partly refilled by bedload movement. The same removal after the flood may leave pits exposed for a long dry season. Monthly totals conceal that sequence. Daily gate records aligned with river stage would reveal it. A permit could then include seasonal or stage based restrictions near sensitive structures. Such conditions are more geographic than a flat annual allowance. They recognise that the river ability to repair itself varies through the year. The composite month cannot test seasonality, but its dated design points toward that refinement [5][12].\n\nPublic reporting could reduce conflict before it hardens into suspicion. A monthly board at the gate might show working days, class weighted loads and remaining permit volume. Residents would not need to reconstruct the ledger from rumours. Operators could demonstrate restraint during sensitive periods. Regulators could spot a sudden change without waiting for annual returns. Transparency does create gaming risks if only one indicator is displayed. Publishing the conversion factors alongside totals makes gaming harder. The ledger becomes a shared object rather than a private claim [2][9].\n\nSubstitution options belong in the management response, although they sit outside the compliance verdict. Crushed rock, recycled concrete aggregate and manufactured sand can reduce pressure on some river reaches. Each substitute carries its own energy, transport and quality constraints. A gate audit cannot choose among them from truck data alone. It can reveal when river material is being taken beyond the agreed rate. That signal strengthens the case for procurement standards favouring verified sources. Public works buyers could require origin ledgers with delivery invoices. Demand side discipline would then reinforce, rather than undermine, permit enforcement [1][9].\n\nThe broader lesson concerns production chains and resource governance. Sand leaves a river as a physical withdrawal, then becomes concrete in a distant building. The bridge reach bears the geomorphic cost while urban construction receives the benefit. That spatial separation can make extraction appear clean at the point of use. A truck ledger reconnects the chain at the gate where river material becomes a commodity. It does not solve demand, substitution or recycling policy. It does make one link auditable with modest equipment. For a small municipality, that practicality matters. A notebook, camera, measuring tape and disciplined calendar may reveal more than an unexamined permit file."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to test whether counting sand trucks can audit a permit volume for a river bridge reach. The method separated gate departures, stockpile change and in situ riverbed removal. Results show central extraction of 10,944 cubic metres against a 9,000 cubic metre permit. That gap equals 1,944 cubic metres beyond authorisation. A low conversion bound still gives about 9,126 cubic metres. That narrow survival makes the excess probable within the declared composite assumptions. It does not prove intent, and it does not replace direct bed measurement.\n\nThe geographic meaning is clearer than the percentage alone. After assumed natural supply, the monthly deficit equals 6.20 centimetres over the full reach. Concentrated in a pit footprint near the bridge, the excess equals 0.243 metres. Those equivalents connect truck traffic with bed lowering, bank exposure and possible pier scour. They also show why location must accompany volume in any inspection. A compliant total taken from the wrong place could still create local harm. An excessive total dispersed across resilient bars might pose a different risk. Geography enters through footprint, supply and proximity to structures.\n\nThe contribution is a new approach for making aggregate permits contestable. Its original element is the ordered reconciliation of vehicle class, sampling expansion, stockpile drawdown, bulking and sediment supply. Each step can be replaced by better field evidence without rebuilding the whole audit. The most decisive records would be dated gate logs for all 25 working days. Load profiles, box measurements, moisture samples and stockpile surveys would narrow conversion uncertainty. Repeat bathymetry near the bridge would test whether the bed paid the inferred debt. If those records showed idle uncounted days, the verdict could reverse.\n\nThe audit also clarifies what fairness requires from each side. Residents should not have to prove every load before an inspection occurs. Operators should not face sanctions from an unconverted truck tally. Regulators should state the permit unit, counting boundary and acceptable evidence in advance. Those rules turn disagreement into a checkable procedure. They also reward businesses that keep dated, class weighted records. In that sense, measurement is not hostile to lawful extraction. It is the condition that allows lawful extraction to be recognised.\n\nFuture work should pair the gate ledger with repeat cross sections and grain size sampling. That combination would connect outbound volume to bed elevation and texture. It would also estimate whether flood supply refills pits or merely drapes them with fines. A full year of dated counts could reveal seasonal pressure from construction demand. Until such evidence exists, the composite result remains a method demonstration. Its central excess, low bound and bridge pit translation nevertheless show the decision logic clearly. Counting trucks becomes geography when each load is tied to a place, a stock and a riverbed.\n\nA final caution concerns the permit limit itself. Passing the reconciliation would not prove that extraction is sustainable. The assumed monthly supply is far below both the permit and central extraction. Seasonal replenishment might close that gap, but only dated sediment evidence can show it. Managers should therefore audit compliance and sustainability on separate ledgers. One asks whether the operator obeyed the authorised volume. The other asks whether the authorised volume respects the river. Confusing those questions can make a lawful practice appear harmless by definition.\n\nTherefore, truck counting should be treated neither as proof nor as anecdote. It is a disciplined screening instrument for river sand governance. Used with bounds, it tells a regulator when to demand records and where to survey. Used carelessly, it can punish lawful work or excuse excessive extraction. The declared composite demonstrates the arithmetic without accusing any real operator. In an actual reach, the same ledger could protect the river, the bridge and an honest business at once."
+    }
+  ],
+  "slug": "river-sand-truck-count-permit-volume-reconciliation-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite truck count, stockpile correction and permit reconciliation for the invented river bridge reach.",
+      "rows": [
+        [
+          "Ledger item",
+          "Count or factor",
+          "Loose m3",
+          "In situ m3",
+          "Audit meaning"
+        ],
+        [
+          "Small trucks counted",
+          "520 loads x 8 m3",
+          "4160 box",
+          "-",
+          "Class separated gate count"
+        ],
+        [
+          "Large trucks counted",
+          "480 loads x 14 m3",
+          "6720 box",
+          "-",
+          "Class separated gate count"
+        ],
+        [
+          "Central outbound month",
+          "1000 loads x 1.05 fill x 1.25 days",
+          "14280",
+          "-",
+          "Expanded loose departures"
+        ],
+        [
+          "Stockpile drawdown",
+          "1800 to 1200 m3",
+          "-600",
+          "-",
+          "Old material leaving yard"
+        ],
+        [
+          "Fresh extraction central",
+          "13680 loose / 1.25 bulking",
+          "13680",
+          "10944",
+          "Compared with permit"
+        ],
+        [
+          "Permit",
+          "25 working days",
+          "11250 loose equivalent",
+          "9000",
+          "Authorised in situ volume"
+        ],
+        [
+          "Central excess",
+          "10944 - 9000",
+          "-",
+          "1944",
+          "21.6 percent above permit"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; the reach, trucks, permit, stockpiles and conversion factors are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite sensitivity bounds and geographic translations for river sand extraction.",
+      "rows": [
+        [
+          "Scenario",
+          "Extraction in situ m3",
+          "Versus permit",
+          "Equivalent depth",
+          "Interpretation"
+        ],
+        [
+          "Low bound",
+          "9126",
+          "1.4 percent above",
+          "0.11 cm excess over reach",
+          "Excess survives low conversion"
+        ],
+        [
+          "Central case",
+          "10944",
+          "21.6 percent above",
+          "1.62 cm excess over reach",
+          "Probable excess in model"
+        ],
+        [
+          "High bound",
+          "13078",
+          "45.3 percent above",
+          "3.40 cm excess over reach",
+          "Conversion uncertainty ceiling"
+        ],
+        [
+          "Five percent missed loads",
+          "11545",
+          "28.3 percent above",
+          "2.12 cm excess over reach",
+          "Night work would worsen verdict"
+        ],
+        [
+          "Five percent foreign loads",
+          "10373",
+          "15.3 percent above",
+          "1.14 cm excess over reach",
+          "Source error does not erase excess"
+        ],
+        [
+          "Net deficit after supply",
+          "7444 deficit",
+          "Supply 3500 m3",
+          "6.20 cm over reach",
+          "Storage debt for the month"
+        ],
+        [
+          "Excess in bridge pit",
+          "1944 excess",
+          "21.6 percent above",
+          "0.243 m over 8000 m2",
+          "Concentration near structure"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; fill, bulking, supply, footprints and count errors are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "Counting Sand Trucks Against a Permit: Volume Reconciliation for a River Bridge Reach"
+}
