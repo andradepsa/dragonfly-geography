@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how pitch position changes the cold chain of a fish stall at a Friday street market. The method builds a declared composite market on one invented residential street. Three identical stalls start at 06:00 with 60 kilograms of fish and 40 kilograms of ice each. Their assumed ice melt rates are 2.0, 3.5 and 5.5 kilograms per hour under tree shade, canopy shade and direct sun. The results show sharply different reserves after six trading hours. Melted ice totals 12, 21 and 33 kilograms, leaving 28, 19 and 7 kilograms respectively. Against unsold fish, the sunny pitch retains only 0.28 kilograms of ice per kilogram of fish. A twenty percent hotter melt rate would leave that pitch with just 0.4 kilograms of ice at noon. Extra ice, shade cloth and a mid-morning pitch rotation each repair the reserve in the model. The conclusion is that market allocation is also temperature allocation. Pitch maps should therefore record shade, ice reserve and drainage beside stall frontage, because equal pitches on paper can deliver unequal food safety margins in practice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the street, stalls, vendors, melt rates, sales and prices are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Melt A = 2.0 x 6 = 12 kilograms; ice left A = 40 - 12 = 28 kilograms",
+    "Melt B = 3.5 x 6 = 21 kilograms; ice left B = 40 - 21 = 19 kilograms",
+    "Melt C = 5.5 x 6 = 33 kilograms; ice left C = 40 - 33 = 7 kilograms",
+    "Ice ratio C = 7 / 25 = 0.28 kilograms of ice per kilogram of unsold fish",
+    "Heat absorbed C = 33 x 334 = 11022 kilojoules; average power C = 11022000 / 21600 = 511 watts",
+    "Hotter melt C = 5.5 x 1.20 x 6 = 39.6 kilograms; ice left = 40 - 39.6 = 0.4 kilograms",
+    "Shade cloth melt C = 5.5 x 0.60 x 6 = 19.8 kilograms; ice left = 40 - 19.8 = 20.2 kilograms",
+    "Rotation melt = 5.5 x 3 + 3.5 x 3 = 27 kilograms; ice left = 40 - 27 = 13 kilograms"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Friday street market",
+    "fish stall ice melt",
+    "pitch shade audit",
+    "cold chain reserve",
+    "feira livre territoriality",
+    "food access geography"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:40:38Z",
+  "references": [
+    {
+      "authors": "Sato, L.",
+      "database": "scielo",
+      "source": "Psicologia & Sociedade",
+      "source_site": "https://doi.org/10.1590/S0102-71822007000400013",
+      "title": "Processos cotidianos de organizacao do trabalho na feira livre",
+      "url": "https://doi.org/10.1590/S0102-71822007000400013",
+      "year": 2007
+    },
+    {
+      "authors": "Nogueira, L. R. et al.",
+      "database": "pubmed",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph15030517",
+      "title": "Access to Street Markets and Consumption of Fruits and Vegetables by Adolescents Living in Sao Paulo, Brazil",
+      "url": "https://doi.org/10.3390/ijerph15030517",
+      "year": 2018
+    },
+    {
+      "authors": "Borges, D. C., Canuto, R., Pasqual, F. M., Rosa, G. L. and Vargas, J. C. B.",
+      "database": "scielo",
+      "source": "Ciencia & Saude Coletiva",
+      "source_site": "https://doi.org/10.1590/1413-81232025302.09812023",
+      "title": "Social and ethnic-racial inequities of physical accessibility to famers' markets in Porto Alegre, Brazil",
+      "url": "https://doi.org/10.1590/1413-81232025302.09812023",
+      "year": 2025
+    },
+    {
+      "authors": "Holloway, L., Kneafsey, M., Venn, L., Cox, R., Dowler, E. and Tuomainen, H.",
+      "database": "wiley",
+      "source": "Sociologia Ruralis",
+      "source_site": "https://doi.org/10.1111/j.1467-9523.2007.00427.x",
+      "title": "Possible food economies: a methodological framework for exploring food production-consumption relationships",
+      "url": "https://doi.org/10.1111/j.1467-9523.2007.00427.x",
+      "year": 2007
+    },
+    {
+      "authors": "Minnaert, A. C. S. T. and Freitas, M. C. S.",
+      "database": "scielo",
+      "source": "Ciencia & Saude Coletiva",
+      "source_site": "https://doi.org/10.1590/S1413-81232010000700072",
+      "title": "Praticas de higiene em uma feira livre da cidade de Salvador (BA)",
+      "url": "https://doi.org/10.1590/S1413-81232010000700072",
+      "year": 2010
+    },
+    {
+      "authors": "Duarte, A. M., Silva, F., Pinto, F. R., Barroso, S. and Gil, M. M.",
+      "database": "pubmed",
+      "source": "Foods",
+      "source_site": "https://doi.org/10.3390/foods9121739",
+      "title": "Quality Assessment of Chilled and Frozen Fish - Mini Review",
+      "url": "https://doi.org/10.3390/foods9121739",
+      "year": 2020
+    },
+    {
+      "authors": "Mercier, S., Villeneuve, S., Mondor, M. and Uysal, I.",
+      "database": "wiley",
+      "source": "Comprehensive Reviews in Food Science and Food Safety",
+      "source_site": "https://doi.org/10.1111/1541-4337.12269",
+      "title": "Time-Temperature Management Along the Food Cold Chain: A Review of Recent Developments",
+      "url": "https://doi.org/10.1111/1541-4337.12269",
+      "year": 2017
+    },
+    {
+      "authors": "Menezes, D. L. A. et al.",
+      "database": "crossref",
+      "source": "Seguranca Alimentar e Nutricional",
+      "source_site": "https://doi.org/10.20396/san.v28i00.8663769",
+      "title": "Quality of fresh native fish in supermarkets in Cuiaba, Mato Grosso, Brazil",
+      "url": "https://doi.org/10.20396/san.v28i00.8663769",
+      "year": 2021
+    },
+    {
+      "authors": "Pastro, D. C., Mariotto, S., Santos, E. C., Ferreira, D. C. and Chitarra, G. S.",
+      "database": "scielo",
+      "source": "Food Science and Technology",
+      "source_site": "https://doi.org/10.1590/fst.40217",
+      "title": "Use of molecular techniques for the analysis of the microbiological quality of fish marketed in the municipality of Cuiaba, Mato Grosso, Brazil",
+      "url": "https://doi.org/10.1590/fst.40217",
+      "year": 2019
+    },
+    {
+      "authors": "Knight, T., Price, S., Bowler, D., Hookway, A., King, S., Konno, K. and Richter, R. L.",
+      "database": "springer",
+      "source": "Environmental Evidence",
+      "source_site": "https://doi.org/10.1186/s13750-021-00226-y",
+      "title": "How effective is 'greening' of urban areas in reducing human exposure to ground-level ozone concentrations, UV exposure and the 'urban heat island effect'? An updated systematic review",
+      "url": "https://doi.org/10.1186/s13750-021-00226-y",
+      "year": 2021
+    },
+    {
+      "authors": "Peimani, N. and Kamalipour, H.",
+      "database": "taylor francis",
+      "source": "Journal of Urbanism",
+      "source_site": "https://doi.org/10.1080/17549175.2022.2150267",
+      "title": "Mapping the spatiality of informal street vending",
+      "url": "https://doi.org/10.1080/17549175.2022.2150267",
+      "year": 2025
+    },
+    {
+      "authors": "Sepadi, M. M. and Hutton, T.",
+      "database": "pubmed",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph22081239",
+      "title": "Health and Safety Practices as Drivers of Business Performance in Informal Street Food Economies: An Integrative Review of Global and South African Evidence",
+      "url": "https://doi.org/10.3390/ijerph22081239",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Before dawn on Friday, a residential street changes its occupation. Trucks unload crates beside parked cars and garden walls. Stall frames rise over asphalt that carried commuters the previous evening. By eight in the morning, the road has become a market. Fruit pyramids face the pavement on one side. Flowers, cheese, clothes and cooked snacks occupy the other. Near the corner, three fish stalls display silver bodies on crushed ice. Their canopies look similar from a passing bus. Their thermal situations are not similar at all.\n\nThis article examines that hidden difference through an audit. It asks how much ice remains when trading ends at noon. It also asks what that remainder means for the fish still unsold. The question belongs to geography as much as food science. A pitch is a location with frontage, neighbours and passing trade. It is also a microclimate shaped by trees, walls and sun angle. Moving a stall twenty metres can alter its exposure. That alteration can consume the safety margin bought as ice.\n\nBrazilian street markets, the feiras livres, organise work through dense social relations. Sato described routines governed by tacit rules, cooperation and competition [1]. Family ties, neighbourhood familiarity and friendship overlap with selling. A pitch therefore carries memory as well as merchandise. Regular customers know where to find a trusted vendor. Vendors know which corner floods, which wall reflects heat and which tree gives shade. Such knowledge is practical geography, accumulated Friday after Friday.\n\nMarkets also shape access to food across a city. Nogueira and colleagues linked nearby street markets with fruit and vegetable consumption among adolescents in a large Brazilian metropolis [2]. Their finding concerned produce rather than fish. It nevertheless shows why market location matters beyond commerce. A market that residents can reach on foot supports everyday diets. A market whose fresh food deteriorates by late morning serves them less well. Distance to the stall and condition at the stall are separate access problems.\n\nThe fish counter makes the second problem visible. Ice is both display material and refrigeration technology. It sparkles under the fish and signals freshness to buyers. It also absorbs heat while melting at approximately zero degrees Celsius. Once the ice has gone, that thermal buffer disappears. The vendor may still have fish, shade and customers. What has vanished is the reserve that kept temperature abuse at bay. Counting bags of ice at dawn cannot reveal that loss. Only a time based audit can.\n\nThree invented stalls structure the comparison developed here. Stall A stands beneath a street tree and its own canopy. Stall B relies on canopy shade alone in the middle block. Stall C occupies a sunny gap between two buildings. Each begins with the same fish mass and ice mass. Each trades for the same six hours. Only melt rate and sales volume differ between them. Those two differences are declared assumptions, not field measurements. The model is a composite teaching construction for auditing decisions.\n\nThe central claim is deliberately narrow. Equal allocation of pitch area does not guarantee equal cold chain protection. A sunny pitch can require more ice, earlier rotation or better shade. Treating all pitches as equivalent transfers a physical cost onto one vendor. It may also transfer risk onto late morning customers. Fair allocation should therefore price shade as infrastructure. It should not treat shade as luck attached to a favoured corner.\n\nSeveral remedies are tested after the baseline calculation. The sunny vendor can buy ten extra kilograms of ice. A shade cloth can cut the assumed melt rate by forty percent. Two vendors can exchange pitches halfway through the morning. Each remedy has a different cost and a different social friction. Comparing them shows why a purely technical answer is incomplete. Ice is purchased weekly, while shade cloth is durable equipment. Rotation costs nothing in cash but disturbs customer routines. Governance must weigh those unlike burdens together.\n\nThe article proceeds in four movements after this introduction. Theoretical background connects territoriality, food environments and cold chain science. Approach states every composite input and audit threshold. Development and discussion calculates reserves, stress tests and remedies. Conclusion returns to pitch allocation as a municipal responsibility. Throughout, invented numbers remain labelled as invented. Published studies supply concepts and empirical context, not disguised measurements. That separation keeps the arithmetic honest and reusable.\n\nA map of the market would normally show stall rectangles. It might colour food, clothing and services in different tones. Such a map helps administrators count licences and frontages. It does not show where sunlight strikes at ten o'clock. It does not show which tree shadow moves across the asphalt. It certainly does not show ice disappearing inside a tray. The audit proposed here adds those missing layers. Shade, melt and reserve become mappable properties of each pitch. Once mapped, they can be governed rather than endured.\n\nThe stakes extend beyond one vendor's Saturday losses. Late customers often include workers leaving morning shifts. They may buy fish precisely because the market remains open. If reserve has thinned, their access is formally equal but materially weaker. Borges and colleagues documented unequal accessibility across Porto Alegre [3]. A similar inequality can hide inside a single market street. The distance travelled may be short for everyone. The protection remaining at arrival may differ sharply. Geography should measure both dimensions of access."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A street market is a temporary territory with recurring rights. The same vendor returns to the same metres of asphalt each week. Neighbours expect the stall, and customers plan routes around it. Sato showed that this order rests on symbolic interaction and tacit rules [1]. Cooperation and competition operate together rather than cancelling out. A vendor may lend change to a rival at nine o'clock. The same pair may compete fiercely for the last shaded metre. Territory here is negotiated practice, not merely a line on a licence map.\n\nFood geography adds a second lens to that territorial account. Holloway and colleagues warned against dividing food provision into simple alternative and conventional boxes [4]. Their framework asks how production and consumption relations are organised. It also asks what meanings and power relations those arrangements carry. A fish stall is alternative in its face to face exchange. It is conventional in depending on wholesalers, ice factories and municipal permits. Neither label explains why one pitch melts ice faster. For that, the framework must descend to material conditions at the counter.\n\nAccess research supplies a third lens, focused on who can reach food. Street market density near home was associated with adolescent produce consumption in a large Brazilian metropolis [2]. Borges and colleagues later mapped unequal physical accessibility to farmers markets in Porto Alegre [3]. Walking, cycling, bus and car produced very different catchments there. Income and race were associated with those accessibility differences. Their city scale analysis complements the stall scale audit here. A resident may reach a market easily yet arrive after its ice reserve has thinned. Accessibility in space and protection over time must be read together.\n\nHygiene at Brazilian markets has its own ethnographic literature. Minnaert and Freitas studied meanings of cleanliness in a Salvador street market [5]. Vendors, consumers, cleaners and inspectors did not define clean identically. Cleanliness signified order, while dirt signified disorder in local categories. That insight matters for any temperature audit imposed from outside. A thermometer reading may persuade an inspector but not a vendor. Visible ice, orderly display and trusted routine persuade customers. Effective intervention must translate between technical and local evidence.\n\nFish quality science explains why the translation cannot stop at appearance. Duarte and colleagues describe fish as a very perishable food requiring careful storage [6]. Storage time, temperature and amount of ice strongly influence shelf life. Chilling slows deterioration without stopping it completely. Whole, gutted and filleted fish also behave differently in storage. A bright display can therefore coexist with a shrinking safety margin. Appearance reports the present surface, whereas ice reserve reports remaining protection.\n\nCold chain research generalises that point across perishable foods. Mercier and colleagues reviewed time and temperature management along food cold chains [7]. Temperature abuse occurs frequently at transport, retail display and domestic stages. Such abuse increases waste and endangers food safety. Their review identifies handling practices as a major weakness. A market stall is one handling stage among several. It should not bear blame for abuse that happened earlier. Neither should earlier care excuse a sunny display that wastes it.\n\nBrazilian retail studies show that formal settings are not automatically safe. Menezes and colleagues measured fresh native fish in Cuiaba supermarkets [8]. Sample temperatures ranged from 0.7 to 7.9 degrees Celsius. Some values reached inadequate storage levels despite supermarket infrastructure. Sensory, physicochemical and microbiological results did not always agree. That disagreement warns against single indicator judgements. Ice mass alone cannot certify a fish stall either. It is one auditable proxy within a wider inspection.\n\nMicrobiological evidence from Cuiaba reinforces the caution. Pastro and colleagues examined fish sold through supermarkets, fishmongers and street markets [9]. Molecular techniques detected bacterial genera of public health concern. Their samples came from farmed and wild caught fish. The study does not prove that every market fish is unsafe. It shows why temperature control deserves serious attention. It also shows why origin and handling history matter. Two fish on identical ice may carry different prior risks.\n\nShade is the geographical variable linking these literatures. Knight and colleagues reviewed urban greening and heat exposure systematically [10]. Air temperature under trees averaged 0.8 degrees Celsius cooler in their synthesis. Tree canopy shading significantly attenuated solar radiation during daytime. Those averages conceal variation by species, place and measurement method. They still support a basic physical expectation. A stall under a tree receives less direct radiant load. Less radiant load should mean slower ice melt, other things equal.\n\nInformal vending research explains why vendors cluster where they do. Peimani and Kamalipour mapped informal street vending in Tehran [11]. Pedestrian flows, public private interfaces and functional mix shaped vending locations. Visibility and passing trade pull vendors toward exposed corners. Those corners may be commercially prime and thermally harsh. The best selling pitch can thus be the worst cooling pitch. Allocation systems that reward footfall alone overlook that trade off. A fish vendor needs customers and cold in the same place.\n\nHealth and safety practices also affect vendor livelihoods directly. Sepadi and Hutton reviewed informal street food economies globally and in South Africa [12]. Most included studies linked hygiene compliance with better business performance. Customer trust, revenue and operational resilience improved alongside compliance. That finding reframes ice as an investment rather than a tax. A vendor who protects fish quality protects repeat trade. The difficulty is that sunny pitches raise the price of the same protection.\n\nTogether, these sources define the audit problem precisely. Territory allocates exposure before any fish is displayed. Food access brings customers to the market at different hours. Hygiene meanings shape whether interventions are accepted. Fish science sets the perishability stakes. Cold chain research follows temperature through handling stages. Shade research quantifies one protective mechanism. Vending research explains the pull of exposed corners. The composite model now joins those mechanisms in arithmetic.\n\nTerritoriality also has a temporal rhythm in weekly markets. The street is residential for six days and commercial for one. Vendors assemble territory before dawn and dismantle it after noon. Residents reclaim pavements, parking spaces and quiet in between. That rhythm makes pitch rights both strong and fragile. A vendor's claim depends on repeated presence and recognition. It rarely depends on owning the asphalt beneath the stall. Sato captured this negotiated order in that same metropolis [1]. Any rotation remedy must respect the rhythm that sustains recognition.\n\nProduct perishability should influence which trades receive shade. Raw fish, meat and dairy deteriorate faster than clothing. Leafy vegetables wilt visibly but pose different safety risks. Flowers lose value in heat without endangering buyers. A rational pitch map would rank trades by thermal sensitivity. It would then match sensitive trades to protected locations. Current allocation often follows seniority, lottery or fee categories. Those criteria may be legitimate for income fairness. They become incomplete when they ignore food safety physics.\n\nTrust connects the technical and social sides of the counter. Customers cannot measure bacterial growth by looking at fish. They read ice depth, smell, eye clarity and vendor reputation. Sepadi and Hutton found hygiene compliance linked with customer trust [12]. Visible ice is therefore both coolant and signal. When ice thins, signal and protection decline together. That coincidence makes noon reserve an unusually legible indicator. Vendors, inspectors and customers can all see it. Few cold chain measures are so publicly readable."
+    },
+    {
+      "title": "Approach",
+      "text": "The study is theoretical and uses a declared composite market. No real street, vendor, customer or fish was observed. Every quantity in the model is an invented assumption stated openly. Published references provide context for mechanisms and interpretation. They do not supply the melt rates or sales volumes. This design follows the audit purpose of the article. A transparent model lets readers replace inputs with local measurements later. It also prevents invented numbers from masquerading as field evidence.\n\nThe invented market occupies one residential street every Friday. Trading runs from 06:00 until 12:00, giving six hours. Three fish stalls stand along the same block. Stall A sits under a mature street tree plus canopy. Stall B stands mid block under canopy shade only. Stall C occupies a sunny gap between two taller buildings. Each stall has 2.4 square metres of display surface. Frontage, licence fee and opening hour are identical by construction.\n\nEach vendor starts with 60 kilograms of whole fresh fish. Each also starts with 40 kilograms of crushed ice. The initial ice to fish ratio is therefore 0.67. Fish arrives already chilled in the model assumptions. No earlier temperature abuse is included in the baseline. That exclusion isolates the effect of pitch exposure. It also limits the conclusion to display stage protection. A full cold chain audit would add transport and home storage.\n\nAssumed melt rates differ by pitch exposure. Stall A loses 2.0 kilograms of ice per hour. Stall B loses 3.5 kilograms per hour. Stall C loses 5.5 kilograms per hour. These rates are plausible teaching values, not measured constants. They bundle solar radiation, air temperature, wind and handling. Opening the display, adding fish and draining meltwater all contribute. Readers with local data should substitute observed rates. The audit structure survives such substitution unchanged.\n\nSales volumes also differ between the three stalls. Stall A sells 45 kilograms before noon. Stall B sells 40 kilograms during the same period. Stall C sells 35 kilograms, despite its visible corner. The sunny vendor discounts late fish in this scenario. Some customers nevertheless choose shaded stalls with brighter ice. Unsold fish therefore totals 15, 20 and 25 kilograms respectively. Those remainders are the stock still needing protection at noon.\n\nTwo audit thresholds judge the noon reserve. First, at least 10 kilograms of ice should remain. Second, remaining ice should reach 0.50 kilograms per kilogram of unsold fish. Both thresholds are declared audit rules for this model. They are not presented as legal standards or safety guarantees. Duarte and colleagues emphasise time, temperature and ice amount together [6]. Mercier and colleagues likewise treat temperature history as decisive [7]. The thresholds simply flag where reserve becomes thin. Flagging thin reserve prompts inspection, replenishment or discounting.\n\nHeat absorbed by melting ice provides a physical cross check. The latent heat of fusion used here is 334 kilojoules per kilogram. Multiplying melted mass by that constant gives absorbed energy. Dividing by 21,600 seconds gives average cooling power over six hours. This calculation does not measure fish temperature directly. It shows the thermal work performed by each ice stock. A larger melt total means the ice absorbed more heat. That heat would otherwise have warmed fish and display surfaces.\n\nThree remedies are tested for the sunny pitch. The first adds 10 kilograms of ice at dawn. The second fits shade cloth cutting melt by forty percent. The third rotates stalls B and C at 09:00. Each remedy is recalculated with the same sales remainder. Ice price is assumed at 2.50 reais per kilogram. Fish value is assumed at 40 reais per kilogram. Those prices are composite assumptions for comparing burdens. They are not quotations from any real market.\n\nA stress test then raises every melt rate by twenty percent. This represents a hotter Friday with stronger sun or wind. Sales volumes remain unchanged to isolate thermal sensitivity. The question is which stalls still pass both thresholds. Sensitivity analysis matters because allocation rules must survive hot days. A pitch that barely passes on a mild Friday is fragile. Minnaert and Freitas warn that local meanings shape compliance [5]. Remedies that vendors understand and accept are therefore favoured. Arithmetic ranks options, but social feasibility decides adoption. The procedure follows a clear protocol with stated selection criteria for pitches, a defined sample of three stalls, declared data sources, inclusion rules for remedies, exclusion of earlier transport abuse, and comparative analysis at each step of the method.\n\nAudit categories for shade require simple field definitions. Tree plus canopy means living shade overlaps the stall canopy. Canopy only means fabric shade without tree cover. Direct sun means sunlight reaches the display for most hours. Real pitches may move between categories as shadows travel. A field version should record shade hourly rather than once. The composite simplifies exposure into one rate per stall. That simplification isolates allocation effects for teaching purposes. It should not be mistaken for a microclimate model.\n\nUncertainty is handled through thresholds and stress testing. Exact melt rates will vary with weather and handling. The audit therefore asks whether reserve passes declared margins. It then tests a hotter Friday at twenty percent higher melt. Remedies are judged by margin, not by false precision. A remedy passing by 0.02 ratio units remains fragile. Rotation illustrates that fragility in the results. Shade cloth passes with a wider cushion. Decision makers should prefer cushions when forecasts are uncertain."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Baseline melt totals separate the three pitches immediately. Stall A melts 2.0 multiplied by six, giving 12 kilograms. Stall B melts 3.5 multiplied by six, giving 21 kilograms. Stall C melts 5.5 multiplied by six, giving 33 kilograms. The sunny stall therefore loses almost three times the shaded stall total. All three vendors bought the same 40 kilograms at dawn. Equal purchase produced unequal protection by noon. That single result challenges pitch equivalence.\n\nRemaining ice tells the operational story more clearly. Stall A retains 40 minus 12, which is 28 kilograms. Stall B retains 40 minus 21, which is 19 kilograms. Stall C retains 40 minus 33, which is 7 kilograms. Only the sunny stall falls below the 10 kilogram threshold. Its vendor ends trading with a thin white layer. Customers arriving late see fish resting almost on the tray. The display signal and the thermal reality finally agree.\n\nIce per kilogram of unsold fish sharpens the comparison. Stall A holds 28 kilograms over 15 kilograms of fish. That ratio equals 1.87 kilograms of ice per kilogram. Stall B holds 19 over 20, giving 0.95. Stall C holds 7 over 25, giving only 0.28. The sunny stall fails the 0.50 ratio threshold as well. It also carries the largest unsold stock into the afternoon. Exposure and slow sales compound each other in the model.\n\nReserve time after noon extends the audit beyond closing. At unchanged melt rates, stall A could last fourteen more hours. Stall B could last about 5.43 more hours. Stall C could last only about 1.27 more hours. Those figures assume no replenishment and constant conditions. Afternoon sun would probably shorten the sunny reserve further. Transport home or to storage consumes part of every reserve. The shaded vendor has slack for delays and traffic. The sunny vendor must move quickly or buy more ice.\n\nHeat absorption calculations confirm the physical scale involved. Melting 12 kilograms absorbs 4,008 kilojoules at stall A. Melting 21 kilograms absorbs 7,014 kilojoules at stall B. Melting 33 kilograms absorbs 11,022 kilojoules at stall C. Average cooling power equals roughly 186, 325 and 511 watts. The sunny ice stock performs the most thermal work. It does so because its pitch admits the most heat. Praising that vendor for buying equal ice misses the burden.\n\nMeltwater creates a second, visible geography around each stall. Thirty three kilograms of melted ice produce about 33 litres of water. Stall A produces roughly 12 litres during the same morning. Drainage, pavement slope and customer footing all feel that difference. Wet cardboard and slippery tiles gather near the sunny pitch. Neighbours may complain about smell and runoff after closing. Sato described market order as negotiated through everyday interaction [1]. Meltwater becomes one more object of negotiation between vendors and residents.\n\nThe hotter Friday stress test exposes fragility at the sunny pitch. Raising melt rates by twenty percent gives 2.4, 4.2 and 6.6 kilograms hourly. Six hour melt totals become 14.4, 25.2 and 39.6 kilograms. Remaining ice falls to 25.6, 14.8 and 0.4 kilograms. Stall C nearly exhausts its entire stock by noon. Stall B still passes both declared thresholds. Stall A remains comfortably protected under tree shade. Allocation that ignores forecast heat leaves one vendor exposed.\n\nExhaustion timing makes the stress result concrete. At 6.6 kilograms per hour, 40 kilograms last about 6.06 hours. Starting at 06:00, ice disappears near 12:04. That is minutes after the assumed closing time. Any delay in packing removes the final buffer. Fish then travels without melting ice protection. Mercier and colleagues identify handling and display as weak cold chain stages [7]. The model shows how a weak stage can be scheduled by pitch allocation. Weakness here is produced spatially before it appears microbiologically.\n\nBuying extra ice is the simplest remedy to calculate. Adding 10 kilograms raises the sunny stock to 50 kilograms. Baseline melt of 33 kilograms then leaves 17 kilograms. The noon ratio becomes 17 over 25, or 0.68. Both audit thresholds pass under baseline conditions. Extra ice costs 25 reais at the assumed price. Against unsold fish worth 1,000 reais, that cost looks small. The vendor must still carry, store and drain the extra mass.\n\nExtra ice performs less well on the hotter Friday. Melt of 39.6 kilograms from 50 leaves 10.4 kilograms. The ratio becomes 10.4 over 25, or about 0.42. The mass threshold passes while the ratio threshold fails. More ice helps, but exposure keeps consuming the margin. Weekly purchase also repeats the cost every market day. Over forty Fridays, extra ice costs 1,000 reais in the model. That equals the full value of one noon remainder. Durable shade begins to look economically attractive.\n\nShade cloth attacks the cause rather than the symptom. Cutting sunny melt by forty percent lowers the rate to 3.3 kilograms hourly. Six hours then melt 19.8 kilograms instead of 33. Remaining ice rises to 20.2 kilograms at noon. The ratio becomes 20.2 over 25, or about 0.81. Both thresholds pass with a comfortable margin. Knight and colleagues found canopy shading attenuates solar radiation significantly [10]. A cloth imitates part of that canopy function at stall scale.\n\nShade cloth also changes the stall as a social object. It may darken the display and reduce fish visibility. Customers judge freshness partly through colour and shine. Minnaert and Freitas showed cleanliness meanings are locally constructed [5]. A darker counter could read as disorder to some buyers. Vendors may therefore resist a technically sound intervention. Design should lift cloth high and keep the display bright. Pale fabric can diffuse light without hiding the fish.\n\nPitch rotation offers a third remedy with no purchase cost. Stalls B and C exchange places at 09:00 in this scenario. The sunny vendor spends three hours at 5.5 kilograms hourly. That first half melts 16.5 kilograms of ice. The second half at 3.5 kilograms hourly melts 10.5 kilograms. Total melt equals 27 kilograms, leaving 13 kilograms. The noon ratio becomes 13 over 25, or 0.52. Both thresholds pass, although the ratio margin is slim.\n\nRotation redistributes exposure instead of reducing total melt. Stall B moving into sun melts 10.5 plus 16.5 kilograms. Its total also equals 27 kilograms, leaving 13 kilograms. Against 20 kilograms unsold, its ratio is 0.65. Both vendors end with identical ice reserves. Equity improves while aggregate melt stays unchanged. Sato described cooperation and competition operating together in market routines [1]. Rotation formalises cooperation between direct competitors. That social demand may exceed the technical simplicity.\n\nCustomer routine is the main cost of rotation. Regulars walk to a remembered corner each Friday. Moving stalls at nine disrupts that mental map. Peimani and Kamalipour showed vending location follows flows and interfaces [11]. A pitch is valuable partly because customers expect it there. Rotation could reduce sales for both participating vendors. The model holds sales constant, which favours rotation unfairly. A real pilot should measure sales before and after exchange. Fairness in temperature must not destroy fairness in income.\n\nCombining remedies produces stronger protection than any single measure. Shade cloth plus five extra kilograms is one example. The sunny stock becomes 45 kilograms with melt of 19.8. Remaining ice reaches 25.2 kilograms at noon. The ratio rises to about 1.01 per kilogram unsold. Extra ice costs 12.50 reais each Friday in the model. Cloth purchase is spread across many market days. Combined protection also survives moderate forecast error. Redundancy matters when fish quality cannot be inspected by eye.\n\nPrice discounting is a weaker remedy than it first appears. Cutting price by fifteen percent may clear unsold fish faster. On 25 kilograms worth 1,000 reais, the discount sacrifices 150 reais. That sacrifice dwarfs the 25 reais extra ice cost. Discounting also transfers late fish to buyers quickly. Those buyers may lack refrigeration or long journeys home. Menezes and colleagues found inadequate temperatures even in supermarkets [8]. Moving fish faster does not repair earlier temperature abuse. Prevention at the pitch remains preferable to clearance.\n\nInspection should therefore record pitch exposure explicitly. A simple audit sheet can note shade type at opening. It can record ice mass at dawn and noon. It can estimate unsold fish mass at closing. Those three entries produce both threshold ratios. Inspectors need a scale, a notebook and agreed categories. Sepadi and Hutton linked hygiene compliance with business performance [12]. Framing the sheet as business protection may improve acceptance. Punitive framing would invite concealment and conflict.\n\nMunicipal allocation can use the same audit categories. Sunny pitches could receive fee discounts or shade structures. Fish and meat vendors could receive priority for shaded pitches. Produce vendors tolerate sun better than raw fish does. Matching product perishability to pitch exposure is rational planning. Borges and colleagues showed accessibility already varies by income and race [3]. Pitch policy should not add thermal inequality inside the market. Equity operates between neighbourhoods and within the market street.\n\nSeveral limitations bound every conclusion drawn here. Melt rates and sales volumes are invented teaching assumptions. Fish temperature was never modelled as a time series. Species, filleting, packaging and prior handling were held constant. Duarte and colleagues note those factors affect shelf life [6]. Pastro and colleagues show contamination routes beyond display temperature [9]. The audit therefore flags reserve thinness, not proven unsafe fish. Local measurement must replace composite inputs before regulation.\n\nThose limitations do not dissolve the geographical finding. Exposure differences of the assumed size overwhelm equal ice purchase. Shade, rotation and extra ice each repair the reserve differently. Their costs fall on vendors, customers and municipalities in different proportions. Choosing among them is a governance decision, not only engineering. Holloway and colleagues insisted food arrangements carry power relations [4]. Pitch allocation is one such arrangement, written in shade and ice. Reading it thermally makes hidden power measurable.\n\nHourly reserve trajectories reveal when intervention should occur. After three hours, stall A retains 34 kilograms of ice. Stall B retains 29.5 kilograms at the same moment. Stall C retains only 23.5 kilograms by nine o'clock. The sunny vendor already trails by 10.5 kilograms. Waiting until noon to discover the gap wastes the morning. A nine o'clock check could trigger ice purchase or rotation. Early signals are cheaper than late rescue. Market management should schedule checks before reserves become critical.\n\nSales timing interacts with melt timing in important ways. Morning customers buy fish while ice remains deep everywhere. Late customers encounter the thinnest reserve at sunny pitches. If late customers are poorer workers, inequality deepens further. Nogueira and colleagues linked market proximity with adolescent consumption [2]. Proximity alone cannot guarantee equal quality at purchase time. Opening hours and arrival hour shape what access really delivers. A market audit should therefore record who buys late. It should not assume all customers face identical conditions.\n\nIce supply logistics also deserve geographical attention. Vendors may buy ice from a depot before dawn. Carrying extra bags requires vehicle space and physical effort. Meltwater weight disappears, but dawn load remains real. Older vendors may struggle with heavier crates and bags. A remedy requiring more carrying is not equally easy for everyone. Municipal shade structures shift effort from bodies to infrastructure. That shift is a legitimate equity consideration. Infrastructure can protect vendors who cannot simply lift more.\n\nWater and drainage infrastructure complete the picture. Thirty three litres of meltwater need somewhere safe to go. Blocked drains spread water across customer walking space. Fish meltwater carries odour and organic residue. Residents experience that residue after stalls depart. Minnaert and Freitas showed cleanliness carries symbolic meanings [5]. A wet, smelling pavement reads as disorder to neighbours. Reducing melt through shade also reduces drainage burden. Thermal policy and street cleanliness policy reinforce each other.\n\nVendor knowledge should be recorded before redesigning allocation. Experienced fish sellers know seasonal sun angles by pitch. They know which wall radiates heat after eleven o'clock. They know where wind funnels between buildings. Such knowledge rarely appears in licence databases. Peimani and Kamalipour mapped vending through flows and interfaces [11]. A participatory shade map could add thermal knowledge similarly. Vendors marking hot pitches would improve audit categories. Participation also builds acceptance for later reallocation.\n\nA pilot intervention could test remedies without permanent disruption. One market could fit shade cloth to sunny fish pitches. Another could rotate two fish vendors at nine o'clock. Ice and fish masses would be weighed at dawn and noon. Sales, prices and customer counts would be recorded hourly. Fish temperature would be measured with calibrated probes. Duarte and colleagues stress time, temperature and ice together [6]. Pilot evidence would replace composite assumptions with local values. Only then should allocation rules change permanently."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Friday market returns its street to residents by Saturday. Crates disappear, canopies fold and traffic resumes its ordinary claim. What remains invisible is the thermal history of the fish. This audit made that history calculable through ice reserve. Three identical stalls began with equal fish and equal ice. Tree shade, canopy shade and direct sun produced unequal endings. The sunny pitch retained only seven kilograms of ice. Its ratio fell to 0.28 kilograms per kilogram unsold.\n\nThat result reframes pitch allocation as temperature allocation. A licence map showing equal frontage can hide unequal exposure. Sato showed market order rests on tacit negotiated rules [1]. Those rules should now include shade and melt explicitly. Vendors already know which corners punish ice fastest. Formal allocation can learn from that practical knowledge. Ignoring it forces one vendor to subsidise a sunny pitch. Customers then share the risk created by that subsidy.\n\nRemedies differ in cost, durability and social friction. Extra ice passes baseline thresholds for 25 reais weekly. Shade cloth cuts melt and leaves a stronger reserve. Rotation equalises exposure but disturbs customer routines. Combined shade and modest extra ice gives redundancy. Knight and colleagues support shade as meaningful heat protection [10]. Sepadi and Hutton link hygiene compliance with business performance [12]. Protection is therefore investment, not bureaucratic decoration.\n\nThe model remains a declared composite, not field evidence. Its melt rates, sales and prices were invented transparently. Local audits should weigh ice and fish at real stalls. They should record shade, weather, species and handling history. Duarte and colleagues emphasise time, temperature and ice together [6]. Mercier and colleagues follow abuse across cold chain stages [7]. Measured inputs can replace every assumption used here. The audit thresholds should then be debated with vendors.\n\nGeography contributes the decisive question to that debate. Who receives shade, and who receives sun? Nogueira and colleagues connected market proximity with healthier consumption [2]. Borges and colleagues mapped unequal access across a whole city [3]. This article adds inequality inside the market itself. A resident may reach the feira easily on foot. The fish bought there may still carry a thin reserve. Fair food access requires reachable markets and protected food. Pitch maps should therefore draw shade beside frontage.\n\nThe practical recommendation is modest and measurable. Record shade category beside every food pitch licence. Weigh ice at opening and closing during pilot audits. Match perishable trades to protected pitches where possible. Offer shade cloth before demanding heavier ice purchases. Treat rotation as a negotiated option, not an imposed shuffle. Review reserves after hot Fridays rather than average ones. Each step respects vendor knowledge and customer routine. Each step also makes thermal inequality visible enough to govern.\n\nEqual ice did not produce equal cold in this model. Equal frontage did not produce equal protection either. The difference came from location within one ordinary street. That is precisely why the problem belongs to geography. Shade is distributed by trees, buildings and allocation rules. Ice melt converts that distribution into food safety margins. A fair market should distribute shade with the same care as space. Its pitch map should show cold as clearly as commerce.\n\nFuture audits should also follow fish beyond the stall. A buyer carrying fish across a hot bus journey continues the chain. Home refrigeration quality then decides the final margin. Mercier and colleagues trace abuse through domestic storage as well [7]. Market shade cannot compensate for every later weakness. It can still prevent the first avoidable loss of reserve. Protecting the earliest public stage is a municipal responsibility. Later stages belong partly to households and retailers. Clear stage boundaries help assign duties without blaming vendors unfairly.\n\nThe composite numbers will change when real markets are measured. Melt rates may prove lower under humid, still air. They may prove higher during dry, windy heat. Sales may reward the sunny corner more than assumed here. None of those findings would erase the allocation question. They would calibrate how much shade or ice each pitch needs. Calibration is exactly what a transparent audit enables. Geography supplies the spatial frame, and measurement supplies local values. Together they can make Friday markets fairer and colder. That colder fairness is the contribution claimed by this audit."
+    }
+  ],
+  "slug": "friday-street-market-fish-stall-ice-melt-cold-chain-temperature-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite baseline: identical fish stalls under tree shade, canopy shade and direct sun for six Friday trading hours.",
+      "rows": [
+        [
+          "Stall",
+          "Exposure",
+          "Melt kg per hour",
+          "Melted kg",
+          "Ice left kg",
+          "Unsold fish kg",
+          "Ice per fish kg"
+        ],
+        [
+          "A",
+          "Tree plus canopy",
+          "2.0",
+          "12",
+          "28",
+          "15",
+          "1.87"
+        ],
+        [
+          "B",
+          "Canopy only",
+          "3.5",
+          "21",
+          "19",
+          "20",
+          "0.95"
+        ],
+        [
+          "C",
+          "Direct sun",
+          "5.5",
+          "33",
+          "7",
+          "25",
+          "0.28"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; pitches, melt rates, sales and prices are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite stress test and remedies for the sunny pitch, judged against 10 kilograms and 0.50 ratio thresholds.",
+      "rows": [
+        [
+          "Scenario",
+          "Melted kg",
+          "Ice left kg",
+          "Ice per fish kg",
+          "Threshold result"
+        ],
+        [
+          "Sunny baseline",
+          "33",
+          "7",
+          "0.28",
+          "Fails both"
+        ],
+        [
+          "Hotter Friday plus 20 percent",
+          "39.6",
+          "0.4",
+          "0.02",
+          "Fails both"
+        ],
+        [
+          "Extra 10 kg ice",
+          "33",
+          "17",
+          "0.68",
+          "Passes both"
+        ],
+        [
+          "Shade cloth minus 40 percent melt",
+          "19.8",
+          "20.2",
+          "0.81",
+          "Passes both"
+        ],
+        [
+          "Rotation with stall B at 09:00",
+          "27",
+          "13",
+          "0.52",
+          "Passes both"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; hotter melt, extra ice, shade cloth and rotation values are stated assumptions."
+    }
+  ],
+  "title": "Equal Ice, Unequal Cold: Pitch Shade and the Fish Stall Reserve at a Friday Street Market"
+}
