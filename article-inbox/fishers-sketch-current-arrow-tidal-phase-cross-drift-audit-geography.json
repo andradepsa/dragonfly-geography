@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this theoretical study is to audit a current arrow drawn without a tidal phase. The method builds a declared composite rock passage and tests one sketch reading against six tidal moments. The invented passage is 600 metres long, with a 45 metre safe half corridor. The boat travels at 2.5 metres per second through the water. The maximum cross current is 0.75 metres per second. Results show that uncorrected lateral drift reaches 87.2 metres one hour after slack water. It reaches 180.0 metres at maximum current. Applying the maximum correction at slack water creates a 180.0 metre error toward the opposite side. Applying it during the opposite tide creates a 360.0 metre error. The usable tolerance is only 33 metres after boat beam and position uncertainty. That tolerance corresponds to a current error of 0.1375 metres per second. The conclusion is that a current arrow needs direction, speed, tidal phase and expiry. Without those four labels, local knowledge can be accurate at one hour and dangerous at another.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the passage, boat, rocks and currents are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Cross current u = 0.75 x sin(2 pi x hours after slack / 12.42) metres per second",
+    "Crossing time heading straight = 600 / 2.5 = 240 seconds",
+    "Uncorrected drift at 1 hour = 0.363 x 240 = 87.2 metres",
+    "Uncorrected drift at maximum current = 0.75 x 240 = 180.0 metres",
+    "Crab angle at maximum current = arcsin(0.75 / 2.5) = 17.5 degrees",
+    "Usable tolerance = 45 - 2 - 10 = 33 metres",
+    "Permitted current error = 33 / 240 = 0.1375 metres per second",
+    "Residual at maximum flood = (-0.75 - 0.75) x 240 = -360.0 metres"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "fishers sketch map",
+    "tidal current phase",
+    "cross-track drift",
+    "participatory mapping",
+    "nautical chart",
+    "local ecological knowledge"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:16:52Z",
+  "references": [
+    {
+      "authors": "Leopold, M., Guillemot, N., Rocklin, D. and Chen, C.",
+      "database": "oxford academic",
+      "source": "ICES Journal of Marine Science",
+      "source_site": "https://doi.org/10.1093/icesjms/fst204",
+      "title": "A framework for mapping small-scale coastal fisheries using fishers' knowledge",
+      "url": "https://doi.org/10.1093/icesjms/fst204",
+      "year": 2014
+    },
+    {
+      "authors": "Schafer, A. G. and Reis, E. G.",
+      "database": "elsevier",
+      "source": "Marine Policy",
+      "source_site": "https://doi.org/10.1016/j.marpol.2007.06.001",
+      "title": "Artisanal fishing areas and traditional ecological knowledge: the case study of the artisanal fisheries of the Patos Lagoon estuary (Brazil)",
+      "url": "https://doi.org/10.1016/j.marpol.2007.06.001",
+      "year": 2008
+    },
+    {
+      "authors": "Paul, S. A. L., Wilson, A. M. W., Cachimo, R. and Riddell, M. A.",
+      "database": "elsevier",
+      "source": "Ocean and Coastal Management",
+      "source_site": "https://doi.org/10.1016/j.ocecoaman.2016.09.018",
+      "title": "Piloting participatory smartphone mapping of intertidal fishing grounds and resources in northern Mozambique: opportunities and future directions",
+      "url": "https://doi.org/10.1016/j.ocecoaman.2016.09.018",
+      "year": 2016
+    },
+    {
+      "authors": "Borges, R., Eyzaguirre, I. A. L., Sa Leitao Barboza, R., Boos, K., Glaser, M. and Lopes, P. F. M.",
+      "database": "frontiers",
+      "source": "Frontiers in Marine Science",
+      "source_site": "https://doi.org/10.3389/fmars.2021.760535",
+      "title": "Combining knowledge systems helps understand the spatial dynamics of data-limited small-scale fisheries systems in Brazil: a methods analysis",
+      "url": "https://doi.org/10.3389/fmars.2021.760535",
+      "year": 2021
+    },
+    {
+      "authors": "Matte, P., Secretan, Y. and Morin, J.",
+      "database": "wiley",
+      "source": "Journal of Geophysical Research: Oceans",
+      "source_site": "https://doi.org/10.1002/2014JC009791",
+      "title": "Temporal and spatial variability of tidal-fluvial dynamics in the St. Lawrence fluvial estuary: an application of nonstationary tidal harmonic analysis",
+      "url": "https://doi.org/10.1002/2014JC009791",
+      "year": 2014
+    },
+    {
+      "authors": "Ferreira, I. O., Oliveira, J. C., Santos, A. P., Silva, A. A. and Medeiros, N. G.",
+      "database": "scielo",
+      "source": "Bulletin of Geodetic Sciences",
+      "source_site": "https://doi.org/10.1590/s1982-21702021000200012",
+      "title": "Point to point: an alternative method for extracting homologous points in bathymetric data collected with a multibeam system",
+      "url": "https://doi.org/10.1590/s1982-21702021000200012",
+      "year": 2021
+    },
+    {
+      "authors": "Pineiro-Corbeira, C., Barrientos, S., Barreiro, R., Aswani, S., Pascual-Fernandez, J. J. and De la Cruz-Modino, R.",
+      "database": "springer",
+      "source": "Human-Nature Interactions",
+      "source_site": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "title": "Can local knowledge of small-scale fishers be used to monitor and assess changes in marine ecosystems in a European context?",
+      "url": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "year": 2022
+    },
+    {
+      "authors": "Alexopoulos, K., Grandjean, T. J., Miliou, A., Tsimpidis, T. and McQuatters-Gollop, A.",
+      "database": "elsevier",
+      "source": "Ocean and Coastal Management",
+      "source_site": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "title": "Is sparse local ecological knowledge accurate enough for policy? A seagrass mapping case study from five Greek islands in the Eastern Aegean Sea",
+      "url": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "year": 2025
+    },
+    {
+      "authors": "Reis-Filho, J. A., Hatje, V. and Barros, F.",
+      "database": "elsevier",
+      "source": "One Earth",
+      "source_site": "https://doi.org/10.1016/j.oneear.2024.07.014",
+      "title": "Navigating blue justice: policy gaps and conflicts in coastal development from small-scale fisher perspectives",
+      "url": "https://doi.org/10.1016/j.oneear.2024.07.014",
+      "year": 2024
+    },
+    {
+      "authors": "Silvano, R. A. M. and Hallwass, G.",
+      "database": "mdpi",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su12114487",
+      "title": "Participatory research with fishers to improve knowledge on small-scale fisheries in tropical rivers",
+      "url": "https://doi.org/10.3390/su12114487",
+      "year": 2020
+    },
+    {
+      "authors": "de Araujo, S. C. et al.",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciencias",
+      "source_site": "https://doi.org/10.1590/0001-3765202320201111",
+      "title": "Local ecological knowledge of fishers from southern and southeastern Brazil about the franciscana dolphin Pontoporia blainvillei: strategies for conservation",
+      "url": "https://doi.org/10.1590/0001-3765202320201111",
+      "year": 2023
+    },
+    {
+      "authors": "Mesquita, E. M. C. and Isaac-Nahum, V. J.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Biology",
+      "source_site": "https://doi.org/10.1590/1519-6984.01314BM",
+      "title": "Traditional knowledge and artisanal fishing technology on the Xingu River in Para, Brazil",
+      "url": "https://doi.org/10.1590/1519-6984.01314BM",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hand drawn sketch can carry knowledge that an official chart misses. Fishers mark a rock that appears only at low water. They draw a channel between two dark stones. They add an arrow for the current that pushes a boat sideways. Each mark may come from years of crossings. Each mark may also hide the hour when it was learned. That hidden hour is the problem examined here.\n\nParticipatory mapping research shows why such knowledge deserves serious treatment. Fishers can locate grounds, routes, habitats and seasonal changes with useful precision [1]. Brazilian studies also show named fishing areas organized by depth and use [2]. Smartphone mapping can turn local observations into shared spatial records [3]. None of those findings makes every sketch mark timeless. A rock stays in place while the tide changes. A current arrow does not.\n\nThe distinction sounds obvious after it is stated. It is easy to lose during transcription. A person copies the rock as a point. The person copies the channel as a line. The person copies the arrow as another line. All three marks then look equally permanent on the page. The copied arrow has lost its clock. It may describe slack water, maximum ebb, or the first push of flood.\n\nAn official nautical chart has its own limits of scale and survey date. A small rock may fall below the charting threshold. A narrow local passage may vanish during generalisation. Local knowledge can therefore add real safety information. The added value depends on preserving conditions, not only positions. Direction without phase is an incomplete measurement. Speed without phase is also incomplete. Even a correct maximum speed can mislead at the wrong hour.\n\nThis article audits that specific failure mode. It does not test real fishers or a real coast. It uses a declared composite passage with invented dimensions. Every input is stated before the calculations begin. Every result can be checked with arithmetic alone. The aim is to measure how quickly a missing phase becomes a spatial error.\n\nThe composite boat crosses 600 metres between rocks. Its speed through the water is 2.5 metres per second. That speed equals about 4.86 knots. The safe corridor extends 45 metres from the centreline. The maximum cross current is 0.75 metres per second. That current equals about 1.46 knots. The tidal period is 12.42 hours. These values are plausible teaching assumptions, not field observations.\n\nThree readings of the same arrow are compared. In the first reading, the skipper ignores the current. In the second, the skipper applies the maximum correction at every hour. In the third, the correction follows the tidal phase. The first reading fails when drift exceeds the corridor. The second fails through overcorrection near slack water. Only the third keeps the residual inside the stated tolerance.\n\nThe audit also separates corridor width from usable tolerance. A boat has width, so its centre cannot use the whole corridor. Position uncertainty consumes another part of the margin. The invented half beam is 2 metres. The invented position uncertainty is 10 metres. The remaining tolerance is therefore 33 metres. That smaller number governs the safety judgement.\n\nThe central claim is narrow and practical. A current arrow should carry four labels. It needs direction, speed, tidal phase and expiry. Direction tells the skipper where the water pushes. Speed tells how strong the push may become. Phase tells when that statement applies. Expiry tells when the statement must be checked again. A sketch with those labels remains local knowledge. It also becomes an auditable geographic record.\n\nA sketch is often read by someone other than its maker. A son may inherit a father's notebook. A new crew member may photograph a harbour wall drawing. A teacher may copy a local map for a class. A researcher may digitise the marks into a geographic system [1]. Each transfer strips away gestures, stories and warnings. The arrow survives because it is easy to copy. The spoken phrase about the tide may not survive. That asymmetry is a cartographic risk.\n\nThe risk grows when the sketch enters a phone screen. Digital capture can preserve location with impressive precision [3]. The screen then lends the arrow a false air of completeness. Zooming in does not reveal the missing hour. A crisp line can still carry a vague meaning. Cartographic language includes scale, symbol, legend and time. Removing one element changes the sentence the map is speaking.\n\nThis audit therefore asks a reader centred question. What does a competent later reader reasonably infer from the arrow? The reader sees direction and perhaps a speed note. The reader does not see phase, season or expiry. Reasonable inference then becomes permanent current. The model measures the cost of that inference. It assigns no blame to the original observer."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Local ecological knowledge is spatial, temporal and practical at once. Fishers learn places through repeated work under changing conditions. Their knowledge can include season, tide, wind, depth and gear behaviour. Mapping that knowledge therefore requires more than placing points. The conditions attached to each observation must travel with it. Frameworks for mapping small scale fisheries make this point clearly [1]. They combine interviews, geographic systems and careful extrapolation.\n\nBrazilian evidence gives the same warning in another form. In the Patos Lagoon estuary, fishers named 124 fishing areas. Those areas were identified through depth, transparency, anchors and traditional use [2]. A name alone did not exhaust the knowledge. The name pointed to a bundle of conditions. Removing the conditions would weaken the record. The same logic applies to a current arrow.\n\nDigital tools do not remove the problem automatically. Participatory smartphone mapping helped women fishers record intertidal grounds in Mozambique [3]. The tool improved location capture and community control. Yet a digital arrow can still lack a tidal timestamp. Better coordinates do not repair a missing phase. Precision in one dimension can hide vagueness in another.\n\nCombining knowledge systems works best when differences remain visible. Borges and colleagues compared participatory mapping with tracked routes in Brazil [4]. Tracked routes helped overcome limited geographic precision in interviews. Interviews supplied meanings that tracks alone could not show. The lesson is complementarity, not replacement. A sketch, a track and a chart answer different questions.\n\nTidal motion adds a predictable clock to the passage. Harmonic analysis represents tides through constituents with amplitudes and phases [5]. A semidiurnal tide repeats roughly twice each day. The dominant period used here is 12.42 hours. Current speed rises from slack water toward a maximum. It then falls, reverses, and rises in the opposite direction. A single arrow cannot describe that whole cycle.\n\nThe sine curve is a deliberate simplification. Real estuary currents respond to river flow and wind. Shallow water can distort the curve and shift slack timing. Channels can also rotate the current direction. Those complications strengthen the audit rather than weaken it. If a simple sine already breaks the corridor, a messier tide needs labels even more. The model is a lower bound on confusion, not a forecast.\n\nBathymetry has a parallel problem of time and uncertainty. A nautical chart is the final product of a hydrographic survey. Its accuracy depends on the quality of collected depth data [6]. Rocks near a passage also change their danger with tide height. A rock under two metres of water differs from an exposed rock. Position, depth and hour must therefore be read together.\n\nEuropean cases likewise show fishers identifying coastal landscapes and change [7]. Their knowledge can complement scientific assessment for management. Local knowledge can still outperform coarse official products. Fishers in Greece mapped seagrass beds with high average accuracy [8]. Their maps also beat the government map in that comparison. That result warns against dismissing sketch knowledge. It does not prove that every copied mark is complete. Accuracy for a habitat boundary differs from accuracy for a moving current. The object being mapped decides which metadata matter.\n\nParticipatory mapping also carries questions of power and consent. Coastal development can erase small scale fisher territories from official plans [9]. A sketch may be evidence in a dispute over access. Publishing exact fishing spots can expose livelihoods to competitors. Safety labels should therefore be added without forcing public disclosure. A community can keep the detailed sketch and share a safer summary. Geographic quality includes who controls the record.\n\nResearch with Amazonian fishers shows the breadth of local observation. Interviews, monitoring and mapping revealed species, habitats and seasonal patterns [10]. Such knowledge is rarely a single static layer. It is a calendar joined to a map. A current arrow belongs to that calendar. Copying only the arrow cuts the calendar away.\n\nBrazilian fishers also identify animals and places through long experience. Studies of dolphin knowledge show variation by region and exposure [11]. Traditional fishing technology on the Xingu reflects river conditions and generations of practice [12]. These examples support respect for local expertise. They also show that expertise is situated. Situated knowledge needs its situation recorded.\n\nThe theoretical distinction is between a feature and a state. A rock is mainly a feature with a fixed position. A current is a state that changes through the tidal cycle. A channel is a feature whose usability depends on state. Sketch transcription often treats all three as features. That category error creates the danger measured below. The remedy is not less local knowledge. The remedy is fuller labelling of local knowledge.\n\nCartographic symbols usually encode stable classes. A blue line means a river, not today's discharge. A contour means elevation, not this morning's temperature. Readers learn to treat symbols as durable categories. A current arrow breaks that habit. It looks like a river line, but behaves like a weather report. Its meaning expires within hours. Symbol design must signal that expiry clearly.\n\nScale creates a second layer of misunderstanding. At harbour scale, a 45 metre half corridor is visible. At regional scale, the whole passage may be one pixel. Generalisation can erase the rocks and keep the arrow. The surviving arrow then floats without its hazard context. Conversely, a chart may keep depth contours and erase local names. Each product preserves a different part of reality [6].\n\nHarmonic tide theory explains why phase labels work. Constituents combine to predict height and current through time [5]. A label tied to slack water can be reused each cycle. A label tied only to clock time cannot. Tomorrow's slack arrives later than today's. Fishers often think in tide time rather than clock time. Recording that native time frame is more faithful. It also makes the sketch usable by strangers.\n\nKnowledge integration needs explicit translation rules. Participatory maps and tracked routes can correct each other [4]. European fisher knowledge can complement formal marine assessment [7]. Translation should state what each source cannot show. A track shows where one boat went on one day. A sketch may show where boats should not go. Negative knowledge is especially easy to lose. The rocks matter because they forbid water, not because they attract effort.\n\nPower shapes which translation is believed. Official plans can overlook small scale fisher territories [9]. A labelled sketch can become evidence for access and safety. An unlabelled sketch is easier for officials to dismiss. Better metadata therefore serves justice as well as navigation. It helps local knowledge enter decisions without surrendering control. The community should still decide what is shared."
+    },
+    {
+      "title": "Approach",
+      "text": "The study is theoretical and uses a declared composite model. No real fisher, boat, rock or coastline was studied. No interview or field measurement was performed. The passage, corridor and current are invented teaching values. They are chosen to make the arithmetic transparent. They are not presented as observations from Brazil or elsewhere.\n\nThe passage runs straight for 600 metres. Rocks bound both sides of the safe water. The centreline is the intended ground track. The safe half corridor is 45 metres. A boat centre beyond that line is counted outside. The boat half beam is 2 metres. Position uncertainty is 10 metres in either direction. Usable tolerance is therefore 33 metres.\n\nBoat speed through the water is 2.5 metres per second. The current acts exactly across the track. This cross current is the lateral component only. Any along track component is set to zero. Wind, waves, steering error and engine variation are excluded. Those exclusions isolate the missing phase effect. They also mean the model cannot certify a real crossing.\n\nMaximum cross current is 0.75 metres per second. Tidal period is 12.42 hours. Slack water occurs at time zero. Positive current pushes the boat toward the eastern rocks. Negative current pushes it toward the western rocks. Current follows a sine curve through the cycle. The crossing lasts about four minutes. Current change during those minutes is small.\n\nThe largest change during one crossing is about 0.025 metres per second. That value comes from the slope of the sine curve. It is much smaller than the phase errors tested later. Treating current as constant during a crossing is therefore reasonable here. The approximation is stated rather than hidden. A longer passage would need integration over time.\n\nUncorrected drift equals cross current multiplied by crossing time. Heading straight along the track gives a 240 second crossing. That time is 600 divided by 2.5. Drift at maximum current is 180 metres. The calculation is simple enough for a classroom audit. Simplicity is a virtue because the error appears without software.\n\nCorrect crabbing changes the heading into the current. The boat points partly upstream while moving along the track. Crab angle is the arcsine of current divided by boat speed. Along track ground speed falls slightly as crab angle grows. Crossing time therefore rises from 240.0 to 251.6 seconds. The aiming offset grows to 188.7 metres at maximum current. Table 1 reports those values by tidal phase.\n\nThe flawed sketch reading applies maximum correction always. It assumes a cross current of 0.75 metres per second. Residual error equals actual current minus assumed current. That difference is multiplied by 240 seconds. Positive residual means remaining push toward the east. Negative residual means overcorrection toward the west. Table 2 reports six phase cases for that reading.\n\nA residual is judged against 33 metres of usable tolerance. It is also compared with the full 45 metre half corridor. The stricter value includes beam and position uncertainty. Passing the corridor test alone is not enough. A centreline error of 40 metres would leave almost no margin. The audit therefore treats 33 metres as the pass line.\n\nSensitivity checks vary the meaning of the arrow. One check asks when uncorrected drift first exceeds tolerance. Another asks how long the safe slack window lasts. A third asks what current error the tolerance permits. These checks convert a story about an arrow into thresholds. Thresholds can be printed beside a sketch. They can also be taught during chart reading lessons.\n\nThe approach follows the spirit of participatory mapping research [1][4]. It respects the observation while testing its transcription. The target is the copied symbol, not the fisher who drew it. A fisher may know the hour from context and habit. A later reader may not share that context. The audit measures what happens when context is lost.\n\nThree sensitivity families extend the main comparison. The first varies boat speed through the water. Speeds of 1.5, 2.0, 2.5 and 3.5 metres per second are tested. Crossing times are 400.0, 300.0, 240.0 and 171.4 seconds. Maximum uncorrected drift is 300.0, 225.0, 180.0 and 128.6 metres. Crab angles are 30.0, 22.0, 17.5 and 12.4 degrees. Even the fastest case exceeds tolerance by 95.6 metres.\n\nThe second family varies corridor width. Half corridors of 30, 45, 60 and 90 metres are tested. After beam and uncertainty, tolerances are 18, 33, 48 and 78 metres. Permitted current errors are 0.075, 0.1375, 0.200 and 0.325 metres per second. A 90 metre half corridor still fails at maximum drift. Width delays failure, but phase knowledge prevents it. Geometry and timing must be audited together.\n\nThe third family varies current direction and background flow. If the current sits 30 degrees off the cross track axis, its lateral part is 0.650 metres per second. Drift falls only to 155.9 metres. At 45 degrees, lateral drift is still 127.3 metres. A river flow offset of 0.10 metres per second adds 24.0 metres. That offset alone consumes most of the tolerance. Direction labels therefore matter beside phase labels.\n\nA validation protocol is also specified for real sketches. First, photograph the sketch with its legend and date. Second, ask the maker which tidal moment each arrow describes. Third, record slack reference, direction, speed class and season. Fourth, compare one crossing track with the predicted drift [4]. Fifth, mark disagreements instead of silently correcting them. Sixth, set a review date after storms or works. This protocol preserves authorship while adding auditability."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the speed of failure after slack water. At slack water, cross current is zero. Uncorrected drift is also zero. Half an hour later, current reaches 0.188 metres per second. Drift reaches 45.0 metres in one crossing. That already equals the full safe half corridor. It exceeds the 33 metre usable tolerance. The safe moment is therefore brief.\n\nOne hour after slack water, current reaches 0.363 metres per second. Uncorrected drift reaches 87.2 metres. That is almost twice the half corridor. It is 2.64 times the usable tolerance. A skipper who treats the arrow as decoration is outside the passage. The rocks do not need extreme current to become a problem. Ordinary tidal growth is enough.\n\nTwo hours after slack water, current reaches 0.636 metres per second. Drift reaches 152.6 metres. At maximum current, drift reaches 180.0 metres. That error is four times the half corridor. It is 5.45 times the usable tolerance. The passage geometry has been overwhelmed by time. A correct rock position cannot compensate for a missing clock.\n\nCorrect phase knowledge repairs the crossing. At one hour, the crab angle is 8.4 degrees. At two hours, it is 14.7 degrees. At maximum current, it is 17.5 degrees. Those headings point the bow into the push. The ground track can then stay near the centreline. Local knowledge becomes safe when its phase is known. The arrow was not wrong; it was incomplete.\n\nThe second result concerns overcorrection. Suppose the sketch arrow records maximum ebb. A later reader applies that correction at slack water. Actual current is zero, but assumed current is 0.75. Residual error is minus 180.0 metres. The boat is pushed by its own correction toward the western rocks. Good information at the wrong hour becomes a hazard. This is the audit's sharpest finding.\n\nOne hour after slack water, overcorrection remains large. Actual current is 0.363 metres per second. Assumed current is still 0.75. Residual error is minus 92.8 metres. That exceeds tolerance by 59.8 metres. Two hours after slack water, residual error is minus 27.4 metres. That case passes the 33 metre tolerance. It passes only because actual current approaches the assumed maximum.\n\nAt maximum current, residual error is zero. The sketch reading finally matches the water. That match is temporary and phase specific. During the opposite tide, the sign reverses. One hour into flood, actual current is minus 0.363. Residual error becomes minus 267.2 metres. At maximum flood, residual error reaches minus 360.0 metres. A permanent arrow fails most severely after reversal.\n\nThese numbers expose a transcription trap. The copied arrow looks calm and authoritative. Its line weight does not change with the tide. Its colour does not fade after slack water. A reader can easily treat it as a property of place. In reality, it is a sample from a cycle. Geographic symbols need temporal grammar as well as spatial grammar.\n\nThe tolerance calculation shows how little error is allowed. Usable tolerance is 33 metres over 240 seconds. Permitted current error is 0.1375 metres per second. That is only 18.3 percent of maximum current. A phase error near slack water grows quickly. The current reaches that tolerance about 0.36 hours after slack. That is roughly 22 minutes. The full safe slack window is about 0.73 hours.\n\nThat window is narrower than many informal routines. A crew may launch, load gear and clear a harbour mouth. Those tasks can consume the safe interval. A sketch that says merely strong current gives no launch deadline. A label saying valid near slack water changes behaviour. It turns the arrow into a timetable. Timetables are geographic information too.\n\nSpeed offers only partial protection. A faster boat spends less time in the current. Drift falls in proportion to crossing time. Crab angle also falls as boat speed rises. Yet higher speed reduces reaction time near rocks. It can increase wake, fuel use and grounding damage. The audit therefore does not recommend speed as the remedy. Phase labelling is cheaper and safer.\n\nA wider corridor would also change the verdict. Open water forgives larger residual errors. A narrow rock passage does not. That is why local sketches matter most in confined places. It is also why their labels must be exact there. The same arrow can be harmless offshore and dangerous inshore. Context decides the required precision.\n\nThe findings align with participatory mapping literature. Fishers' knowledge can be precise when elicited with suitable supports [1]. Tracked routes can add geographic precision to interview maps [4]. Digital capture can help communities record grounds themselves [3]. Each method still needs metadata about time and condition. A timestamp is not bureaucratic decoration. It is part of the measurement.\n\nOfficial charts should not be treated as the automatic winner. Their surveys may be old or generalised for larger vessels. Bathymetric accuracy depends on survey quality and coverage [6]. A local rock may be absent from the chart. A local current may be absent as well. The safest record combines chart, sketch and tide table. Each source covers a weakness in the others.\n\nA practical sketch label can stay short. It can read ebb 0.75 maximum, slack plus three hours. It can add reverse on flood and check after storms. It can name the landmark used for alignment. It can state the boat speed assumed for crabbing. Five short phrases preserve the fisher's meaning. They also warn the next reader.\n\nExpiry matters because coasts change. Storms move sand and sometimes shift channels. Dredging, piracy of markers and new works alter passages. A rock is stable, but the safe line beside it may move. An expiry date prompts a fresh crossing or survey. It prevents an old sketch from becoming false authority. Local knowledge stays alive through revision.\n\nConsent and control remain essential. Exact fishing grounds can be livelihood secrets. Participatory mapping can support rights, but disclosure can also harm [9]. A safety label does not require publishing every spot. Communities can share hazard summaries without surrendering full knowledge. Geographic ethics and navigational safety can advance together. The audit's label proposal respects that boundary.\n\nTeaching use is another implication. Students often read maps as pictures of fixed things. This passage shows a map as a timed instruction. They can compute drift, crab angle and tolerance themselves. They can then redesign the arrow label. The exercise joins cartographic language with tidal reasoning. That matches the BNCC emphasis on cartographic and digital languages. It also honours knowledge held outside official institutions.\n\nThe model has clear limits. Current direction is fixed across the track. Real currents can rotate near headlands and channels. River discharge can strengthen ebb and weaken flood. Wind can add a surface drift. Boat handling can add steering error. None of those limits rescues a phaseless arrow. Each one adds another reason to record conditions.\n\nA final sensitivity check concerns position uncertainty. If uncertainty rose from 10 to 20 metres, tolerance would fall to 23 metres. Permitted current error would fall to 0.0958 metres per second. The slack window would shrink further. Better positioning therefore buys time, but not unlimited time. Even perfect positioning leaves beam and corridor limits. The clock remains unavoidable.\n\nBoat speed sensitivity confirms that power is not a substitute for phase. At 1.5 metres per second, maximum drift reaches 300.0 metres. At 3.5 metres per second, it still reaches 128.6 metres. The faster boat cuts drift by more than half. It remains almost four times outside tolerance. It also arrives at the rocks with less decision time. A skipper cannot outrun a wrong tidal assumption in confined water.\n\nCorridor width sensitivity gives a similar lesson. Doubling the half corridor from 45 to 90 metres raises tolerance to 78 metres. Maximum drift of 180.0 metres still exceeds that tolerance. One hour drift of 87.2 metres also exceeds it. Only the first half hour becomes comfortably safe. Wider water buys minutes, not immunity. The arrow still needs its hour.\n\nDirection error is less forgiving than intuition suggests. A current 30 degrees away from pure cross flow still produces 155.9 metres of drift. The cosine factor reduces the push by only 13.4 percent. A sketch arrow drawn roughly east may hide that angle. Rough direction is acceptable only with a phase and tolerance check. Precision requirements should follow the corridor, not drawing habit.\n\nBackground river flow can break an otherwise correct label. An added 0.10 metres per second produces 24.0 metres of extra drift. Combined with 10 metres of position uncertainty, the margin nearly vanishes. Wet season labels may therefore differ from dry season labels. Fishers often know that distinction from practice [10]. Transcription should ask about season explicitly. One arrow per season may be clearer than one averaged arrow.\n\nPhase error near slack water deserves special attention. Thirty minutes after slack, current already reaches 0.188 metres per second. Uncorrected drift equals the full half corridor. A crew that leaves half an hour late has lost the safe window. Near maximum current, the same thirty minute error changes current less dramatically. Timing discipline matters most when the water looks calm. Calm appearance can hide rapid tidal acceleration.\n\nDigitisation should store the arrow as a timed observation. Minimum fields are direction, speed, phase reference and review date. Useful fields include season, wind condition and boat speed class. The maker or community should remain the named source. Consent status should travel with the record [9]. A geographic database can enforce those fields. Paper sketches can carry them in a legend box.\n\nValidation should compare prediction with a tracked crossing. A GPS track shows the ground path actually travelled [4]. Heading, speed and tide time explain how that path arose. Repeating the crossing at another phase tests the sine assumption. Disagreement may reveal river flow or a rotated current. The sketch then improves through use, as local knowledge normally does. Audit becomes a learning loop, not a judgement from outside.\n\nA label design follows from the numbers. Write the arrow as ebb, maximum 0.75, valid near slack plus three hours. Add reverse on flood in the same legend. Add review after storm or dredging. Add the alignment landmark for the centreline. Those five elements fit beside a hand drawn arrow. They cost ink, not equipment. They preserve the fisher's voice while protecting the next reader.\n\nEducation can use the passage as a cartographic language exercise. Students first read the unlabelled arrow and predict the crossing. They then compute drift at three tidal moments. Finally, they rewrite the legend so a stranger can use it. The activity joins mathematics, geography and respect for local expertise. It also shows why official charts and sketches need each other [1][6]. No source is complete alone."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A current arrow without an hour is an unfinished measurement [1]. In the declared composite passage, drift reaches 87.2 metres within one hour. It reaches 180.0 metres at maximum current. The usable tolerance is only 33 metres. Applying maximum correction at slack water creates an equal opposite error. Applying it during flood creates a 360.0 metre error. Those results are arithmetic consequences of stated assumptions. They are not claims about a real coast.\n\nThe conclusion is not to distrust fishers' sketches. Research shows that local knowledge can map grounds and habitats well [2][8]. The conclusion is to transcribe that knowledge completely. Direction, speed, tidal phase and expiry belong beside the arrow. With those labels, the sketch remains both local and auditable. Without them, accuracy at one hour becomes danger at another.\n\nFour labels turn the arrow into a usable instruction. Direction states where the water pushes. Speed states how hard it can push. Phase states when the statement applies. Expiry states when it must be checked again. A community controlled sketch can carry all four labels [3][9]. That small legend protects both safety and authorship. It also lets teachers, researchers and officials read the knowledge fairly.\n\nThe practical recommendation can be stated as a checklist. Before copying a current arrow, ask which tide it describes. Ask whether the speed is typical, maximum or observed once. Ask which landmark defines the safe centreline. Ask what boat speed the correction assumes. Ask when the passage was last checked. Write the answers beside the arrow, not in a separate notebook. Separation is how context gets lost.\n\nFor a harbour wall sketch, the legend can be painted once. Ebb and flood arrows can use different colours. Slack reference can be written in tide time. A review month can be added after the storm season. For a phone record, the same fields can be required before saving [3]. For a classroom map, students can add the fields as an exercise. Each setting keeps the same geographic grammar.\n\nFor researchers, the lesson concerns metadata design. Participatory mapping should record temporal validity as a core field [1][4]. A point without a date may still describe a rock. An arrow without a phase cannot describe a current. Database schemas should reflect that difference. Required fields should depend on the kind of feature. One generic form for every mark invites the error audited here.\n\nFor officials, the lesson concerns reading local evidence. A labelled sketch can identify hazards missing from a chart [6]. It can also show where development would block safe passage [9]. Dismissing it because it is hand drawn wastes safety knowledge. Accepting it without phase labels wastes its precision. The respectful response is to ask for the missing labels. That conversation also recognises the maker as an expert.\n\nThe audit's numbers should be remembered with their assumptions. A 600 metre passage, 2.5 metre per second boat and 0.75 maximum current produced the results. Different dimensions will produce different drift values. The threshold logic will remain the same. Drift grows with current and crossing time. Tolerance shrinks with beam and uncertainty. Phase error converts directly into metres. Those relations are the transferable contribution.\n\nA map is a promise about how to move through space. A current arrow promises that water will push in one direction. The tide keeps that promise only for part of the day. Writing the hour beside the arrow keeps the promise honest. That is the geographic correction this article recommends. It asks little ink from the maker. It gives the next reader a fair chance to arrive safely."
+    }
+  ],
+  "slug": "fishers-sketch-current-arrow-tidal-phase-cross-drift-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite passage by tidal phase: cross current, uncorrected drift, crab angle and aiming offset.",
+      "rows": [
+        [
+          "Hours after slack",
+          "Cross current m/s",
+          "Uncorrected drift m",
+          "Crab angle degrees",
+          "Crossing time s",
+          "Aiming offset m"
+        ],
+        [
+          "0",
+          "0.000",
+          "0.0",
+          "0.0",
+          "240.0",
+          "0.0"
+        ],
+        [
+          "0.5",
+          "0.188",
+          "45.0",
+          "4.3",
+          "240.7",
+          "45.2"
+        ],
+        [
+          "1",
+          "0.363",
+          "87.2",
+          "8.4",
+          "242.6",
+          "88.2"
+        ],
+        [
+          "2",
+          "0.636",
+          "152.6",
+          "14.7",
+          "248.2",
+          "157.8"
+        ],
+        [
+          "3.105 maximum",
+          "0.750",
+          "180.0",
+          "17.5",
+          "251.6",
+          "188.7"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; passage, boat, rocks and currents are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Residual error when maximum ebb correction is applied at the wrong tidal phase.",
+      "rows": [
+        [
+          "Tidal moment",
+          "Actual current m/s",
+          "Residual error m",
+          "Within 33 m tolerance"
+        ],
+        [
+          "Slack water",
+          "0.000",
+          "-180.0",
+          "No"
+        ],
+        [
+          "1 hour after slack",
+          "0.363",
+          "-92.8",
+          "No"
+        ],
+        [
+          "2 hours after slack",
+          "0.636",
+          "-27.4",
+          "Yes"
+        ],
+        [
+          "Maximum ebb",
+          "0.750",
+          "0.0",
+          "Yes"
+        ],
+        [
+          "1 hour into flood",
+          "-0.363",
+          "-267.2",
+          "No"
+        ],
+        [
+          "Maximum flood",
+          "-0.750",
+          "-360.0",
+          "No"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; assumed current 0.75 m/s, crossing time 240 s, usable tolerance 33 m."
+    }
+  ],
+  "title": "The Arrow Without an Hour: Tidal Phase and Cross Drift in a Fishers Sketch Map"
+}
