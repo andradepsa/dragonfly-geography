@@ -1,0 +1,263 @@
+{
+  "abstract": "The objective of this theoretical study is to audit a hidden cost of a Friday street market. The market transforms a residential street into a valued place of trade and encounter. It also forces the neighbourhood bus onto a parallel avenue for one day each week. The method builds a declared composite street with three residential origins and three hundred older residents. It compares normal stop distances with Friday detour distances, walking times and a temporary edge stop. The results show a population-weighted extra walk of 407.7 metres each way on market day. Every origin crosses a 400 metre access threshold that none crosses on other days. The middle origin, closest to the market, suffers the largest extra walk of 560 metres. A temporary request stop near the market edge cuts the weighted extra walk to 140.7 metres. It also restores every origin to below the 400 metre threshold. The conclusion is that periodic territoriality should be audited in weekly time, not only in Friday space. A market can return the street on Saturday and still withdraw bus access every Friday. Temporary stops, rest points and clear detour information can protect both market life and older mobility.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the street, market, bus route, origins and residents are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Weighted extra walk = (90 x 340 + 140 x 560 + 70 x 190) / 300 = 122300 / 300 = 407.7 metres",
+    "Extra walking time = 407.7 / 0.8 = 509.6 seconds = 8.5 minutes one way",
+    "Annual extra distance = 2 x 407.7 x 52 = 42400 metres = 42.4 kilometres",
+    "Detour length = 600 + 2 x 180 = 960 metres; extra per trip = 960 - 600 = 360 metres",
+    "Friday detour distance = 48 x 360 = 17280 metres = 17.28 kilometres",
+    "Edge stop weighted extra = (90 x 80 + 140 x 220 + 70 x 60) / 300 = 42200 / 300 = 140.7 metres",
+    "Walking time saved = (407.7 - 140.7) / 0.8 = 333.8 seconds = 5.6 minutes per one-way trip",
+    "Net person-minutes = 30 x 5.6 - 16 x 25 x 12 / 60 = 168 - 80 = 88 person-minutes saved"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Friday street market",
+    "periodic territoriality",
+    "bus detour",
+    "older residents",
+    "walking access threshold",
+    "temporary bus stop"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:33:04Z",
+  "references": [
+    {
+      "authors": "Santos, J. E. dos",
+      "database": "periodicos ufsm",
+      "source": "Geografia Ensino & Pesquisa",
+      "source_site": "https://doi.org/10.5902/22364994/10771",
+      "title": "Feiras livres: (re)apropriacao do territorio na/da cidade, neste periodo tecnico-cientifico-informacional",
+      "url": "https://doi.org/10.5902/22364994/10771",
+      "year": 2013
+    },
+    {
+      "authors": "Balducci, F. et al.",
+      "database": "mdpi",
+      "source": "Geomatics",
+      "source_site": "https://doi.org/10.3390/geomatics3040031",
+      "title": "How far is the closest bus stop? An evaluation of self-reported versus GIS-computed distance to the bus among older people",
+      "url": "https://doi.org/10.3390/geomatics3040031",
+      "year": 2023
+    },
+    {
+      "authors": "Taplin, J. H. E. and Sun, Y.",
+      "database": "sage journals",
+      "source": "Environment and Planning B",
+      "source_site": "https://doi.org/10.1177/2399808318824108",
+      "title": "Optimizing bus stop locations for walking access: stops-first design of a feeder route to enhance a residential plan",
+      "url": "https://doi.org/10.1177/2399808318824108",
+      "year": 2020
+    },
+    {
+      "authors": "Peimani, N. and Kamalipour, H.",
+      "database": "taylor francis",
+      "source": "Journal of Urbanism",
+      "source_site": "https://doi.org/10.1080/17549175.2022.2150267",
+      "title": "Mapping the spatiality of informal street vending",
+      "url": "https://doi.org/10.1080/17549175.2022.2150267",
+      "year": 2022
+    },
+    {
+      "authors": "Barbosa, M.",
+      "database": "openedition",
+      "source": "Ponto Urbe",
+      "source_site": "https://doi.org/10.4000/pontourbe.1766",
+      "title": "Narrativas, conversacoes e alguns ritornelos em meio a feira livre",
+      "url": "https://doi.org/10.4000/pontourbe.1766",
+      "year": 2011
+    },
+    {
+      "authors": "Oliveira, G. J. P., Schneider, F. and Zuliani, D. Q.",
+      "database": "periodicos unb",
+      "source": "Revista Brasileira de Agroecologia",
+      "source_site": "https://doi.org/10.33240/rba.v20i1.54101",
+      "title": "Comercializacao de circuito curto: um estudo sobre a feira livre da agricultura familiar em Caninde, Ceara",
+      "url": "https://doi.org/10.33240/rba.v20i1.54101",
+      "year": 2025
+    },
+    {
+      "authors": "Peimani, N. and Kamalipour, H.",
+      "database": "taylor francis",
+      "source": "Journal of Urbanism",
+      "source_site": "https://doi.org/10.1080/17549175.2024.2348792",
+      "title": "Informal public space: exploring street vending in Tehran",
+      "url": "https://doi.org/10.1080/17549175.2024.2348792",
+      "year": 2024
+    },
+    {
+      "authors": "Patil, A., Pojani, D., Mateo-Babiano, I. and Amani, T.",
+      "database": "cogitatio press",
+      "source": "Urban Planning",
+      "source_site": "https://doi.org/10.17645/up.8910",
+      "title": "Interactions between pedestrians and street vendors: experiences from the Global North and South",
+      "url": "https://doi.org/10.17645/up.8910",
+      "year": 2025
+    },
+    {
+      "authors": "Chen, W., Cheng, L., Chen, X., Chen, J. and Cao, M.",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://doi.org/10.1016/j.jtrangeo.2021.103068",
+      "title": "Measuring accessibility to health care services for older bus passengers: a finer spatial resolution",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2021.103068",
+      "year": 2021
+    },
+    {
+      "authors": "Aravind, A., Venthuruthiyil, S. P. and Mishra, S.",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://doi.org/10.1016/j.jtrangeo.2024.104028",
+      "title": "Equity and accessibility assessment of fixed route transit systems integrated with on-demand feeder services",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2024.104028",
+      "year": 2024
+    },
+    {
+      "authors": "Furth, P. G., Mekuria, M. C. and SanClements, S. D.",
+      "database": "digitalcommons usf",
+      "source": "Journal of Public Transportation",
+      "source_site": "https://doi.org/10.5038/2375-0901.10.2.5",
+      "title": "Parcel-level modeling to analyze transit stop location changes",
+      "url": "https://doi.org/10.5038/2375-0901.10.2.5",
+      "year": 2007
+    },
+    {
+      "authors": "Pulugurtha, S. S., Duddu, V. R. and Kone, A.",
+      "database": "digitalcommons usf",
+      "source": "Journal of Public Transportation",
+      "source_site": "https://doi.org/10.5038/2375-0901.14.2.6",
+      "title": "Identifying inaccessible areas with potential to enhance transit market",
+      "url": "https://doi.org/10.5038/2375-0901.14.2.6",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On Friday morning the residential street changes its job. Stalls occupy the carriageway where cars and the bus normally pass. Crates, awnings and queues turn asphalt into a market floor. Neighbours meet between vegetable stalls and coffee stands. By Saturday the street is returned to traffic. The transformation looks complete, temporary and almost costless.\n\nThat appearance is the problem examined here. A weekly market is a periodic territory, not a permanent land use. Brazilian research on open fairs describes this repeated appropriation of streets and avenues. Vendors territorialise public space for a day and then withdraw [1]. The same rhythm that creates the market also displaces other uses. One displaced use is easy to overlook because it leaves no stall behind. It is the bus stop in the middle of the closed street.\n\nWhen the street closes, the bus does not disappear. It detours to a parallel avenue and stops there instead. For a young shopper the new stop may be a minor detail. For an older resident carrying bags, distance is a different quantity. Walking distance to a stop shapes whether public transport is usable at all [2]. Planning practice often treats about 400 metres as a walkable threshold. Beyond that distance, use becomes less likely, especially for older people [3].\n\nThis article asks what the Friday detour does to that threshold. It does not ask whether the market should exist. Street markets supply food, income, sociability and local identity. Vendors are drawn to pedestrian flows, and markets intensify those flows [4]. The audit question is narrower and more practical. Who pays, in extra metres and minutes, for a benefit that the whole neighbourhood enjoys? And can a small design change reduce that payment without weakening the market?\n\nThe answer uses a declared composite case. The street, origins, residents and distances are invented teaching assumptions. They are stated openly so every calculation can be checked. No real street, market, bus route or person was studied. Composite data cannot prove what happens in a particular city. It can expose a mechanism that real audits should then measure. That mechanism is simple: periodic closure moves access in time as well as space.\n\nThree findings organise the argument. First, the average extra walk hides a sharp threshold crossing. Second, the residents closest to the market can lose the most bus access. Third, a temporary stop at the market edge repairs much of the loss. None of these findings requires closing or shrinking the market. They require treating the detour as part of market design.\n\nGeography is well placed for this task. The market is a territory with a weekly calendar. The bus stop is a node in a mobility network. Older residents move between home, market and city through both systems. A map of Friday alone shows stalls and crowds. A map of the week shows a recurring access penalty. The difference between those maps is the contribution of this audit.\n\nThe article proceeds in four steps. The theoretical background links periodic territoriality, street vending and transport access. The approach defines the composite street and its calculations. The development tests the detour, the threshold and a temporary stop. The conclusion proposes a weekly access audit for periodic markets. Throughout, the market is treated as an asset to protect. The target is the uncounted detour, not the fair itself.\n\nA second scene sharpens the point. At seven in the morning, stalls are still being assembled. An older resident leaves home for a clinic appointment across town. Her usual stop is visible at the end of the street. Today a rope, crates and a parked handcart block the way. A handwritten sign says the bus is diverted, but not where it stops. She must guess the avenue, cross the market crowd and search for the pole. The journey has become longer before the bus even arrives. Information failure adds uncertainty to distance. Both belong in the audit, because both can cancel a trip.\n\nThis scene is composite, like every number that follows. Its purpose is to name the decision points a real survey should observe. Where does the resident learn about the diversion? Which route around the stalls is actually passable with a cane? Is there a bench, shade or a safe crossing on the way? Does the detour stop have a shelter and a legible sign? A distance measured on a map answers none of these questions. Field observation must join the arithmetic before policy is chosen [2].\n\nThe stakes are modest in appearance and serious in accumulation. One Friday detour rarely makes headlines. Fifty-two detours reshape a year of access to health, family and work. Repetition is what converts an inconvenience into a structure. Periodic territory therefore needs periodic accounting. The calendar that organises the market should also organise its evaluation [1].\n\nReaders should keep one proportion in mind throughout. The extra walk is measured in hundreds of metres, not kilometres. Its importance comes from repetition, age and threshold effects, not from drama. Small spatial changes can decide ordinary participation in city life. That is precisely why they deserve careful geographic attention [3]. A city that audits its small recurring burdens protects access before it disappears. A city that counts only large projects will miss the Friday walk entirely."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Open fairs have a long history in Brazilian urban life. They are places of trade, but also of narrative and encounter. Ethnographic work shows how conversations and routines produce the fair as public space [5]. Recent studies also stress short supply chains and family farming. In Caninde, the open market supports family farm sales and local food circulation [6]. Any audit that sees only obstruction therefore misses the institution. The fair is a social and economic infrastructure in its own right.\n\nThe concept of periodic territoriality captures its rhythm. Vendors claim the street on a known day and release it afterwards [1]. Residents learn the calendar and plan around it. Shops gain passing trade while traffic loses a route. This alternation can be a strength of the city. Different uses share the same space at different times. Time-sharing avoids building a permanent market hall for one busy day.\n\nYet time-sharing is never neutral between users. Each use has its own peak, body and tolerance for distance. A shopper already walking through the market gains convenience. A resident travelling to a clinic by bus may lose it. Both people may be the same older neighbour on different errands. The market trip and the bus trip should not be confused. Proximity to stalls does not compensate automatically for distance to a stop.\n\nStreet vending research clarifies the pedestrian side of this tension. Vendors seek locations where pedestrian flows are already dense [4]. Their presence then attracts more stopping, looking and buying. Informal public space can support social activity, including women's presence in the street [7]. Comparative work also warns that stalls can congest pedestrian movement [8]. Vibrancy and congestion are two readings of the same crowded pavement. Good design keeps the first while limiting the second.\n\nTransport geography adds the missing network view. Access to a bus begins with the walk to the stop. That walk is part of the journey, not a prelude outside transport policy. Older passengers face longer walking distances as a distinct accessibility burden [9]. End-to-end measures therefore combine walking, waiting and riding time. A detour that adds eight minutes of walking can outweigh a faster ride. It can also decide whether the journey happens at all.\n\nEquity assessment makes the distribution visible. Average accessibility can improve while a specific group loses ground [10]. A market day may raise total footfall and sales. It may simultaneously push older residents beyond a walking threshold. Both statements can be true at once. The audit must therefore disaggregate by origin, age and day of week. A single weekly average would dissolve the Friday penalty into six normal days.\n\nThresholds deserve careful handling in this literature. The 400 metre figure is a planning convention, not a law of the body [3]. Some older people walk farther with pleasure. Others struggle well below 400 metres on slopes or broken pavements. Perceived distance also differs from measured distance. Health, living alone and neighbourhood conditions shape how far a stop feels [2]. A threshold is thus a warning line, not a verdict on individuals.\n\nUsed that way, thresholds are still valuable. They convert a vague concern into a countable change. If no origin crosses the line normally and every origin crosses it on Friday, something structural has moved. The crossing can then be debated with residents and operators. It does not prove that nobody will ride. It proves that the design has shifted the burden onto walking.\n\nThe theoretical claim follows. Periodic markets should be evaluated as weekly systems. Their benefits and costs recur on a calendar, so the audit calendar must match. Friday space, Saturday restoration and the six ordinary days belong in one account. A temporary stop is not an afterthought in that account. It is the mobility counterpart of the temporary stall. Both are light, reversible interventions that respect the weekly rhythm.\n\nRhythm is the theoretical bridge between the two literatures. A market that meets weekly creates a predictable pulse in urban space. Vendors, shoppers and traffic all learn that pulse. Predictability is an opportunity, because repairs can also be scheduled. A temporary stop needs no permanent construction or land purchase. It can appear on Friday and vanish on Saturday, exactly like a stall. The symmetry is elegant and administratively plausible. What the market borrows in space, transport can borrow back in time.\n\nBodies, however, do not experience rhythm as an abstraction. An older body experiences gradient, heat, crowd pressure and fear of falling. Walking research shows that perceived distance grows with age and poorer health [2]. Crowded market pavements may therefore feel longer than their measured metres. Stalls that delight a shopper can obstruct a person with a walker. The same density produces benefit and burden through different bodies [8]. An audit centred on metres must keep that embodied difference in view.\n\nAccess is also relational rather than purely geometric. A stop is useful only if buses serve the destinations a resident needs. Frequency, fare, reliability and the return journey all matter. End-to-end accessibility research combines these elements for older passengers [9]. A Friday detour could, in principle, improve some of them. The avenue might offer a faster ride or a better shelter. The audit should record such gains honestly when they exist. In the composite case they are held constant to isolate walking distance.\n\nFinally, territoriality implies negotiation, not mere occupation. Vendors defend pitches, residents defend quiet, and operators defend schedules. Each claim is legitimate within limits. The older bus user often lacks an organised voice in that negotiation. Counting her extra walk is a form of representation. Numbers do not replace her testimony, but they can bring her into the room [10].\n\nA final theoretical distinction separates presence from access. A crowded market proves that many people can reach the street. It does not prove that every resident can leave the neighbourhood. Presence is visible in photographs and footfall counts. Access is visible only when journeys are traced from door to destination. Older passengers are especially easy to lose in presence-based measures [9]. Their absence from a bus on Friday leaves no crowd to count. The audit therefore treats a missing trip as data, not as silence. That stance follows equity research on who benefits from transport change [10]. It also respects the market, whose own success is measured by presence. Both measures are needed because the street serves both purposes."
+    },
+    {
+      "title": "Approach",
+      "text": "The composite street is 600 metres long and residential in character. On six days a bus travels along it and stops near its midpoint. On Friday a street market closes the full 600 metres to traffic. The bus detours to a parallel avenue 180 metres away. Its Friday stop sits on that avenue, beyond the market's middle section. All of these features are declared assumptions, not observations.\n\nThree residential origins represent the catchment. Origin A is the northern group of houses. Origin B is the middle group, nearest the market centre. Origin C is the southern group. Their older populations are 90, 140 and 70 people. The total is therefore 300 older residents. These weights matter because a simple average of places would misrepresent people.\n\nNormal walking distances to the usual stop are 180 metres from A. They are 120 metres from B and 240 metres from C. Friday distances to the detour stop are 520 metres from A. They are 680 metres from B and 430 metres from C. The extra walks are thus 340, 560 and 190 metres. Each figure is a network distance along streets, not a straight line. Parcel-level modelling shows why network detail matters for stop changes [11].\n\nThe first calculation is the population-weighted extra walk. Each extra distance is multiplied by its older population. The sum is divided by the total of 300 residents. This gives the average burden per older resident, not per origin. The second calculation converts metres into minutes. A slow walking speed of 0.8 metres per second is assumed. A slower speed of 0.6 metres per second tests sensitivity. A loaded return speed of 0.65 metres per second represents shopping bags.\n\nThe third calculation applies the 400 metre threshold. Origins are counted below or above the line on normal days and Fridays. Population shares are reported alongside origin counts. This prevents a small origin from counting as heavily as a large one. Transit accessibility indices commonly combine distance with demographic composition [12]. Here the index is deliberately transparent rather than complex.\n\nThe fourth calculation examines the bus detour itself. The normal route segment is 600 metres. The rectangular detour adds two side legs of 180 metres. Its length is therefore 960 metres, an extra 360 metres per trip. Forty-eight Friday trips are assumed. At 18 kilometres per hour, the extra running time is 72 seconds per trip. This excludes congestion, turning delays and passenger boarding time.\n\nThe fifth calculation tests a remedy. A temporary request stop is placed at a cross street near the market edge. Friday distances become 260 metres from A, 340 from B and 300 from C. Extra walks fall to 80, 220 and 60 metres. The same weighting and threshold tests are repeated. A break-even check then compares passenger time saved with dwell time added.\n\nSeveral limits are explicit. Slopes, pavement quality, shade and crossings are held constant. Bus frequency and reliability do not change in the model. Market benefits such as food prices and vendor income are not monetised. The audit therefore cannot declare the market good or bad overall. It can only price one recurring access cost and test one repair. That narrowness is intentional, because narrow audits produce actionable findings.\n\nThree audit indicators summarise the model. The first is weighted extra metres, which measures average burden. The second is threshold share, which measures how many residents cross the warning line. The third is net person-minutes, which compares passenger savings with bus delay. Together they prevent a single average from dominating the decision. A remedy could reduce the average while abandoning the middle origin. The threshold share would expose that failure immediately. A remedy could also save walking time by delaying many onboard passengers. Net person-minutes would expose that trade-off instead.\n\nThe annualisation step is equally important. Weekly events are easy to underestimate because each occurrence looks brief. Multiplying by 52 Fridays reveals the cumulative claim on a resident's year. The same logic applies to vendor income and market benefits. Annual accounts should include both sides of the weekly settlement. This article annualises only the walking burden, by design. A full municipal appraisal would annualise benefits with equal care.\n\nUncertainty is handled through stated sensitivity tests. Walking speed varies from 0.6 to 0.8 metres per second. The loaded return uses 0.65 metres per second. Population weights are tested by imagining a smaller middle origin. These tests show which conclusions depend on fragile assumptions. Threshold crossing depends mainly on geometry and is robust. Exact minutes depend on speed and should be read as ranges. Reporting both kinds of result is part of audit honesty.\n\nAll calculations can be repeated with a pocket calculator. No proprietary software or hidden coefficient is required. That transparency is deliberate for a teaching audit. Students and residents should be able to challenge every number. If a local survey finds different distances, the same formulas accept them. The method is a template, not a claim about every market street."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The weighted extra walk is 407.7 metres each way. The calculation is 90 times 340, plus 140 times 560, plus 70 times 190. That sum is 122,300 person-metres, divided by 300 residents. A round trip therefore adds about 815 metres of walking. For a weekly bus user, the yearly extra distance is about 42.4 kilometres. The figure comes from 815 metres multiplied by 52 Fridays. A one-day closure, repeated, becomes a substantial annual journey.\n\nTime makes the burden clearer. At 0.8 metres per second, 407.7 metres takes about 8.5 minutes. The round trip adds roughly 17 minutes of walking. At 0.6 metres per second, the one-way extra time rises to 11.3 minutes. These are not catastrophic numbers for every person. They are large beside a short bus ride to a nearby centre. They also fall on the day when pavements are most crowded [8].\n\nThe threshold result is sharper than the average. On normal days, all three origins lie below 400 metres. Their distances are 180, 120 and 240 metres. On Friday, all three lie above the line. Their distances become 520, 680 and 430 metres. The share of older residents beyond the threshold rises from zero to 100 percent. An average extra walk of 408 metres already signals strain. The threshold crossing shows that the strain is universal in this catchment.\n\nThe middle origin reveals the central paradox. Origin B is closest to the market centre and its stalls. Its normal stop distance is only 120 metres. Yet its Friday distance jumps to 680 metres, the longest of the three. Its extra walk of 560 metres exceeds the northern and southern burdens. Proximity to the periodic territory does not protect mobility access. In this geometry, it predicts the opposite. The people most surrounded by the market are farthest from the displaced stop.\n\nThat paradox should change how consultation is organised. Residents beside the market are often asked about noise, litter and parking. They are less often asked about the relocated bus stop. Vendors are asked about pitch size and customer flow. Operators are asked about detour running time. The older resident walking around the market belongs to none of those agendas. A weekly access audit gives that walk a named place in the discussion [10].\n\nThe bus operator also pays a measurable price. Each detour trip adds 360 metres of running. Forty-eight trips add 17.28 kilometres on Friday. At the assumed speed, extra running time totals 57.6 bus-minutes. This cost is visible in schedules and fuel accounts. The passenger walking cost is larger in person-minutes but appears in no account. If 60 older one-way trips occur, the extra walking time is about 510 person-minutes. That estimate uses 8.5 minutes multiplied by 60 trips. The invisible cost is roughly nine times the visible bus time.\n\nThis comparison does not make the detour irrational. The bus cannot drive through stalls and crowds. Safety alone requires the diversion. The point is that the cheapest-looking diversion for the vehicle may be expensive for passengers. Stop placement on the detour route is therefore a design variable. It should not be settled only by where the bus can pause on the avenue. Walking catchments on market day deserve the same attention as turning circles [11].\n\nThe temporary edge stop performs strongly in the model. Extra walks fall to 80 metres for A, 220 for B and 60 for C. The weighted extra walk becomes 140.7 metres. The calculation is 90 times 80, plus 140 times 220, plus 70 times 60. That sum is 42,200 person-metres, divided by 300 residents. The saving against the avenue stop is 267 metres each way. At slow walking speed, that saving is about 5.6 minutes per one-way trip.\n\nThreshold performance also recovers completely. Friday distances with the edge stop are 260, 340 and 300 metres. Every origin returns below the 400 metre line. The share of older residents beyond the threshold falls back to zero. Origin B still walks 220 extra metres, so the repair is not perfect. It nevertheless converts a universal threshold breach into a manageable penalty. That distinction matters for whether a trip feels possible [2].\n\nA break-even test checks whether the stop merely shifts delay onto the bus. Assume the request stop is used on 16 of 48 trips. Each use adds 25 seconds of dwell time. Total added bus time is 400 seconds, or about 6.7 minutes. With 12 passengers aboard on average, onboard delay is about 80 person-minutes. If 30 older one-way trips use the stop, walking time saved is about 167 person-minutes. The net saving is roughly 87 person-minutes on Friday. Even under cautious use, the exchange favours the temporary stop.\n\nSensitivity checks qualify but do not overturn the result. If origin B held only 70 older residents instead of 140, the weighted burden would fall. The threshold breach would still affect every origin on Friday. If walking speed were faster, minutes would shrink but metres would not. If the avenue were 100 metres away instead of 180, extra walks would shorten. The middle origin would still face the longest detour around the closure. Geometry, not a single fragile parameter, drives the paradox.\n\nRest points and information are complementary repairs. A bench near the market edge breaks the longest walk into stages. Clear signs at the closed stop prevent a wasted walk to the usual pole. A printed Friday map at the market entrance shows the temporary stop. These measures cost little beside stall infrastructure. They also recognise perceived distance, which shapes real decisions [2]. A known, seated and signposted route feels shorter than an uncertain one.\n\nEquity requires one further question. Who gains from the market, and who walks farther because of it? Vendors gain a trading territory and shoppers gain nearby food [6]. Through passengers lose a little time on the detour. Older residents near the centre lose the most walking access. A fair weekly settlement does not need to equalise every gain and loss. It should at least name the losers and offer a repair. The temporary stop is that repair in physical form.\n\nThere are cases where an edge stop will not work. The cross street may be too narrow or carry dangerous traffic. The bus may be unable to rejoin its route safely. Market crowds may spill across the proposed boarding area. In such cases the audit still helps, because it quantifies what must be solved. Alternatives include a smaller closure, a split market, or a shuttle loop. Each alternative can be scored with the same weighted extra walk. The method travels even when the preferred remedy does not.\n\nFor geography teaching, the case joins two familiar topics. Periodic territoriality explains why the street changes on Friday [1]. Transport accessibility explains why the change matters beyond the street [9]. Students can map both the stalls and the displaced stop. They can then calculate who crosses the threshold and who does not. The exercise turns a lively market scene into a measurable spatial problem. It also teaches that returning space on Saturday is not the whole story.\n\nConsider how the burden interacts with the market's own timetable. Stalls are assembled early and dismantled in the afternoon. The bus diversion usually covers the whole operating day. An older resident travelling at dawn may face barriers without market benefits. Another travelling after dismantling may find the street reopened but the stop still moved. The diversion window and the market window rarely match exactly. Audits should therefore record hours, not only days. Shortening the diversion to the true closure period is another cheap repair. It requires coordination, not construction.\n\nConsider also the return journey with shopping. A resident may ride to the market area and walk home with bags. Or she may shop first and then seek the bus to visit family. Either way, load slows the walk and raises the cost of distance. The loaded speed assumption captures part of that effect. At 0.65 metres per second, the weighted extra walk takes about 10.5 minutes. For origin B, the extra 560 metres takes about 14.4 minutes loaded. That is the price of combining two ordinary errands on market day. Separate trips on different days may be impossible for someone with limited energy.\n\nWeather intensifies every figure in the model. Rain makes market pavements slippery and crowds shelter under awnings. Heat makes an unshaded detour route punishing at midday. The composite distances assume neutral conditions. Real audits should observe at least one wet or hot Friday. A route that is merely long in mild weather may be impassable in a storm. Benches, shade and drainage then become access infrastructure, not decoration. Their absence should be recorded beside the metres.\n\nThe market's benefits deserve the same concrete treatment. Nearby food can reduce a different journey for the same older resident. Fair prices may matter more than a longer walk once a week. Social encounter at the market may support health and belonging [5]. A resident might gladly trade eight extra minutes for those gains. The audit must not presume that she would refuse the trade. It should make the trade visible so she can judge it. Consent and voice distinguish a fair settlement from an imposed one.\n\nVendor livelihood belongs in that settlement too. Pitch fees and trading days support families, including older vendors. Moving the market to a distant site could destroy its customer base. The temporary stop avoids that destructive alternative entirely. It accepts the market's territory and repairs the mobility side. This is why the remedy matters politically as well as arithmetically. Small reversible repairs are easier to agree than relocation battles. They let both institutions, market and bus, keep their weekly promises.\n\nImplementation can be staged as a four-Friday trial. Week one establishes counts of older boardings at the avenue stop. Week two introduces signs, a bench and the edge request stop. Weeks three and four repeat counts and short interviews. Operators record dwell time and any safety conflict at the cross street. Vendors record whether the stop affects stall access or customer flow. The trial ends with the three indicators reported publicly. A decision to keep, move or abandon the stop then rests on evidence.\n\nGovernance is the remaining challenge. Market licensing, traffic management and bus operation often sit in different offices. Each office can truthfully say the detour is another office's problem. The weekly access audit creates a shared object that none can ignore. It fits on one page: extra metres, threshold share and net person-minutes. That page should accompany every periodic market licence renewal. What is counted together is more likely to be governed together [10].\n\nComparison with a permanent market hall clarifies the value of the weekly form. A hall would free the street for the bus every day. It would also demand land, capital, rent and management. Vendors who now trade cheaply in the street might be priced out. The periodic market is, in part, a low-cost institution [1][6]. Its transport cost should be compared with those avoided costs. A temporary stop costing a sign, a bench and minutes of dwell time is inexpensive. It preserves the low-cost market while repairing its main mobility defect. Framed this way, the audit strengthens rather than threatens the fair. It gives defenders of the market an answer to the access objection.\n\nThe same reasoning applies to residents who drive. A Friday closure removes parking and through traffic for them too. Their detour is measured in fuel and minutes inside a car. Older bus users pay in metres walked with their own bodies. The two burdens are not equivalent, even if both are real. Policy often hears the parking complaint because it is organised and loud. The walking burden is dispersed among individuals at kitchen tables. Counting person-metres gives that dispersed burden a collective number. Democratic discussion improves when quiet costs become audible."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Friday market returns the street on Saturday. That fact can hide a recurring withdrawal of bus access. In the declared composite case, older residents walk 407.7 extra metres each way. Every origin crosses the 400 metre threshold on market day. The middle origin, closest to the stalls, bears the largest burden. A temporary edge stop cuts the weighted extra walk to 140.7 metres. It also restores every origin below the threshold.\n\nThe conclusion is not that markets should move or shrink. Open fairs sustain trade, food circulation and public encounter [5][6]. The conclusion is that periodic territory needs a weekly access audit. Such an audit counts extra metres, minutes, threshold crossings and annual repetition. It asks operators and market organisers to design the detour together. It treats the temporary stop as the counterpart of the temporary stall.\n\nThree practical rules follow. First, never assess a closure only inside its boundary. The displaced stop may matter more than the closed segment. Second, report distribution, not only averages. The closest residents may be the most burdened. Third, test a reversible repair before debating permanent change. A request stop, bench and signs can be trialled for four Fridays.\n\nFuture fieldwork should replace composite distances with measured network routes. It should count older boardings by day and interview residents who stop travelling. It should record slopes, crossings, shade and pavement quality. It should also value market benefits in the same weekly account. Only then can a city judge the full settlement between market and mobility. This theoretical audit supplies the questions and the arithmetic. The street itself must supply the final numbers.\n\nThe wider lesson extends beyond one composite street. Any periodic closure, from a festival to a school street, displaces access in time. The displacement falls hardest on those with the least walking margin. Counting it requires no advanced model, only origins, distances and weights. Cities already collect much of the needed data for other purposes. Joining those datasets by day of week is the missing step. A market map without a Friday bus map is half a map.\n\nFor the neighbourhood in this audit, the choice is encouragingly small. Keep the market, keep the detour, and add a temporary edge stop. Sign it clearly, seat the waiting passenger and review the trial honestly. The street can then host trade on Friday without quietly taxing older mobility. That is periodic territoriality with its costs counted and shared. It is also geography doing its proper work: making a hidden spatial burden visible, measurable and repairable.\n\nOne sentence can carry the whole argument to a licence hearing. The market may borrow the street on Friday, but it should not borrow the older resident's walking margin without repayment. Repayment can be as small as a signed request stop at the market edge. That smallness is the opportunity this audit has tried to prove. Weekly territory, weekly transport and weekly repair belong in one design. When they are designed together, the fair and the bus stop competing for Friday. They become two temporary institutions sharing the same street, the same day and the same neighbourhood, each making the other more defensible."
+    }
+  ],
+  "slug": "friday-street-market-bus-detour-extra-walk-elderly-stop-access-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite origins: older population and walking distance to the bus stop by day type.",
+      "rows": [
+        [
+          "Origin",
+          "Older residents",
+          "Normal m",
+          "Friday detour m",
+          "Extra m",
+          "Edge stop m"
+        ],
+        [
+          "A northern",
+          "90",
+          "180",
+          "520",
+          "340",
+          "260"
+        ],
+        [
+          "B middle",
+          "140",
+          "120",
+          "680",
+          "560",
+          "340"
+        ],
+        [
+          "C southern",
+          "70",
+          "240",
+          "430",
+          "190",
+          "300"
+        ],
+        [
+          "Weighted mean",
+          "300",
+          "166",
+          "573.7",
+          "407.7",
+          "306.7"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; street, origins, populations and distances are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite remedies and stress tests for Friday bus access.",
+      "rows": [
+        [
+          "Scenario",
+          "Weighted extra m",
+          "Extra min one way",
+          "Beyond 400 m",
+          "Main implication"
+        ],
+        [
+          "Avenue detour stop",
+          "407.7",
+          "8.5",
+          "100 percent",
+          "Universal threshold breach"
+        ],
+        [
+          "Edge request stop",
+          "140.7",
+          "2.9",
+          "0 percent",
+          "Access largely restored"
+        ],
+        [
+          "Slower walk 0.6 m/s",
+          "407.7",
+          "11.3",
+          "100 percent",
+          "Minutes rise, metres unchanged"
+        ],
+        [
+          "Loaded return 0.65 m/s",
+          "407.7",
+          "10.5",
+          "100 percent",
+          "Shopping bags deepen burden"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; speeds, trips and dwell values are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "The Market Returns the Street, the Bus Does Not: Friday Detour Walks for Older Residents"
+}

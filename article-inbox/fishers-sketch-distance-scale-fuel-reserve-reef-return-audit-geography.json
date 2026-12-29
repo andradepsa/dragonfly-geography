@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this theoretical study is to audit whether a fishers' hand-drawn sketch can safely support fuel planning for a reef trip. The research problem is that a sketch may preserve rocks, currents and turning points while quietly compressing distance. The method builds a declared composite route with three legs from an invented harbour to an invented fishing ground. Sketch distances total 15.0 kilometres one way, while the declared audit distances total 17.8 kilometres. Fuel use is fixed at 0.80 litres per kilometre in calm conditions and 1.00 litre per kilometre on an adverse return. Results show that a 30-litre supply leaves an apparent 6.00-litre reserve under the sketch estimate. The same supply leaves only 1.52 litres under calm audit distances. It falls 2.04 litres short when the return leg faces adverse conditions. A uniform scale correction repairs the total distance but still misplaces individual legs. The conclusion is that sketches should guide local knowledge, not set fuel quantity alone. Fuel decisions need measured leg distances, an adverse-return allowance and a reserve stated before departure.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the harbour, reef, route, vessel and all distances are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Sketch one-way distance = 6.0 + 5.0 + 4.0 = 15.0 kilometres",
+    "Audit one-way distance = 7.2 + 5.0 + 5.6 = 17.8 kilometres",
+    "Distance understatement = 2.8 / 17.8 x 100 = 15.7 percent",
+    "Sketch calm burn = 30.0 x 0.80 = 24.00 litres",
+    "Audit calm burn = 35.6 x 0.80 = 28.48 litres",
+    "Calm reserve = 30 - 28.48 = 1.52 litres",
+    "Adverse burn = 17.8 x 0.80 + 17.8 x 1.00 = 32.04 litres",
+    "Adverse shortfall = 32.04 - 30 = 2.04 litres = 2.04 kilometres at return rate",
+    "Uniform correction factor = 17.8 / 15.0 = 1.187",
+    "Remedy reserve = 40 - 32.04 = 7.96 litres"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "fishers sketch map",
+    "distance scale error",
+    "fuel reserve audit",
+    "small-scale fisheries safety",
+    "participatory mapping",
+    "reef route geography"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:39:10Z",
+  "references": [
+    {
+      "authors": "Leopold, M., Guillemot, N., Rocklin, D. and Chen, C.",
+      "database": "oxford academic",
+      "source": "ICES Journal of Marine Science",
+      "source_site": "https://doi.org/10.1093/icesjms/fst204",
+      "title": "A framework for mapping small-scale coastal fisheries using fishers' knowledge",
+      "url": "https://doi.org/10.1093/icesjms/fst204",
+      "year": 2014
+    },
+    {
+      "authors": "Borges, R., Eyzaguirre, I. A. L., Sa Leitao Barboza, R., Boos, K., Glaser, M. and Lopes, P. F. M.",
+      "database": "frontiers",
+      "source": "Frontiers in Marine Science",
+      "source_site": "https://doi.org/10.3389/fmars.2021.760535",
+      "title": "Combining knowledge systems helps understand the spatial dynamics of data-limited small-scale fisheries systems in Brazil: a methods analysis",
+      "url": "https://doi.org/10.3389/fmars.2021.760535",
+      "year": 2021
+    },
+    {
+      "authors": "Food and Agriculture Organization of the United Nations and Bay of Bengal Programme Inter-Governmental Organisation",
+      "database": "fao",
+      "source": "FAO",
+      "source_site": "https://openknowledge.fao.org/server/api/core/bitstreams/e7bee11b-e276-44b9-8c5f-fa2af5b3e2cd/content",
+      "title": "Safety at sea for small-scale fishers",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/e7bee11b-e276-44b9-8c5f-fa2af5b3e2cd/content",
+      "year": 2019
+    },
+    {
+      "authors": "Yates, K. L. and Schoeman, D. S.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0068424",
+      "title": "Spatial access priority mapping (SAPM) with fishers: a quantitative GIS method for participatory planning",
+      "url": "https://doi.org/10.1371/journal.pone.0068424",
+      "year": 2013
+    },
+    {
+      "authors": "Pinheiro, L. et al.",
+      "database": "mdpi",
+      "source": "Water",
+      "source_site": "https://doi.org/10.3390/w15040798",
+      "title": "Seascape ethnomapping on the inner continental shelf of the Brazilian semiarid coast",
+      "url": "https://doi.org/10.3390/w15040798",
+      "year": 2023
+    },
+    {
+      "authors": "Alexopoulos, K. et al.",
+      "database": "elsevier",
+      "source": "Ocean and Coastal Management",
+      "source_site": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "title": "Is sparse local ecological knowledge accurate enough for policy? A seagrass mapping case study from five Greek islands in the Eastern Aegean Sea",
+      "url": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "year": 2025
+    },
+    {
+      "authors": "Pineiro-Corbeira, C., Barrientos, S., Barreiro, R., Aswani, S., Pascual-Fernandez, J. J. and De la Cruz-Modino, R.",
+      "database": "springer",
+      "source": "Human-Nature Interactions",
+      "source_site": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "title": "Can local knowledge of small-scale fishers be used to monitor and assess changes in marine ecosystems in a European context?",
+      "url": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "year": 2022
+    },
+    {
+      "authors": "Thorndyke, P. W.",
+      "database": "elsevier",
+      "source": "Cognitive Psychology",
+      "source_site": "https://doi.org/10.1016/0010-0285(81)90019-0",
+      "title": "Distance estimation from cognitive maps",
+      "url": "https://doi.org/10.1016/0010-0285(81)90019-0",
+      "year": 1981
+    },
+    {
+      "authors": "Baumann, T. and Mallot, H. A.",
+      "database": "plos",
+      "source": "PLOS Computational Biology",
+      "source_site": "https://doi.org/10.1371/journal.pcbi.1011748",
+      "title": "Metric information in cognitive maps: Euclidean embedding of non-Euclidean environments",
+      "url": "https://doi.org/10.1371/journal.pcbi.1011748",
+      "year": 2023
+    },
+    {
+      "authors": "Hall, G. B., Moore, A., Knight, P. and Hankey, N.",
+      "database": "elsevier",
+      "source": "Journal of Environmental Management",
+      "source_site": "https://doi.org/10.1016/j.jenvman.2007.08.022",
+      "title": "The extraction and utilization of local and scientific geospatial knowledge within the Bluff oyster fishery, New Zealand",
+      "url": "https://doi.org/10.1016/j.jenvman.2007.08.022",
+      "year": 2009
+    },
+    {
+      "authors": "Rochet, M.-J. et al.",
+      "database": "oxford academic",
+      "source": "ICES Journal of Marine Science",
+      "source_site": "https://academic.oup.com/icesjms/article/65/6/1057/601172",
+      "title": "Ecosystem trends: evidence for agreement between fishers' perceptions and scientific information",
+      "url": "https://academic.oup.com/icesjms/article/65/6/1057/601172",
+      "year": 2008
+    },
+    {
+      "authors": "Asokan, K., Jha, P. N., Edwin, L., Manoj Kumar, B., Krishnan, A. R. and Sebastian, M.",
+      "database": "springer",
+      "source": "Environmental Monitoring and Assessment",
+      "source_site": "https://doi.org/10.1007/s10661-023-10962-y",
+      "title": "Fuel use in small-scale fishing vessels along the southeast coast of India: a comparative study to ascertain possible reasons and potential recommendations for effective management",
+      "url": "https://doi.org/10.1007/s10661-023-10962-y",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hand-drawn sketch can know things that an official chart does not. It can mark a submerged rock that matters only at low water. It can show where a current sets a small boat sideways. It can preserve the order of landmarks used by people who cross the same water every week. Research on mapping small-scale coastal fisheries shows that fishers' knowledge can supply precise spatial information when it is collected carefully [1]. Work in Brazil likewise finds value in combining participatory mapping with other records [2]. The sketch in this article is therefore not treated as a naive drawing. It is treated as a serious geographical document with a specific weakness.\n\nThat weakness is distance. A sketch may be topologically faithful and metrically misleading at the same time. The harbour, channel mark, reef edge and fishing ground can appear in the right sequence. Their separations on paper may still be compressed or stretched. If nobody uses the drawing to measure anything, that distortion may cause little harm. The danger begins when a ruler is placed on the page. A scale is then assumed, leg lengths are read off, and fuel is bought or carried according to the result. At that moment, a memory aid becomes a measuring instrument. It must then pass the tests expected of a measuring instrument.\n\nFuel planning is an unforgiving test. Safety guidance for small-scale fishers stresses sufficient fuel, voyage planning, weather awareness and attention to winds and currents [3]. Those checks depend on distance before they depend on seamanship. A boat cannot economise its way across kilometres that were never counted. Nor can experience create petrol or diesel in an empty tank. The central question is consequently narrow and practical. How much reserve disappears when sketch distance is shorter than travelled distance? A second question follows from the first. Can one correction factor repair the sketch, or does the error hide unevenly among legs?\n\nThis article answers both questions with a declared composite audit. Every place, distance, consumption rate and fuel quantity is invented for teaching and checking. No real fisher, harbour, reef or vessel was studied. The invented route has three legs. On the sketch they measure 6.0, 5.0 and 4.0 kilometres. In the audit version they measure 7.2, 5.0 and 5.6 kilometres. The sketch therefore understates the one-way route by 2.8 kilometres. That is an understatement of 15.7 percent relative to the audit distance. The middle leg is exact, which makes the case more instructive. A single accurate segment can create false confidence in the whole sheet.\n\nThe fuel arithmetic is deliberately simple. The invented boat uses 0.80 litres per kilometre in calm conditions. It carries 30 litres. The sketch implies a 30.0-kilometre round trip and a burn of 24.00 litres. Six litres appear to remain in reserve. The audit route is 35.6 kilometres return, so calm burn rises to 28.48 litres. Only 1.52 litres remain. If the return leg uses 1.00 litre per kilometre against wind or current, total burn reaches 32.04 litres. The boat then runs dry 2.04 kilometres from home. Nothing exotic is required for that failure. Ordinary scale error and an ordinary adverse return are enough.\n\nThe contribution is a geography of reserve erosion. Cartographic discussion often asks whether a representation is accurate in general. This audit asks a sharper question. Which decision does the representation feed, and how much error can that decision absorb? A sketch used to remember a reef passage can tolerate metric looseness. A sketch used to decide fuel cannot tolerate the same looseness. Fitness for purpose, not respect for local knowledge, is the dividing line. Indeed, respecting fishers' knowledge means refusing to force it into a task it never claimed to perform. The drawing records where danger lies. Measurement must come from a calibrated source.\n\nThe article proceeds in four steps. The theoretical background separates topological knowledge, metric knowledge and operational reserve. The approach states every composite input and every audit rule before calculating. The development follows the reserve as distance error, adverse return, correction factors and turn-back rules act upon it. The conclusion proposes a short protocol for classrooms, harbours and participatory mapping projects. That protocol keeps the sketch, adds measured leg distances beside it, and forbids fuel decisions from uncalibrated paper distance alone.\n\nThe stakes extend beyond one invented boat. Coastal classrooms often meet maps first as printed products with north arrows and scale bars. Students may then treat hand-drawn local maps as charming but inferior. That hierarchy misses how geographical knowledge actually circulates. Official charts, satellite images, memory sketches and spoken directions coexist in working landscapes [1][2]. Each form answers some questions well and others badly. Learning to audit fitness for purpose is therefore a core geographical skill. It applies to flood maps, bus sketches, farm drawings and evacuation routes. The reef route simply makes the cost of confusion unusually visible. Fuel either remains in the tank or it does not."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Participatory mapping begins from a defensible premise. People who work a seascape accumulate knowledge that remote instruments may miss. Yates and Schoeman developed spatial access priority mapping so that fishers could document priorities directly rather than have them inferred [4]. Their method also created space for local ecological knowledge to enter planning. Pinheiro and colleagues integrated artisanal fishers' knowledge into seascape mapping on the Brazilian semiarid coast [5]. They compared the resulting cartography with existing geological, geomorphological and fishing information. Alexopoulos and colleagues later reported that artisanal fishers mapped seagrass with accuracy close to satellite-derived products in their Greek island study [6]. Such findings warn against dismissing sketch knowledge as folklore. They do not, however, certify every dimension of every sketch.\n\nDifferent kinds of spatial knowledge must be separated. Topological knowledge concerns connection, order and adjacency. It answers questions such as which mark comes first and which side of a rock is safe. Metric knowledge concerns distance, area and angle. It answers how far the reef edge lies from the channel mark. Operational knowledge concerns action under constraints. It answers whether fuel, daylight, tide and weather permit the trip. A representation can excel at the first kind and fail at the second. It can also contain sound metric values and still fail operationally if reserves are ignored. The audit therefore refuses a single verdict such as accurate or inaccurate. It asks which layer carries the decision.\n\nPiñeiro-Corbeira and colleagues argue that small-scale fishers can identify coastal landscapes, resources and changes in ways that complement scientific assessment [7]. Complementarity is the key word. Local knowledge and measured survey do different work. One may reveal a named stone, a seasonal current or a customary passage. The other may fix coordinates and distances. Trouble starts when complementarity collapses into substitution. A named stone does not measure the leg that reaches it. Conversely, a satellite track does not explain why fishers avoid one side of that stone. Good geographical practice keeps both contributions visible and labels the authority of each.\n\nCognitive mapping research explains why metric distortion should be expected. Thorndyke showed that distance estimates from cognitive maps vary systematically with route structure and intervening points [8]. Remembered distance is not a photocopy of travelled distance. Landmarks, turns and salient events can stretch or compress judgement. Baumann and Mallot likewise treat cognitive maps as structured representations rather than perfect Euclidean copies [9]. Their work supports a distinction between a useful internal model and a survey-grade metric model. A fisher may navigate superbly with the first. Fuel arithmetic requires the second, or at least a calibrated bridge between them.\n\nHall and colleagues examined the extraction and use of local and scientific geospatial knowledge in the Bluff oyster fishery [10]. Their case shows that integration is an institutional and technical process, not a ceremonial gesture. Knowledge must be captured, located, checked and made usable without stripping away its meaning. That process matters here. Writing a measured distance beside a sketch leg is a modest act of integration. It preserves the fisher's route logic while adding the metric layer that fuel planning needs. Replacing the sketch with a blank official chart would lose information. Leaving the sketch uncalibrated would preserve information and risk alike.\n\nAgreement between fishers' perceptions and scientific information is possible, but it is topic-specific. Rochet and colleagues found evidence of agreement on ecosystem trends in the eastern English Channel [11]. Agreement about trend does not imply agreement about every distance. A community may read ecological change accurately while drawing compressed geography. The reverse can also occur. Each claim needs a test matched to its use. For habitat location, overlap with surveyed habitat may be the test. For fuel, the test is whether estimated burn plus reserve stays below carried fuel under adverse conditions. That is a stricter and more consequential standard.\n\nFuel use itself varies across vessels, gears, loads, speeds and sea states. Asokan and colleagues documented wide variation in fuel-use intensity among small-scale vessels on India's southeast coast [12]. Their results caution against treating one consumption rate as a universal constant. This article fixes rates only to isolate distance error. In real planning, consumption uncertainty would widen the required reserve further. The composite case is therefore conservative in structure, even though its numbers are invented. It shows failure before adding engine ageing, hull fouling, extra passengers, ice, catch weight or a fouled propeller. Real audits must add those factors rather than assume them away.\n\nReserve is the concept that joins cartography to safety. A reserve is not leftover fuel in a casual sense. It is a pre-committed margin against named uncertainties. Distance error is one uncertainty. Adverse current is another. Consumption variation is a third. If the margin is not assigned to those risks in advance, it becomes imaginary. The sketch case begins with an apparent reserve of 6.00 litres. Distance error consumes 4.48 litres of it in calm conditions. The adverse return consumes another 3.56 litres beyond calm audit burn. Together they exceed the apparent margin by 2.04 litres. The failure can thus be read as an accounting story. Each unpriced uncertainty presents its bill at sea.\n\nScale deserves precise language. A uniform scale error multiplies every leg by the same factor. A non-uniform distortion changes legs by different factors. The composite sketch contains non-uniform distortion. Its first leg needs a factor of 1.20 to reach the audit distance. Its second leg needs 1.00. Its third leg needs 1.40. The whole route needs about 1.187. Applying that whole-route factor fixes total distance by construction. It nevertheless overstates the second leg and understates the third. That matters for turn-back decisions, arrival times at hazards and fuel checks at intermediate points. A correct total can still mislead a skipper who checks the tank at the reef edge.\n\nThe theoretical claim is therefore threefold. First, sketch knowledge can be authoritative about sequence and hazard while remaining uncalibrated about distance. Second, reserve must be calculated after metric correction and adverse allowances, not before them. Third, leg-level calibration is superior to a single cosmetic scale bar. These claims respect participatory mapping research [1][4][5]. They also respect safety guidance that treats fuel, weather, wind and current as planning variables [3]. The approach now turns those claims into a checkable composite model.\n\nA further distinction concerns precision and accuracy. A ruler can read a sketch leg to the nearest millimetre. That reading may look precise while remaining inaccurate about the sea. Digital tools can create the same illusion. Zooming into a scanned sketch does not add survey information. Coordinates copied from an uncalibrated drawing inherit its distortion. Participatory GIS methods therefore need validation steps, not merely digitisation [4][10]. Borges and colleagues show why combining methods can reveal what one method hides [2]. In this audit, the second method is deliberately humble. It is a measured leg distance written beside the drawing. Humility is a virtue when the alternative is false precision."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. It invents one harbour, one channel mark, one reef edge and one fishing ground. It invents one small boat and one fuel supply. No fieldwork was performed. No interviews were conducted. No chart, track or logbook was measured. The purpose is to expose arithmetic that any reader can repeat. Composite construction is appropriate because the question concerns decision structure, not the reputation of a real place. Invented values also prevent a local dispute from obscuring the general lesson.\n\nThe sketch route has three one-way legs. Leg A runs from harbour to channel mark and measures 6.0 kilometres on paper. Leg B runs from channel mark to reef edge and measures 5.0 kilometres. Leg C runs from reef edge to fishing ground and measures 4.0 kilometres. The sketch one-way total is therefore 15.0 kilometres. The return follows the same legs in reverse. Sketch round-trip distance is 30.0 kilometres. That symmetry is a simplification. Real boats may return by another channel, drift while fishing or detour around weather. Symmetry keeps the audit focused on scale error.\n\nThe audit route changes two legs. Leg A is declared to be 7.2 kilometres rather than 6.0. Leg B remains 5.0 kilometres. Leg C is declared to be 5.6 kilometres rather than 4.0. Audit one-way distance is 17.8 kilometres. Audit round-trip distance is 35.6 kilometres. The sketch misses 1.2 kilometres on leg A and 1.6 kilometres on leg C. It misses 2.8 kilometres one way and 5.6 kilometres return. Relative to audit distance, the one-way understatement is 15.7 percent. Relative to sketch distance, the correction is 18.7 percent. Both percentages are reported because confusing their denominators is itself a common audit error.\n\nFuel inputs are fixed before any scenario is run. Carried fuel is 30 litres. Calm consumption is 0.80 litres per kilometre on every leg. Adverse-return consumption is 1.00 litre per kilometre. The outward journey remains at the calm rate in the adverse scenario. That choice models a fair departure followed by a harder return. It also avoids stacking every disadvantage at once. Fishing time, idling, searching and manoeuvring burn no fuel in the base model. That omission is declared and conservative. Any real trip would need an additional allowance for those activities.\n\nFour scenarios structure the development. The first uses sketch distance and calm consumption. It represents the decision as the uncalibrated drawing presents it. The second uses audit distance and calm consumption. It isolates distance error. The third uses audit distance with an adverse return. It adds weather or current to metric error. The fourth keeps the adverse return and raises carried fuel to 40 litres. It tests a simple remedy. A fifth comparison applies a uniform correction factor to each sketch leg. That comparison asks whether one scale repair can substitute for leg calibration.\n\nReserve is defined in litres and as a share of carried fuel. Litres matter because tanks and cans are filled in litres. Shares matter because a margin that looks large on a small supply may be fragile. The audit also calculates the distance equivalent of reserve. Dividing reserve litres by consumption per kilometre gives the extra distance that margin can buy. This conversion speaks the language of the chart. It shows how many uncounted kilometres the plan can absorb. A reserve that cannot be expressed as distance is hard to compare with map error.\n\nA turn-back check is applied at the fishing ground. Fuel remaining on arrival is compared with fuel required for return. Required return fuel includes a 4-litre arrival reserve. That 4-litre figure is an invented audit rule, not a universal regulation. Its purpose is to prevent a plan that arrives home on vapour from counting as success. Safety guidance supports planning for sufficient fuel and changing conditions [3]. The exact reserve for a real vessel must follow local rules, vessel characteristics and skipper judgement. The composite rule merely makes the judgement explicit.\n\nTime is checked as a secondary consequence. Cruising speed is fixed at 12 kilometres per hour. Sketch distance implies 2.50 hours of steaming return. Audit distance implies 2.97 hours. The difference is about 28 minutes. Time matters because daylight, tide height, market opening and crew fatigue all have windows. A distance error is therefore never only a fuel error. It shifts every schedule built on the route. The article keeps time secondary so that fuel reserve remains the main object.\n\nSensitivity checks vary one assumption at a time. Consumption is raised and lowered around the calm rate. Carried fuel is increased in practical increments. A slower adverse return is represented by 0.90 litres per kilometre. A nearer fishing ground is considered by removing part of leg C. Each check asks whether a plausible adjustment rescues the original 30-litre decision. If only a large fuel increase rescues it, the sketch-based plan is fragile. If small changes rescue it, the conclusion must soften. The development reports those checks without hiding unfavourable ones.\n\nCitation practice follows the same discipline. Literature supports claims about knowledge, mapping and fuel variability [1][2][12]. Literature does not supply the composite distances or consumption rates. Those values are assumptions declared in this section. Tables repeat the assumptions so that no reader mistakes them for measurements. Equations show each multiplication and subtraction. The audit can therefore fail transparently if a reader rejects an input. That transparency is the method's main virtue.\n\nTwo accounting conventions prevent hidden optimism. First, reserve is never counted as usable trip fuel. It exists for error, weather and delay. Second, percentages always name their denominator. Reserve as a share of carried fuel differs from reserve as a share of burn. Distance error relative to audit distance differs from correction relative to sketch distance. Those distinctions may seem pedantic in a harbour. They decide whether a margin sounds generous or thin. The audit reports litres first and percentages second. Litres cannot be flattered by a chosen denominator. A tank gauge, a can and a shortfall all speak in litres.\n\nThe procedure uses explicit criteria for inclusion of scenarios and exclusion of undeclared inputs. Each source, data value and analysis step is compared in a short review protocol before results are accepted."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The sketch-based plan looks comfortable at first sight. Thirty kilometres at 0.80 litres per kilometre burn 24.00 litres. Thirty litres carried minus 24.00 litres burned leaves 6.00 litres. That reserve equals 20.0 percent of carried fuel. It equals 25.0 percent of expected burn. Either percentage sounds prudent in a harbour conversation. The reserve could buy another 7.5 kilometres at calm consumption. A skipper might reasonably feel protected against a detour. The problem is that the protection has already been spent by uncounted distance. It is not available twice.\n\nAudit distance removes most of that comfort without any bad weather. The true composite round trip is 35.6 kilometres. Calm burn is 28.48 litres. Reserve falls to 1.52 litres. That is 5.1 percent of carried fuel. It buys only 1.9 kilometres at calm consumption. The missing 5.6 return kilometres consumed 4.48 litres. In other words, distance error alone ate almost three quarters of the apparent reserve. The boat still gets home in this scenario. It gets home with little room for a headwind, a wrong turn or a longer search for fish. Success in calm conditions should not be confused with a sound plan.\n\nThe adverse return turns fragility into failure. Outward burn is 17.8 kilometres multiplied by 0.80, giving 14.24 litres. Return burn is 17.8 kilometres multiplied by 1.00, giving 17.80 litres. Total burn is 32.04 litres. Carried fuel is 30 litres, so the shortfall is 2.04 litres. Fuel remaining after the outward leg is 15.76 litres. At the adverse rate, that fuel covers 15.76 kilometres of the return. The boat stops 2.04 kilometres short of harbour. That final gap is small enough to see home in clear weather. It is large enough to require a tow, a paddle, a sail or rescue. Geography rarely punishes error in proportion to its size. Thresholds matter more than percentages.\n\nThe sequence of erosion is the central result. Apparent reserve begins at 6.00 litres. Metric correction reduces it to 1.52 litres. Adverse return reduces it to negative 2.04 litres. Each step is understandable in isolation. Together they reveal a plan that was never as safe as its first percentage suggested. This is why reserve must be calculated last. A margin announced before corrections is marketing, not safety. Participatory maps deserve the same discipline as engineered systems. Their social value does not exempt operational claims from arithmetic [4][5].\n\nLeg-level error adds a second layer. Leg A is understated by 1.2 kilometres, or 16.7 percent of its audit length. Leg B is exact. Leg C is understated by 1.6 kilometres, or 28.6 percent of its audit length. The most compressed leg is the offshore leg nearest the fishing ground. That pattern is plausible in a sketch because familiar harbour features may be drawn with more care. Distant water may be squeezed to fit the page. The composite does not claim that real sketches always compress offshore legs. It shows why the location of error matters. Error near the destination affects arrival fuel and the decision to stay or turn back.\n\nA uniform correction factor appears to solve the problem elegantly. Dividing audit distance by sketch distance gives 17.8 divided by 15.0, or about 1.187. Multiplying each sketch leg by that factor gives 7.12, 5.93 and 4.75 kilometres. The corrected total is 17.80 kilometres, as required. Leg A is then understated by only 0.08 kilometres. Leg B is overstated by 0.93 kilometres. Leg C remains understated by 0.85 kilometres. The total is right and the geography is still wrong. A fuel check at the reef edge would use the wrong remaining distance. A turn-back rule based on leg C would trigger too late.\n\nThat result speaks directly to cartographic education. Students often learn scale as one ratio between map and ground. Sketch maps teach a harder lesson. Some representations have no single scale to recover. Their distances are locally distorted by memory, page shape, landmark salience and drawing purpose. Cognitive mapping research predicts such unevenness [8][9]. The remedy is not to scold the drawer. The remedy is to annotate each leg with a measured distance and a date. The sketch then becomes a hybrid document. Its topology comes from experience. Its metric layer comes from measurement. Each layer is credited honestly.\n\nThe turn-back check makes the hybrid document operational. With 30 litres carried, arrival at the fishing ground leaves 15.76 litres. A calm return needs 14.24 litres before any arrival reserve. Adding the invented 4-litre arrival reserve raises the requirement to 18.24 litres. The boat is already 2.48 litres below that prudent threshold. An adverse return needs 17.80 litres before reserve. With the same arrival reserve, it needs 21.80 litres. The deficit grows to 6.04 litres. By the time the crew reaches the ground, the decision has already been made badly. Turn-back rules must therefore be set before departure, not improvised beside the reef.\n\nRaising carried fuel to 40 litres repairs the adverse scenario. Burn remains 32.04 litres. Reserve becomes 7.96 litres. That margin equals 19.9 percent of carried fuel. It buys 7.96 kilometres at the adverse return rate. It also covers the 4-litre arrival reserve with room to spare. The remedy is simple, but it is not free. Extra fuel adds weight, cost, storage risk and sometimes a second container to secure. Small boats have limited space and stability margins. Safety guidance treats fuel as one part of a wider preparation system [3]. Carrying more is sensible only when the vessel can carry it safely.\n\nA slower return does not rescue the 30-litre plan by itself. Suppose adverse consumption falls from 1.00 to 0.90 litres per kilometre. Return burn becomes 16.02 litres. Total burn becomes 30.26 litres. The boat still falls 0.26 litres short. Slowing down helps, but it cannot erase 5.6 uncounted kilometres. It may also extend exposure to worsening weather. Speed advice must therefore be paired with distance correction. Fuel-saving technique is not a substitute for knowing how far home is. Studies of vessel fuel use show that operating choices matter greatly [12]. They also imply that choices should be modelled rather than invoked as hope.\n\nConsumption uncertainty widens the gap further. If calm consumption were 0.90 rather than 0.80 litres per kilometre, audit round-trip burn would be 32.04 litres. Even the calm scenario would fail with 30 litres carried. If consumption were 0.70, calm audit burn would fall to 24.92 litres. Reserve would rise to 5.08 litres. The plan would look safe again. That sensitivity is precisely why a single remembered consumption figure is dangerous. Load, sea state, engine condition and speed can move the rate. A reserve policy must survive plausible variation, not merely the favourite estimate.\n\nShortening the trip is another remedy. If the crew fishes at the reef edge and skips leg C, audit one-way distance falls to 12.2 kilometres. Calm round-trip burn becomes 19.52 litres. Even with an adverse return, burn is 21.96 litres. Thirty litres then leave a healthy margin. The cost is access to the farther ground and perhaps to better catch. Geography presents that trade-off honestly. Distance is not an abstraction; it is fuel, time, risk and income. A calibrated sketch lets fishers choose the trade-off with open eyes. An uncalibrated sketch chooses for them by hiding part of the distance.\n\nTime reinforces the same point. At 12 kilometres per hour, the sketch implies 75 minutes each way. Audit distance implies about 89 minutes each way. The round trip grows by roughly 28 minutes. That delay can matter at a drying channel or before dark. It can also change the current encountered on return. A later return may meet a stronger adverse flow. Distance error can thus create the very conditions that raise consumption. The model treats adverse return as an independent scenario. In lived geography, delay and adversity may be coupled. That coupling makes early correction even more valuable.\n\nThe discussion should not be read as an attack on local knowledge. Fishers' sketches may identify hazards absent from official charts [1][5][6]. They may encode seasonal and social information that no sensor carries [7][10]. The audit protects that knowledge by assigning it the right job. A sketch is strong evidence about where to go and what to avoid. It is weak evidence about how many litres to carry until its legs are calibrated. Respect means using each form of knowledge within its competence. Contempt would either discard the sketch or demand that it perform like a survey.\n\nClassroom use follows naturally. Students can draw a familiar route from memory and then measure it against a map. They can calculate which legs compressed and which stretched. They can then price the error in fuel, time or bus fare. That exercise teaches scale as a decision variable rather than a definition. It also teaches denominator discipline in percentage error. The BNCC geography skill behind this article concerns cartographic and digital languages. A sketch audit joins those languages. Paper memory, measured distance and digital tracks can be compared without ranking people.\n\nHarbour practice can be equally simple. Keep the sketch on the wall or in the boat. Write the measured distance beside each leg. Add the date and source of measurement. State calm and adverse consumption for the vessel. State carried fuel and required arrival reserve before departure. Mark the turn-back fuel level for the reef edge and fishing ground. Review the numbers when engine, load or route changes. None of that requires abandoning local cartography. It requires refusing to let an unlabelled drawing silently set the fuel budget.\n\nLimitations remain clear. The route is invented and symmetrical. Consumption rates are fixed within each scenario. Wind, current, tide, load and fishing activity are simplified. No probability is assigned to adverse return. The 4-litre arrival reserve is illustrative. Real planning must use local regulations, vessel data and observed conditions. Those limitations do not weaken the arithmetic lesson. They define its scope. If a plan fails under transparent simplifications, adding realism rarely saves it. If a plan passes, realism must still be checked before departure.\n\nThe audit also clarifies what a good annotation looks like. A single scale bar would imply uniform distortion and invite the failed correction. Leg labels tell a truer story. Leg A could carry the words 7.2 kilometres, measured, with a date. Leg B could carry 5.0 kilometres and the same provenance. Leg C could carry 5.6 kilometres in larger type because its error was largest. Turn-back fuel could be written at the reef edge and fishing ground. The sketch would then teach while it warns. New crew members would see both local route logic and metric discipline. That visibility matters when knowledge passes between generations [7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to test whether a fishers' sketch can safely set fuel quantity. The method used a declared composite route with sketch and audit distances. The results show a clear erosion of reserve. Six apparent litres fall to 1.52 litres after distance correction. An adverse return produces a 2.04-litre shortfall. The boat stops 2.04 kilometres from harbour in that scenario. A uniform scale factor repairs total distance but misplaces individual legs. Leg-level calibration is therefore necessary for turn-back decisions.\n\nThe conclusion is not that sketches are untrustworthy. Research shows that fishers' knowledge can map resources, priorities and seascapes with real value [1][4][5][6]. The conclusion is that trust must be specific. Trust the sketch for sequence, hazards and local meaning. Measure the legs before trusting it for fuel. That distinction protects both safety and the dignity of local knowledge. It also gives geography students a concrete meaning for scale, distortion and fitness for purpose.\n\nA practical protocol follows. Annotate every sketch leg with measured distance. Record the source and date of each measurement. Calculate burn with calm and adverse consumption. Add an arrival reserve before departure. Mark turn-back fuel levels at named points. Recheck the numbers when vessel, engine, load or route changes. Follow safety guidance on fuel, weather, wind and current [3]. Under that protocol, the sketch remains on board. It simply stops pretending to be a fuel gauge.\n\nFuture work could compare many sketches with measured tracks. It could ask whether offshore legs are systematically compressed. It could test whether landmark-rich legs carry smaller metric error. It could also examine how fishers themselves annotate distance in practice. Those questions require consent, fieldwork and local partnership. They should not be answered by extracting drawings without return. The present composite audit makes a narrower claim. It shows how a plausible distortion consumes reserve through checkable arithmetic. That claim stands even before field evidence arrives. It also gives field researchers a hypothesis worth testing carefully.\n\nThere is also an equity dimension. Small-scale fishers often operate with thin cash margins. Extra fuel carried every trip has a real cost. Demanding a huge reserve without measuring distance can burden the poorest operators. Calibration can sometimes reduce unnecessary carriage as well as increase necessary carriage. If a sketch overstates distance, measured legs may free money and space. If it understates distance, measured legs prevent a costly tow or rescue. Accuracy is therefore not a bureaucratic luxury. It allocates scarce money, weight and risk more fairly. Participatory mapping should return that practical value to the community that supplied the knowledge [1][4].\n\nThat protocol also creates a record that can improve over time. Each measured leg can be checked after engine changes or route changes. Each adverse return can be compared with the allowance made before departure. Over several trips, a harbour can learn its own error pattern. It may find that one leg is always compressed in memory. It may find that consumption rises sharply with a particular load. Such learning turns a single audit into local geographical knowledge. It also prevents generic advice from replacing observed practice. The sketch, the logbook and the fuel can then tell one coherent story.\n\nThe final rule can be written on the sketch itself. Use this drawing to remember the way. Use measured legs to decide the fuel. That sentence honours both forms of knowledge. It refuses the false choice between local experience and measurement. Geography is at its best when it holds those forms together. A safe return home is one measure of that achievement. That is the audit's lasting geographical lesson for crews."
+    }
+  ],
+  "slug": "fishers-sketch-distance-scale-fuel-reserve-reef-return-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite route: sketch distance, audit distance and leg error for an invented reef trip.",
+      "rows": [
+        [
+          "Leg",
+          "Sketch km",
+          "Audit km",
+          "Missing km",
+          "Error percent of audit",
+          "Correction factor"
+        ],
+        [
+          "A harbour to channel mark",
+          "6.0",
+          "7.2",
+          "1.2",
+          "16.7",
+          "1.20"
+        ],
+        [
+          "B channel mark to reef edge",
+          "5.0",
+          "5.0",
+          "0.0",
+          "0.0",
+          "1.00"
+        ],
+        [
+          "C reef edge to fishing ground",
+          "4.0",
+          "5.6",
+          "1.6",
+          "28.6",
+          "1.40"
+        ],
+        [
+          "One-way total",
+          "15.0",
+          "17.8",
+          "2.8",
+          "15.7",
+          "1.187"
+        ],
+        [
+          "Round trip",
+          "30.0",
+          "35.6",
+          "5.6",
+          "15.7",
+          "1.187"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all places, distances and errors are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite fuel scenarios: burn and reserve under sketch, audit, adverse-return and remedy assumptions.",
+      "rows": [
+        [
+          "Scenario",
+          "Distance km",
+          "Burn litres",
+          "Carried litres",
+          "Reserve litres",
+          "Implication"
+        ],
+        [
+          "Sketch calm",
+          "30.0",
+          "24.00",
+          "30",
+          "6.00",
+          "Apparent comfort"
+        ],
+        [
+          "Audit calm",
+          "35.6",
+          "28.48",
+          "30",
+          "1.52",
+          "Fragile arrival"
+        ],
+        [
+          "Audit adverse return",
+          "35.6",
+          "32.04",
+          "30",
+          "-2.04",
+          "Stops 2.04 km short"
+        ],
+        [
+          "Audit adverse, more fuel",
+          "35.6",
+          "32.04",
+          "40",
+          "7.96",
+          "Reserve restored"
+        ],
+        [
+          "Audit slower adverse return",
+          "35.6",
+          "30.26",
+          "30",
+          "-0.26",
+          "Still short"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; consumption rates, carried fuel and reserve rules are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "The Sketch Is Shorter Than the Sea: Distance-Scale Error and Fuel Reserve in a Fishers' Reef Route Audit"
+}
