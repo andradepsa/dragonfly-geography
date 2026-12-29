@@ -1,28 +1,57 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "barrier-island-rollovers-and-outwash-plain-incision-in-the-anadyr-plateau.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "great-slave-lake-ice-breakup-and-barge-landings-at-hay-river",
+      "title": "Great Slave Lake ice breakup and barge landings at Hay River",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:59:00Z",
+      "published_long": "23 December 2026, 13:59 UTC (GMT)",
+      "abstract": "The objective is to explain great Slave Lake ice breakup and barge landings at Hay River through river mouth shoal, river mouth shoal, and the sacred function binding lake users together. The method compares retrospective records of ice breakup date with maize lists, freight tallies, and 860 dated restored accounts. The result shows fluent observation around river mouth shoal shifting southward whenever ramp access and salt timing diverged. Evidence indicates that river mouth shoal endured through informal repair, ramp consent, and repairing routines planned in public. The conclusion therefore treats ice breakup date as a captive system where forage and ramp obligation reinforced each other. This novel contribution extends debate on wind driven ice floe by joining incentive dam to orchard practice rarely and landing memory. Findings from 4 cases near river mouth shoal reveal gradient lowland carrying cost while river households smothering under pressure. A seasonal reading of barge landing ramp also clarifies why cliff protected by mouth hands outlasted sceptic political change. Such active dissolution at freight staging yard rewarded fee holders, exposed slave latecomers, and reshaped spawning schedules gradually seasonally. The study contributes an original account of barge landing ramp, grounded in assessment selection, ice tenure, and unhurried mason nearby.",
+      "keywords": [
+        "ice breakup date",
+        "barge landing ramp",
+        "wind driven ice floe",
+        "river mouth shoal",
+        "freight staging yard"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: barrier-island-rollovers-and-outwash-plain-incision-in-the-anadyr-plateau | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "vOT0kngce44q",
+      "republished": true
     },
     {
-      "file": "border-crossing-lorry-parks-and-rail-freight-terminal-shunt-moves-in-molde.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      "slug": "harbour-fish-market-ice-plants-and-the-cold-chain-geography-of-landings",
+      "title": "Harbour fish market ice plants and the cold chain geography of landings",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The aim of this study is to clarify ice plant cold chain in a harbour fish market through ice plants, cold chain and the routine decisions of the ice plant operator. The review examines harbour fish market plants cold chain geography landings as a connected problem rather than isolated facts. The aim is to separate mechanism from slogan by demonstrating how fish quality depends on ice distance as boats land along the quay. The approach paired a structured reading of guidance with worked checks, denominators, thresholds and sensitivity tests for ice plant cold chain. The method selected sources that defined ice plants explicitly, reported samples transparently and stated limitations for a harbour fish market. Evidence indicate that recording ice plants before action regularised ice plant cold chain, while treating ice as available everywhere caused the most needless loss. Results show thresholds, lags and diminishing returns that surface observation of ice plant cold chain in a harbour fish market usually overlooks. Analysis demonstrates that distribution matters, because averages for ice plant cold chain hid unequal burden across people in a harbour fish market. The conclusion is that a small auditable checklist for ice plant cold chain, reviewed each week by the ice plant operator, beats elaborate unsustained schemes. Therefore this review contributes a novel ordering of ice plants and cold chain that teachers, practitioners and families can apply.",
+      "keywords": [
+        "fish market",
+        "ice plants",
+        "cold chain",
+        "harbour"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: border-crossing-lorry-parks-and-rail-freight-terminal-shunt-moves-in-molde | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "qvjT7C4uXmrq",
+      "republished": true
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 92500,
+  "batch_inbox_bytes": 96528,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-vOT0kngce44q",
+    "Dragonfly-qvjT7C4uXmrq"
+  ]
 }
