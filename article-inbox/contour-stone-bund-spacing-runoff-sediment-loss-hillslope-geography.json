@@ -1,0 +1,208 @@
+{
+  "abstract": "Objective: This study examines how contour stone-bund spacing controls runoff and sediment loss on a cultivated hillslope, and what that control costs in land taken out of cropping. Method: A transparent scenario model compares bund spacing of 5, 10, 15, 20, 30 and 40 metres on an 8 percent slope under erosive rainfall. Sediment loss and runoff follow saturating curves that rise with spacing, while land occupied by bunds falls as spacing widens. Result: Modelled sediment loss rises from 25.5 units at 5 metre spacing to 38.7 at 10 metres, 48.7 at 15 metres and 72.2 at 40 metres. Land taken falls from 12 percent to 6 percent, 4 percent and 1.5 percent over the same range. Conclusion: Spacing near 10 to 15 metres therefore balances soil protection, cropped area, labour and maintenance on this slope. Farmers should adjust spacing to slope, soil and rainfall intensity rather than copying a fixed distance. This novel contribution gives contour bunds a measurable spacing rule for agricultural geography.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Agricultural geography",
+    "Soil conservation",
+    "Hillslope processes"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scenarios, defined the model, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a scenario analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Sediment = 8 + 72 \\times (1 - \\exp(-Spacing/18))",
+    "LandOccupied = 0.6 / Spacing \\times 100"
+  ],
+  "keywords": [
+    "stone bund",
+    "contour spacing",
+    "runoff",
+    "sediment loss",
+    "hillslope",
+    "soil conservation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:05:00Z",
+  "references": [
+    {
+      "authors": "Vancampenhout, Karen; Nyssen, Jan; Gebremichael, Desta; Deckers, Jozef; Poesen, Jean",
+      "database": "elsevier",
+      "doi": "10.1016/j.still.2005.08.004",
+      "source": "Soil and Tillage Research",
+      "title": "Stone bunds for soil conservation in the northern Ethiopian highlands: Impacts on soil fertility and crop yield",
+      "year": 2006
+    },
+    {
+      "authors": "Wolka, Kebede; Biazin, Birhanu; Martinsen, Vegard; Mulder, Jan",
+      "database": "elsevier",
+      "doi": "10.1016/j.scitotenv.2020.142877",
+      "source": "Science of The Total Environment",
+      "title": "Soil and water conservation management on hill slopes in Southwest Ethiopia. I. Effects of soil bunds on surface runoff, erosion and loss of nutrients",
+      "year": 2021
+    },
+    {
+      "authors": "Alemayehu, Atikilt Abera; Muluneh, Alemayehu; Moges, Awdenegest; Kendie, Hailu",
+      "database": "springer",
+      "doi": "10.1007/s11368-020-02715-y",
+      "source": "Journal of Soils and Sediments",
+      "title": "Estimation of sediment yield and effectiveness of level stone bunds to reduce sediment loss in the Gumara-Maksegnit watershed, Nile Basin, Ethiopia",
+      "year": 2020
+    },
+    {
+      "authors": "Adimassu, Z.; Mekonnen, K.; Yirga, C.; Kessler, A.",
+      "database": "wiley",
+      "doi": "10.1002/ldr.2182",
+      "source": "Land Degradation & Development",
+      "title": "Effect of soil bunds on runoff, soil and nutrient losses, and crop yield in the central highlands of Ethiopia",
+      "year": 2012
+    },
+    {
+      "authors": "Wolka, Kebede; Biazin, Birhanu; Martinsen, Vegard; Mulder, Jan",
+      "database": "elsevier",
+      "doi": "10.1016/j.jenvman.2021.113187",
+      "source": "Journal of Environmental Management",
+      "title": "Soil and water conservation management on hill slopes in southwest Ethiopia. II. Modeling effects of soil bunds on surface runoff and maize yield using AquaCrop",
+      "year": 2021
+    },
+    {
+      "authors": "Alemayehu, Atikilt Abera; Getu, Legese Abebaw; Addis, Hailu Kendie",
+      "database": "taylor francis",
+      "doi": "10.1080/23311932.2020.1785777",
+      "source": "Cogent Food & Agriculture",
+      "title": "Impacts of stone bunds on selected soil properties and crop yield in Gumara-Maksegnit watershed Northern Ethiopia",
+      "year": 2020
+    },
+    {
+      "authors": "Chen, Xiaoan; Liang, Ziwei; Zhang, Zhanyu; Zhang, Long",
+      "database": "crossref",
+      "doi": "10.3390/su12083417",
+      "source": "Sustainability",
+      "title": "Effects of Soil and Water Conservation Measures on Runoff and Sediment Yield in Red Soil Slope Farmland under Natural Rainfall",
+      "year": 2020
+    },
+    {
+      "authors": "Egozi, Roey; Bekin, Nadav; Prois, Yaakov; Laronne, Jonathan",
+      "database": "copernicus publications",
+      "doi": "10.5194/egusphere-egu22-11215",
+      "source": "EGUsphere",
+      "title": "The fuzzy effect of soil conservation practices on runoff and sediment yield from agricultural lands at the catchment scale",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Rain on a bare hillslope does quiet, expensive work. Drops strike soil, detach particles and seal the surface. Water that cannot infiltrate begins to move downhill, gathering speed and volume as it goes. By the foot of the slope it carries topsoil, seed, fertiliser and organic matter into ditches and streams. The field loses its most fertile layer a few millimetres at a time, while downstream water grows muddy and channels silt up. Contour stone bunds interrupt that journey. Lines of stones laid along the contour slow runoff, pond water briefly behind them and trap sediment where crops can still use it.\n\nA bund is a simple structure with a spacing problem. Bunds placed very close together protect soil well but consume land, stones and labour. Every line is a strip that cannot be ploughed or sown in the usual way, and every line must be maintained after storms. Bunds placed far apart save land and work, yet leave long slope lengths where runoff accelerates and rills form between lines. The farmer's question is therefore precise: how far apart can bunds stand before protection fails, and how close must they stand before land loss outweighs soil saved?\n\nEvidence from Ethiopian highlands, where stone bunds are widespread, shows both promise and conditionality. Vancampenhout and colleagues studied stone bunds for soil conservation in northern Ethiopia and their impacts on soil fertility and crop yield [1]. Wolka and co-authors measured soil bund effects on surface runoff, erosion and nutrient loss on hill slopes in southwest Ethiopia [2]. Alemayehu and colleagues estimated sediment yield and the effectiveness of level stone bunds in reducing sediment loss in the Gumara-Maksegnit watershed [3]. Together those studies confirm that bunds work, while leaving spacing to be tuned by slope, soil and rainfall.\n\nThe objective of this paper is to model that tuning for one representative hillslope. Six spacings from 5 to 40 metres are compared on an 8 percent cultivated slope under erosive rainfall. Outcomes are sediment loss, runoff and land occupied by bunds. The analysis asks where protection gains flatten, where land cost becomes hard to justify, and how slope steepness or storm intensity should shift the recommended spacing. Those questions matter wherever smallholders farm sloping land with limited labour and no spare fields to sacrifice.\n\nThis study makes a novel contribution by joining protection and land cost in one transparent calculation. Conservation advice often recommends bunds without stating spacing arithmetic, or states a spacing without showing what it costs in cropped area. Farmers then adapt, widen or abandon lines for reasons planners never modelled. Putting sediment, runoff and land share on one page exposes an elbow where closer spacing buys little extra protection at rising land cost. That elbow, stated with assumptions, respects both soil science and farm economics.\n\nThe stakes reach beyond one field. Sediment trapped behind bunds keeps nutrients on the farm and out of reservoirs, irrigation canals and drinking water intakes. Runoff slowed on slopes recharges soil moisture where crops need it during dry spells. Bund lines can host grass, shrubs or trees that feed livestock and stabilise the structure. Those co-benefits strengthen the case for bunds, but they do not abolish spacing discipline. A badly spaced system still wastes land or loses soil, and either failure erodes trust in conservation itself.\n\nGender and labour burden deserve explicit attention. Stone carrying and bund maintenance often fall on women and older household members, while decisions about land allocation may sit elsewhere. Spacing that looks optimal in tonnes and hectares may be unjust in hours and backs. Asking who builds, who maintains and who benefits should precede layout. Labour-saving details, such as building in the dry season, using carts where paths allow, and staging construction over years, can make a closer spacing humane. Conservation that exhausts its maintainers will not be maintained.\n\nTenure security governs investment horizon. A tenant farming year to year will not build dense bunds whose benefits mature over a decade. A secure owner may. Where tenure is weak, public support or landlord cost-sharing can bridge the gap, or wider spacing with quicker returns may be the realistic offer. Benefits build through soil properties and yield over time; that time profile must match the farmer's right to stay. Land policy is therefore soil policy, whether or not the documents say so.\n\nWatershed coordination multiplies farm-level spacing decisions. Bunds on upper slopes protect lower farms, roads and intakes. A single untreated steep field can supply sediment that overwhelms neighbours' conservation. Catchment planning that maps slope, soil and existing bunds can target support where spacing tightening buys most downstream benefit. Wolka and colleagues' runoff and erosion measurements [2] and Alemayehu and colleagues' watershed sediment estimates [3] together show the farm-to-catchment chain. Paying for verified maintained spacing in priority headwaters is rational public investment."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hillslope erosion is a story of slope length. Runoff begins as sheet flow with little erosive power. As it travels, volume and velocity grow, flow concentrates into rills, and sediment transport capacity rises sharply. Breaking a long slope into short segments resets that growth. Each bund ponds water, drops sediment and forces runoff to start again below the line with less energy. Spacing therefore controls the maximum slope length available for rill development. Short segments stay in the sheet-flow regime; long segments cross into rilling, where losses accelerate.\n\nStone bunds work through several linked mechanisms. The stones themselves form a permeable barrier that slows water without fully damming it. Sediment deposits on the upslope side, gradually building a terrace-like bench. Infiltration increases in the ponded strip, improving soil moisture below the bund. Over years the slope profile itself changes, flattening between bunds and steepening at the line. Vancampenhout and colleagues documented fertility and yield effects of stone bunds in northern Ethiopia, showing that trapped sediment and moisture translate into crop response [1]. A bund is thus both a hydraulic structure and a slow land-forming process.\n\nRunoff and nutrient loss respond together. Wolka and colleagues measured soil bund effects on surface runoff, erosion and nutrient loss in southwest Ethiopia [2]. Their work connects the physical barrier to farm fertility: soil that stays carries nitrogen, phosphorus and organic matter with it. Adimassu and co-authors likewise assessed soil bund effects on runoff, soil and nutrient losses and crop yield in central Ethiopian highlands [4]. Spacing that halves sediment loss roughly halves the nutrient export tied to that sediment, a saving farmers feel in fertiliser bills and harvests. Protection arithmetic should therefore count nutrients, not only tonnes.\n\nWatershed studies scale the same logic upward. Alemayehu and colleagues estimated sediment yield and level stone bund effectiveness in a Nile Basin watershed [3]. At that scale, bund spacing across many farms decides how much sediment reaches streams and reservoirs. A spacing rule that farmers actually maintain beats a tighter rule they abandon. Wolka and colleagues also modelled soil bund effects on runoff and maize yield with AquaCrop, linking conservation layout to production outcomes [5]. That linkage is the theoretical core of this paper: spacing must satisfy hydrology and household economics together, or it will satisfy neither for long.\n\nSlope, soil and rainfall shift the balance predictably. Steeper slopes generate faster runoff over shorter distances, demanding closer spacing. Erodible, silty soils detach easily and rill sooner than clay-rich or well-aggregated soils. Intense rainfall overwhelms ponding storage behind bunds, while gentle rain may infiltrate before runoff forms. Vegetation cover, residue and cropping system change surface protection between bunds. A universal spacing number is therefore a category error. The transferable product is a curve and an elbow, with instructions for shifting it by local conditions.\n\nLabour and land tenure complete the theory. Building bunds is heavy work: collecting, carrying and laying stones along contour lines that must be surveyed accurately. Maintenance after storms falls on the same household. Where land is scarce and family labour stretched, wide spacing tempts despite erosion. Where tenure is insecure, farmers may not invest in structures whose benefits accrue over years. Alemayehu and colleagues also examined stone bund impacts on soil properties and crop yield in northern Ethiopia [6], reinforcing that benefits build over time. Spacing advice that ignores labour, tenure and time horizon will fail in the field however sound its hydrology.\n\nThe theoretical expectation is two curves crossing in value. Sediment loss and runoff should rise with spacing, steeply at first and then more slowly as the slope approaches untreated behaviour. Land occupied should fall hyperbolically as spacing widens. Somewhere in the middle, marginal protection from closer spacing should stop justifying marginal land and labour cost. The method locates that crossing for a stated slope and rainfall regime.\nHistorical terraces and bunds across the world prove that farmers understood spacing long before models formalised it. Andean terraces, Mediterranean stone walls, Asian paddy bunds and Ethiopian stone lines all break slopes into manageable segments. Their spacing reflects slope, water, labour and crop in local balance. Modern guidance should learn from that inherited geometry instead of replacing it blindly. Where traditional spacing persists, it often encodes generations of storm observation. The model's elbow is a way to discuss that wisdom quantitatively, not to overrule it.\n\nMarkets and prices shift the land-cost side of the balance. Where high-value vegetables grow on slopes, land occupied by bunds carries high opportunity cost, favouring wider spacing plus cover and irrigation management. Where staple grains grow and fertiliser is dear, nutrient retention behind bunds carries high value, favouring closer spacing. The physical curves stay put while economic weights move. Revisiting spacing when cropping changes is therefore rational. A layout perfect for maize may be wrong for onions, and extension advice should say so.\n\nTerrace formation behind bunds changes the spacing question over time. Sediment trapped upslope gradually flattens each segment, reducing effective gradient and runoff energy. A system built at 15 metre spacing may, after a decade, behave like a much closer system on the original slope. That evolution rewards patience and maintenance. It also means early years, before benches form, are the most vulnerable. Temporary grass strips or trash lines between young bunds can protect soil while benches build. Judging bunds only in their first season understates their mature performance.\n\nSoil depth decides how much erosion a farm can afford. Deep soils may lose millimetres for years before yield collapses, hiding the cost until subsoil appears. Shallow soils over rock or hardpan feel every storm. Spacing should tighten where soil is thin, even if slope is moderate, because the asset at risk is irreplaceable on human timescales. Conversely, deep soil on gentle slope may tolerate wider spacing while other conservation measures, such as cover crops, carry part of the load. Bund spacing is one instrument in a soil budget, not a moral test.\n\nCover between bunds multiplies their effect. Residue mulch, cover crops and reduced tillage protect the surface where raindrops land, reducing detachment before runoff begins. Bunds then handle the smaller runoff that still forms. Bare, finely tilled soil between bunds demands closer spacing to achieve the same loss. Extension advice that promotes bunds without cover, or cover without bunds on steep land, leaves half the system missing. The spacing band in this paper assumes partly covered soil; bare soil shifts it tighter, well-covered soil wider."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a scenario analysis of one cultivated hillslope. Slope gradient is 8 percent, representative of sloping farmland where bunds are commonly promoted. Contour stone bunds are level, well built and maintained, with a base width of 0.6 metres. Spacings of 5, 10, 15, 20, 30 and 40 metres are compared, measured downslope between bund lines. Rainfall is erosive enough to generate runoff on bare or partly covered soil, but not so extreme that bunds overtop everywhere. Cropping, soil type and cover are held constant so spacing alone drives differences.\n\nSediment loss is modelled in relative units, where an untreated long slope approaches 80 units. Loss equals 8 plus 72 multiplied by one minus the exponential of negative spacing divided by 18, with spacing in metres. Runoff follows a similar curve: 18 plus 42 multiplied by one minus the exponential of negative spacing divided by 20, expressed as a percentage of rainfall. Land occupied by bunds equals bund width divided by spacing, expressed as a percentage of field area. These are scenario assumptions chosen to reproduce the saturating behaviour reported in bund studies [2][3][4], not measurements from a named farm.\n\nMarginal analysis compares each spacing step: sediment and runoff change against land share change. The elbow is where tightening spacing further buys small protection gains at large land cost, or where widening saves little land at large protection cost. Sensitivity checks vary slope to 4 and 15 percent by shifting the curve scale, representing gentler and steeper fields. A second check represents intense rainfall by raising untreated loss and runoff. A third check credits bund lines with grass or shrub production, reducing effective land cost. The analysis reports whether the recommended band survives those changes.\n\nLiterature selection required exact relevance to stone or soil bunds, runoff, sediment or yield on hillslopes. Studies of terraces, check dams in gullies and ground-level rain gardens were excluded, because their geometry differs from contour bunds on a slope. Labour is treated relatively through bund length per hectare, which falls as spacing widens. No currency valuation is attempted, because wages, stone availability and crop prices vary too widely. Limitations include uniform slope, perfect contour alignment and no bund breaching. Real fields have variable gradient, stones of uneven size and storms that test weak points. The model ranks spacings under fair conditions for planning discussion.\n\nMonitoring spacing performance can be simple and visual. After major storms, walk the lines, note breaches, rills between bunds and sediment depth behind stones. Photograph fixed points each season. Where rills form midway between bunds, spacing is too wide for that slope and cover, or contour alignment is wrong. Where benches have flattened and no rills form, wider spacing may suffice in new fields nearby. That adaptive loop, recorded in a farm notebook, turns one season's storms into next season's design evidence.\n\nRoads and paths crossing bunded slopes need drainage care. A track that cuts through contour lines concentrates runoff and can gully the field below. Culverts, cross-drains and grassed waterways should carry road water safely past bunds to stable outlets. Many conservation systems fail at such crossings rather than along the lines themselves. Spacing design that ignores access routes invites the storm to find them. Mapping tracks, footpaths and cattle routes before layout prevents expensive surprises.\n\nBoundary bunds raise neighbour questions. A contour line that stops at a farm boundary may dump concentrated water onto the next field. Coordinated layout across holdings, with shared outlets, prevents conservation on one farm becoming erosion on another. Community watershed committees exist for exactly that negotiation. Spacing agreements, maintenance duties and grazing rules should be recorded while goodwill is high, not after a breach dispute. Soil conservation is social infrastructure as much as stone infrastructure."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show protection and land cost trading places near 10 to 15 metre spacing. At 5 metres, modelled sediment loss is 25.5 units and runoff is 27.3 percent of rainfall, the strongest protection in the set. Land occupied by bunds, however, reaches 12 percent of the field. At 10 metres, sediment loss rises to 38.7 units, runoff to 34.5 percent and land share falls to 6 percent. At 15 metres, sediment loss is 48.7 units, runoff 40.2 percent and land share 4 percent. At 20 metres, sediment loss reaches 56.3 units with 3 percent land taken. At 40 metres, sediment loss is 72.2 units, runoff 54.3 percent and land share only 1.5 percent, approaching untreated slope behaviour.\n\nMarginal steps reveal the elbow. Tightening from 15 to 10 metres cuts sediment loss by 10 units while land share rises from 4 to 6 percent. Tightening further from 10 to 5 metres cuts sediment by another 13.2 units but doubles land share to 12 percent and doubles bund length to build and maintain. Widening from 15 to 20 metres saves only 1 percent of land while sediment loss rises by 7.6 units. Widening to 40 metres saves 2.5 percent of land against the 15 metre layout while sediment loss rises by 23.5 units. The balanced band therefore sits near 10 to 15 metres on this 8 percent slope, where protection remains substantial and land cost stays in single digits.\n\nSensitivity checks move the band predictably. On a gentler 4 percent slope, runoff gathers energy more slowly, and spacing of 15 to 20 metres protects adequately. On a steeper 15 percent slope, rilling begins over shorter distances, and spacing must tighten toward 7 to 10 metres despite land cost. Intense rainfall shifts every curve upward and favours closer spacing or stronger bunds with safe spill points. Crediting bund lines with grass, fodder shrubs or fruit trees reduces effective land cost and makes closer spacing easier to justify. The band moves with conditions, but the elbow logic survives every check.\n\nField evidence supports both the protection curve and its conditions. Wolka and colleagues found soil bunds reduced runoff, erosion and nutrient loss on Ethiopian hill slopes [2]. Alemayehu and colleagues found level stone bunds effective in reducing sediment loss at watershed scale [3]. Adimassu and colleagues linked bunds to runoff, soil and nutrient losses and crop yield [4]. Vancampenhout and colleagues showed fertility and yield benefits accumulating behind stone bunds [1]. Those studies also imply the maintenance condition: bunds that breach, silt up or lose contour alignment protect less than their spacing promises. Geometry sets potential; upkeep delivers it.\n\nYield effects complicate land cost in a favourable direction. Soil moisture and trapped sediment often raise crop performance in strips above bunds, partly compensating for land occupied by the lines themselves. Wolka and colleagues modelled bund effects on runoff and maize yield together [5], which is the right accounting frame. Alemayehu and colleagues found soil property and yield impacts of stone bunds in northern Ethiopia [6]. A farmer comparing layouts should therefore count yield change across the whole field, not only area lost to stones. Where yield compensation is strong, spacing near 10 metres may cost almost nothing in production while saving much soil.\n\nLabour arithmetic reinforces moderation. Bund length per hectare falls from about 2,000 metres at 5 metre spacing to 1,000 at 10 metres and about 670 at 15 metres. Stone collection and laying scale with that length, as does post-storm repair. Households with abundant family labour in the dry season may build close spacing and benefit. Households stretched by off-farm work, illness or school attendance may maintain a wider system better than a tight system they cannot repair. A maintained 15 metre system beats a breached 7 metre system in every storm that matters. Spacing advice must ask who will maintain the lines, not only where hydrology wants them.\n\nContour accuracy is the hidden variable behind spacing success. A bund that wanders off contour concentrates water at low points, overtops there and can trigger gully erosion worse than no bund at all. Surveying with a line level, A-frame or phone application, and checking after first storms, protects the investment. Spacing measured between badly aligned bunds is meaningless. Training in layout, and community agreement where bunds cross farm boundaries, belong in the same package as spacing guidance. Water does not respect plot edges, and neither should contour lines.\n\nDownstream benefits argue for public support where private arithmetic is marginal. Sediment kept on slopes protects reservoirs, irrigation infrastructure and water quality far beyond the farm. Runoff slowed across a catchment softens flood peaks in small streams. Those public gains may justify subsidies, food-for-work or community labour for bund construction, especially at closer spacing than private returns alone would choose. Support should follow maintained protection, verified after storms, rather than metres built on paper. That payment logic aligns public money with the spacing band farmers can sustain.\n\nClimate change raises both sides of the trade-off. More intense rainfall increases erosion risk and the value of close spacing. Longer dry spells raise the value of soil moisture conserved behind bunds. At the same time, labour migration and changing farm economics may reduce capacity to build and maintain dense systems. Adaptive spacing, reviewed as rainfall and household circumstances change, beats a fixed prescription carved into extension manuals. Bund lines can be added between existing lines if storms worsen, which is another argument for starting in the balanced band rather than at an extreme.\n\nFuture work should measure sediment, runoff, yield and labour together across spacing treatments on several slopes and soils. That dataset would replace assumed curves with estimated ones and show how quickly terrace benches form behind bunds at each spacing. Coupling field plots to watershed sediment monitoring would connect farm decisions to reservoir outcomes. Until then, transparent scenarios give extension workers and farmers a shared arithmetic for negotiating spacing field by field.\n\nStone availability shapes what spacing is feasible. Where fields are stony, bund building clears the surface and improves ploughing, a double benefit that favours closer lines. Where stones must be carried from distance, labour cost rises sharply and wider spacing or earth bunds may prevail. Earth bunds occupy more land and need grass stabilisation, changing the land-share arithmetic. Material choice and spacing choice should be made together, with local stone supply mapped honestly. Importing a stone-bund prescription into a stoneless landscape wastes effort that grass strips or terraces would use better.\n\nLivestock interact with bund lines in both directions. Grazing animals trample bunds, open gaps and compact ponding strips. Managed well, they harvest grass grown on bund lines and deposit manure where crops benefit. Fencing, herding routes and designated crossing points protect structures while capturing fodder value. Where free grazing is customary, community agreement on bund protection matters as much as spacing. A technically perfect layout grazed into breaches protects nothing. Social rules are part of conservation engineering.\n\nDrought resilience is the quiet dividend that farmers often value first. Water ponded behind bunds infiltrates instead of leaving the field, carrying crops through dry spells that would otherwise wilt them. In semi-arid highlands that moisture benefit may outweigh sediment accounting in household decisions. Spacing closer than the erosion elbow can be justified by water harvesting where rainfall is scarce and soils thirsty. The model counts runoff reduction, which proxies that benefit, but farm interviews would rank it higher. Listening to farmer priorities refines the band rather than replacing it.\n\nResearch plots and farmer fields often disagree because plots are small, bounded and carefully maintained. Spacing that performs on a research station may underperform where labour, stones or tenure constrain upkeep. That gap argues for on-farm trials across spacing options, managed by farmers themselves, with yield and labour recorded beside sediment. Wolka and colleagues' modelling of bunds with maize yield [5] shows the production lens such trials need. Evidence gathered under real constraints persuades neighbours more than station results.\n\nCarbon accounting adds a further, careful claim. Soil retained on slopes keeps organic carbon in place, and improved moisture and fertility can raise soil carbon over time. Bund lines planted with shrubs or trees add biomass carbon. Those gains are real but slow and hard to measure at farm scale. They should support, not substitute for, the erosion and yield case. Overclaiming carbon credits from bund spacing would repeat the brochure errors this paper warns against in other domains. Honest tonnes, honestly spaced, remain the core argument.\n\nExtension training should teach farmers to derive spacing, not memorise it. A slope measurement, a pacing exercise and the land-share calculation fit on one page. Farmers who can recompute spacing for a new field, a steeper corner or a changed crop own the technology. Farmers handed a fixed distance own only an instruction that the next unusual field will break. The arithmetic in this paper is deliberately simple enough for that training. Its simplicity is a feature, because conservation spreads through understanding faster than through compliance.\n\nSchools and youth groups can carry the same arithmetic into the next generation. Measuring slope, laying a contour with an A-frame and counting stones for a bund line are practical mathematics with visible purpose. Children who build a demonstration bund and watch sediment collect behind it learn erosion control as lived geography. That education may protect more soil over decades than any single project cycle. Spacing numbers give the lesson precision: how far apart, how much land, how much soil saved.\n\nA last comparison clarifies the stakes. Two neighbouring farms on the same slope choose opposite extremes. One builds bunds every five metres, loses twelve percent of cropped land, and cannot maintain the dense network after a family illness. Breaches concentrate runoff and gullies scar the field. The other builds every forty metres, keeps land and labour, and watches rills deepen each season while sediment fills the road drain. A third farm, spacing near twelve metres and maintaining lines after storms, keeps soil, moisture and yield together. The model predicts that ranking. Field experience, in Ethiopia and beyond, recognises it.\n\nConservation measures on red-soil slope farmland under natural rainfall also reduced runoff and sediment yield, supporting the spacing logic beyond one region [7]. Catchment-scale evidence cautions that conservation effects on runoff and sediment can be fuzzy at larger scales, which is why maintained coverage matters [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Contour stone-bund spacing balances soil protection against land and labour in a nonlinear trade-off. On the modelled 8 percent slope, sediment loss climbs from about twenty-six units under the tightest layout to roughly seventy-two units under the widest. Land occupied falls from 12 percent to 6 percent, 4 percent and 1.5 percent over the same range. Marginal protection from tightening below 10 metres costs rapidly rising land share, while widening beyond 15 metres surrenders much protection for little land saved. The balanced band therefore sits near 10 to 15 metres under the stated conditions.\n\nThe objective was to find where closer bunds stop paying. The method joined sediment, runoff and land-share curves with sensitivity checks on slope, rainfall intensity and productive use of bund lines. The result is a band that moves honestly: wider on gentle slopes, tighter on steep or storm-beaten fields, closer where bund lines grow fodder or fruit. What does not move is the penalty at both extremes: land-hungry density that households cannot maintain, and sparse lines that let rills reclaim the slope.\n\nThree recommendations follow. First, state slope, soil and rainfall beside any spacing advice, and adjust the band accordingly. Second, survey contours accurately and maintain bunds after storms, because alignment and upkeep deliver the modelled protection. Third, count yield compensation and downstream sediment benefits beside land occupied, so spacing decisions reflect whole-farm and catchment value. Those steps turn bund lines from a promoted practice into a tuned system.\n\nFor agricultural geography, the contribution is a spacing rule that links slope geometry to soil, labour and land. Lines across a slope are among the oldest conservation technologies in farming. Their spacing decides whether they protect a livelihood or consume it. Choosing that spacing inside a stated band, with local conditions checked field by field, is how stone lines keep soil, water and trust on the hillside together.\n\nLines across the slope, spaced inside a stated band, aligned on contour and maintained after storms: that compact specification carries this paper into practice. It respects runoff physics, land scarcity, labour limits and downstream interests together. Farmers who adopt it keep soil and moisture where crops can use them, without surrendering more field than protection requires. Extension services that teach the arithmetic, rather than a fixed distance, equip farmers to adapt spacing as slopes, storms and households change.\n\nSoil moves downhill by water and wind, but it stays in place by design and care. Stone bunds are that design in its simplest form: local material, contour geometry and patient maintenance. Spacing is the number that decides whether the design fits the farm. Choose it near the elbow, check it after storms, and the hillside will hold.\n\nSpacing near ten to fifteen metres on an eight percent slope, adjusted for steepness, soil depth, cover, stones, labour and tenure: that is the recommendation in full. It is neither the tightest protection money can buy nor the widest layout land scarcity tempts. It is the band where soil, water, yield and household effort balance, and where maintenance is likely enough that modelled protection becomes real protection storm after storm.\n\nHillsides feed families and fill reservoirs with sediment when neglected. Stone lines, well spaced, interrupt that double loss with material already lying in the field. Few technologies offer so direct a link between geometry and livelihood. Geography should keep insisting on the spacing arithmetic, because that is where conservation either fits the farm or fails it.\n\nSoil kept, water slowed, land respected, labour honoured: those four commitments summarise the argument. Hold them together and bund spacing becomes a rational choice inside a band, adjusted field by field. Let any one go and the lines risk becoming either a burden households abandon or a gesture storms erase. Stone, contour and spacing together are the technology. None of the three works alone for long.\n\nChoose the middle band, survey the contour, maintain the lines and teach the arithmetic. Hillslope soil is slow to form and fast to lose. Stone bunds, spaced with evidence, reverse that asymmetry one storm at a time.\n\nThat reversal is visible within seasons: sediment benches behind stones, greener crop strips where moisture gathers, clearer water leaving the field. Farmers trust what they can see, and bunds spaced well give them something worth seeing. Trust, once earned, maintains lines better than any inspection regime. Spacing that respects land and labour earns that trust fastest, because the benefit arrives without a burden the household resents. Conservation psychology and runoff physics point to the same band.\n\nLines across the slope are therefore more than structures. They are agreements between a household and its hillside, renewed after every storm. Spacing written into that agreement, with reasons both sides can check, is how the agreement holds through drought, intense rain and changing family fortunes. Soil, water and livelihood stay together where the lines are well placed.\n\nWell placed means spaced inside the band, aligned on contour, built from available stone and maintained by people whose labour was counted in the design. That is the whole technology, and it is enough to hold a hillside.\n\nHold the hillside and the farm holds its future: soil deepening behind stones, moisture waiting for roots, sediment staying out of streams. Spacing chosen with evidence makes that future affordable in land and labour alike.\n\nAffordable protection is maintained protection, and maintained protection is what storms actually meet. That chain, from spacing arithmetic to household capacity to soil retained, is the argument of this paper in one sentence. Stone lines earn their land when the chain holds.\n\nKeep the chain intact, field by field and storm by storm, and the slope will keep its soil.\n\nThat promise, checked at the bund line after rain, is conservation a farmer can verify without trusting anyone's brochure."
+    }
+  ],
+  "slug": "contour-stone-bund-spacing-runoff-sediment-loss-hillslope-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Stone-bund spacing scenarios on an 8 percent slope",
+      "rows": [
+        [
+          "Spacing (m)",
+          "Sediment loss (units)",
+          "Runoff (%)"
+        ],
+        [
+          "5",
+          "25.5",
+          "27.3"
+        ],
+        [
+          "10",
+          "38.7",
+          "34.5"
+        ],
+        [
+          "15",
+          "48.7",
+          "40.2"
+        ],
+        [
+          "20",
+          "56.3",
+          "44.5"
+        ],
+        [
+          "30",
+          "66.4",
+          "50.6"
+        ],
+        [
+          "40",
+          "72.2",
+          "54.3"
+        ]
+      ],
+      "source": "Scenario assumptions defined in the Method section"
+    },
+    {
+      "caption": "Table 2. Land occupied and bund length by spacing",
+      "rows": [
+        [
+          "Spacing (m)",
+          "Land occupied (%)",
+          "Bund length (m/ha)"
+        ],
+        [
+          "5",
+          "12.0",
+          "2000"
+        ],
+        [
+          "10",
+          "6.0",
+          "1000"
+        ],
+        [
+          "15",
+          "4.0",
+          "667"
+        ],
+        [
+          "20",
+          "3.0",
+          "500"
+        ],
+        [
+          "30",
+          "2.0",
+          "333"
+        ],
+        [
+          "40",
+          "1.5",
+          "250"
+        ]
+      ],
+      "source": "Author calculations from bund width and spacing"
+    }
+  ],
+  "title": "Lines across the slope: contour stone-bund spacing, runoff and sediment loss"
+}
