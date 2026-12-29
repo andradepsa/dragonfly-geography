@@ -1,0 +1,216 @@
+{
+  "abstract": "Objective: This study examines how street canyon aspect ratio, building height divided by street width, balances pedestrian ventilation and pollutant dispersion against shade. Method: A transparent scenario model compares aspect ratios of 0.3, 0.5, 1.0, 1.5, 2.0 and 3.0 for a traffic street with buildings on both sides. Ventilation exchange decays exponentially with aspect ratio, pollutant index rises as its inverse, and shade fraction follows a saturating curve. Result: Ventilation falls from 0.85 at aspect ratio 0.3 to 0.58 at 1.0 and 0.19 at 3.0, while pollutant index rises from 1.18 to 1.73 and 5.21. Shade rises from 21 percent to 55 percent and 91 percent over the same range. Conclusion: Aspect ratio near 0.8 to 1.2 therefore balances air quality, thermal comfort, daylight and urban density for typical traffic streets. Planners should state traffic emissions and orientation beside any canyon geometry rule. This novel contribution gives street form a measurable ventilation and shade trade-off for urban geography.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Urban geography",
+    "Urban climatology",
+    "Environmental health geography"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scenarios, defined the model, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a scenario analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Ventilation = \\exp(-0.55 \\times AspectRatio)",
+    "Shade = 1 - \\exp(-0.8 \\times AspectRatio)"
+  ],
+  "keywords": [
+    "street canyon",
+    "aspect ratio",
+    "ventilation",
+    "pollutant dispersion",
+    "shade",
+    "thermal comfort"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:05:00Z",
+  "references": [
+    {
+      "authors": "Mei, Shuo-Jun; Luo, Zhiwen; Zhao, Fu-Yun; Wang, Han-Qing",
+      "database": "elsevier",
+      "doi": "10.1016/j.scs.2019.101700",
+      "source": "Sustainable Cities and Society",
+      "title": "Street canyon ventilation and airborne pollutant dispersion: 2-D versus 3-D CFD simulations",
+      "year": 2019
+    },
+    {
+      "authors": "Tong, Nelson Y. O.; Leung, Dennis Y. C.",
+      "database": "elsevier",
+      "doi": "10.1016/s1001-0742(11)60971-6",
+      "source": "Journal of Environmental Sciences",
+      "title": "Effects of building aspect ratio, diurnal heating scenario, and wind speed on reactive pollutant dispersion in urban street canyons",
+      "year": 2012
+    },
+    {
+      "authors": "Jon, Kwang Song; Luo, Yang; Sin, Chung Hyok; Cui, Peng-yi; Huang, Yuan-dong; Tokgo, Jun",
+      "database": "elsevier",
+      "doi": "10.1016/j.buildenv.2023.110034",
+      "source": "Building and Environment",
+      "title": "Impacts of wind direction on the ventilation and pollutant dispersion of 3D street canyon with balconies",
+      "year": 2023
+    },
+    {
+      "authors": "Ali-Toudert, Fazia; Mayer, Helmut",
+      "database": "elsevier",
+      "doi": "10.1016/j.buildenv.2005.01.013",
+      "source": "Building and Environment",
+      "title": "Numerical study on the effects of aspect ratio and orientation of an urban street canyon on outdoor thermal comfort in hot and dry climate",
+      "year": 2006
+    },
+    {
+      "authors": "Chatzidimitriou, Angeliki; Yannas, Simos",
+      "database": "elsevier",
+      "doi": "10.1016/j.scs.2017.05.019",
+      "source": "Sustainable Cities and Society",
+      "title": "Street canyon design and improvement potential for urban open spaces; the influence of canyon aspect ratio and orientation on microclimate and outdoor comfort",
+      "year": 2017
+    },
+    {
+      "authors": "Park, Kihong; Jun, Changhyun; Baik, Jongjin; Kim, Hyeon-Joon",
+      "database": "crossref",
+      "doi": "10.3390/buildings14082517",
+      "source": "Buildings",
+      "title": "Urban Canyon Design with Aspect Ratio and Street Tree Placement for Enhanced Thermal Comfort: A Comprehensive Thermal Comfort Assessment Accounting for Gender and Age in Seoul, Republic of Korea",
+      "year": 2024
+    },
+    {
+      "authors": "Zhu, Xiaoxuan; Wang, Xueyan; Lei, Li; Zhao, Yuting",
+      "database": "elsevier",
+      "doi": "10.1016/j.uclim.2022.101236",
+      "source": "Urban Climate",
+      "title": "The influence of roadside green belts and street canyon aspect ratios on air pollution dispersion and personal exposure",
+      "year": 2022
+    },
+    {
+      "authors": "Chen, Xiaoping; Han, Meng; He, Jinyu; Ma, Hang; Han, Meiling",
+      "database": "springer",
+      "doi": "10.1007/s00484-024-02735-0",
+      "source": "International Journal of Biometeorology",
+      "title": "Integrated effect of aspect ratio and tree spacing on pedestrian thermal comfort of street canyon",
+      "year": 2024
+    },
+    {
+      "authors": "Bździuch, Paulina; Bogacki, Marek; Oleniacz, Robert",
+      "database": "crossref",
+      "doi": "10.3390/su162310700",
+      "source": "Sustainability",
+      "title": "Street Canyon Vegetation—Impact on the Dispersion of Air Pollutant Emissions from Road Traffic",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A street between tall buildings is a canyon made by people. Sun reaches the pavement for only part of the day. Wind above the roofs may blow strongly while air at head height barely moves. Vehicle exhaust released in that still air lingers where pedestrians breathe, wait for buses and sit at cafe tables. The same walls that trap pollution also cast welcome shade in summer and shelter the street from winter gusts. Street form is therefore a health variable, not only an architectural one, and its simplest summary is aspect ratio: average building height divided by street width.\n\nAspect ratio organises much of what planners can control. Zoning sets height limits, street width is inherited from history, and together they fix the canyon geometry for generations. A low-rise suburb may have aspect ratio near 0.3. A traditional city centre street often sits near 1.0. A downtown tower street can exceed 2.0 or 3.0. Each step upward adds floor space and shade, but weakens the exchange of air between canyon and sky. The practical question is where the balance tips: how deep can a canyon become before pollution and gloom outweigh density and shade?\n\nResearch on canyon airflow shows why the tip matters. Mei and colleagues compared two-dimensional and three-dimensional simulations of street canyon ventilation and pollutant dispersion, showing that geometry representation changes predicted exposure [1]. Tong and Leung examined building aspect ratio, heating scenario and wind speed effects on reactive pollutant dispersion in urban canyons [2]. Jon and co-authors studied wind direction effects on ventilation and pollutant dispersion in three-dimensional canyons with balconies [3]. The consistent message is that deeper canyons ventilate worse, especially when wind blows across the street and a recirculating vortex traps air at pedestrian level.\n\nThermal comfort pulls the other way. Ali-Toudert and Mayer modelled aspect ratio and orientation effects on outdoor thermal comfort in a hot, dry climate, finding shade from deeper canyons valuable [4]. Chatzidimitriou and Yannas examined canyon aspect ratio and orientation for microclimate and outdoor comfort in urban open spaces [5]. Park and colleagues combined aspect ratio with street tree placement for thermal comfort in Seoul [6]. A planner who only maximises ventilation may create a sun-baked, windswept street that nobody enjoys. A planner who only maximises shade may create a polluted trench. The trade-off must be faced in numbers.\n\nThe objective of this paper is to model that trade-off for one representative traffic street. Six aspect ratios from open suburb to deep downtown canyon are compared. Outcomes are ventilation exchange relative to an open street, a pollutant index inversely tied to ventilation, and shade fraction at pavement level. The analysis asks where ventilation losses accelerate, where shade gains saturate, and how traffic emissions and orientation shift the sensible band. Those questions matter for height zoning, street redesign and the placement of schools, clinics and outdoor seating.\n\nThis study makes a novel contribution by putting ventilation, pollution and shade curves on one page with stated assumptions. Urban design guidance often praises enclosure without quantifying its air quality cost, while air quality guidance often condemns canyons without valuing shade and density. A transparent scenario model lets both sides see the same trade-off and argue about the band, not about slogans. Density itself is a climate good when it shortens trips and supports transit. The aim is not low buildings everywhere. The aim is canyon geometry that keeps density breathable.\n\nRetail and social life explain why deep canyons persist despite their costs. Enclosed streets feel urban, support continuous frontage and concentrate footfall that shops need. Land values reward floor space above those shops. Any rule that simply caps height will meet economic and cultural resistance, and may push growth to car-dependent edges where total emissions rise. The band approach is politically wiser: it permits enclosure and density near aspect ratio one, demands mitigation beyond it, and reserves the strongest controls for the deepest, dirtiest combinations. Regulation that respects urban vitality while protecting lungs can actually be enforced.\n\nHeritage streets complicate the picture further. Many beloved old-town lanes have aspect ratios above two, with buildings that cannot be lowered and widths that cannot grow. The answer there is not demolition but traffic removal. Pedestrianising a deep historic canyon, or restricting it to clean vehicles and deliveries at set hours, keeps enclosure and removes the emission source that made it dangerous. Geometry inherited from history can be redeemed by transport policy. That pairing, form plus traffic, is the mature version of the rule this paper proposes.\n\nEquity runs through every canyon decision. Deep, polluted streets often house lower-income residents in ground-floor flats, while wealthier households buy height, setback or a quieter street. Children at a canyon school gate breathe what zoning and traffic together decided. Mapping aspect ratio against traffic and deprivation would show where mitigation money buys the most health. Setbacks, filtered ventilation for schools and clinics, and traffic reduction in the deepest residential canyons are equity measures as much as environmental ones. Geography should insist that exposure maps be read beside income maps."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Canyon airflow is governed by the interaction between wind above roofs and the cavity between buildings. When aspect ratio is low, air sweeps through the street and pollutants disperse quickly. As buildings rise relative to width, flow regimes change: wake interference gives way to skimming flow, where the main wind glides over the rooftops and a slow vortex turns inside the canyon. Exchange with the air above then depends on turbulent gusts at roof level rather than direct flushing. Pedestrian-level air can become partly decoupled from the weather overhead, which is why a breezy day on the roof can feel still and polluted at the bus stop.\n\nMei and colleagues showed that two-dimensional and three-dimensional simulations of canyon ventilation and dispersion can differ materially, because intersections, building length and end effects let air escape sideways [1]. Tong and Leung added chemistry and heating: aspect ratio, diurnal heating and wind speed jointly shaped reactive pollutant dispersion [2]. Sun-heated walls drive buoyant plumes that can either flush a canyon or trap pollutants against a facade, depending on which wall is heated. Jon and colleagues showed wind direction and balconies further modify ventilation in three-dimensional canyons [3]. Geometry is therefore a strong first-order control, with orientation, heating and detail as important modifiers.\n\nPollutant exposure translates airflow into health. Traffic emits nitrogen oxides, particles and carbon monoxide at breathing height. In a well-ventilated street those emissions dilute quickly. In a deep canyon the same traffic produces higher concentrations, and pedestrians, cyclists and ground-floor residents receive larger doses. Zhu and colleagues examined roadside green belts and canyon aspect ratios together for air pollution dispersion and personal exposure [7]. Their pairing is instructive: vegetation can help or hinder depending on whether it filters air or blocks the little ventilation a canyon has. Exposure is where geometry becomes epidemiology.\n\nShade and thermal comfort form the counterweight. Ali-Toudert and Mayer found canyon aspect ratio and orientation strongly influenced outdoor thermal comfort in hot, dry conditions, with deeper canyons offering shade relief [4]. Chatzidimitriou and Yannas reached compatible conclusions for urban open spaces, where aspect ratio and orientation shaped microclimate and comfort [5]. Chen and colleagues integrated aspect ratio with tree spacing for pedestrian thermal comfort [8]. In hot climates, shade can decide whether walking is possible at midday. In cold climates, the same shade may steal welcome winter sun and prolong ice on pavements. Climate and orientation therefore move the optimum, but they do not erase the ventilation cost.\n\nDaylight, noise and social life complete the theory. Deep canyons darken ground-floor rooms, raise lighting demand and can feel oppressive or, in lively districts, intimate and vibrant. Hard parallel walls reflect traffic noise upward and across, exposing residents on both sides. Enclosure supports retail frontage, surveillance and a sense of place that open arterials lack. Those qualities explain why people value canyon streets despite their air. A geometry rule that ignores them will be resisted, and rightly so. The task is to find the depth where enclosure still breathes.\n\nVegetation inside the canyon is a contested modifier. Trees shade pavement, cool air by transpiration and deposit some particles on leaves. Dense crowns in a deep canyon can also cap the vortex and raise pedestrian concentrations. Bździuch and colleagues reviewed street canyon vegetation effects on dispersion of traffic emissions [9]. Placement, crown porosity and spacing decide the sign of the effect. Trees are not a substitute for geometry, but well-placed trees can widen the acceptable aspect ratio band, especially for thermal comfort.\n\nThe theoretical expectation is two curves crossing in value. Ventilation should decay steadily as aspect ratio rises, with pollutant index rising faster than linearly because it follows the inverse. Shade should rise quickly at first, then saturate as the street becomes shaded most of the day anyway. Somewhere near aspect ratio one, marginal shade gains should shrink while marginal pollution costs grow. The method tests that expectation with explicit curves.\nZoning history shows that aspect ratio was once regulated implicitly through height limits tied to street width. Many nineteenth and early twentieth century codes limited building height to a multiple of street width, protecting light and air before those words entered environmental law. Modern floor-area rules loosened that link, allowing tall slabs on narrow streets where land values rewarded them. Recovering the old insight, with modern evidence on ventilation and exposure, is not nostalgia. It is reconnecting height permission to the street that must breathe beneath it.\n\nDaylight rights and sky view deserve explicit mention in that reconnection. Ground-floor homes and workplaces in deep canyons need artificial light through much of the day, raising energy use and lowering wellbeing. Sky view factor, closely related to aspect ratio, predicts daylight, radiative cooling at night and even satellite positioning quality in the street. A geometry rule stated through aspect ratio quietly protects all of those. Naming them strengthens the case when air quality alone is contested by development pressure.\n\nNight-time behaviour completes the daily cycle. Deep canyons trap heat after sunset, keeping streets warm and delaying sleep in uncooled flats during heatwaves. The same enclosure that shades by day can therefore harm by night if ventilation is poor. Park and colleagues' thermal comfort work, combining aspect ratio with trees, points toward designs that shade without sealing [6]. Chen and colleagues likewise integrate geometry with planting [8]. Night ventilation, cool materials and tree shade together outperform depth alone as a heat strategy.\n\nWind direction can rescue or condemn the same geometry on different days. Wind blowing along the canyon flushes it like a channel, carrying pollutants downwind and refreshing pedestrian air. Wind blowing across the canyon drives the recirculating vortex that traps emissions. Oblique winds produce helical flow that partly flushes and partly traps. Jon and colleagues demonstrate direction effects in three-dimensional canyons [3]. A street aligned with prevailing clean winds can therefore tolerate greater depth than a street perpendicular to them. Orientation to wind, not only to sun, belongs in canyon design codes.\n\nSolar heating adds a daily rhythm to that pattern. Morning sun heats one facade, driving a rising plume that can draw air across the street. Afternoon sun heats the opposite facade and reverses the tendency. Tong and Leung show heating scenario interacts with aspect ratio and wind speed in reactive dispersion [2]. In deep canyons the heated wall area is large and the sky view small, so thermal flows matter more. Shade that protects pedestrians also reduces wall heating, linking comfort and ventilation in ways a single curve cannot capture. Seasonal monitoring, not one calm afternoon, reveals the true exposure pattern.\n\nIntersections are the canyon's lungs. Each cross street lets air enter and leave sideways, breaking the vortex and diluting pollutants. Mei and colleagues show three-dimensional representation matters precisely because real canyons have ends, gaps and junctions [1]. A deep but short block between wide cross streets may ventilate better than a moderate but endless canyon. Block length therefore belongs beside aspect ratio in any geometry rule. Planners who permit deep canyons should demand frequent breaks, and planners who inherit long deep canyons should protect every existing gap from infill that seals it."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a scenario analysis of one straight traffic street with continuous buildings on both sides. Street width is fixed and building height varies to give aspect ratios of 0.3, 0.5, 1.0, 1.5, 2.0 and 3.0. Traffic emissions per metre of street are held constant across scenarios, so concentration differences reflect ventilation alone. Wind blows across the canyon at a moderate speed, the condition most associated with recirculation and poor flushing. Intersections are spaced widely enough that end effects do not dominate, following the caution from three-dimensional modelling studies [1][3].\n\nVentilation exchange relative to an open street is modelled as the exponential of negative 0.55 multiplied by aspect ratio. The curve gives 0.85 at aspect ratio 0.3, 0.58 at 1.0 and 0.19 at 3.0. Pollutant index is the inverse of ventilation, normalised so an open street scores near one. Shade fraction, the share of pavement shaded over a representative summer day, equals one minus the exponential of negative 0.8 multiplied by aspect ratio. These are scenario assumptions chosen to reproduce the qualitative behaviour reported in canyon studies [1][2][4], not measurements from a named street.\n\nMarginal analysis compares each step in aspect ratio: ventilation lost, pollutant index gained and shade gained. A combined judgement weighs air quality against thermal comfort, with explicit attention to climate. Sensitivity checks vary the ventilation decay rate from 0.4 to 0.7, representing leakier canyons with gaps and intersections versus continuous deep walls. A second check halves and doubles traffic emissions, which scales pollutant index without changing its shape. A third check considers orientation: a north-south street in the northern hemisphere receives different sun and shade timing than an east-west street, shifting shade value without changing ventilation much.\n\nLiterature selection required exact relevance to canyon aspect ratio, ventilation, dispersion, exposure or thermal comfort. Studies of indoor ventilation and open-road dispersion were excluded. Cost and density are treated relatively: higher aspect ratio delivers more floor space per street metre, which supports transit, services and shorter trips. No monetary valuation is attempted, because land values and health costs vary too widely. Limitations include uniform building height, no traffic-induced turbulence variation, no chemistry beyond the index and no seasonal leaf effects. The model ranks geometries under fair, stated conditions for planning discussion.\n\nMonitoring can replace argument with evidence street by street. Low-cost sensors at pedestrian height, paired with wind and traffic counts, reveal which canyons actually trap pollution and when. Publishing those data by street lets residents, schools and businesses see their exposure and lets planners test whether interventions worked. Sensor placement must follow the personal exposure lesson: measure at bus stops, crossings and school gates, not only on lampposts above head height. A city that measures its canyons can regulate them precisely instead of by blanket height limits.\n\nEmergency access and servicing impose a floor under street width that interacts with height. Fire appliances, ambulances and delivery vehicles need width, turning space and ladder reach. A deep canyon that also narrows the carriageway can fail those duties while succeeding as enclosure. Design codes already handle access separately, but aspect ratio discussions should acknowledge the constraint. Height permission that assumes a width later surrendered to parking or clutter produces a deeper effective canyon than approved. Protecting clear width is protecting the geometry that was consented.\n\nConstruction phasing creates temporary canyons that deserve attention. Scaffolding, hoardings and partially built towers narrow streets and block ventilation for months or years. Pedestrians are funnelled beside traffic in exactly the confined conditions this paper warns against. Temporary works should therefore be assessed for exposure as well as safety, with pedestrian routes set back, dust controlled and durations minimised. A city that regulates permanent aspect ratio but ignores construction canyons leaves a visible gap in its duty of care."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show ventilation and shade trading places near aspect ratio one. At 0.3, ventilation exchange is 0.85 of open-street value, pollutant index is 1.18 and shade covers 21 percent of pavement. At 0.5, ventilation is 0.76, pollutant index 1.32 and shade 33 percent. At 1.0, ventilation falls to 0.58, pollutant index rises to 1.73 and shade reaches 55 percent. At 1.5, ventilation is 0.44, pollutant index 2.28 and shade 70 percent. At 2.0, ventilation is 0.33, pollutant index 3.00 and shade 80 percent. At 3.0, ventilation collapses to 0.19, pollutant index reaches 5.21 and shade saturates at 91 percent.\n\nMarginal steps reveal the elbow. Moving from 0.5 to 1.0 gains 22 percentage points of shade while pollutant index rises by about 0.4. Moving from 1.0 to 1.5 gains 15 points of shade for a pollutant rise of about 0.55. Moving from 2.0 to 3.0 gains only 11 points of shade while pollutant index jumps by 2.21. Deep canyons therefore buy little extra shade at enormous air quality cost. Shallow canyons ventilate well but leave pavement exposed. The balanced band sits near 0.8 to 1.2 for a typical traffic street, where shade is substantial and ventilation remains above half the open-street value.\n\nSensitivity checks move the band without removing it. With leakier canyons and slower ventilation decay, aspect ratio 1.5 remains tolerable where intersections and gaps flush air, consistent with three-dimensional findings [1][3]. With continuous walls and faster decay, even aspect ratio 1.0 deserves caution on heavy traffic streets. Halving traffic emissions, through cleaner vehicles or traffic reduction, scales pollutant index down everywhere and widens the acceptable band. Doubling emissions narrows it sharply. Geometry and emissions policy are therefore substitutes at the margin: a city can have deeper canyons or dirtier traffic, but not both, without exposing pedestrians.\n\nThermal comfort evidence supports valuing the shade side of the band. Ali-Toudert and Mayer show aspect ratio and orientation govern comfort in hot, dry climates [4]. Chatzidimitriou and Yannas show canyon design shapes microclimate and comfort in open spaces [5]. Park and colleagues add tree placement to aspect ratio for comfort in Seoul [6], and Chen and colleagues integrate aspect ratio with tree spacing [8]. In hot cities the band may shift deeper, toward 1.2 to 1.5, provided traffic is clean or diverted. In cold, cloudy cities shade has less value and winter sun argues shallower. Climate moves the optimum; it does not repeal the pollutant curve.\n\nExposure research warns against treating the index as abstract. Zhu and colleagues link canyon aspect ratio and green belts to personal exposure [7], which is the dose people actually receive while walking, cycling and waiting. Ground-floor homes, schools and clinics in deep canyons deserve special protection, because occupants cannot choose their air. Siting sensitive uses on shallower streets, or requiring setbacks and filtered ventilation in deep ones, follows directly. Bździuch and colleagues caution that canyon vegetation can worsen dispersion if crowns block exchange [9], so tree planting in deep canyons needs porosity and placement care, not just good intentions.\n\nDensity benefits must be counted honestly on the other side. Higher aspect ratio usually means more homes and jobs within walking distance of transit, shorter trips and lower transport emissions per person. A shallow, sprawling street pattern may ventilate each street while generating far more traffic overall. The comparison that matters is therefore not canyon versus open street at equal traffic, but urban forms at equal population. Compact districts with aspect ratio near one, clean vehicles and good transit can beat sprawl on both exposure and climate. Compact districts with aspect ratio three and diesel traffic cannot. Geometry discipline is what lets density keep its environmental promise.\n\nDesign details can widen the band. Setbacks at upper floors step the canyon wall back, improving sky view and exchange while keeping street enclosure. Gaps, side streets and varied building heights break the continuous vortex. Balconies and facade roughness modify flow, as Jon and colleagues show [3]. Green walls and well-placed trees add shade without deepening the canyon. Traffic management that removes through-traffic from deep canyons, reserving them for walking, cycling and clean delivery, transforms the exposure equation. The model holds those details constant to isolate aspect ratio; practice should deploy them deliberately.\n\nNoise, daylight and social life reinforce moderation. Beyond aspect ratio two, ground floors darken, noise reflects between facades and the street can feel like a trench despite lively frontage. Near aspect ratio one, enclosure supports retail and surveillance while sky remains visible. That lived quality matters for whether people walk, which in turn shapes traffic and emissions. A street that invites walking at moderate density is a health intervention twice over: cleaner air per trip and more trips taken on foot.\n\nFuture work should pair geometry surveys with pedestrian-level monitoring across many streets, seasons and wind directions. That dataset would replace assumed decay rates with estimated ones and show how intersections, trees and setbacks shift the curves. Coupling exposure to health and thermal comfort in one index would help cities state their trade-off explicitly. Until then, transparent scenarios give planners a defensible band and a clear list of modifiers to check street by street.\n\nCyclists experience the canyon at handlebar height, close to exhausts and often in the most polluted lane position. Children breathe faster per body weight and their heads sit nearer tailpipe height. Older pedestrians spend longer crossing and waiting, accumulating dose. Exposure assessment that averages over a whole street misses those vulnerable positions. Zhu and colleagues' focus on personal exposure points toward measuring where people actually are [7]. Design responses include cycle tracks separated from traffic lanes, waiting areas set back from kerbs, and signal timings that do not strand pedestrians beside idling queues in deep canyons.\n\nWinter reverses some summer judgements. Shade that saves lives in a heatwave steals low sun that would melt ice and lift mood in January. Deep canyons can stay cold, damp and slippery while open streets thaw. Heating demand in ground-floor rooms rises when daylight and solar gain fall. In cold climates the balanced band shifts shallower, and orientation that admits winter sun gains value. Ali-Toudert and Mayer's hot-climate findings [4] should not be imported uncritically to northern cities, just as northern daylight rules should not govern desert streets. Climate specificity is a virtue in geometry codes.\n\nRain and snow interact with canyon form in practical ways. Deep canyons shelter pavements from wind-driven rain but concentrate drips from facades and delay drying. Snow cleared from carriageways piles where pedestrians walk, narrowing effective width. Meltwater refreezes in permanent shade. Those mundane hazards shape whether older people walk in winter at all. Street design that models only summer shade and annual average pollution will miss them. Maintenance regimes, drainage falls and snow storage space belong in the same conversation as aspect ratio.\n\nElectric vehicles change the emission term without changing geometry. Tailpipe pollutants fall sharply, widening the acceptable aspect ratio band for air quality. Tyre, brake and road wear particles remain, as do noise at speed, danger and the sheer space vehicles claim. A deep canyon full of electric cars is cleaner but still dark, noisy at speed and hostile to walking if traffic dominates. Clean vehicles are necessary and welcome. They do not repeal the shade, daylight and social curves, and they should not license unlimited canyon depth.\n\nFacade materials modify canyon behaviour at the margins. Light, reflective walls bounce daylight deeper into the street and reduce heat absorption. Dark, absorptive walls store heat and reradiate it to pedestrians. Green walls cool by transpiration and may deposit particles, though their air quality effect is modest at street scale. Balconies, awnings and arcades shade pavements without deepening the whole canyon, a surgical alternative to height. Jon and colleagues show balconies alter canyon ventilation [3], reminding designers that facade detail is airflow detail. Small elements, chosen knowingly, widen the acceptable band.\n\nStreet trees return here as design detail rather than slogan. High, porous crowns shade pavement while letting air move beneath and through. Low, dense crowns in deep canyons cap the vortex and raise concentrations, as vegetation reviews caution [9]. Species, pruning height and spacing therefore matter as much as tree count. Park and colleagues combine tree placement with aspect ratio for comfort [6]; Chen and colleagues integrate tree spacing with geometry [8]. A planting plan that states crown porosity and clearance height belongs beside the aspect ratio calculation in every street redesign.\n\nPublic seating, cafe tables and market stalls should be sited with exposure in mind. The sunniest corner may also be the most polluted if it sits in a recirculation zone beside queued traffic. Moving seating a few metres, behind a hedge or into a side street, can cut dose while keeping amenity. Those micro-decisions cost little and protect people who linger longest. Urban design at canyon scale is health design at breathing scale, whether or not the drawings say so.\n\nSchool streets deserve a paragraph of their own. Children gather at gates at fixed times, often beside idling cars, in streets whose geometry was decided long before the school arrived. Where aspect ratio is deep and traffic heavy, the gate is an exposure hotspot. Timed street closures, no-idling enforcement, gate relocation to a side street and filtered classroom ventilation are all cheaper than rebuilding the canyon. Measuring exposure at the gate, at child head height, during arrival and departure, tells a city whether those measures worked. Few environmental interventions protect so many vulnerable lungs for so little money.\n\nBus stops and tram stops concentrate waiting, and waiting concentrates dose. A stop inside a deep canyon beside a traffic queue can expose passengers more than the journey itself. Relocating stops to junctions where air flushes, setting shelters back from the kerb, and reducing idling through signal priority all help. Transport planners who site stops only by walking distance miss the air dimension. Adding aspect ratio and exposure to stop-siting criteria is a small procedural change with daily health returns."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Street canyon aspect ratio balances ventilation, pollution and shade in a nonlinear trade-off. In the modelled traffic street, ventilation falls from 0.85 at aspect ratio 0.3 to 0.58 at 1.0 and 0.19 at 3.0. Pollutant index rises from 1.18 to 1.73 and 5.21 over the same range, while shade rises from 21 percent to 55 percent and 91 percent. Marginal shade gains shrink as marginal pollution costs explode in deep canyons. The balanced band therefore sits near aspect ratio 0.8 to 1.2 for typical traffic streets under the stated conditions.\n\nThe objective was to find where enclosure stops helping and starts harming. The method joined ventilation, pollutant and shade curves with sensitivity checks on leakiness, emissions and orientation. The result is a band that moves honestly: deeper where climate is hot and traffic clean, shallower where traffic is heavy, winters dark or sensitive uses line the street. What does not move is the penalty of the very deep canyon, where shade has saturated and air barely exchanges.\n\nThree recommendations follow. First, state aspect ratio, traffic emissions and orientation together in height zoning and street design codes. Second, protect sensitive uses in deep canyons through siting, setbacks or filtered ventilation, and manage canyon trees for porosity as well as shade. Third, pair any move toward deeper canyons with cleaner traffic, so density gains are not paid for in pedestrian dose. Those steps keep compact cities breathable.\n\nFor urban geography, the contribution is a geometry rule that links building height and street width to health. Streets are where density meets the body: lungs, skin and eyes all read aspect ratio directly. Designing that ratio inside a stated band, with modifiers checked street by street, is how enclosure stays a civic asset rather than a polluted trench. Between walls, air must still move.\n\nA final word belongs to proportion. Aspect ratio is a humble ratio of two lengths, yet it predicts shade, ventilation, exposure, daylight and social enclosure well enough to guide zoning. Humble ratios that carry that much consequence deserve respect in design codes. State the ratio, state the traffic, state the orientation, and judge the street by what pedestrians breathe and feel. Cities built inside that discipline can be dense, shaded and breathable at once, which is the urban promise worth keeping.\n\nAspect ratio near one, traffic clean or removed where canyons deepen, trees porous and high, sensitive uses protected, exposure measured at breathing height: that compact specification carries this paper into practice. It permits the enclosure cities love while refusing the trench that harms them. Height, width, wind and lungs belong in one calculation, and that calculation is now simple enough to demand on every major street proposal.\n\nStreets are the largest public rooms most cities own. Their proportions decide whether those rooms feel generous or oppressive, whether air refreshes or stagnates, whether shade comforts or gloom depresses. Proportion has been an architectural virtue for centuries. Ventilation and exposure evidence now gives proportion a public health meaning as well. Designing between walls with both meanings in mind is the task this study leaves to planners, architects and the citizens who breathe the result.\n\nMeasured at breathing height, judged beside traffic and orientation, and kept near a ratio of one where streets carry vehicles: that is the discipline this paper recommends. It is simple enough for a zoning code, flexible enough for climate and heritage, and honest enough to show its trade-offs. Between walls, proportion is protection.\n\nCities that adopt that discipline will not need to choose between density and breathable streets. They will build enclosure where it shelters, open geometry where traffic demands, and clean the vehicles that remain. The canyon then becomes what good streets have always been: a room outdoors where people linger by choice, in shade that comforts and air that does not punish them for staying. Aspect ratio, quietly stated and consistently enforced, is how that room keeps its proportions and its promise.\n\nProportion, traffic, orientation, measurement: four words that carry the whole argument. Hold them together in every height decision and street redesign. Let any one go and the canyon may deepen past the point where shade stops compensating for still, polluted air. The ratio is small. The lungs that depend on it are not.\n\nThat is why geometry belongs in public health policy as firmly as in architecture. Walls decide how air moves, air decides what lungs receive, and zoning decides the walls. A stated aspect ratio band connects those decisions in public, where citizens can debate the trade-off with numbers on the table. Between walls, democracy also needs room to breathe.\n\nBuild near a ratio of one, clean the traffic, plant for shade without sealing the sky, and measure where people wait and learn. The street will do the rest.\n\nAir, shade and enclosure in balance: that is the street this paper argues for, and aspect ratio is the number that keeps the balance honest through every planning cycle and building generation that follows."
+    }
+  ],
+  "slug": "street-canyon-aspect-ratio-ventilation-shade-pollutant-exposure-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Aspect ratio scenarios for a traffic street canyon",
+      "rows": [
+        [
+          "Aspect ratio",
+          "Ventilation",
+          "Pollutant index"
+        ],
+        [
+          "0.3",
+          "0.85",
+          "1.18"
+        ],
+        [
+          "0.5",
+          "0.76",
+          "1.32"
+        ],
+        [
+          "1.0",
+          "0.58",
+          "1.73"
+        ],
+        [
+          "1.5",
+          "0.44",
+          "2.28"
+        ],
+        [
+          "2.0",
+          "0.33",
+          "3.00"
+        ],
+        [
+          "3.0",
+          "0.19",
+          "5.21"
+        ]
+      ],
+      "source": "Scenario assumptions defined in the Method section"
+    },
+    {
+      "caption": "Table 2. Shade fraction by aspect ratio",
+      "rows": [
+        [
+          "Aspect ratio",
+          "Shade (%)",
+          "Ventilation"
+        ],
+        [
+          "0.3",
+          "21",
+          "0.85"
+        ],
+        [
+          "0.5",
+          "33",
+          "0.76"
+        ],
+        [
+          "1.0",
+          "55",
+          "0.58"
+        ],
+        [
+          "1.5",
+          "70",
+          "0.44"
+        ],
+        [
+          "2.0",
+          "80",
+          "0.33"
+        ],
+        [
+          "3.0",
+          "91",
+          "0.19"
+        ]
+      ],
+      "source": "Author calculations from the shade curve"
+    }
+  ],
+  "title": "Between walls: street canyon aspect ratio, ventilation, shade and pollutant exposure"
+}
