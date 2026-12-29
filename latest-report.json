@@ -1,81 +1,39 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "age-pyramid-open-top-cohort-width-elderly-share-audit-geography",
-      "title": "The Bar That Swallows Twenty Years: Open-Ended Top Cohorts in Neighbourhood Age Pyramids",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T17:52:39Z",
-      "published_long": "29 December 2026, 17:52 UTC (GMT)",
-      "abstract": "The objective of this theoretical study is to audit the open-ended top bar of neighbourhood age pyramids. The research problem is that an 80 and over bar gathers many single years of age. Neighbouring bars usually gather only five years each. Readers therefore compare unequal widths as if they were equal cohorts. The method builds two declared composite neighbourhoods in one invented Brazilian city. Each neighbourhood has exactly 10,000 invented residents. The new neighbourhood has 120 residents aged 80 and over. The old neighbourhood has 600 residents in that open group. Both top groups are split into 80 to 84, 85 to 89, and 90 and over. Results show that the old top bar exceeds its 75 to 79 bar by 100 people. That visual excess suggests growth with age inside one pyramid. Per single year of age, however, the top group is far thinner. At an assumed width of twenty years it holds 30 people per year. The adjacent five-year bar holds 100 people per year. The conclusion is that pyramid audits must state top-group width, split the oldest ages, and report density per year beside counts.",
-      "keywords": [
-        "age pyramid audit",
-        "open-ended top cohort",
-        "population ageing Brazil",
-        "cartographic language",
-        "density per year of age",
-        "oldest old neighbourhoods"
-      ],
-      "code": "MF6YzCY80oas"
+      "file": "age-pyramid-open-top-cohort-width-elderly-share-audit-geography.json",
+      "reasons": [
+        "already published as Dragonfly-MF6YzCY80oas; redundant inbox copy removed"
+      ]
     },
     {
-      "slug": "fishers-sketch-map-two-bearing-cut-angle-rock-uncertainty-audit-geography",
-      "title": "When Two Bearings Barely Cross: Cut Angle, Rock Uncertainty and the Fishers Sketch Map",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T18:04:36Z",
-      "published_long": "29 December 2026, 18:04 UTC (GMT)",
-      "abstract": "The objective of this theoretical study is to audit how the cut angle between two landmark bearings changes the uncertainty of a rock plotted on a fishers sketch map. The problem is that two bearings can look equally careful while crossing at very different angles. The method uses a declared composite case with a rock 600 metres from each landmark, bearing errors of two degrees, a planned passing distance of 50 metres, a rock radius of 8 metres and a boat half-beam of 2 metres. Cut angles from 90 to 10 degrees are compared through transparent geometry. The results show a worst-case uncertainty radius of 29.63 metres at 90 degrees, 41.90 metres at 60 degrees and 80.95 metres at 30 degrees, against only 40 metres of usable margin. A cut angle near 63.2 degrees is therefore required in this scenario. The conclusion is that fishers sketch mapping and nautical chart use should record landmark geometry, not only the plotted rock, because bearing fix uncertainty and rock clearance depend decisively on how the two lines cross.",
-      "keywords": [
-        "fishers sketch map",
-        "participatory mapping",
-        "nautical chart",
-        "cut angle",
-        "bearing fix uncertainty",
-        "rock clearance"
+      "file": "culvert-screen-blockage-clearing-and-canal-lock-keeper-rosters-in-lochboisdale.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "code": "hBzo6oeGLpGU"
-    }
-  ],
-  "rejected": [
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: culvert-screen-blockage-clearing-and-canal-lock-keeper-rosters-in-lochboisdale | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fishers-sketch-map-two-bearing-cut-angle-rock-uncertainty-audit-geography.json",
+      "reasons": [
+        "already published as Dragonfly-hBzo6oeGLpGU; redundant inbox copy removed"
+      ]
+    },
     {
       "file": "fishers-sketch-rock-depth-boat-draft-tide-clearance-audit-geography.json",
       "reasons": [
         "PDF missing title: expected text \"The Rock Is Marked, the Water Is Not: Draft, Tide and Clearance in a Fishers' Sk\" not found in extracted PDF text"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fishers-sketch-rock-depth-boat-draft-tide-clearance-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The Rock Is Marked, the Water Is Not: Draft, Tide and Clearance in a Fishers' Sk\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "gated-estate-service-charges-and-vacant-shop-window-displays-in-graz.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'vacant-lot-stewardship-and-co-working-space-clustering-in-buenos-aires' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gated-estate-service-charges-and-vacant-shop-window-displays-in-graz | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'vacant-lot-stewardship-and-co-working-space-clustering-in-buenos-aires' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-globalisation-sustainability-university-classrooms-design-and-evaluation-1158.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-globalisation-sustainability-university-classrooms-design-and-evaluation-1158 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 230853,
+  "batch_inbox_bytes": 181999,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-MF6YzCY80oas",
-    "Dragonfly-hBzo6oeGLpGU"
-  ]
+  "code_check": []
 }
