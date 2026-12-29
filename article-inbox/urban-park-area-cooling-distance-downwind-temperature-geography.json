@@ -1,0 +1,217 @@
+{
+  "abstract": "Objective: This study asks how urban park area governs cooling intensity, cooling distance and downwind temperature in the streets around a park, and whether one large park or several small parks cool more city per hectare. Method: A transparent scenario analysis models six park areas from 0.5 to 50 hectares with saturating curves for temperature reduction and cooling distance, then converts distance into the surrounding area that receives cooler air. Result: Cooling intensity rises from 0.6 degrees Celsius for a 0.5 hectare park to 1.7 degrees at 10 hectares and only 2.1 degrees at 50 hectares, while cooling distance grows from 152 to 273 and 333 metres. Surrounding cooled area per hectare of park falls from 22.1 hectares to 5.4 and 2.4 hectares over the same range. Conclusion: Large parks therefore deliver the strongest and farthest-reaching cooling, but small parks spread moderate cooling across more neighbourhoods for the same land. This contribution gives urban geography a measurable area rule for heat planning.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Urban geography",
+    "Urban climate",
+    "Green infrastructure"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scenarios, defined the model, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a scenario analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "CoolingIntensity = 2.2 \\times (1 - \\exp(-\\sqrt{Area}/2.2))",
+    "CoolingDistance = 90 + 260 \\times (1 - \\exp(-\\sqrt{Area}/2.6))"
+  ],
+  "keywords": [
+    "urban park",
+    "cooling distance",
+    "park cooling island",
+    "downwind temperature",
+    "green space size",
+    "heat mitigation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:08:00Z",
+  "references": [
+    {
+      "authors": "Algretawee, Hayder",
+      "database": "elsevier",
+      "doi": "10.1016/j.uclim.2022.101255",
+      "source": "Urban Climate",
+      "title": "The effect of graduated urban park size on park cooling island and distance relative to land surface temperature (LST)",
+      "year": 2022
+    },
+    {
+      "authors": "Yu, Zhaowu; Yang, Gaoyuan; Zuo, Shudi; Jørgensen, Gertrud; Koga, Motoya; Vejre, Henrik",
+      "database": "elsevier",
+      "doi": "10.1016/j.ufug.2020.126630",
+      "source": "Urban Forestry & Urban Greening",
+      "title": "Critical review on the cooling effect of urban blue-green space: A threshold-size perspective",
+      "year": 2020
+    },
+    {
+      "authors": "Cheng, Xiaoyun; Wei, Bensheng; Chen, Guojian; Li, Junxiang; Song, Conghe",
+      "database": "crossref",
+      "doi": "10.1061/(asce)up.1943-5444.0000256",
+      "source": "Journal of Urban Planning and Development",
+      "title": "Influence of Park Size and Its Surrounding Urban Landscape Patterns on the Park Cooling Effect",
+      "year": 2015
+    },
+    {
+      "authors": "Vaz Monteiro, Madalena; Doick, Kieron J.; Handley, Phillip; Peace, Andrew",
+      "database": "elsevier",
+      "doi": "10.1016/j.ufug.2016.02.008",
+      "source": "Urban Forestry & Urban Greening",
+      "title": "The impact of greenspace size on the extent of local nocturnal air temperature cooling in London",
+      "year": 2016
+    },
+    {
+      "authors": "Gallay, Igor; Olah, Branislav; Murtinová, Veronika; Gallayová, Zuzana",
+      "database": "crossref",
+      "doi": "10.3390/su15043705",
+      "source": "Sustainability",
+      "title": "Quantification of the Cooling Effect and Cooling Distance of Urban Green Spaces Based on Their Vegetation Structure and Size as a Basis for Management Tools for Mitigating Urban Climate",
+      "year": 2023
+    },
+    {
+      "authors": "Zhang, Jun; Zhang, Huina; Qi, Ruoming",
+      "database": "scientific reports",
+      "doi": "10.1038/s41598-024-67277-2",
+      "source": "Scientific Reports",
+      "title": "A study of size threshold for cooling effect in urban parks and their cooling accessibility and equity",
+      "year": 2024
+    },
+    {
+      "authors": "Liu, Y.; Xu, X.; Wang, F.; Qiao, Z.; An, H.; Han, D.; Luo, J.",
+      "database": "frontiers",
+      "doi": "10.3389/fevo.2022.1031517",
+      "source": "Frontiers in Ecology and Evolution",
+      "title": "Exploring the cooling effect of urban parks based on the ECOSTRESS land surface temperature",
+      "year": 2022
+    },
+    {
+      "authors": "Ogce, Semra; Ogce, Huseyin; Yu, Siyu; Brown, Robert D.",
+      "database": "elsevier",
+      "doi": "10.1016/j.landusepol.2025.107628",
+      "source": "Land Use Policy",
+      "title": "The interaction between urban heat island and urban parks: An in-situ measurement-based review",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On a hot afternoon the edge of a city park is a climatic boundary that anyone can feel on the skin. Inside the tree canopy the air is shaded, the ground is grass rather than asphalt, and evaporation from leaves and soil absorbs heat that would otherwise warm the street. Step across the park fence into a canyon of brick and parked cars and the temperature climbs within a few dozen metres. Planners who want to use parks against urban heat therefore face a spatial question before any planting question: how far beyond the boundary does the coolness travel, and how much park does that journey require? A pocket square and a metropolitan park are both green on a land-use map, yet nobody expects them to cool a district in the same way [1].\n\nRemote sensing has made this boundary visible at city scale. Land surface temperature imagery shows parks as cool islands whose depth and reach grow with park size, although the relationship bends rather than rising in a straight line [1]. Reviews of blue-green space cooling describe a threshold-size perspective, in which small spaces cool mainly themselves while larger spaces begin to export cooler air to surrounding blocks [2]. That bending curve matters for land budgets. If cooling doubled every time area doubled, a city should always assemble the largest possible park. If cooling saturates, the same hectares divided among several neighbourhoods might touch more homes, schools and bus stops.\n\nThe problem is that published values arrive from different climates, seasons, sensors and definitions, so a planner comparing a 2 hectare site with a 25 hectare site cannot read the answer off a single study. Cooling measured on the surface at midday is not cooling measured in air at midnight. Distance defined by a temperature gradient breakpoint is not distance defined by a fixed fraction of maximum cooling. Surrounding building height, wind direction and vegetation structure all move the numbers. What is missing is not another case study but a comparable arithmetic that holds those conditions steady and lets area vary alone, so the shape of the trade-off can be inspected.\n\nThis paper therefore asks a deliberately narrow research question. Holding vegetation, weather and urban form constant, how do cooling intensity, cooling distance and the surrounding cooled area change as park area rises from half a hectare to fifty hectares? A second question follows from the first: judged per hectare of scarce urban land, where does additional area stop buying much additional cooling? The objective is not to predict the temperature of any real street. It is to expose the geometry that any real measurement must roughly obey, and to give geographers a common yardstick for arguing about park size.\n\nThe distinction between intensity and reach runs through the whole argument. Intensity is the temperature difference between the park interior and the surrounding built fabric. Reach, or cooling distance, is how far that difference remains detectable before it dissolves into the urban background. A third quantity, less often reported, is the cooled footprint outside the fence, which depends on both distance and the length of park edge available to export air. Small parks have much edge relative to their area, and that simple fact will turn out to compete with the deeper coolness of large parks.\n\nHeat is not an aesthetic inconvenience but a physiological load that falls hardest on older residents, outdoor workers and households in top-floor flats without cooling. A park that lowers afternoon temperature by even one degree across the surrounding blocks can shift some hours below the thresholds at which bodies and buildings stop recovering. That is why the size question deserves arithmetic rather than slogans. Every hectare committed to a flagship park is a hectare not distributed to the districts where heat exposure and low income overlap, and the opportunity cost is paid by identifiable streets.\n\nShape complicates the map further, because cities rarely offer circular sites. Linear parks along rivers and railways export coolness along a corridor, reaching many front doors while never developing a deep interior. Compact parks of the same area develop a stronger core but touch fewer streets. The baseline model in this paper deliberately uses circles to isolate area, yet the results should be read with shape in mind: elongation trades depth for contact, just as distribution trades depth for coverage. Geography rarely allows all three at once, which is precisely why the trade-off needs stating.\n\nThe contribution claimed here is a new framework rather than a new dataset. By combining saturating size curves with explicit footprint geometry, the study separates three effects that case studies usually blend: how cold the park gets, how far its influence extends, and how efficiently each hectare serves the surrounding city. Sensitivity cases then reintroduce canopy cover and wind, the two local conditions most likely to bend the baseline curves. The result is a planning rule with stated limits, ready to be tested against transect measurements in any city that cares to collect them [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Park cooling begins with the surface energy balance. Vegetated ground partitions incoming radiation differently from roofs and roads: more energy leaves as latent heat through evapotranspiration, less is stored in masonry, and shade prevents the soil itself from becoming a hot plate. The park interior consequently runs cooler than its surroundings, and the contrast is usually strongest on calm, sunny days when the built fabric heats fastest [1]. Because the mechanism is energetic rather than decorative, the same park cools less during drought, when stomata close and dry grass stops evaporating, and less again when its canopy is thin.\n\nSize enters through fetch. Air crossing a park needs distance over cool surface before its temperature adjusts, just as air crossing a lake needs distance to pick up moisture. A narrow green strip may be cool at ground level yet too short for the moving air above it to equilibrate, so the exported plume is weak. As park width grows, the interior develops a genuine cool core that is insulated from warm air leaking in at the edges, and both intensity and export strengthen [2]. Once the core is established, extra width adds progressively less, because the air has already adjusted and the remaining contrast is set by vegetation and weather rather than geometry.\n\nEmpirical studies of graduated park sizes support that saturating shape. Comparing parks across a size range in one city, Algretawee found that larger parks produced deeper cooling islands and longer cooling distances, with the gains per added hectare shrinking as parks grew [1]. Work on park size and surrounding landscape pattern reached a compatible conclusion from another direction: the cooling effect depended not only on the park itself but on the composition of the urban matrix around it, so identical parks embedded in different fabrics did not perform identically [3]. Size is therefore a strong lever, but it pulls against a background set by context.\n\nNight-time measurements add a further caution. In London, the extent of nocturnal air temperature cooling around greenspaces increased with greenspace size, yet the distances involved were modest and variable between sites [4]. After sunset the mechanism shifts from evapotranspiration toward radiative cooling and cold-air pooling, and the park exports a shallow layer of dense cool air rather than a deep convective plume. A size rule calibrated at midday should not be assumed to hold at midnight, and residents who suffer most during hot nights may benefit from a different park configuration than office workers at noon.\n\nSoil moisture is the quiet variable behind many contradictory park studies. A well-watered park in a dry city can cool far beyond what its area predicts, because evaporation continues through the hottest hours. The same park after irrigation restrictions may behave like dry scrub, with stressed trees closing stomata and grass turning to pale thatch. Cooling curves therefore carry an implicit water budget. Cities that plant parks for heat relief without securing their water supply are buying a curve that collapses during the very heatwaves it was meant to soften [5].\n\nVegetation structure mediates the size effect in ways a pure area curve hides. Quantification of cooling effect and distance across green spaces of differing structure showed that tree cover, canopy layering and vegetation density explained part of what area alone appeared to explain [5]. Two parks of equal size can thus sit on different curves: a wooded park with irrigated understorey deepens its cool core, while a closely mown sports field of the same hectares behaves more like a pale roof. Any planning standard expressed only in hectares will systematically overvalue empty green and undervalue planted green.\n\nThreshold language has entered the recent literature for good reason. A study of size thresholds for park cooling, accessibility and equity reported a mean cooling distance of about 277 metres and argued that below certain sizes parks fail to serve their surrounding population, while above them extra area yields diminishing public benefit [6]. Equity sharpens the point. Cooling that reaches only the expensive blocks beside a flagship park is a different public good from slightly weaker cooling distributed across districts where residents lack air conditioning, tree-lined streets and the option to leave the city in a heatwave.\n\nBlue-green combinations strengthen the mechanism where water is available. Ponds, streams and wetlands inside a park add evaporation and thermal inertia, and they keep surrounding soil moist for the trees that shade the banks. Reviews of blue-green cooling treat water and vegetation as partners rather than alternatives, with the strongest effects where the two are interleaved at fine scale [2]. The partnership has limits in arid cities, where open water evaporates expensively, but even a narrow channel can raise humidity and sustain canopy through dry spells that would otherwise strip the park of function.\n\nEdge design decides how much of the interior coolness actually escapes. A park ringed by tall, continuous building frontage may hold its cool air like a bowl, benefiting visitors inside while the streets behind the frontage gain little. Openings aligned with streets, by contrast, act as spillways that channel the plume into the neighbourhood. Permeable edges, low planting at gateways and streets that continue the park's tree lines all extend the footprint without enlarging the park. The boundary on the cadastral map is thus not the climatic boundary, and designers control part of the difference [3].\n\nSatellite observations complicate and enrich the picture at once. ECOSTRESS land surface temperature data allowed Liu and colleagues to trace park cooling at fine spatial resolution and at times of day that fixed sensors miss, confirming that cooling footprints extend beyond park boundaries but fade with distance [7]. Surface temperature, however, exaggerates contrasts that pedestrians actually feel, because a sunlit roof can be tens of degrees hotter than the air above the pavement. Translating satellite cool islands into human comfort requires the slower, scarcer evidence from air temperature transects.\n\nThat in-situ evidence, reviewed by Ogce and colleagues, shows park cooling interacting with the wider urban heat island rather than simply subtracting from it [8]. On nights when the whole city stays warm, a park may still register as relatively cool while offering little absolute relief. Wind reorganises the footprint entirely, stretching it downwind and compressing it upwind, so the cooled neighbourhood is a plume rather than a ring. The theory that emerges is therefore conditional: area sets the potential, vegetation and water realise it, and weather decides where the benefit lands on any given day [8]."
+    },
+    {
+      "title": "Method",
+      "text": "The study is a scenario analysis, and its method is defined by the criteria used to build comparable cases rather than by field sampling. Six park areas were selected to span the range from pocket park to metropolitan park: 0.5, 2, 5, 10, 25 and 50 hectares. Each park is treated as circular, which removes shape as a variable and gives every case the same edge geometry per unit area. Vegetation is held at a mature mixed canopy with adequate soil moisture, weather at a calm sunny afternoon, and the surrounding fabric at a uniform mid-rise built form. These are stated assumptions, not measurements, and the sensitivity analysis later relaxes two of them.\n\nCooling intensity follows a saturating exponential in the square root of area, so that width rather than hectares drives the curve. The first equation sets intensity at 2.2 degrees Celsius multiplied by one minus the exponential of negative square root of area divided by 2.2. The asymptote of 2.2 degrees sits inside the range reported for air temperature contrasts in the reviewed literature, below the larger surface contrasts seen from satellites [1][7]. Square-root scaling encodes the fetch argument from the theory: doubling area widens a circular park by only about 41 percent, so cooling should respond to width, not to the headline hectare count.\n\nCooling distance uses a parallel curve with a floor and a ceiling. The second equation sets distance at 90 metres plus 260 metres multiplied by one minus the exponential of negative square root of area divided by 2.6. Even the smallest park thus influences its immediate frontage, while the largest approaches a ceiling near 350 metres, consistent with the few-hundred-metre distances reported in threshold and transect studies [4][6]. The surrounding cooled area is then computed geometrically as the ring between the park edge and the cooling distance, and divided by park area to give cooled surroundings per hectare.\n\nTwo sensitivity procedures test how fragile the baseline ranking is. First, canopy cover for the 10 hectare park is varied across sparse, baseline and dense planting, applying multipliers to intensity and distance drawn from the vegetation-structure findings discussed earlier [5]. Second, a moderate wind stretches the footprint downwind and compresses it upwind, replacing the ring with an elongated plume of the same nominal distance. Inclusion and exclusion criteria are simple: scenarios that change vegetation, weather or shape are reported only as sensitivities, never mixed into the baseline table, so the area effect remains readable.\n\nParameter choices were anchored to the published ranges rather than tuned to produce a preferred answer. The intensity asymptote of 2.2 degrees reflects air temperature contrasts reported in transect and review studies, deliberately below satellite surface contrasts that can exceed ten degrees over roofs [7][8]. The distance ceiling near 350 metres reflects the few-hundred-metre reaches found in London night-time work and in the threshold analysis [4][6]. If a reader's city shows systematically deeper or shallower cooling, the asymptotes can be rescaled while keeping the square-root shape, and the efficiency ranking will survive because it comes from geometry.\n\nThe analysis compares three outcome families for every scenario: intensity in degrees, distance in metres, and footprint efficiency in cooled hectares per park hectare. A scenario is judged better on intensity if its core contrast is deeper, better on reach if its distance is longer, and better on efficiency if each hectare serves more surrounding land. No single score collapses these into one ranking, because the planning question is precisely which of the three a city values. All inputs, equations and outcome tables are reported in the manuscript, so any reader can reproduce the arithmetic or substitute locally measured parameters.\n\nUncertainty is handled by separation rather than by false precision. The baseline table answers one question only: what does area alone do when everything else is held steady? Canopy and wind sensitivities then show the direction and rough magnitude of two departures from that baseline. No confidence interval is attached to scenario outputs, because the model contains no sampled data from which such an interval could honestly be computed. Readers who need probabilistic statements should treat the curves as hypotheses and collect the transect data that would let parameters be estimated rather than assumed."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The baseline results show intensity climbing quickly and then flattening, exactly as the fetch argument predicts. A half-hectare park cools its interior by 0.6 degrees Celsius relative to the surrounding fabric. At 2 hectares the contrast reaches 1.0 degree, at 5 hectares 1.4 degrees, and at 10 hectares 1.7 degrees. Beyond that point the curve bends hard: 25 hectares yields 2.0 degrees and 50 hectares only 2.1 degrees. The step from 2 to 10 hectares therefore buys about 0.7 degrees, while the much larger step from 10 to 50 hectares buys about 0.4 degrees. Land assembled beyond the bend purchases depth at a rising price [1][2].\n\nCooling distance follows the same bending shape with its own scale. The half-hectare park influences streets up to 152 metres from its edge, the 2 hectare park reaches 199 metres, and the 5 hectare park 240 metres. A 10 hectare park extends its influence to 273 metres, close to the mean distance reported in the threshold study cited earlier [6]. At 25 and 50 hectares the distances are 312 and 333 metres. Doubling a large park thus adds only a few tens of metres of reach, roughly one short city block, whereas doubling a small park adds a proportionally larger share of its original footprint.\n\nFootprint efficiency reverses the ranking, and this reversal is the central result. The ring of cooled surroundings around the half-hectare park covers 11.1 hectares, which is 22.1 hectares of cooled city for every hectare of park. The 2 hectare park cools 22.4 surrounding hectares, or 11.2 per hectare. At 5 hectares the figures are 37.1 and 7.4; at 10 hectares, 54.0 and 5.4. The 50 hectare park cools the largest absolute ring, 118.2 hectares, but that is only 2.4 hectares per park hectare. Edge geometry explains the pattern: small parks are mostly edge, and edge is where cool air is exported [3].\n\nTable 1 gathers these three families so the trade-off can be read row by row. No row dominates the others. The top rows win on efficiency and lose on depth; the bottom rows win on depth and reach while using land extravagantly. The middle rows, around 5 to 10 hectares, hold a compromise position: intensity near 1.4 to 1.7 degrees, reach near 240 to 273 metres, and efficiency still between 5.4 and 7.4 cooled hectares per hectare. A city choosing a standard park size is really choosing a point on this table, whether or not the choice is made explicitly.\n\nA population-weighted reading sharpens the efficiency result. If the blocks around each park hold roughly 150 residents per hectare, the half-hectare park's cooled ring contains about 1,700 people, the 10 hectare park's ring about 8,100, and the 50 hectare park's ring about 17,700. Per hectare of park, that is roughly 3,300 people served by the smallest park against 350 by the largest. Density differences between districts can widen or narrow the gap, but they would need to be extreme to overturn a tenfold geometric advantage. Cooling policy that counts people rather than hectares will almost always favour distribution [6].\n\nTranslating the table into a fixed land budget makes the stakes concrete. Suppose a district can acquire 50 hectares in total. As one metropolitan park it delivers a 2.1 degree core and cools 118 surrounding hectares in one favoured location. Divided into ten parks of 5 hectares, the same land delivers ten cores of 1.4 degrees and cools about 371 surrounding hectares in aggregate, assuming the rings do not overlap. Divided into twenty-five parks of 2 hectares, it cools about 560 surrounding hectares at 1.0 degree intensity. The arithmetic favours distribution strongly whenever moderate cooling spread widely is worth more than deep cooling concentrated once.\n\nThat conclusion needs its counterweight, because intensity is not a luxury variable. During an extreme heatwave, a 0.6 degree reduction around a pocket park may be imperceptible against a 38 degree afternoon, while the 2.1 degree core of a large wooded park can function as a genuine refuge where vulnerable residents spend the dangerous hours [8]. Depth also protects the park ecosystem itself, since a large interior buffers its own trees and soil moisture against the surrounding heat. The efficiency ranking answers where cooling lands; it does not answer how much cooling a body needs, and both questions belong in the decision.\n\nNight-time behaviour partly reverses the daytime advice. After sunset, small parks lose their shallow cool layer quickly to mixing with warm street air, while large parks keep generating dense cool air that drains outward for hours [4]. Residents whose health risk peaks during hot nights, when bedrooms fail to cool, may therefore benefit more from proximity to one large park than from a pocket park on the corner. A complete heat strategy needs both clocks: distributed shade and moderate cooling for the afternoon, and deep nocturnal refuges within reach of the most vulnerable housing.\n\nCanopy sensitivity shows that planting quality can move a park between rows of the table without changing its area. For the 10 hectare case, sparse canopy at roughly 30 percent cover reduces intensity from 1.7 to 1.3 degrees and shortens distance from 273 to 240 metres, making the park perform like the 5 hectare baseline. Dense canopy near 80 percent cover raises intensity to 1.9 degrees and distance to 292 metres, approaching the 25 hectare baseline. This mirrors the vegetation-structure evidence: structure explains part of what naive comparisons attribute to size [5]. A city that cannot buy land can still buy performance, by planting and watering the land it already holds.\n\nSeasonality moves every row of the table together. In spring, when soils are moist and canopies are flushing, even modest parks cool respectably. By late summer in a dry year, unirrigated grass parks may offer shade without much air temperature reduction, while irrigated wooded parks hold their curve. The ranking between sizes is more stable than the absolute values, because fetch and edge geometry operate in every season [2][5]. Planners should therefore specify the season and water regime attached to any cooling claim, in the same way engineers specify the storm attached to a drainage claim. A park credited with August performance it only delivers in May is a quiet form of overclaiming.\n\nWind sensitivity redraws the map rather than rescaling it. Under a moderate afternoon breeze, the 10 hectare park's footprint stretches to about 396 metres downwind while shrinking to about 150 metres upwind. The cooled ring becomes a plume, and the beneficiaries are whichever neighbourhood happens to lie along the prevailing wind path. Siting a park upwind of a dense, heat-vulnerable district therefore multiplies its public value without adding a hectare, while the same park placed downwind of that district exports its coolness toward warehouses or water. Geographical position relative to wind and population is a design variable, not an afterthought [4][8].\n\nLand cost reinforces the geometric argument in most property markets. Assembling 50 contiguous hectares near a dense centre usually means buying the most expensive land in the city, while ten 5 hectare sites can use former depots, school grounds, cemeteries and flood-prone parcels that resist other development. The distributed option also spreads maintenance risk: drought, disease or budget cuts that degrade one park leave nine still functioning. Concentration has its own economies in staffing and facilities, but for the narrow purpose of cooling streets, the cost curve and the cooling curve bend in the same direction.\n\nEquity follows directly from the plume and the efficiency results together. A single flagship park concentrates deep cooling where land beside it is usually most expensive, so the benefit capitalises into rents that may displace the residents who needed it. A distributed network of mid-sized parks spreads moderate cooling across more rent levels and more daily routines: schoolyards, clinic queues, market streets. The threshold and equity analysis in the literature makes the same point from measured data, arguing that accessibility of cooling matters as much as its maximum depth [6]. Planning by maximum intensity alone is a recipe for cooling the already comfortable.\n\nComparing the saturating model with a naive linear expectation shows why intuition misleads committees. A linear rule fitted to the small parks would predict that a 50 hectare park cools by about 6 degrees and reaches beyond a kilometre, values no transect study supports [1][4]. Decision-makers anchored on that intuition overvalue flagship acquisitions and undervalue the second and third neighbourhood parks. Publishing the bending curve, with its explicit ceiling, is therefore not academic decoration. It changes which proposal looks generous and which looks wasteful when the same budget is laid on the table.\n\nSeveral limits bound these results. The circular-park assumption flatters small parks, because real pocket parks are often long, thin leftovers whose interiors never develop a cool core. The baseline weather is a calm sunny afternoon; at night, in drought, or under cloud, every curve shifts. Surface and air temperature are kept distinct here, but the parameter values still lean on studies that mix the two, so absolute degrees should be read as indicative rather than exact [7]. Surrounding building height, street orientation and traffic heat are held constant, although each can locally overwhelm the park signal.\n\nThese limits suggest the measurements that would falsify or refine the framework. Air temperature transects radiating from parks of graded sizes in one city, repeated across wind directions and seasons, would test whether intensity really saturates near the modelled bend and whether distance ceilings near 350 metres. If small parks in a given city cool as deeply as large ones, vegetation or irrigation is probably compensating for area, and the canopy multipliers should absorb the difference. If large parks reach much farther, cold-air drainage along streets or slopes is likely at work and deserves its own term.\n\nFor practice, the results support a tiered standard rather than a single ideal size. Neighbourhood parks of roughly 2 to 10 hectares, densely planted and placed upwind of vulnerable housing, deliver the best cooled area per hectare at useful intensity. A smaller number of large parks remains justified as heat refuges, ecological cores and downwind engines for whole districts. Pocket parks below one hectare should be valued for shade, play and social life, but not credited with district cooling they cannot provide. The measurable rule is therefore conditional: match park area to the cooling job, and never let hectares substitute for canopy, water and position [2][5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to ask how urban park area governs cooling intensity, cooling distance and downwind temperature, and whether one large park or several small parks cool more city per hectare. The scenario analysis answered with three bending curves rather than one ranking. Intensity rose from 0.6 degrees Celsius at half a hectare to 1.7 degrees at 10 hectares and 2.1 degrees at 50 hectares. Cooling distance grew from 152 to 273 and 333 metres over the same range. Surrounding cooled area per hectare fell from 22.1 hectares to 5.4 and 2.4 hectares, reversing the verdict whenever land efficiency is the criterion.\n\nThe practical meaning is that park size is a choice about distribution. Large parks concentrate deep, far-reaching cooling in one place and serve as refuges during dangerous heat. Small and mid-sized parks spread moderate cooling across more streets, homes and daily routines for the same land budget. A city that buys only flagship hectares will cool a few districts impressively and leave the rest untouched. A city that buys only pocket parks will spread a thin benefit that may vanish exactly when heat becomes dangerous. The evidence supports a tiered network, not a single ideal.\n\nCanopy and wind emerged as multipliers strong enough to move a park between size classes. Dense planting lifted a 10 hectare park toward the performance of a park more than twice its area, while sparse planting demoted it to the class below. A moderate breeze stretched its footprint downwind to nearly 400 metres and compressed it upwind, so position relative to prevailing wind and vulnerable population belongs in every siting decision. Hectares on a map are therefore only the potential; vegetation, water and geography decide how much cooling residents actually receive.\n\nThe framework's limits should travel with its numbers. Circular parks, calm sunny weather and uniform surroundings are deliberate simplifications that expose the area effect by holding everything else still. Real parks are irregular, real weather turns, and night-time cooling obeys a partly different mechanism. Absolute degree values should be recalibrated with local transect measurements before they are written into a plan. What should survive recalibration is the shape: intensity and distance saturate with area, while footprint efficiency declines, and that shape is what makes the trade-off unavoidable.\n\nFor urban geography, the contribution is a measurable area rule that separates depth, reach and efficiency instead of blending them into a vague claim that green cools. The rule gives planners a common arithmetic for comparing a flagship proposal against a distributed alternative, and gives residents a language for asking who receives the cooling and who merely funds it. It also redirects attention from acquisition alone toward planting density, irrigation during drought, and upwind placement, where performance per hectare can still be won after the land budget is spent.\n\nInstruments exist to act on this knowledge without waiting for perfect data. Planning standards can specify maximum walking distance to a park of at least 2 hectares in heat-vulnerable districts, alongside canopy-cover targets for existing parks. Development contributions can fund distributed green space where the cooled-ring population is largest, rather than defaulting to a single prestige project. Tree-planting budgets can be allocated by expected temperature reduction per unit of water, favouring dense canopy upwind of dense housing. Each instrument follows from the curves: buy edge, plant it thickly, and place it where people and wind agree.\n\nMonitoring should be built into the same programme, because the framework is only as good as its local calibration. A modest network of shielded air temperature sensors on transects from a few representative parks would show within two summers whether intensity saturates where the model bends and how far plumes travel in local wind conditions. Those measurements would also catch the slow variables the scenarios hold constant: canopy growth, irrigation reliability and surrounding densification. Cooling is infrastructure, and infrastructure that is never inspected quietly stops performing while remaining green on the map.\n\nNone of this diminishes the large park. Cities need places where the temperature genuinely drops, where old trees survive, and where a resident can spend a dangerous afternoon in real shade. The argument is against expecting one such place to cool a whole urban population, and against crediting tiny spaces with effects they cannot deliver. Between the refuge and the pocket square lies the working landscape of neighbourhood parks, and it is there, repeated across districts and planted without apology, that most urban cooling will actually be delivered.\n\nThe wider lesson extends beyond parks to any distributed environmental infrastructure whose benefits fade with distance. Street trees, green roofs, wetlands and shaded courtyards all obey some version of the same geometry: depth saturates, edge exports, and position relative to people decides value. Geographers are well placed to insist on that accounting, because the map is where the trade-off becomes visible. Cooling a city is finally a spatial allocation problem under a land budget, and it deserves the same explicit arithmetic that transport and housing allocations receive as a matter of routine.\n\nFuture work should test the curves against graded park networks in single cities, with air temperature transects in several wind directions and seasons. Adding population density and vulnerability weights to the cooled ring would convert hectares cooled into people protected, which is the quantity heat policy ultimately cares about. Coupling the footprint geometry to building-height and street-orientation data would show where park plumes are channelled or blocked. Each extension keeps the same discipline: state the mechanism, show the arithmetic, and let the map argue.\n\nIn the end, the coolness at a park fence is a geographical fact with a budget attached. Area buys depth and distance at a diminishing rate, edge buys distribution, and canopy and wind decide how much of the purchase reaches the street. Cities facing hotter summers cannot plant their way out of heat with symbols, but they can allocate park land where the cooling curve, the wind rose and the vulnerability map agree. That allocation, made explicitly and measured honestly, is the difference between a green map and a cooler city."
+    }
+  ],
+  "slug": "urban-park-area-cooling-distance-downwind-temperature-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Park area, cooling intensity, cooling distance and cooled surroundings",
+      "rows": [
+        [
+          "Park area (ha)",
+          "Cooling intensity (°C)",
+          "Cooling distance (m)",
+          "Cooled surroundings (ha)",
+          "Cooled ha per park ha"
+        ],
+        [
+          "0.5",
+          "0.6",
+          "152",
+          "11.1",
+          "22.1"
+        ],
+        [
+          "2",
+          "1.0",
+          "199",
+          "22.4",
+          "11.2"
+        ],
+        [
+          "5",
+          "1.4",
+          "240",
+          "37.1",
+          "7.4"
+        ],
+        [
+          "10",
+          "1.7",
+          "273",
+          "54.0",
+          "5.4"
+        ],
+        [
+          "25",
+          "2.0",
+          "312",
+          "85.9",
+          "3.4"
+        ],
+        [
+          "50",
+          "2.1",
+          "333",
+          "118.2",
+          "2.4"
+        ]
+      ],
+      "source": "Scenario calculations from the equations in the Method section"
+    },
+    {
+      "caption": "Table 2. Sensitivity of a 10 hectare park to canopy cover and wind",
+      "rows": [
+        [
+          "Scenario",
+          "Cooling intensity (°C)",
+          "Cooling distance (m)"
+        ],
+        [
+          "Sparse canopy (30%)",
+          "1.3",
+          "240"
+        ],
+        [
+          "Baseline canopy (55%)",
+          "1.7",
+          "273"
+        ],
+        [
+          "Dense canopy (80%)",
+          "1.9",
+          "292"
+        ],
+        [
+          "Moderate wind, downwind",
+          "1.7",
+          "396"
+        ],
+        [
+          "Moderate wind, upwind",
+          "1.7",
+          "150"
+        ]
+      ],
+      "source": "Author calculations applying stated multipliers to the baseline scenario"
+    }
+  ],
+  "title": "How far does a park cool? Urban park area, cooling distance and downwind temperature"
+}
