@@ -1,114 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "icelandic-birch-restoration",
-      "title": "Icelandic Birch Woodland Restoration on Eroded Soils",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:55:00Z",
-      "published_long": "21 December 2026, 15:55 UTC (GMT)",
-      "abstract": "This article examines the subarctic birch woodland and eroded heath of the highland fringe and valleys of Iceland, where downy birch and willow scrub recolonising land stripped after Norse settlement. Its aim is to assess how soil carbon recovery can persist under the combined pressure of centuries of sheep grazing preventing regeneration and volcanic ash and wind erosion of exposed soil, and what evidence would demonstrate success or failure. The analysis uses published studies, monitoring series and documented local experience, it traces causal chains to outcomes for ptarmigan and gyrfalcon habitat and cultural landscape of the sagas. Formal protection alone is insufficient. Outcomes depend on combining fencing and grazing exclusion for natural regeneration with soil stabilisation with native grasses, sustained over ecological timescales and judged by birch cover expansion and soil depth recovery. The central tension is that Iceland lost its woodland to sheep and axes; getting it back is mostly a matter of keeping sheep out long enough. A framework weighs effectiveness, fairness, durability and reversibility, identifying thresholds beyond which erosion fronts consuming remaining soil gives way to grazing pressure outside fences. It concludes that this future remains open to choice, if governance, finance and monitoring are treated as core interventions.",
-      "keywords": [
-        "subarctic birch woodland and eroded heath",
-        "the highland fringe and valleys of iceland",
-        "biogeography",
-        "landscape conservation",
-        "ecosystem services",
-        "birch cover expansion"
-      ],
-      "code": "Q4OTUv3NAjr7",
-      "republished": true
-    },
-    {
-      "slug": "irrigation-canal-seepage-waterlogging-and-salt-on-irrigated-fields",
-      "title": "Irrigation canal seepage waterlogging and salt on irrigated fields",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This review examines irrigation canal seepage and salt on fields through unlined irrigation canals, white salt crusts on fields, and the people who depended on them. Its objective is to explain how irrigation expansion against drainage investment directed everyday custom rather than merely describing bodies from above. The approach contrasts the Indus basin plains, the Nile Delta, and the Murray Darling basin employing canal discharge records, soil salinity surveys, and physical marks. Evidence shows that seepage raising water tables altered water table depth in fields irregularly, favouring some domestic units while leaving outsiders to new costs. Findings in addition indicate that waterlogged root zones bore significances of standing, trust, and commitment beyond its practical use. A novel contribution is to state in which circumstances irrigation canal seepage and salt on fields weighed, for whom, and via which dynamics of maintenance and refusal. The analysis therefore ties head-end abundance against tail-end scarcity with soil salinity readings, cyclical seasonality, and the preservation of records. In conclusion, longevity came from recurrent repair and negotiation, not from design alone, and parallel stops idealising either authorities or users.",
-      "keywords": [
-        "irrigation",
-        "canals",
-        "waterlogging",
-        "salinity"
-      ],
-      "code": "9mwtePZvLOGM",
-      "republished": true
-    },
-    {
-      "slug": "jequitinhonha-lithium-haul-road-dust-cistern-roof-first-flush-audit-geography",
-      "title": "Dust on the Roof, Sediment in the Cistern: A First-Flush Audit Beside a Jequitinhonha Lithium Haul Road",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T16:17:46Z",
-      "published_long": "29 December 2026, 16:17 UTC (GMT)",
-      "abstract": "The objective of this theoretical study is to audit how haul road dust changes rainwater stored in a household cistern. The setting is an invented composite beside a lithium corridor in the Jequitinhonha Valley. Three identical houses stand 50, 150 and 400 metres from an unpaved road. Each roof covers 40 square metres and drains into the same cistern design. The method fixes a 60 day dry spell, declared dust deposition rates, one 20 millimetre storm, and three first flush options. Deposition is set at 2.0, 0.8 and 0.3 grams per square metre per day. Results show roof dust loads of 4,800, 1,920 and 720 grams before the storm. Without diversion, incoming sediment reaches 7.06, 2.82 and 1.06 grams per litre. An 80 litre diverter cuts those values to 0.80, 0.32 and 0.12 grams per litre. That protection sacrifices 11.8 percent of the harvest from this single storm. Road watering plus a 40 litre diverter gives the nearest house a similar result. The conclusion is that cistern audits near lithium haul roads must report distance, dry days, roof load and diverted volume together. Identical tanks exposed to unequal dust cannot be treated as storing identical water.",
-      "keywords": [
-        "Jequitinhonha lithium",
-        "haul road dust",
-        "cistern roof",
-        "first flush",
-        "rainwater harvesting",
-        "dust deposition"
-      ],
-      "code": "NSiLb5PZjlli"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "geography-landscape-inequality-university-classrooms-methods-and-evidence-1112.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' title 'Agriculture and Migration in University Classrooms: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'evidence', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-landscape-inequality-university-classrooms-methods-and-evidence-1112 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' title 'Agriculture and Migration in University Classrooms: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'evidence', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "geography-territory-inequality-university-classrooms-methods-and-evidence-1111.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' title 'Agriculture and Migration in University Classrooms: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'evidence', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' title 'Borders and Territory in Study Groups: Methods And Evidence' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'methods', 'territory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-territory-inequality-university-classrooms-methods-and-evidence-1111 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'geography-agriculture-migration-university-classrooms-evidence-and-practice-4' title 'Agriculture and Migration in University Classrooms: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['classrooms', 'evidence', 'university']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' title 'Borders and Territory in Study Groups: Methods And Evidence' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'methods', 'territory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'geography-borders-territory-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "piaui-apple-harvest-remittance-planting-window-lag-household-audit-geography.json",
-      "reasons": [
-        "theme already published or too similar to published 'piaui-youth-apple-harvest-santa-catarina-seasonal-migration-review' title 'From Piauí to the Apple Harvest in Santa Catarina: Seasonal Migration, Household Risk and Return' (title word overlap 50%/29%, must be under 40%; shared words: ['apple', 'harvest', 'household', 'migration', 'seasonal']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: piaui-apple-harvest-remittance-planting-window-lag-household-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'piaui-youth-apple-harvest-santa-catarina-seasonal-migration-review' title 'From Piauí to the Apple Harvest in Santa Catarina: Seasonal Migration, Household Risk and Return' (title word overlap 50%/29%, must be under 40%; shared words: ['apple', 'harvest', 'household', 'migration', 'seasonal']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "riverbed-sand-extraction-setback-headcut-migration-bridge-pier-audit-geography.json",
-      "reasons": [
-        "repeated series theme: title starts with 'how far' like 2 already published in this discipline ['highway-wildlife-crossing-spacing-movement-scale-fencing-connectivity-geography', 'agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: riverbed-sand-extraction-setback-headcut-migration-bridge-pier-audit-geography | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'how far' like 2 already published in this discipline ['highway-wildlife-crossing-spacing-movement-scale-fencing-connectivity-geography', 'agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 324496,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Q4OTUv3NAjr7",
-    "Dragonfly-9mwtePZvLOGM",
-    "Dragonfly-NSiLb5PZjlli"
-  ]
+  "code_check": []
 }
