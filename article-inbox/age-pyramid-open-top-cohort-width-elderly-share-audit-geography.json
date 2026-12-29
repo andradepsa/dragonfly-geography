@@ -1,0 +1,294 @@
+{
+  "abstract": "The objective of this theoretical study is to audit the open-ended top bar of neighbourhood age pyramids. The research problem is that an 80 and over bar gathers many single years of age. Neighbouring bars usually gather only five years each. Readers therefore compare unequal widths as if they were equal cohorts. The method builds two declared composite neighbourhoods in one invented Brazilian city. Each neighbourhood has exactly 10,000 invented residents. The new neighbourhood has 120 residents aged 80 and over. The old neighbourhood has 600 residents in that open group. Both top groups are split into 80 to 84, 85 to 89, and 90 and over. Results show that the old top bar exceeds its 75 to 79 bar by 100 people. That visual excess suggests growth with age inside one pyramid. Per single year of age, however, the top group is far thinner. At an assumed width of twenty years it holds 30 people per year. The adjacent five-year bar holds 100 people per year. The conclusion is that pyramid audits must state top-group width, split the oldest ages, and report density per year beside counts.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the two neighbourhoods, residents and counts are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Share 80 and over new = 120 / 10000 x 100 = 1.2 percent",
+    "Share 80 and over old = 600 / 10000 x 100 = 6.0 percent",
+    "Density 75 to 79 old = 500 / 5 = 100 people per year",
+    "Density 80 and over old at width 20 = 600 / 20 = 30 people per year",
+    "Break-even width old = 600 / 100 = 6 years",
+    "Density 80 and over new at width 20 = 120 / 20 = 6 people per year",
+    "Weekly visits old = 360 x 0.2 + 160 x 0.5 + 80 x 1.0 = 232 visits",
+    "Weekly visits new = 80 x 0.2 + 30 x 0.5 + 10 x 1.0 = 41 visits",
+    "Mismatched cap ratio = 240 / 120 = 2 instead of true 600 / 120 = 5"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "age pyramid audit",
+    "open-ended top cohort",
+    "population ageing Brazil",
+    "cartographic language",
+    "density per year of age",
+    "oldest old neighbourhoods"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:52:39Z",
+  "references": [
+    {
+      "authors": "Miranda, G. M. D., Mendes, A. C. G. and Silva, A. L. A.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Geriatria e Gerontologia",
+      "source_site": "https://doi.org/10.1590/1809-98232016019.150140",
+      "title": "Population aging in Brazil: current and future social challenges and consequences",
+      "url": "https://doi.org/10.1590/1809-98232016019.150140",
+      "year": 2016
+    },
+    {
+      "authors": "Lutz, W., Sanderson, W. and Scherbov, S.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/nature06516",
+      "title": "The coming acceleration of global population ageing",
+      "url": "https://doi.org/10.1038/nature06516",
+      "year": 2008
+    },
+    {
+      "authors": "Silva, S. P. Z., Marin, M. J. S. and Rodrigues, M. R.",
+      "database": "scielo",
+      "source": "Revista Gaucha de Enfermagem",
+      "source_site": "https://doi.org/10.1590/1983-1447.2015.03.50263",
+      "title": "Living and health conditions of elderly people over 80",
+      "url": "https://doi.org/10.1590/1983-1447.2015.03.50263",
+      "year": 2015
+    },
+    {
+      "authors": "Christensen, K., Doblhammer, G., Rau, R. and Vaupel, J. W.",
+      "database": "elsevier",
+      "source": "The Lancet",
+      "source_site": "https://doi.org/10.1016/S0140-6736(09)61460-4",
+      "title": "Ageing populations: the challenges ahead",
+      "url": "https://doi.org/10.1016/S0140-6736(09)61460-4",
+      "year": 2009
+    },
+    {
+      "authors": "Vaupel, J. W.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/nature08984",
+      "title": "Biodemography of human ageing",
+      "url": "https://doi.org/10.1038/nature08984",
+      "year": 2010
+    },
+    {
+      "authors": "Sanderson, W. and Scherbov, S.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.1193647",
+      "title": "Remeasuring aging",
+      "url": "https://doi.org/10.1126/science.1193647",
+      "year": 2010
+    },
+    {
+      "authors": "Scott, D. W.",
+      "database": "oxford academic",
+      "source": "Biometrika",
+      "source_site": "https://doi.org/10.1093/biomet/66.3.605",
+      "title": "On optimal and data-based histograms",
+      "url": "https://doi.org/10.1093/biomet/66.3.605",
+      "year": 1979
+    },
+    {
+      "authors": "Sturges, H. A.",
+      "database": "taylor francis",
+      "source": "Journal of the American Statistical Association",
+      "source_site": "https://doi.org/10.1080/01621459.1926.10502161",
+      "title": "The choice of a class interval",
+      "url": "https://doi.org/10.1080/01621459.1926.10502161",
+      "year": 1926
+    },
+    {
+      "authors": "Marteleto, L. J.",
+      "database": "crossref",
+      "source": "Demographic Research",
+      "source_site": "https://doi.org/10.4054/demres.2010.23.15",
+      "title": "Family size, adolescents' schooling and the demographic transition: evidence from Brazil",
+      "url": "https://doi.org/10.4054/demres.2010.23.15",
+      "year": 2010
+    },
+    {
+      "authors": "Datta, J. and Sinha, P.",
+      "database": "crossref",
+      "source": "Indian Journal of Community Medicine",
+      "source_site": "https://doi.org/10.4103/ijcm.ijcm_1088_21",
+      "title": "Spatial patterns of heaping in age data among literates, illiterates, and numeracy-literacy correlates: a cross-sectional analysis of Census 2011, of India",
+      "url": "https://doi.org/10.4103/ijcm.ijcm_1088_21",
+      "year": 2024
+    },
+    {
+      "authors": "Ciski, M. and Rzasa, K.",
+      "database": "mdpi",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph20105875",
+      "title": "Multiscale geographically weighted regression in the investigation of local COVID-19 anomalies based on population age structure in Poland",
+      "url": "https://doi.org/10.3390/ijerph20105875",
+      "year": 2023
+    },
+    {
+      "authors": "Wenner, J. and Wagner, M.",
+      "database": "springer",
+      "source": "Journal of Population Ageing",
+      "source_site": "https://doi.org/10.1007/s12062-022-09391-5",
+      "title": "Voting behaviour and health among the oldest-old in Germany: results from a population-based cross-sectional study",
+      "url": "https://doi.org/10.1007/s12062-022-09391-5",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An age pyramid is among the most trusted drawings in geography. Its stacked bars seem to show a whole population at once. Children form the base and older residents form the top. A wide base suggests many births in recent years. A narrow top suggests fewer survivors at advanced ages. Readers learn this visual grammar early in school. They then carry it into planning meetings and news reports. The drawing feels transparent because every bar has a label. Yet one label quietly breaks the grammar of the rest. The top label often reads 80 and over. Every lower label spans exactly five years of age. The top label spans an unknown number of years. It may cover ages 80 to 99 in practice. It may also include a few centenarians beyond that range. Its width is therefore open, variable, and rarely stated. This article audits that single cartographic decision. The setting is a comparison between two neighbourhoods. One neighbourhood is new and filled with young families. The other neighbourhood is old and filled with long-term residents. Their pyramids would be placed side by side in class. Students would be asked which place is older. They would also be asked where services for older people belong. Those questions sound simple until the top bar is examined. Population ageing in Brazil makes the question increasingly practical [1].\n\nThe oldest groups are growing faster than the population as a whole. Global analyses likewise warn that ageing is accelerating [2]. People aged 80 and over have distinct living and health conditions [3]. A bar that merges them into one block hides that diversity. It merges an active person aged 81 with a frail person aged 97. It also merges very different needs for care and transport. The research problem is therefore both visual and practical. How much does the open top bar distort comparisons? When does the distortion merely compress detail at the top? When does it reverse the apparent order of adjacent cohorts? And what should a careful mapmaker print instead? The contribution of this study is a checkable audit routine. It uses declared composite data rather than real residents. Every invented count is stated before any calculation begins. Every derived number can be recomputed by hand. The audit separates three different comparisons that readers often confuse. The first comparison is between neighbourhoods at the same top label. The second comparison is between adjacent bars inside one pyramid. The third comparison is between pyramids using different top labels. Each comparison fails in a different way when width is ignored. Keeping them apart is the central discipline of the article. A second discipline concerns shares and densities. A count answers how many people need a service. A share answers how large a group is within its neighbourhood. A density per year answers how crowded each single age is. The top bar supports the first two answers directly. It cannot support the third answer without an assumed width. Readers nevertheless draw density conclusions from bar length alone.\n\nThey see a long top bar and imagine many people at each age. That inference is exactly what the audit tests. The invented city is deliberately plain and unnamed. Its two neighbourhoods have equal total populations. Equality removes denominator differences from the first comparison. Any remaining distortion must come from grouping itself. The new neighbourhood represents recent housing occupied by young households. The old neighbourhood represents housing occupied for several decades. Neither place is a portrait of a real Brazilian district. Their counts are teaching constructions with round numbers. Round numbers let students verify each step without software. They also expose the arithmetic behind the visual impression. The article proceeds from theory to method and then to results. Theoretical background explains ageing, cohort survival, and class intervals. Approach defines the composite counts and the audit formulas. Development and discussion applies those formulas and stress tests. Conclusion converts the findings into rules for drawing pyramids. The rules are modest enough for a school atlas. They are also strict enough for a municipal planning annex. Both audiences deserve a top bar that does not lie by width. A classroom example shows how quickly the trap springs. A teacher projects both pyramids without their data tables. Students first compare the bases and notice many children. They then compare the tops and notice the old bulge.\n\nSomeone asks whether people move into the old district at 85. The question is intelligent and geographically plausible. Retirement migration does reshape some coastal and rural districts. Yet in this composite city no such migration was assumed. The bulge came only from adding twenty years into one bar. The lesson is not that students read carelessly. The lesson is that the drawing invited a wrong inference. Good cartography should not require heroic scepticism from readers. It should make the correct inference the easy inference. That principle guides every recommendation in this article. It also explains why labels matter as much as lengths. A label stating twenty assumed years changes the reading instantly. Students then divide before they compare adjacent bars. Division becomes part of reading, not an optional extra. The same habit transfers to histograms in mathematics classes. It transfers to rainfall classes in physical geography too. One honest label therefore teaches a general graphical literacy. The audit also speaks to residents who read local plans. Older residents know their own ages precisely. They notice when a plan merges them into one block. That merging can feel like administrative erasure. Splitting the top bar signals respect for their differences. It shows planners see 82 and 94 as distinct lives. Trust in public documents grows from such visible care.\n\nGeography is well placed to insist on that care. Its school curriculum already joins maps, graphs, and territory. The pyramid sits exactly at that junction of skills."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Population ageing reshapes the top of every age pyramid. Brazil has moved from high fertility toward much smaller families [1]. Smaller birth cohorts narrow the base of the pyramid. Longer survival widens the upper bars over time. The two movements together invert the classic triangular shape. International research describes this acceleration as a global pattern [2]. It is not confined to rich countries or large cities. Neighbourhoods experience the same transition at different speeds. A new housing estate imports young adults and their children. Its pyramid starts with a broad base and thin top. An old district ages in place with its first residents. Its pyramid gradually loses children and gains older adults. Comparing the two pyramids is therefore comparing two histories. One history is dominated by in-migration of young households. The other history is dominated by survival and ageing in place. The oldest residents deserve separate attention in that comparison. Studies of people over 80 report intense and specific needs [3]. Widowhood, chronic disease, and dependence become more common. Women predominate because female survival exceeds male survival. A single top bar hides all three facts at once. Ageing populations also challenge pensions, care, and housing systems [4]. Those challenges depend on exact ages, not only broad totals. A person aged 82 may still drive and work part time. A person aged 92 may need daily help at home.\n\nPlanning that treats both as one category misallocates effort. Biodemography adds a further caution about the oldest ages [5]. Mortality rises steeply across the ninth and tenth decades. Each successive single-year cohort is therefore smaller than the last. A truthful pyramid should taper toward its very top. Any bar that bulges at the top deserves suspicion. The bulge usually signals grouping rather than biology. Remeasuring ageing requires attention to remaining life expectancy [6]. Chronological age alone is an imperfect measure of need. Two populations aged 80 and over may differ greatly inside. One may cluster near age 80 with many active years ahead. Another may contain many residents beyond age 90. The open bar makes those populations look identical. Splitting the bar restores the difference between them. Histogram theory explains why width cannot be ignored [7]. In a histogram, bar area represents frequency. Height represents frequency divided by class width. Equal widths make height and area tell the same story. Unequal widths make height alone tell a false story. An age pyramid is a rotated pair of histograms. Its bars extend sideways instead of upward. Rotation does not repeal the area rule. A top bar covering twenty years is four times wider in age. Drawing it with the same visual height as five-year bars is convenient.\n\nConvenience, however, changes what length appears to mean. Length still encodes the total count in the group. It no longer encodes the count per year of age. Readers compare lengths and infer crowding at each age. That inference fails precisely where the width changes. The choice of class interval has been debated for a century [8]. Wider intervals smooth noise but erase internal structure. Narrower intervals reveal structure but may look ragged. At the top of a pyramid, counts become small. Mapmakers widen the final interval to avoid tiny bars. The decision is understandable and often necessary. It becomes misleading only when the width stays unstated. A labelled width lets readers convert counts into densities. An unlabelled width invites them to assume five years. That silent assumption multiplies apparent density by up to four. Demographic transition in Brazil also changed family size [9]. Smaller families mean fewer adult children near older parents. Neighbourhood care therefore depends more on public services. Locating those services requires honest maps of oldest residents. Age data themselves can contain reporting errors [10]. Round ages attract exaggerated counts in some censuses. Heaping at age 80 can inflate the open top group. Auditors should therefore ask how ages were recorded. They should also ask whether documents verified reported ages.\n\nSpatial analysis shows that age structure varies strongly by place [11]. Municipal averages conceal neighbourhood contrasts in ageing. A citywide pyramid may look balanced and calm. Its districts may contain extremes in opposite directions. The new and old neighbourhoods in this article embody that contrast. Research on the oldest old confirms their distinct social profile [12]. Health, participation, and support needs differ from younger retirees. Geography adds location to that profile. Distance to clinics, slopes, stairs, and bus stops all matter. A split top bar helps match those obstacles to exact ages. Cartographic language is the school skill behind this audit. Students must read symbols, scales, legends, and class intervals. The top bar is a class interval like any other. It should obey the same honesty rules as rainfall classes. A rainfall class from 1000 millimetres upward needs a stated width. An age class from 80 years upward needs the same courtesy. Without that courtesy, the pyramid rewards a false visual shortcut. With it, the pyramid remains a powerful teaching tool. Neighbourhood age structure also reflects housing history. Houses built for young families age together with occupants. Schools fill first, then empty as children leave. Clinics for children later become clinics for chronic disease. Shops adapt from toys toward pharmacies and hearing aids. Buses matter more as driving becomes difficult.\n\nStairs and steep pavements become barriers rather than exercise. The pyramid anticipates each of these territorial changes. Its upper bars forecast demand for accessible public space. Splitting those bars refines the forecast by exact age. Residents aged 80 to 84 often remain mobile outdoors. Residents beyond 90 more often need support at home. Public-space investment serves the first group most directly. Home-care investment serves the second group most directly. A merged bar cannot distinguish those two investments. It pushes planners toward generic provision for older people. Generic provision fits nobody particularly well. Feminisation of old age sharpens the same point [3]. Widowed women living alone dominate the highest ages. Their incomes, safety, and transport needs are specific. A pyramid that hides the sex gradient hides them too. Cartographic language includes colour, order, and annotation. Annotation can carry the width and split information. A short note beneath the axis prevents most misreading. The note should travel with the image when copied. Screenshots and slides often strip captions from figures. Embedding the warning inside the figure protects later readers. That is a practical rule for digital teaching materials. It costs one line of text inside the plotting area. Few safeguards against misreading are cheaper than that."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented counts. No real neighbourhood, resident, or census record is used. Two neighbourhoods are constructed inside one unnamed city. Each neighbourhood contains exactly 10,000 invented residents. Equal totals make counts and shares directly comparable. The new neighbourhood represents recently built family housing. The old neighbourhood represents housing occupied for decades. Only the upper age groups are specified in detail. Lower groups are irrelevant to the top-bar distortion. Specifying them would add decoration without adding evidence. The specified groups begin at age 65. They proceed in five-year bands up to age 79. The final group is the open interval aged 80 and over. That final group is then split into three parts. The parts are 80 to 84, 85 to 89, and 90 and over. The split is part of the invented data. It is not estimated from any mortality table. In the new neighbourhood, ages 65 to 69 number 300. Ages 70 to 74 number 250 residents. Ages 75 to 79 number 200 residents. The open top group numbers only 120 residents. Its split is 80, then 30, then 10 residents. Those three parts sum exactly to 120. In the old neighbourhood, ages 65 to 69 number 700.\n\nAges 70 to 74 number 650 residents. Ages 75 to 79 number 500 residents. The open top group numbers 600 residents. Its split is 360, then 160, then 80 residents. Those three parts sum exactly to 600. Sex composition is also declared for the top group. The new top group contains 75 women and 45 men. The old top group contains 390 women and 210 men. These splits reflect longer female survival in qualitative terms [3]. They are assumptions for illustration, not measured proportions. Four audit quantities are computed from these counts. The first quantity is the share aged 80 and over. It divides the top count by the neighbourhood total. The second quantity is density per single year of age. It divides a group count by its width in years. Five-year bands always use a width of five. The open group is tested at several assumed widths. Widths of 10, 15, 20, and 25 years are examined. The third quantity is the break-even width of the top group. It is the width at which top density equals adjacent density. Widths above break-even restore the expected taper. Widths below break-even preserve the apparent bulge. The fourth quantity is an illustrative weekly care demand. It applies declared visit rates to the split top groups.\n\nAges 80 to 84 receive 0.2 visits per person weekly. Ages 85 to 89 receive 0.5 visits per person weekly. Ages 90 and over receive 1.0 visit per person weekly. A flat-rate alternative applies 0.3 visits to everyone over 80. Comparing the two totals shows the cost of not splitting. The rates are teaching assumptions, not service standards. Their purpose is to reveal sensitivity to internal composition. Ageing research supports treating oldest residents distinctly [4]. Exact rates would require local health and social data. Three comparisons are kept separate throughout the analysis. Between-neighbourhood comparison uses the same top label in both places. Within-pyramid comparison contrasts the top bar with its neighbour. Between-pyramid comparison allows different top labels, such as 85 and over. Each comparison receives its own verdict. A practice can be safe for one comparison and unsafe for another. The audit also checks the elderly share aged 65 and over. That share sums the four specified upper groups. It shows whether top-bar distortion changes the overall verdict. Finally, the audit tests a mismatched-label scenario. One pyramid caps its top at 80 and over. The other caps its top at 85 and over. Their top bars are then compared naively. The resulting ratio is contrasted with the true ratio. All calculations use only addition, division, and multiplication.\n\nA reader with pencil and paper can verify every number. That verifiability is deliberate for classroom use [11]. It also suits community meetings without projection equipment. Limitations are stated before results are presented. Invented counts cannot estimate any real neighbourhood. Assumed widths cannot replace single-year census data. Visit rates cannot prescribe staffing for any service. The audit proves a property of grouping and drawing. It does not prove a property of Brazilian neighbourhoods. That distinction protects the conclusion from overreach. Real applications must substitute measured local counts. They should also obtain the split inside the top group. Census tables often publish that split even when pyramids hide it. Asking for the underlying table is part of the method. Two further checks guard against arithmetic slips. First, every split must sum to its merged total. The new split sums to 120 and the old split to 600. Second, every share must use the stated neighbourhood total. Both totals equal 10,000, so shares are counts divided by 100. Readers can therefore audit percentages at a glance. Rounding is kept to one decimal place for shares. Ratios are reported to two decimal places where needed. Densities per year are whole numbers by construction. That wholeness is another benefit of round invented counts.\n\nIt lets students spot errors without a calculator. The audit deliberately avoids statistical significance language. Invented counts have no sampling uncertainty to test. Their uncertainty is conceptual, concerning width and composition. Sensitivity ranges address that conceptual uncertainty directly. Widths and visit rates vary across plausible values. Conclusions that survive the whole range are called robust. Conclusions that flip inside the range would be flagged fragile. None of the central conclusions flips in this audit. That stability is reported rather than assumed."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns shares of the oldest residents. In the new neighbourhood, the oldest group totals 120 residents. Dividing 120 by 10,000 gives a share of 1.2 percent. The old neighbourhood has 600 such residents. Dividing 600 by 10,000 gives a share of 6.0 percent. The old share is exactly five times the new share. Between neighbourhoods, the shared top label is honest. Both bars cover the same open interval. Their lengths therefore compare like with like. A student who calls the old neighbourhood older is correct. The elderly share aged 65 and over confirms that verdict. In the new neighbourhood the four upper groups sum to 870. That total is 8.7 percent of all residents. In the old neighbourhood the four groups sum to 2,450. That total is 24.5 percent of all residents. The ratio between those shares is about 2.82. Ageing is thus unmistakable even without the top bar alone [1]. The distortion appears inside each pyramid instead. Consider the old neighbourhood bar by bar. Ages 75 to 79 contain 500 residents. The open top group contains 600 residents. Its bar is therefore longer than the bar below it. A reader following bar lengths sees growth with age. That reading suggests more people at 85 than at 77.\n\nIt suggests a cohort swelling as it grows older. Mortality makes such swelling implausible without heavy in-migration [5]. The split counts reveal the true internal shape. Ages 80 to 84 contain 360 residents. Ages 85 to 89 contain 160 residents. Ages 90 and over contain 80 residents. Each successive group is smaller than the previous one. The taper expected from survival is fully restored. Only the merged bar manufactured the apparent bulge. Density per year makes the correction numerical. The 75 to 79 bar holds 500 people over five years. Its density is exactly 100 people per single year. The top group holds 600 people over an unknown width. At a width of 10 years, density is 60 per year. At 15 years, density falls to 40 per year. At 20 years, density falls to 30 per year. At 25 years, density falls to 24 per year. Every tested width places top density below adjacent density. The apparent bulge reverses under every plausible width. The break-even width quantifies how safe that reversal is. Dividing 600 by the adjacent density of 100 gives six years. The top group would need to span only six years. That span would end near age 86. It would exclude the declared 80 residents aged 90 and over.\n\nThe break-even width is therefore impossible within the stated data. The bulge is certainly an artefact of grouping. The new neighbourhood shows a milder version of the trap. Its 75 to 79 bar contains 200 residents. Its density is 40 people per single year. Its top group contains 120 residents. The top bar is shorter than the bar below it. No bulge appears, so readers feel no alarm. Yet density still falls much faster than length suggests. At a width of 20 years, top density is six per year. Adjacent density is 40 people per year. The true density ratio is about 0.15. The bar-length ratio is 120 divided by 200, or 0.60. Length understates the steepness of the taper by fourfold. That factor equals twenty years divided by five years. Width ratio and distortion factor are the same number. This identity is the mathematical heart of the audit. Whenever widths differ, length ratios misstate density ratios. The misstatement factor is exactly the width ratio [7]. Class interval choice is therefore never a cosmetic detail [8]. The split groups confirm the taper in the new neighbourhood. Ages 80 to 84 hold 80 people, or 16 per year. Ages 85 to 89 hold 30 people, or six per year. Ages 90 and over hold 10 people.\n\nSpread over an assumed ten years, that is one per year. Each step down is steep and monotonic. Merging those steps into one bar flattens the staircase. Sex composition adds another hidden layer to the top bar. Women form 62.5 percent of the new top group. Women form 65.0 percent of the old top group. The longer female side of each pyramid is expected [3]. Yet the merged bar cannot show where women predominate most. In reality, predominance grows toward the highest ages. A split pyramid would show that gradient clearly. Services for widowed women living alone need that detail. Care demand illustrates the practical cost of merging. Applying the declared visit rates gives precise totals. The new neighbourhood needs 16 plus 15 plus 10 visits. Its weekly total is therefore 41 home visits. The old neighbourhood needs 72 plus 80 plus 80 visits. Its weekly total is therefore 232 home visits. The old total is about 5.66 times the new total. That ratio exceeds the top-count ratio of five. Internal composition amplifies the difference between places. The old top group is not only larger but older inside. A flat rate of 0.3 visits hides that amplification. It predicts 36 visits for the new neighbourhood. It predicts 180 visits for the old neighbourhood.\n\nThe new prediction misses five visits, about 12 percent. The old prediction misses 52 visits, about 22 percent. Underestimation grows exactly where need is greatest. Planners using merged bars would understaff the oldest district. That is a geographic injustice produced by a drawing convention. Ageing policy already struggles to match services to need [4]. A misleading pyramid adds avoidable error to that struggle. The mismatched-label scenario produces an even larger error. Suppose one pyramid caps its top at 80 and over. Suppose another caps its top at 85 and over. The old neighbourhood aged 85 and over numbers 240. That is 160 plus 80 from the declared split. Comparing 240 with the new top count of 120 gives two. A naive reader concludes the old top is twice as large. The true comparison at 80 and over gives five times. Label mismatch shrinks the apparent contrast by 60 percent. Reversing the labels would inflate the contrast instead. Either direction punishes readers who trust bar length alone. Atlases and dashboards often mix cap ages across editions. Historical pyramids may cap at 85 or even 90. Modern pyramids increasingly split ages beyond 80. Comparing editions without checking caps is therefore hazardous. Remeasuring ageing demands consistent definitions over time [6]. The same demand applies to neighbourhood comparisons today.\n\nData quality forms a further layer of the audit. Age heaping can inflate counts at round ages [10]. A heap exactly at age 80 swells the open group. It simultaneously thins the 75 to 79 bar below. Both effects exaggerate the apparent top bulge. Document checks and smoothing can reduce that error. At minimum, auditors should ask about age verification. Spatial scale also changes what the top bar means [11]. A municipal pyramid averages new and old districts together. Its top bar may look moderate and unremarkable. District pyramids reveal extremes that the average conceals. Service location decisions happen at district scale. They should use district pyramids with split top groups. The oldest old are not a residual category [12]. They are the fastest-growing part of many populations. Treating them as a residual wastes the best information. Splitting costs only two extra bars on the page. It buys correct density, composition, and care estimates. Few cartographic improvements offer so much for so little. Sensitivity analysis shows the conclusion does not hinge on assumptions. Widths from 10 to 25 years all reverse the bulge. Visit rates could vary without changing the ranking. Even halving the oldest visit rate preserves underestimation. The qualitative verdict survives every reasonable perturbation.\n\nThat robustness matters because real widths are unknown. Auditors rarely know the exact span of an open group. They can still bound it between plausible extremes. If every bound reverses the visual impression, the bar misleads. If some bounds preserve it, single-year data are required. Either way, the audit tells readers what to ask next. A final check concerns the base of the pyramid. Young cohorts also change width in some school drawings. Groups such as under five sometimes replace single years. The same density logic applies at the base. Honest pyramids use equal widths or state every exception. The top bar is simply the most common exception. It is also the exception with the largest width ratio. Fourfold distortion dwarfs most other drawing choices. That magnitude justifies singling it out for audit. The care calculation deserves a slower reading. Weekly visits are a flow, not a stock of people. A merged bar reports only the stock aged 80 and over. Flows depend on how need rises with exact age. Because need rises steeply, composition dominates the flow. Two districts with equal top counts can need unequal visits. Imagine both districts holding exactly 600 oldest residents. One clusters near age 82 and needs fewer visits. The other clusters near age 92 and needs many more.\n\nTheir merged bars would be identical in length. Their service budgets should differ substantially. Only the split reveals which district is which. This thought experiment extends the audit beyond the two cases. It shows merging destroys information even without bulges. Equal bars can hide unequal needs completely. The same logic applies to hospital beds and pensions. Costs per person rise with age inside the top group. Averages computed over the merged group conceal gradients. Budget formulas using those averages misprice both extremes. They overfund districts whose oldest residents are young-old. They underfund districts whose oldest residents are old-old. Equity therefore depends on splitting, not only accuracy. Spatial justice begins with honest categories on the map. Transport planning offers another concrete illustration. Residents aged 80 to 84 may still use ordinary buses. Residents aged 85 to 89 may need lower steps and shelters. Residents beyond 90 may need door-to-door transport. One merged bar suggests one uniform transport solution. Split bars suggest a layered system matched to ability. Layered systems cost less than uniform premium provision. They also preserve independence for those still mobile. Independence is itself a health outcome worth protecting [12]. Housing adaptation follows the same layered pattern.\n\nGrab rails and ramps help the younger oldest group. Live-in support and adapted bathrooms help the older group. A district profile split by exact age sequences those investments. It prevents building tomorrow's facility for yesterday's cohort. Cohort movement adds a time dimension to the audit. Today's 75 to 79 bar becomes tomorrow's 80 to 84 bar. Planners can watch the bulge travel upward through editions. A travelling bulge is a real cohort with real needs. A stationary bulge at the cap is a grouping artefact. Distinguishing travelling from stationary bulges is essential. It requires consistent caps across successive pyramids. Changing the cap mid-series destroys that diagnostic power. Archives of pyramids should therefore record cap ages explicitly. Without that metadata, historical comparison becomes guesswork. The audit routine can be taught in one lesson. Students receive counts, split the top group, and divide. They compute densities, break-even width, and care totals. They then redraw both pyramids with split top bars. Finally they write the annotation note for the figure. Each step uses arithmetic already present in the curriculum. The geography enters through territory, services, and place. That combination matches the cartographic language skill directly. Assessment can ask which district needs more home visits. Correct answers must cite composition, not only top counts.\n\nSuch questions reward reading beyond bar length. They also expose the artefact in students' own drawings. Learning to distrust a bulge is learning to read maps."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The open top bar is a small label with large consequences. Between neighbourhoods sharing the same label, it compares honestly. The old neighbourhood truly has five times the oldest share. Inside one pyramid, the same bar misleads by width. It can bulge above the bar below it. That bulge vanishes when density per year is computed. It also vanishes when the top group is split. Between pyramids with different cap ages, comparison collapses entirely. Ratios can shrink or inflate without any population change. Three rules follow for anyone drawing age pyramids. First, state the assumed width of the open group. Second, split ages 80 to 84, 85 to 89, and 90 and over. Third, print density per year beside every top count. A fourth rule protects comparisons across places and editions. Never compare top bars with different cap ages directly. Rebuild both pyramids from underlying tables instead. These rules preserve the pyramid as a teaching instrument. They also protect planning decisions from grouping artefacts. Population ageing in Brazil will keep enlarging the top bars [1]. Global ageing will keep raising the stakes of reading them [2]. The oldest residents deserve better than a residual block [3]. Their exact ages shape care, housing, transport, and income needs. Geography should show those ages with the same care. It already shows rivers, roads, and boundaries precisely.\n\nA split and labelled top bar costs almost nothing. It returns density, composition, and honest comparison. The bar that swallows twenty years should say so. Once it does, readers can finally trust the pyramid. Auditors can apply the routine to any published pyramid. They need the cap age, the adjacent bar, and the split. With those three items, density and break-even width follow. Without the split, they should request the underlying table. Refusing to compare merged tops is a defensible position. It is better than publishing a ratio known to mislead. Editors of atlases and dashboards share that responsibility. Their style guides should mandate split oldest groups. They should also mandate width notes inside figures. Small style rules prevent large interpretive errors. The composite neighbourhoods will never exist on any map. Their lesson nevertheless applies to every real district. Wherever an open bar swallows twenty years, divide before comparing. Wherever needs rise with exact age, split before budgeting. Those two habits turn a deceptive bar into honest evidence."
+    }
+  ],
+  "slug": "age-pyramid-open-top-cohort-width-elderly-share-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite upper age groups in two invented neighbourhoods of 10,000 residents each.",
+      "rows": [
+        [
+          "Age group",
+          "New count",
+          "New share percent",
+          "Old count",
+          "Old share percent"
+        ],
+        [
+          "65 to 69",
+          "300",
+          "3.0",
+          "700",
+          "7.0"
+        ],
+        [
+          "70 to 74",
+          "250",
+          "2.5",
+          "650",
+          "6.5"
+        ],
+        [
+          "75 to 79",
+          "200",
+          "2.0",
+          "500",
+          "5.0"
+        ],
+        [
+          "80 and over merged",
+          "120",
+          "1.2",
+          "600",
+          "6.0"
+        ],
+        [
+          "80 to 84 split",
+          "80",
+          "0.8",
+          "360",
+          "3.6"
+        ],
+        [
+          "85 to 89 split",
+          "30",
+          "0.3",
+          "160",
+          "1.6"
+        ],
+        [
+          "90 and over split",
+          "10",
+          "0.1",
+          "80",
+          "0.8"
+        ],
+        [
+          "65 and over total",
+          "870",
+          "8.7",
+          "2450",
+          "24.5"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all neighbourhoods, residents and counts are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite density sensitivity and weekly home-visit demand for the open top group.",
+      "rows": [
+        [
+          "Scenario",
+          "New density per year",
+          "Old density per year",
+          "Adjacent density per year",
+          "Implication"
+        ],
+        [
+          "Top width 10 years",
+          "12",
+          "60",
+          "40 new and 100 old",
+          "Old bulge reverses"
+        ],
+        [
+          "Top width 15 years",
+          "8",
+          "40",
+          "40 new and 100 old",
+          "Taper restored"
+        ],
+        [
+          "Top width 20 years",
+          "6",
+          "30",
+          "40 new and 100 old",
+          "Density ratio 0.15 and 0.30"
+        ],
+        [
+          "Top width 25 years",
+          "4.8",
+          "24",
+          "40 new and 100 old",
+          "Steepest taper"
+        ],
+        [
+          "Split visit rates weekly",
+          "41 visits",
+          "232 visits",
+          "Flat rate 36 and 180",
+          "Flat rate underestimates old by 52"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; assumed widths and visit rates are stated teaching assumptions for audit comparison."
+    }
+  ],
+  "title": "The Bar That Swallows Twenty Years: Open-Ended Top Cohorts in Neighbourhood Age Pyramids"
+}

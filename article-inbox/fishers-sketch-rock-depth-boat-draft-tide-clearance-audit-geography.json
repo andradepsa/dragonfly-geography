@@ -1,0 +1,256 @@
+{
+  "abstract": "The objective of this theoretical study is to audit what a fishers' sketch map must add before a marked rock becomes a safe passage. A pencil cross can locate a hazard with admirable local precision. It cannot, by itself, say whether a loaded boat will clear that rock at a given hour. The method builds a declared composite case with three invented rocks, one small fishing boat, and a simple sinusoidal tide. Rock tops lie 0.8 and 1.6 metres below chart datum, while a third dries 0.4 metres above it. The boat draws 1.1 metres loaded and 0.7 metres unloaded. A motion allowance of 0.2 metres and a safety margin of 0.3 metres are fixed before any calculation. Results show that the first rock needs a tide of 0.8 metres for the loaded boat. At a tide of 0.5 metres its under-keel clearance falls to exactly zero. The deeper rock needs no tide under the stated rule, whereas the drying rock needs 2.0 metres and never clears in the composite tide. The conclusion is that sketch maps should record rock depth, datum, draft and required tide beside the symbol. Local knowledge finds the rock; arithmetic decides when passing over it is defensible.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the rocks, boat, tide and allowances are declared composite teaching constructions, and no real place, crew or community was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Under-keel clearance = charted depth + tide height - draft - motion allowance",
+    "Required tide = draft + motion allowance + safety margin - charted depth",
+    "Rock A loaded required tide = 1.1 + 0.2 + 0.3 - 0.8 = 0.8 metres",
+    "Rock A loaded clearance at 0.5 metre tide = 0.8 + 0.5 - 1.1 - 0.2 = 0.0 metres",
+    "Rock B loaded required tide = 1.1 + 0.2 + 0.3 - 1.6 = 0.0 metres",
+    "Rock C loaded required tide = 1.1 + 0.2 + 0.3 - (-0.4) = 2.0 metres",
+    "Composite tide height h = 1.0 + 0.9 cos(phase), ranging from 0.1 to 1.9 metres",
+    "Rock A loaded window = 12.4 x arccos(-0.222) / pi = 7.1 hours per cycle"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "fishers sketch map",
+    "under-keel clearance",
+    "chart datum",
+    "tide window",
+    "boat draft",
+    "participatory cartography"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:57:05Z",
+  "references": [
+    {
+      "authors": "Melo, L. F. and Lobao, J. S. B.",
+      "database": "scielo",
+      "source": "Cartografia social: (re)descobrindo saberes, UEFS Editora (SciELO Books)",
+      "source_site": "https://doi.org/10.7476/9786589524953.0008",
+      "title": "Pescadores e marisqueiras: uma experiencia de mapeamento participativo",
+      "url": "https://doi.org/10.7476/9786589524953.0008",
+      "year": 2022
+    },
+    {
+      "authors": "MacEachren, A. M.",
+      "database": "Guilford Press",
+      "source": "Guilford Press",
+      "source_site": "https://www.guilford.com/books/How-Maps-Work/Alan-MacEachren/9781572300408/print",
+      "title": "How Maps Work: Representation, Visualization, and Design",
+      "url": "https://www.guilford.com/books/How-Maps-Work/Alan-MacEachren/9781572300408/print",
+      "year": 1995
+    },
+    {
+      "authors": "International Hydrographic Organization",
+      "database": "International Hydrographic Organization",
+      "source": "International Hydrographic Organization",
+      "source_site": "https://iho.int/uploads/user/Services%20and%20Standards/TWCWG/TWCWG5/TWCWG5_2020_6.2_AnnexE-H_S4_B-405_408.pdf",
+      "title": "Chart Specifications of the IHO, S-4 Part B, Section 400: Hydrography and Aids to Navigation",
+      "url": "https://iho.int/uploads/user/Services%20and%20Standards/TWCWG/TWCWG5/TWCWG5_2020_6.2_AnnexE-H_S4_B-405_408.pdf",
+      "year": 2018
+    },
+    {
+      "authors": "Yates, K. L. and Schoeman, D. S.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0068424",
+      "title": "Spatial Access Priority Mapping (SAPM) with Fishers: A Quantitative GIS Method for Participatory Planning",
+      "url": "https://doi.org/10.1371/journal.pone.0068424",
+      "year": 2013
+    },
+    {
+      "authors": "Leopold, M., Guillemot, N., Rocklin, D. and Chen, C.",
+      "database": "oxford academic",
+      "source": "ICES Journal of Marine Science",
+      "source_site": "https://doi.org/10.1093/icesjms/fst204",
+      "title": "A framework for mapping small-scale coastal fisheries using fishers' knowledge",
+      "url": "https://doi.org/10.1093/icesjms/fst204",
+      "year": 2014
+    },
+    {
+      "authors": "Monmonier, M.",
+      "database": "crossref",
+      "source": "University of Chicago Press",
+      "source_site": "https://doi.org/10.7208/chicago/9780226436081.001.0001",
+      "title": "How to Lie with Maps, Third Edition",
+      "url": "https://doi.org/10.7208/chicago/9780226436081.001.0001",
+      "year": 2018
+    },
+    {
+      "authors": "Griffin, A. L., White, T., Fish, C., Tomio, B., Huang, H., Sluter, C. R., Bravo, J. V. M., Fabrikant, S. I., Bleisch, S., Yamada, M. and Picanco, P.",
+      "database": "taylor francis",
+      "source": "International Journal of Cartography",
+      "source_site": "https://doi.org/10.1080/23729333.2017.1315988",
+      "title": "Designing across map use contexts: a research agenda",
+      "url": "https://doi.org/10.1080/23729333.2017.1315988",
+      "year": 2017
+    },
+    {
+      "authors": "Borges, A. K. M., Adams, V. M., Alves, R. R. N. and Oliveira, T. P. R.",
+      "database": "wiley",
+      "source": "Conservation Biology",
+      "source_site": "https://doi.org/10.1111/cobi.70027",
+      "title": "Integrating local ecological knowledge into systematic conservation planning for seahorse conservation",
+      "url": "https://doi.org/10.1111/cobi.70027",
+      "year": 2025
+    },
+    {
+      "authors": "Feng, Y. and O'Mahony, S.",
+      "database": "wiley",
+      "source": "Navigation",
+      "source_site": "https://doi.org/10.1002/j.2161-4296.1999.tb02399.x",
+      "title": "Measuring ship squat, trim, and under-keel clearance using on-the-fly kinematic GPS vertical solutions",
+      "url": "https://doi.org/10.1002/j.2161-4296.1999.tb02399.x",
+      "year": 1999
+    },
+    {
+      "authors": "Lataire, E., Vantorre, M. and Delefortrie, G.",
+      "database": "elsevier",
+      "source": "Ocean Engineering",
+      "source_site": "https://doi.org/10.1016/j.oceaneng.2012.07.009",
+      "title": "A prediction method for squat in restricted and unrestricted rectangular fairways",
+      "url": "https://doi.org/10.1016/j.oceaneng.2012.07.009",
+      "year": 2012
+    },
+    {
+      "authors": "Paulauskas, V., Sencila, V., Paulauskas, D. and Simutis, M.",
+      "database": "semantic scholar",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su152215802",
+      "title": "Impact of Port Shallowness (Clearance under the Ship's Keel) on Shipping Safety, Energy Consumption and Sustainability of Green Ports",
+      "url": "https://doi.org/10.3390/su152215802",
+      "year": 2023
+    },
+    {
+      "authors": "Quinn, N., Atkinson, P. M. and Wells, N. C.",
+      "database": "elsevier",
+      "source": "Estuarine, Coastal and Shelf Science",
+      "source_site": "https://doi.org/10.1016/j.ecss.2012.07.011",
+      "title": "Modelling of tide and surge elevations in the Solent and surrounding waters: the importance of tide-surge interactions",
+      "url": "https://doi.org/10.1016/j.ecss.2012.07.011",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hand-drawn sketch by fishers can carry knowledge that no official chart has bothered to collect. In Brazilian participatory mapping, fishers and shellfish gatherers have mapped mangrove resources, fishing grounds and densities that formal documents left blank [1]. Such a sketch is therefore not a rough draft of a real map. It is a spatial record made by the people who repeatedly test the water with their own hulls. The catalogue scene behind this article is precise: fishers draw a croqui marking rocks and currents absent from the official nautical chart. This study accepts that scene and asks a narrower question. What extra numbers must accompany a rock symbol before another boat can use the sketch safely?\n\nThe problem is vertical, although maps are usually read as flat. A cross on paper answers where the rock is. Passage over the rock depends on how much water stands above it at the moment of crossing. That quantity changes with tide, loading, waves and the depth of the rock top below a stated datum. Two boats following the same pencil line can therefore face opposite outcomes. The empty boat returning at dawn may float clear with room to spare. The loaded boat leaving later, heavy with ice, fuel and catch, may strike the same stone. A map that treats both crossings as identical hides the variable that decides the event.\n\nCartographic theory warns against reading any symbol as a transparent copy of the world. MacEachren describes maps as abstract spatial representations whose choices shape what readers can know and do [2]. A rock symbol is one such choice. It compresses a three-dimensional obstacle into a mark with position but no height. The compression is useful for warning and dangerous for permission. Warning says keep away, which needs only location. Permission says pass here now, which needs depth, tide and draft. Confusing those two speech acts is the central cartographic error audited here.\n\nOfficial nautical charts solve part of this problem through chart datum. The International Hydrographic Organization defines chart datum as the reference plane for charted depths and drying heights [3]. In tidal waters that plane is normally set low, near the lowest astronomical tide. A charted depth of 0.8 metres then means 0.8 metres of water above the feature at datum. The actual depth at another moment is that figure plus the height of tide. A drying height reverses the sign: the feature stands above datum and uncovers when the tide falls below it. This disciplined zero is exactly what an informal sketch usually lacks.\n\nYet the official solution cannot simply replace the sketch. The premise of the scene is that the rock is missing from the official chart. Local fishers know it because nets snag, propellers bend and elders remember groundings. Their knowledge has a provenance that a hydrographic survey may never reproduce at that scale. The audit proposed here therefore does not ask which map wins. It asks how the sketch can borrow the chart's vertical grammar without surrendering its local authorship. Depth, datum and required tide become annotations beside the fishers' own symbol, not corrections imposed over it.\n\nThe contribution is a new framework: a clearance audit with fully declared composite numbers. Three invented rocks stand at different heights relative to chart datum. One small boat crosses them loaded and unloaded. A sinusoidal tide rises and falls through a stated range. Every input is invented, announced as invented, and simple enough to check with pencil arithmetic. The point is not to describe a real reef or a real community. The point is to expose the threshold structure that any real sketch must respect. Once the thresholds are visible, the design of a safer sketch legend becomes concrete.\n\nThree questions organise the argument. First, how much tide does each rock require for each loading state? Second, how long does the composite tide stay above each required level? Third, which uncertainties move the threshold most: draft, survey error, wave motion or meteorological residual? Those questions turn a familiar classroom theme, cartographic language, into a decision problem with consequences. They also fit the Brazilian secondary curriculum skill EM13CHS106, which concerns cartographic and digital languages for reading spatial phenomena. Students can redraw the sketch, change one number, and watch a safe route become unsafe.\n\nThe stakes are modest in scale and serious in kind. A small fishing boat is a workplace, a vehicle and often a family's main capital asset. A cracked hull or bent shaft can erase weeks of income. Grounding on a falling tide can also strand a crew until the next rise. Safety advice that ignores loading and hour is therefore not neutral. It quietly assumes the lightest boat at the highest water. The audit makes that hidden assumption explicit and replaces it with a tide window that a crew can actually plan around.\n\nThis article proceeds in four moves. The theoretical background joins participatory mapping, chart datum, under-keel clearance and tide prediction. The approach states the composite inputs, the clearance rule and the checks applied to every calculation. Development and discussion compute the thresholds, stress them with sensitivity cases, and propose a sketch legend that carries the needed numbers. The conclusion states the rule in its shortest defensible form. Throughout, citations support the framework while all scene numbers remain declared inventions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Participatory mapping research shows that fishers' spatial knowledge can be quantitative, not merely anecdotal. Yates and Schoeman developed spatial access priority mapping with more than one hundred fishers in Northern Ireland [4]. Their method converted fishers' stated priorities into GIS layers through spreadsheet arithmetic. The lesson for a rock sketch is methodological. Local marks can enter formal spatial analysis without first being dismissed as imprecise. What they need is a documented transformation from testimony to number. A cross becomes data when its meaning, date, observer and uncertainty travel with it.\n\nLeopold and colleagues reached a similar conclusion for small-scale coastal fisheries in New Caledonia [5]. Their framework mapped catch, effort and catch per unit effort from fishers' knowledge. They found that fisher-supplied information could be precise and accurate at fishery scale. That finding matters here because depth knowledge is also accumulated through repeated practice. A crew that crosses a reef flat for decades learns its controlling rock intimately. The knowledge may be stored as a rule, such as crossing only after the water covers a named stone. Translating that rule into metres is a measurement task, not a credibility contest.\n\nCartography adds a second caution: every map selects, simplifies and symbolises, so every map can mislead. Monmonier's classic argument is that these necessary choices make critical reading a permanent duty [6]. Omission is the relevant choice in the sketch scene. Leaving depth off the rock symbol is not a neutral absence. Readers fill the gap with their own boat, their own tide and their own optimism. A symbol without a vertical attribute invites each user to assume the favourable case. Good design closes that invitation by printing the missing attribute beside the mark.\n\nMap use context determines which attributes are indispensable. Griffin and colleagues argue that cartographic design should be studied across the contexts in which maps are actually used [7]. A sketch consulted at a kitchen table supports planning and storytelling. The same sketch taped inside a wheelhouse supports a manoeuvre with minutes to decide. Those contexts demand different legends. Planning can tolerate a paragraph of explanation. Manoeuvring needs the required tide in large figures next to the rock. The audit therefore treats legend design as part of safety engineering, not decoration after the fact.\n\nRecent Brazilian research strengthens the case for treating local ecological knowledge as planning evidence. Borges and colleagues combined participatory mapping and interviews with artisanal fishers for seahorse conservation in northeastern Brazil [8]. Their local-knowledge priorities agreed strongly with science-derived spatial priorities. Agreement does not mean the two knowledge systems say the same thing. It means each can audit the other where they overlap. For the rock sketch, hydrographic arithmetic plays that auditing role. It tests whether a locally trusted route remains passable under stated loading and tide conditions.\n\nThe vertical grammar comes from hydrography. Chart datum is chosen low so that charted depths are conservative under normal conditions [3]. Adding tide height to charted depth gives the nominal depth of water. Subtracting a drying height from tide height gives water above a feature that uncovers. These two operations look trivial, yet sign errors reverse their meaning. A rock drying 0.4 metres is not a rock with 0.4 metres of water over it. It is a rock whose top sits 0.4 metres above the zero plane. The sketch legend must therefore state the sign convention in words a tired crew cannot misread.\n\nUnder-keel clearance converts depth into a safety margin for a particular vessel. Feng and O'Mahony measured ship squat, trim and under-keel clearance with kinematic GPS during a channel transit [9]. Their work shows that clearance is dynamic, not a static subtraction. A moving hull sinks and trims, consuming part of the water beneath it. Small boats move slower and squat less than large ships. Waves, however, lift and drop a small hull through a larger fraction of its draft. The composite model captures that motion with a single declared allowance rather than pretending to simulate hydrodynamics.\n\nSquat research also warns that clearance depends on speed, channel shape and hull form. Lataire, Vantorre and Delefortrie built a prediction method from hundreds of model tests in rectangular fairways [10]. Their variables include blockage, lateral position, propeller action and water depth. None of those refinements belongs in a pencil sketch. The transferable principle is humbler: clearance shrinks when the boat moves, turns or meets confined water. A prudent sketch allowance should therefore grow near a reef edge or in a narrow gut. One fixed allowance is a teaching simplification, and the sensitivity analysis tests its failure.\n\nPort studies make the same point from the opposite direction. Paulauskas and colleagues analysed how low clearance under a ship's keel affects safety, speed and fuel use in green ports [11]. Operators slow down when clearance shrinks, trading time for control. A fishing crew has an analogous control: wait for more tide. Waiting is not free, because markets, ice and daylight impose schedules. Still, the tide table offers a predictable lever that no amount of careful steering replaces. The audit expresses that lever as a required tide height and a duration window.\n\nTide prediction itself carries uncertainty that a sketch should not hide. Quinn, Atkinson and Wells modelled tide and surge in the Solent and found tide-surge interaction changed peak levels by up to 0.3 metres [12]. Their setting differs from a Brazilian reef flat, but the mechanism is general. Wind and pressure push water above or below the astronomical prediction. A required tide computed to the centimetre can therefore fail on a day of offshore wind. Safety margins exist precisely to absorb such residuals. The composite margin of 0.3 metres should be read as a stand-in for local judgement, not as a universal standard.\n\nThese strands converge on a single design principle. The sketch should keep the fishers' symbol and add four fields: depth or drying height, datum name, reference draft and required tide. Each field answers a failure mode identified by the literature. Depth answers omission. Datum answers sign and zero confusion. Reference draft answers the hidden lightest-boat assumption. Required tide answers the manoeuvring context, where the crew needs a threshold, not a formula. Together they convert testimony into an auditable route instruction while leaving authorship with the community that knows the rock.\nA further distinction separates hazard awareness from route authorisation. Awareness can be binary, because a rock either exists in the sketch or it does not. Authorisation is conditional, because it binds rock, boat, hour and sea state together. Many informal maps communicate awareness brilliantly while leaving authorisation to memory. Memory works until a new crew member, a borrowed boat or an unusual load breaks the tacit chain. Writing the condition down protects the knowledge from that break. It also lets elders correct a number without redrawing the whole sketch. Revision becomes an annotation with a date, which is how living local cartography should age.\n"
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, so every number is stated before it is used. No real reef, boat, crew or tide gauge is described. The scene follows the catalogue variant in which fishers sketch rocks and currents missing from the official chart. Currents are acknowledged in the scene but excluded from the arithmetic. That exclusion is deliberate and conservative in one direction only: current can push a hull sideways onto a rock even when vertical clearance suffices. The audit isolates the vertical problem so its thresholds can be checked exactly.\n\nStep one fixes the three invented rocks relative to chart datum. Rock A has a charted depth of 0.8 metres, meaning its top lies 0.8 metres below datum. Rock B is deeper, with a charted depth of 1.6 metres. Rock C dries 0.4 metres, so its signed depth is minus 0.4 metres. The three values span the cases a sketch legend must distinguish. A is passable only with enough tide. B is passable across the composite tide. C is a drying hazard that the composite tide never covers deeply enough. Using one boat against three rocks separates rock height from vessel effects.\n\nStep two fixes the boat and its allowances. Loaded draft is 1.1 metres, representing ice, fuel, gear and catch aboard. Unloaded draft is 0.7 metres for the light return trip. The difference of 0.4 metres is the loading effect under audit. A motion allowance of 0.2 metres covers wave trough, pitching and modest squat in one declared term. A safety margin of 0.3 metres must remain after all subtractions. These criteria are assumptions chosen for transparency, not measurements and not regulations. Any community applying the method should replace them with its own boat and sea conditions.\n\nStep three states the clearance rule in two equivalent forms. Under-keel clearance equals charted depth plus tide height minus draft minus motion allowance. Passage is accepted only when clearance reaches at least the 0.3 metre margin. Rearranging gives required tide equals draft plus motion allowance plus margin minus charted depth. The rearrangement is the form printed on a sketch, because tide height is what a crew can observe or forecast. Both forms are computed for each rock and loading state. Agreement between them is the first internal check.\n\nStep four adds a composite tide so thresholds become time windows. Tide height follows h equals 1.0 plus 0.9 times the cosine of the cycle phase. The mean level is therefore 1.0 metre above datum. The range runs from 0.1 metres at low water to 1.9 metres at high water. The period is 12.4 hours, a rounded semidiurnal cycle. Duration above a threshold follows from the arccosine of the normalised threshold. This step converts a required height into hours of opportunity per cycle, which is the quantity trip planning actually consumes.\n\nStep five stresses the result with sensitivity cases. Draft rises by 0.2 metres to imitate extra catch or a fuller ice hold. Rock depth falls by 0.3 metres to imitate survey or testimony error. Motion allowance rises by 0.25 metres to imitate a choppier crossing. A meteorological residual of minus 0.2 metres imitates wind holding water below prediction. Each case changes one input while holding the others at their stated values. The comparison shows which uncertainty deserves the largest margin in a real legend. Combined worst cases are also reported, because failures rarely arrive one at a time.\n\nSelection and exclusion rules keep the audit honest. Only vertical clearance is scored; horizontal position error, current set, visibility and engine failure are named but not modelled. No probability is attached to grounding, because invented inputs cannot support a frequency claim. Results are reported as thresholds and durations, never as risk percentages. Comparison across rocks uses identical boat, allowance and margin values. That sameness is what makes the contrast interpretable. Changing several inputs at once would hide which variable moved the verdict.\n\nVerification uses three independent checks. First, every table value is recomputed from the equations by hand arithmetic. Second, limiting cases are inspected: at zero tide, Rock B loaded clearance must equal 1.6 minus 1.1 minus 0.2, which is 0.3 metres. Third, duration fractions are checked against the cosine shape, so a threshold at mean level must yield half the cycle. A result failing any check would be corrected before interpretation. This protocol mirrors the broader quality rule that composite data are acceptable only when declared and reproducible.\n\nThe approach also defines what would count as field validation elsewhere. A real application would sound the rock at a known tide, reduce the sounding to datum, and record the observer and date. Draft marks would be read loaded and unloaded at the quay. Crews would log crossings, touches and near misses against predicted tide. Those records would replace every invented input in this article. Until such records exist, the composite case should be used for teaching and legend design only. It must never be copied onto a real chart as if it described a real place.\nThe audit trail also records why each allowance was chosen, following the datum discipline of official charting [3]. Motion allowance is separated from safety margin so that physics and prudence are never merged into one unexplained cushion. Squat and trim research shows that dynamic sinkage belongs in the physics term [9]. The margin, by contrast, is a governance choice about how much ignorance the crew accepts. Keeping the terms apart lets a community debate the margin openly. It can tighten the rule for night crossings or loosen it for a familiar daylight gut. Either decision remains visible in the legend, rather than hiding inside a single fudge factor. That visibility is what makes the composite method transferable beyond this invented scene.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base calculation already separates the three rocks into different navigational objects. For Rock A, required tide loaded equals 1.1 plus 0.2 plus 0.3 minus 0.8, which is 0.8 metres. Unloaded, the same rock requires 0.7 plus 0.2 plus 0.3 minus 0.8, which is 0.4 metres. Loading alone therefore raises the threshold by 0.4 metres. That difference equals the draft change exactly, as the linear rule requires. A sketch that prints one required tide without naming the loading state is ambiguous by precisely that amount. The ambiguity is not small: it is half the charted depth of the rock itself.\n\nAt a tide of 0.5 metres, the loaded boat over Rock A has clearance 0.8 plus 0.5 minus 1.1 minus 0.2, which is zero. Zero clearance means the keel just touches the rock top in the model. Waves make that contact intermittent and damaging rather than gentle. The unloaded boat at the same tide keeps 0.4 metres of clearance. It passes the margin test with 0.1 metres to spare. Identical symbol, identical hour, opposite verdicts: the contrast is the article in miniature. Any legend that cannot express it is incomplete for manoeuvring use.\n\nRock B behaves as the forgiving case. Required tide loaded equals 1.6 plus 0.2 plus 0.3 minus 1.6, which is 0.0 metres. Even at datum level, loaded clearance is exactly the 0.3 metre margin. At the composite low water of 0.1 metres, clearance rises to 0.4 metres. The unloaded boat needs a negative tide of minus 0.4 metres under the rule, meaning it clears at every composite state. Such a rock still deserves its symbol, because deeper-draft visitors may not share the local boat's margin. The legend should say clears for the reference boat, not safe in general.\n\nRock C is the refusal case. Its signed depth is minus 0.4 metres because the top dries above datum. Required tide loaded equals 1.1 plus 0.2 plus 0.3 plus 0.4, which is 2.0 metres. The composite tide peaks at 1.9 metres, so the loaded boat never satisfies the rule. Even at high water, clearance is minus 0.4 plus 1.9 minus 1.1 minus 0.2, which is 0.2 metres. That positive clearance tempts a crossing, yet it falls short of the 0.3 metre margin. The audit verdict is wait for a higher spring tide or go around, not squeeze over.\n\nThe unloaded boat over Rock C requires 1.6 metres of tide. That threshold lies inside the composite range, near high water. A light boat can therefore cross late in the flood while the loaded boat cannot cross at all. This asymmetry has an operational consequence for trip design. Leaving light over the drying rock and returning loaded over it is a trap built into the route. The return leg must use the deeper gut or wait for a bigger tide. Route planning that checks only the outbound leg will discover the trap with a full hold.\n\nDuration windows translate thresholds into planning time. For Rock A loaded, the threshold 0.8 metres normalises to cosine at least minus 0.222. The arccosine gives a fraction of about 0.571 of the cycle. Multiplied by 12.4 hours, the passable window lasts about 7.1 hours. Unloaded, the 0.4 metre threshold gives a fraction near 0.732, or about 9.1 hours. Loading thus removes roughly two hours of opportunity from each cycle. That loss, not the abstract 0.4 metres, is what a crew feels when market opening and daylight are fixed.\n\nRock C unloaded shows the opposite extreme of scarcity. Its 1.6 metre threshold normalises to cosine at least 0.667. The passable fraction is about 0.268 of the cycle, roughly 3.3 hours around high water. Missing that window by an hour on the ebb does not merely reduce comfort. It closes the route until the next flood. A sketch legend giving only the threshold hides this cliff edge. Adding window duration, or the times relative to high water, warns the crew how unforgiving the crossing is. Duration is therefore a safety attribute, not a planning luxury.\n\nSensitivity analysis ranks the uncertainties. Extra draft of 0.2 metres raises Rock A loaded threshold from 0.8 to 1.0 metres. The window shrinks from about 7.1 hours to exactly half the cycle, 6.2 hours. A rock-depth error of 0.3 metres, meaning the top is shallower than believed, raises the threshold to 1.1 metres. Its window falls to about 5.8 hours. Depth error is thus more costly than the same-sized draft error, because testimony error also undermines trust in every other mark. Verifying the controlling rock depth deserves priority over refining any other input.\n\nMotion allowance is the third lever. Raising it by 0.25 metres for a choppy crossing lifts the Rock A threshold to 1.05 metres. The window becomes about 6.0 hours, between the draft and depth-error cases. A meteorological residual of minus 0.2 metres acts differently: the predicted tide must be 0.2 metres higher to deliver the same actual water. Forecast threshold and actual threshold must not be confused in the legend. Printing required actual tide, with a note to add forecast uncertainty, keeps the physics and the prediction separate. Quinn and colleagues' surge findings support that separation [12].\n\nCombined stress shows why margins cannot be spent twice. Suppose extra draft, shallower rock and choppier motion occur together on Rock A. Required tide becomes 1.3 plus 0.45 plus 0.3 minus 0.5, which is 1.55 metres. The window shrinks to about 3.6 hours around high water. Each single case looked manageable in isolation. Together they convert a routine crossing into a narrow appointment. A legend designed from average conditions will fail exactly on the bad day when it is most needed. The margin should therefore be chosen against combined stress, not against the calm base case.\n\nThese numbers also expose a subtle cartographic temptation: drawing the rock bigger to mean more dangerous. Symbol size cannot encode tide dependence, because danger changes by hour and loading. A large cross over Rock B would frighten crews away from the reliable gut. A small cross over Rock C would invite the loaded crossing that never clears. Griffin and colleagues' context argument applies directly here [7]. The manoeuvring context needs numbers at the symbol, while the planning context can use colour or size to summarise. Mixing the two encodings in one mark produces a legend that serves neither context well.\n\nThe proposed sketch legend is deliberately plain. Beside each rock, print depth or drying height with its sign convention, the datum name, and required tide for loaded and unloaded reference drafts. Add window duration for the loaded case, because that is the binding constraint. Date the sounding and name the observer or crew who supplied it. Where depth is estimated from memory rather than sounded, mark it as estimated and widen the margin. That single word, estimated, carries the uncertainty that sensitivity analysis showed to be most expensive.\n\nClassroom use follows naturally from the structure. Students first read the sketch as a flat map and propose a route. They then receive draft, tide and depth cards and recompute the verdict. The moment of surprise, when the loaded return leg fails, teaches cartographic language better than a definition list. It also respects the fishers' knowledge instead of treating the sketch as primitive. The lesson is that local marks and formal arithmetic complete each other. Neither the cross alone nor the formula alone is a safe map.\n\nLimitations bound every claim made here. The tide is sinusoidal, while real shallow-water tides distort and delay. The motion allowance is a lumped constant, while real hull response depends on wave period and heading. Current, excluded from the arithmetic, can set a boat onto the rock from the side. Position error in the sketch can place the hull over a shallower shoulder than the sounded top. Each limitation argues for a larger margin in practice, not for abandoning the audit. A transparent approximation with a stated margin beats an unexamined symbol with none.\n\nThe comparison with official charts should stay respectful in both directions. Hydrographic surveys bring datum discipline, sounding reduction and systematic coverage [3]. Fishers bring repeated local testing, memory of rare hazards and knowledge of uncharted features [1][5][8]. The clearance audit is a meeting point, not a takeover. It asks the sketch to carry four extra fields and asks the chart reader to admit why the sketch exists. In that meeting, the rock symbol finally says when, for whom and by how much the passage works.\nA worked departure board makes the thresholds operational. Suppose high water falls at noon and the loaded boat must leave over Rock A. The 7.1 hour window centres roughly on high water, opening about three and a half hours before noon. A departure at half past eight sits near the opening edge, where small forecast errors matter most. Waiting until ten buys clearance at the price of a shorter fishing day. The audit cannot choose that trade-off for the crew. It can price the trade-off honestly, in metres and hours, before the engine starts. That pricing function is the difference between advice and arithmetic.\n\nThe return leg deserves its own line on the board. A boat leaving light over Rock C near high water returns loaded against a falling tide. Its outbound success proves nothing about the inbound crossing. Indeed, success can breed the confidence that causes the grounding. The legend should therefore print outbound and inbound verdicts separately whenever loading changes between legs. Few sketch conventions do this, because the rock symbol itself does not change. The boat changes, and the map must say so. Directional asymmetry is a genuine cartographic attribute, not a footnote.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with a pencil cross and ends with a threshold. A fishers' sketch that marks a rock absent from the official chart already contains hard-won local knowledge [1][5]. What it usually lacks is the vertical grammar that turns location into permission. Chart datum supplies that grammar by fixing the zero for depths and drying heights [3]. Under-keel clearance then joins rock, tide, draft and motion into one checkable subtraction [9][11]. The composite case shows how sharply the verdict can turn on loading alone.\n\nThe headline numbers are simple enough to remember. Rock A, at 0.8 metres charted depth, needs 0.8 metres of tide for the loaded boat and 0.4 metres unloaded. At 0.5 metres of tide the loaded keel touches in the model. Rock B clears at every composite tide for the reference boat. Rock C, drying 0.4 metres, never clears loaded within the composite range. Loading removes about two hours from the Rock A window in each 12.4 hour cycle. Those contrasts are the practical content that a bare symbol cannot carry.\n\nSensitivity results tell a community where to spend verification effort. Rock-depth error costs more window than equal draft or motion changes. Combined stress can shrink a routine crossing to a narrow appointment around high water. Meteorological residuals separate predicted tide from actual water, as surge research warns [12]. A margin chosen against calm averages will be spent several times over on the bad day. The legend should therefore date each sounding, flag estimates and state the reference drafts beside every required tide.\n\nThis new approach extends participatory cartography into passage arithmetic. The design recommendation fits on the sketch itself. Print depth or drying height, datum, required tide loaded and unloaded, and loaded window duration beside each rock. Keep the fishers' symbol and authorship intact while adding those fields. That respects participatory mapping evidence that local knowledge can be quantitative and planning-grade [4][8]. It also answers Monmonier's warning by closing the omission that invites optimistic reading [6]. Context decides the format: large threshold figures for manoeuvring, fuller explanation for planning [7].\n\nFor teaching, the case converts cartographic language into a decision students can recompute. Changing one card, draft, depth, tide or allowance, flips the verdict in full view. The skill EM13CHS106 is then practised as reading and producing spatial language with consequences. Students learn that a map symbol is a claim whose missing attributes matter. They also learn that informal maps can hold knowledge formal charts missed. Both lessons protect against the twin errors of worshipping and dismissing the sketch.\n\nThe final rule is short. Never ask only where the rock is; ask how much water stands over it, for which boat, at what hour, with what margin. If the sketch cannot answer, it is a warning map and should be used as one. If it carries depth, datum, draft and required tide, it becomes a passage map that another crew can audit. Local knowledge finds the rock. Arithmetic, honestly declared, decides when crossing it is defensible.\n\nOne sentence can carry the whole method to the quay. Mark the rock, state its depth against datum, name the draft, and print the tide that keeps the margin intact. Everything else in this article is commentary on that sentence. Crews already know the first clause by heart. The remaining clauses protect that knowledge when memory, loading or weather shifts. A sketch upgraded this way remains a fishers' map in authorship and spirit. It simply refuses to let a symbol promise more water than the tide has delivered.\n"
+    }
+  ],
+  "slug": "fishers-sketch-rock-depth-boat-draft-tide-clearance-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite rocks, required tide and passable window for the invented reference boat.",
+      "rows": [
+        [
+          "Rock",
+          "Signed depth m",
+          "Required tide loaded m",
+          "Required tide unloaded m",
+          "Loaded window h",
+          "Verdict"
+        ],
+        [
+          "A shallow",
+          "0.8",
+          "0.8",
+          "0.4",
+          "7.1",
+          "Tide-dependent"
+        ],
+        [
+          "B deeper",
+          "1.6",
+          "0.0",
+          "-0.4",
+          "12.4",
+          "Clears all cycle"
+        ],
+        [
+          "C drying",
+          "-0.4",
+          "2.0",
+          "1.6",
+          "0.0",
+          "Never clears loaded"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; rocks, boat, tide and allowances are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite sensitivity cases for Rock A with the loaded reference boat.",
+      "rows": [
+        [
+          "Scenario",
+          "Required tide m",
+          "Window h",
+          "Main implication"
+        ],
+        [
+          "Base case",
+          "0.80",
+          "7.1",
+          "Routine crossing"
+        ],
+        [
+          "Extra draft 0.2 m",
+          "1.00",
+          "6.2",
+          "Half the cycle"
+        ],
+        [
+          "Rock 0.3 m shallower",
+          "1.10",
+          "5.8",
+          "Verify depth first"
+        ],
+        [
+          "Motion plus 0.25 m",
+          "1.05",
+          "6.0",
+          "Chop costs an hour"
+        ],
+        [
+          "Combined stress",
+          "1.55",
+          "3.6",
+          "Narrow appointment"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; each row changes the stated input from the base case for audit comparison."
+    }
+  ],
+  "title": "The Rock Is Marked, the Water Is Not: Draft, Tide and Clearance in a Fishers' Sketch"
+}
