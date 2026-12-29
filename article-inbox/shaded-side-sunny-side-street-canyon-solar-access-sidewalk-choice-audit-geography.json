@@ -1,0 +1,295 @@
+{
+  "abstract": "The objective of this theoretical study is to audit the advice to cross to the shade on one high-rise street. The problem is that sidewalk choice, fixed waiting and solar access are rarely counted together. The method builds a declared composite east-west street in the Southern Hemisphere. Its geometry, solar altitudes, walking speeds and radiant loads are invented assumptions. Shadow penetration is calculated across an 18 metre facade-to-facade section. Exposure is then compared for walking, crossing, waiting and fixed work. The results show a persistent midday asymmetry. At a solar altitude of 60 degrees, the north sidewalk is shaded and the south sidewalk is sunny. A 600 metre sunny walk gives a radiant dose proxy of 400 kilojoules per square metre. The shaded walk gives 60, and crossing to shade and back gives about 74. Yet a 12 minute wait at a sunny bus stop gives 576. That single wait exceeds the whole sunny walk. The conclusion is that shade advice helps mobile pedestrians but fails fixed users. Therefore planners should audit waiting places, crossings and facades, not only average street temperature. This contribution reframes one street as two unequal thermal territories.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the street, buildings, pedestrians and scenarios are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Shadow penetration = 15 / tan(35 degrees) = 21.42 metres, capped by the 18 metre street",
+    "Shadow penetration = 15 / tan(60 degrees) = 8.66 metres",
+    "Sunny width at 60 degrees = 18 - 8.66 = 9.34 metres",
+    "Walking time = 600 / 1.2 = 500 seconds",
+    "Sunny walk dose = 800 x 500 / 1000 = 400 kilojoules per square metre",
+    "Shaded walk dose = 120 x 500 / 1000 = 60 kilojoules per square metre",
+    "Sunny wait dose = 800 x 720 / 1000 = 576 kilojoules per square metre",
+    "Partial shade irradiance = 0.3 x 800 + 0.7 x 120 = 324 watts per square metre"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "street canyon shade",
+    "sidewalk choice",
+    "solar access audit",
+    "pedestrian radiant exposure",
+    "fixed waiting",
+    "Southern Hemisphere city"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T04:00:25Z",
+  "references": [
+    {
+      "authors": "Oke, T. R.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://doi.org/10.1016/0378-7788(88)90026-6",
+      "title": "Street design and urban canopy layer climate",
+      "url": "https://doi.org/10.1016/0378-7788(88)90026-6",
+      "year": 1988
+    },
+    {
+      "authors": "Ali-Toudert, F. and Mayer, H.",
+      "database": "elsevier",
+      "source": "Building and Environment",
+      "source_site": "https://doi.org/10.1016/j.buildenv.2005.01.013",
+      "title": "Numerical study on the effects of aspect ratio and orientation of an urban street canyon on outdoor thermal comfort in hot and dry climate",
+      "url": "https://doi.org/10.1016/j.buildenv.2005.01.013",
+      "year": 2006
+    },
+    {
+      "authors": "Johansson, E.",
+      "database": "elsevier",
+      "source": "Building and Environment",
+      "source_site": "https://doi.org/10.1016/j.buildenv.2005.05.022",
+      "title": "Influence of urban geometry on outdoor thermal comfort in a hot dry climate: a study in Fez, Morocco",
+      "url": "https://doi.org/10.1016/j.buildenv.2005.05.022",
+      "year": 2006
+    },
+    {
+      "authors": "Thorsson, S., Lindberg, F., Eliasson, I. and Holmer, B.",
+      "database": "wiley",
+      "source": "International Journal of Climatology",
+      "source_site": "https://doi.org/10.1002/joc.1537",
+      "title": "Different methods for estimating the mean radiant temperature in an outdoor urban setting",
+      "url": "https://doi.org/10.1002/joc.1537",
+      "year": 2007
+    },
+    {
+      "authors": "Lindberg, F., Holmer, B. and Thorsson, S.",
+      "database": "springer",
+      "source": "International Journal of Biometeorology",
+      "source_site": "https://doi.org/10.1007/s00484-008-0162-7",
+      "title": "SOLWEIG 1.0: modelling spatial variations of 3D radiant fluxes and mean radiant temperature in complex urban settings",
+      "url": "https://doi.org/10.1007/s00484-008-0162-7",
+      "year": 2008
+    },
+    {
+      "authors": "Bourbia, F. and Boucheriba, F.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://doi.org/10.1016/j.renene.2009.07.017",
+      "title": "Impact of street design on urban microclimate for semi arid climate (Constantine)",
+      "url": "https://doi.org/10.1016/j.renene.2009.07.017",
+      "year": 2010
+    },
+    {
+      "authors": "Krüger, E. L., Minella, F. O. and Rasia, F.",
+      "database": "elsevier",
+      "source": "Building and Environment",
+      "source_site": "https://doi.org/10.1016/j.buildenv.2010.09.006",
+      "title": "Impact of urban geometry on outdoor thermal comfort and air quality from field measurements in Curitiba, Brazil",
+      "url": "https://doi.org/10.1016/j.buildenv.2010.09.006",
+      "year": 2011
+    },
+    {
+      "authors": "Ali-Toudert, F. and Mayer, H.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://doi.org/10.1016/j.solener.2006.10.007",
+      "title": "Effects of asymmetry, galleries, overhanging facades and vegetation on thermal comfort in urban street canyons",
+      "url": "https://doi.org/10.1016/j.solener.2006.10.007",
+      "year": 2007
+    },
+    {
+      "authors": "Lindberg, F., Holmer, B., Thorsson, S. and Rayner, D.",
+      "database": "springer",
+      "source": "International Journal of Biometeorology",
+      "source_site": "https://doi.org/10.1007/s00484-013-0638-y",
+      "title": "Characteristics of the mean radiant temperature in high latitude cities: implications for sensitive climate planning applications",
+      "url": "https://doi.org/10.1007/s00484-013-0638-y",
+      "year": 2014
+    },
+    {
+      "authors": "Zhang, Y., Du, X. and Shi, Y.",
+      "database": "springer",
+      "source": "International Journal of Biometeorology",
+      "source_site": "https://doi.org/10.1007/s00484-017-1320-6",
+      "title": "Effects of street canyon design on pedestrian thermal comfort in the hot-humid area of China",
+      "url": "https://doi.org/10.1007/s00484-017-1320-6",
+      "year": 2017
+    },
+    {
+      "authors": "Muniz-Gäal, L. P., Pezzuto, C. C., Carvalho, M. F. H. de and Mota, L. T. M.",
+      "database": "scielo",
+      "source": "Ambiente Construído",
+      "source_site": "https://doi.org/10.1590/s1678-86212018000200249",
+      "title": "Parâmetros urbanísticos e o conforto térmico de cânions urbanos: o exemplo de Campinas, SP",
+      "url": "https://doi.org/10.1590/s1678-86212018000200249",
+      "year": 2018
+    },
+    {
+      "authors": "Peng, M. and Huang, H.",
+      "database": "frontiers",
+      "source": "Frontiers in Environmental Science",
+      "source_site": "https://doi.org/10.3389/fenvs.2022.851810",
+      "title": "The synergistic effect of urban canyon geometries and greenery on outdoor thermal comfort in humid subtropical climates",
+      "url": "https://doi.org/10.3389/fenvs.2022.851810",
+      "year": 2022
+    },
+    {
+      "authors": "Lindberg, F. et al.",
+      "database": "springer",
+      "source": "International Journal of Biometeorology",
+      "source_site": "https://doi.org/10.1007/s00484-025-03030-2",
+      "title": "Micro-scale, city-wide analysis of outdoor thermal comfort during heatwaves in high latitude cities: influence of building geometry and vegetation",
+      "url": "https://doi.org/10.1007/s00484-025-03030-2",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pedestrian often reads a street faster than a thermometer. One sidewalk invites a slower pace and open shopfronts. The opposite sidewalk can feel bright, hot and hurried. Both pavements share one street name, one postcode and one weather station. Yet they may offer sharply different radiant environments at the same minute [1]. This difference is the geographical problem examined here. Why does the shaded side and the sunny side of the same street diverge so strongly? And when is the simple advice to cross to the shade actually fair?\n\nThe question matters because shade is often treated as a personal choice. A mobile adult can cross the road, change route or pause under an awning. A bus passenger cannot move the stop to the opposite corner. A street vendor cannot follow the shadow without abandoning a pitch. A delivery rider, traffic agent or construction worker also has a fixed position. Their exposure is assigned by infrastructure and work, not chosen minute by minute. An audit that averages both sidewalks therefore hides the people with least freedom.\n\nUrban climatology has long linked street design with the canopy layer below roof level [1]. Canyon geometry controls how much sky a pedestrian can see. It also controls when direct sunlight reaches walls, roadway and pavement. Numerical studies show that aspect ratio and orientation strongly shape outdoor thermal comfort [2]. Field measurements in a hot dry city found a deep canyon much cooler by day [3]. The same study also warned that winter solar access can make a shallow canyon preferable [3]. Shade is thus a benefit in one season and a loss in another.\n\nThose findings still leave a practical gap. Most canyon research compares one street with another street. Planning advice, however, often compares two sides of one street. The relevant decision may be whether to cross, wait, place a bench or move a bus shelter. That decision needs a side-specific account, not a street average. It also needs time, because a shadow edge moves across the section. A sidewalk shaded at ten o'clock may be exposed at noon. A facade protected in winter may receive harsh sun in summer.\n\nThis article makes an original contribution through a crossing-and-waiting audit. It separates mobile exposure from fixed exposure within one declared composite street. It calculates shadow penetration from stated building heights and solar altitudes. It then converts walking and waiting time into a transparent radiant dose proxy. The model is theoretical and every invented input is declared. No real street, resident or worker was measured. The aim is to test the logic of shade advice, not to report a field survey.\n\nThe setting is an east-west street in a Southern Hemisphere high-rise neighbourhood. At midday the sun is generally to the north in that setting. Buildings on the north side therefore cast shadows southward across the street. Their street-facing facades face south and receive little direct midday sun. Buildings on the south side present north-facing facades to the sun. Their sidewalk can remain sunny while the opposite pavement is shaded. This pairing is central to the audit. The side that protects pedestrians may shelter its own residents from direct facade gain. The side that exposes pedestrians may also heat the homes and shops behind them.\n\nThree questions organise the analysis. First, how wide is the shadow band at different solar altitudes? Second, how much radiant exposure does crossing to shade really save? Third, how does fixed waiting compare with the saving from a shaded walk? The answers are deliberately arithmetical and reproducible. Readers can replace every assumed height, speed and irradiance with local values. That replicability is part of the contribution. A school class, residents' association or planning team can repeat the audit with a tape measure and a shadow map.\n\nThe argument is not that taller buildings are simply good or bad. Deep shade can reduce daytime radiant load and encourage walking. It can also reduce daylight, winter warmth and night-time cooling to the sky. Sunny frontage can support winter sociability, drying, plants and passive solar gain. It can also become hostile during a heatwave afternoon. Geography begins when those effects are mapped onto specific sides and users. One street then appears as two adjacent microclimates with unequal choices.\n\nVerticalisation makes this contrast more common and more durable. A low commercial street may receive sun on both pavements for much of the day. Replacement by towers creates a permanent shadow regime tied to orientation. New residents gain centrality, lifts, parking and views above the canyon. Pedestrians below inherit the shadow, the wind shelter and the reflected glare. Planning approval usually evaluates the new building as an isolated object. The sidewalk audit evaluates the relationship between facing buildings. That relational view is essential because shade is produced across property boundaries. One owner's tower becomes another person's shelter or another person's lost winter sun.\n\nHeatwaves turn this everyday contrast into a health question. Older pedestrians may need to rest before completing a block. Children waiting outside a school cannot choose a cooler corner. People with cardiovascular illness may experience radiant load as a serious strain. The audit does not diagnose individual risk. It identifies places where exposure time and radiant load combine. Those places deserve priority when municipalities plant trees or build shelters. A map of average neighbourhood temperature is too coarse for that decision. The decisive scale is the metre where a person must stand."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background starts with the urban canyon as a basic spatial unit. Oke connected street design, canyon geometry and the climate of the urban canopy layer [1]. The canopy layer is the air volume between the ground and average roof level. Pedestrians live and move inside that layer. Their comfort depends on air temperature, humidity, wind and radiation together. A single air temperature reading cannot describe both sidewalks. Two people can breathe similar air while receiving very different radiant loads.\n\nAspect ratio expresses canyon depth as building height divided by street width. A larger ratio usually means a narrower view of the sky. Sky view factor measures the fraction of the sky vault visible from a point. Lower sky view can reduce daytime solar access at street level. It can also reduce longwave radiative cooling after sunset. The same geometry therefore has opposite effects by day and night. Orientation decides which facade and sidewalk receive the direct beam. Season and hour move that beam across the section.\n\nAli-Toudert and Mayer modelled aspect ratio and orientation in a hot dry climate [2]. Their work showed that geometry and orientation decisively affect thermal sensation at street level. Shading was especially important under hot summer conditions [2]. Johansson compared deep and shallow canyons through summer and winter measurements [3]. The deep canyon was considerably cooler during hot days. In winter, however, solar access made the shallow canyon more comfortable [3]. These results prevent a one-season rule for street design. A planner must ask who needs sun, who needs shade, and when.\n\nMean radiant temperature is the key bridge between geometry and the human body. It summarises shortwave and longwave radiation from all directions. Thorsson and colleagues compared methods for estimating it in outdoor urban settings [4]. Their study underlines that radiant load is measurable but method-sensitive. Lindberg, Holmer and Thorsson then modelled spatial variation in radiant fluxes [5]. Their SOLWEIG model showed how three-dimensional form creates patchy radiant fields. A street average can therefore conceal a sharp boundary at the shadow edge. The boundary may cross a bench, a queue or a child's route to school.\n\nSurface materials add a second layer to the geometry. Asphalt, concrete, stone and glass absorb and reflect radiation differently. A sunlit wall can radiate heat toward a pedestrian standing in shade. A bright pavement can reflect shortwave radiation upward onto legs and face. Bourbia and Boucheriba linked street geometry, sky view and microclimate in a semi-arid city [6]. Their Constantine study treated orientation and height-to-width ratio as design variables. Materials decide how long the street remembers the sun after the shadow moves. Shade at noon does not instantly cool a facade heated all morning.\n\nBrazilian evidence shows that these mechanisms are not confined to arid cities. Kruger, Minella and Rasia measured urban geometry and pedestrian comfort in Curitiba [7]. They used sky view factor to represent morphological complexity in the city centre. Their results connected street geometry with daytime comfort and pollutant dispersion [7]. A shaded sidewalk beside slow traffic may still have poor air quality. Thermal comfort and environmental quality can therefore pull in opposite directions. Crossing for shade should not require crossing into heavier exhaust exposure.\n\nAsymmetry is especially important for the present audit. Real streets rarely have equal building heights on both sides. One side may have towers while the other retains low shops. Ali-Toudert and Mayer examined asymmetry, galleries, overhanging facades and vegetation [8]. Their results show that the vertical profile can be arranged to protect pedestrians. A taller building on the sunward side casts a longer protective shadow. A gallery or arcade can shade the pavement without deepening the whole canyon. Vegetation can add shade where building form cannot be changed. Design can thus redistribute shade without treating height as the only tool.\n\nThe social reading of shade follows from this physical account. Shade is produced by buildings, trees, awnings and street orientation. Access to it depends on property, work, mobility and public investment. A cafe can buy umbrellas for customers on the sunny side. A bus passenger depends on whether the municipality built a shelter. A resident can install blinds if income and tenure allow it. A renter in a small north-facing flat may have no such option. The shadow map is therefore also a map of unequal adaptive capacity.\n\nThis article uses the term thermal territory for each side of the street. A thermal territory combines radiant exposure, surface memory, wind shelter and permitted use. It changes by hour and season, so it is not a fixed land-use zone. Its boundary is the moving shadow edge and the social rules around waiting. That concept extends canyon research toward everyday geographical practice. It asks not only how hot a street is. It asks where a person is allowed, required or able to stand.\n\nThermal indices translate this physics into human terms. Physiological equivalent temperature combines radiation, air temperature, humidity, wind and activity. Universal thermal climate index serves a similar purpose in weather services. Both indices remind us that shade acts mainly through the radiant term. A shaded pedestrian may still feel hot in humid, still air. A sunny pedestrian in a breeze may feel better than the proxy suggests. The present audit isolates radiation to make side differences visible. It should not be read as a complete comfort forecast. Its value lies in ranking positions before a fuller index is calculated.\n\nWind can either relieve or intensify the side contrast. A canyon aligned with the prevailing breeze can channel air along the street. A canyon perpendicular to the breeze can shelter one sidewalk and expose the other to gusts. Corners and gaps create local jets that disturb queues and market stalls. Vegetation modifies both radiation and airflow. Tree canopies intercept direct beam before it reaches pavement or skin. Evapotranspiration can also cool nearby air when water is available. Dense planting may nevertheless block ventilation or sightlines at crossings. Design must therefore combine shade, airflow, visibility and maintenance.\n\nEnvironmental justice gives the physical map its social meaning. Exposure is unjust when it falls on people with least choice and fewest resources. It is also unjust when benefits are captured privately while burdens remain public. A tower may shade a luxury cafe terrace on one side. The opposite bus stop may remain unshaded because no business sponsors it. Municipal investment should correct that imbalance rather than follow frontage wealth. The audit supplies a simple metric for such correction. Waiting dose removed per real spent can guide shelters, trees and awnings."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit with explicit assumptions. The street runs east to west and measures 18 metres from facade to facade. The north sidewalk occupies the first 3 metres of the section. The roadway occupies the next 12 metres. The south sidewalk occupies the final 3 metres. North-side buildings are 15 metres high. South-side buildings are 30 metres high. The mean height is therefore 22.5 metres. The mean aspect ratio is 22.5 divided by 18, or 1.25.\n\nThese dimensions are invented for teaching and audit purposes. They are not measurements from a named Brazilian street. The asymmetry is intentional because equal heights would hide the side contrast. A 15 metre north wall is tall enough to shade its own sidewalk. It is not always tall enough to shade the opposite sidewalk. That threshold behaviour is exactly what the audit needs to expose. Small changes in solar altitude can flip the south sidewalk between sun and shade.\n\nThe first step calculates shadow penetration across the street. Shadow length equals building height divided by the tangent of solar altitude. The calculation assumes a midday sun due north. The shadow therefore falls due south, perpendicular to the street axis. Four solar altitudes are tested: 35, 45, 60 and 75 degrees. They represent a seasonal and hourly range rather than named dates. Real audits should replace them with local solar positions. Cloud, neighbouring towers and street trees are excluded from the base geometry. Those exclusions are stated so the arithmetic remains checkable.\n\nThe second step defines a radiant dose proxy for a pedestrian. Sunny exposure is assumed to be 800 watts per square metre. Shaded exposure from diffuse and reflected radiation is assumed to be 120. These are declared composite values, not instrument readings. Dose equals irradiance multiplied by time, divided by 1000. The result is expressed in kilojoules per square metre. This proxy is not mean radiant temperature and not a medical dose. It is a comparison device for routes and waiting positions. Lindberg and colleagues show why radiant fields vary sharply in space [9]. The proxy simplifies that field into sunny and shaded states.\n\nThe third step compares five everyday situations. A person walks 600 metres on the sunny sidewalk. The same person walks 600 metres on the shaded sidewalk. A third route crosses to shade and later crosses back. A fourth person waits 12 minutes at a fixed bus stop. A fifth person works for four hours at a fixed pitch. Walking speed is assumed to be 1.2 metres per second. A slower speed of 0.8 metres per second is tested for accessibility. Each scenario uses the same irradiance assumptions. Differences therefore come from time and position, not hidden parameter changes.\n\nThe fourth step tests remedies and sensitivity. An awning or tree canopy is assumed to shade 70 percent of a waiting area. A continuous arcade is treated as full shade for the waiting person. Sunny irradiance is varied between 600 and 1000 watts per square metre. Shaded irradiance is varied between 80 and 180. The audit also rotates the street conceptually toward north-south and diagonal alignments. That rotation is qualitative because a full solar model would need hourly azimuths. Zhang and colleagues found orientation to be a major contributor to pedestrian comfort [10]. The sensitivity test therefore treats orientation as a first-order variable.\n\nSelection criteria for references favoured canyon geometry, radiant temperature and pedestrian comfort. Brazilian and subtropical studies were included where they tested the same mechanisms. Muniz-Gaal and colleagues simulated urban legislation and canyon comfort in Campinas [11]. Their work connects planning parameters with height-to-width ratio and shading. That link supports the present focus on rules, not only morphology. References were cited where a claim depends on prior evidence. Composite calculations are identified as this article's own assumptions. No reference is used to disguise invented data as measurement.\n\nThe protocol has clear limits. It ignores wind channeling, humidity, clothing, metabolic rate and acclimatisation. It treats the shadow edge as sharp, although real edges have penumbra and reflections. It assumes continuous facades without gaps, driveways or setbacks. It also ignores buses, parked cars and temporary market stalls. Those objects can create small but valuable patches of shade. The model should therefore be read as a screening audit. A high fixed-waiting dose signals where detailed measurement should begin.\n\nA field team can replicate the audit without specialist software. The first field step is to measure facade-to-facade width and sidewalk widths. The second step is to estimate facing building heights from floors or a laser measure. The third step is to photograph the shadow edge at agreed hours. Each photograph should include a scale object and the exact time. The fourth step is to count waiting people by side and by reason for waiting. Bus passengers, school families, vendors and workers should be recorded separately. The fifth step is to repeat the count in a contrasting season. That sequence turns the composite model into a local evidence base.\n\nUncertainty should be reported rather than hidden. Building height estimates may err by one floor. Solar altitude changes during a long counting period. Reflected radiation from glass can raise shaded exposure above the assumed value. A passing cloud can interrupt direct beam for several minutes. The audit handles uncertainty through sensitivity ranges. It also separates geometry, which is comparatively stable, from irradiance, which varies. Decision makers can see which conclusions survive those ranges. The ranking of fixed waiting above route choice is the most robust result.\n\nCounting people requires ethical care even in a simple street audit. Observers should record positions and activities, not identities or faces. Photographs should avoid licence plates and recognisable children. Interviews require consent and a clear explanation of purpose. Workers should not be exposed to employer retaliation by the audit. Results should be returned to the community in accessible language. Those safeguards matter because the audit concerns unequal exposure. A study of fairness should not reproduce unfair research practices."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a threshold, not a smooth gradient. With a 15 metre north building, shadow penetration changes sharply with solar altitude. At 35 degrees the shadow reaches 21.42 metres across the section. That exceeds the 18 metre street width, so both sidewalks are shaded. At 45 degrees the shadow reaches exactly 15.00 metres. The north sidewalk and roadway are shaded, while the south sidewalk begins in sun. At 60 degrees penetration falls to 8.66 metres. The north sidewalk remains shaded and the south sidewalk is fully sunny. At 75 degrees penetration is only 4.02 metres. Even then, the 3 metre north sidewalk stays inside the shadow band.\n\nThis geometry explains why neighbours can describe the same street differently. The north pavement is protected across the whole tested midday range. The south pavement changes state between 35 and 45 degrees. Summer noon, with a high sun, gives the least cross-street protection. That is precisely when heat stress is often most severe. A planning map drawn in winter could therefore mislead a summer intervention. It might show both sidewalks shaded and suggest no action is needed. The audit must be repeated for the season of greatest risk.\n\nSky view reinforces the asymmetry but does not replace the shadow calculation. Using a simple infinite-canyon approximation, the mean aspect ratio of 1.25 gives a sky view factor near 0.37. The north building alone gives a ratio of 0.83 against the street width. The south building gives a ratio of 1.67. Those ratios describe enclosure, not the position of the shadow edge. A pedestrian needs to know which metres are shaded at a given hour. Peng and Huang found aspect ratio, orientation and greenery jointly shape canyon comfort [12]. Their humid subtropical simulations support a combined rather than single-variable reading. The present audit adds the missing side and waiting dimensions.\n\nThe walking comparison shows why shade advice sounds convincing. A 600 metre walk at 1.2 metres per second takes 500 seconds. In sun, the dose proxy is 800 multiplied by 500, divided by 1000. That equals 400 kilojoules per square metre. In shade, 120 multiplied by 500, divided by 1000, equals 60. The shaded route saves 340 kilojoules per square metre. That is an 85 percent reduction under the declared assumptions. The ratio between sunny and shaded exposure is 6.67 to one. For a mobile pedestrian, crossing the street is clearly worthwhile in radiant terms.\n\nCrossing itself does not erase the benefit. At a solar altitude of 60 degrees, the sunny band is 9.34 metres wide. Two crossings therefore include 18.68 metres in sun. The remaining 17.32 metres of crossing distance lie in shade. The crossing dose is about 14.2 kilojoules per square metre. Added to the 60 from shaded walking, the route total is about 74. That remains far below the 400 from staying on the sunny side. The extra distance is 36 metres and the extra time is 30 seconds. Radiant arithmetic strongly favours crossing when a safe crossing exists.\n\nThe qualification is safety and access, not radiation. A crossing may be far from the desire line. It may lack a dropped kerb, tactile paving or enough green time. A wheelchair user travelling at 0.8 metres per second needs 750 seconds for 600 metres. The sunny dose proxy then rises to 600 kilojoules per square metre. The shaded dose rises only to 90. Slower movement magnifies the value of shade. It also magnifies the cost of a badly placed crossing. Equity therefore depends on crossing spacing and design, not only shadow width.\n\nFixed waiting reverses the policy conclusion. A 12 minute wait lasts 720 seconds. At a sunny stop, the dose proxy is 800 multiplied by 720, divided by 1000. That equals 576 kilojoules per square metre. The wait alone exceeds the entire 600 metre sunny walk. In shade, the same wait gives 86.4 kilojoules per square metre. The difference is 489.6, larger than the 340 saved by the shaded walk. Advice to choose shade is useless if the stop, queue or pitch cannot move. The audit therefore ranks fixed waiting above route choice.\n\nFixed work makes the inequality starker. Four hours at a sunny pitch gives 11.52 megajoules per square metre. Four hours in shade gives 1.73 megajoules per square metre. The difference is about 9.79 megajoules per square metre. No short crossing can compensate for that duration. Street vendors, guards, cleaners and traffic agents need shade at the point of work. Rotating pitches, awnings, trees and rest breaks become occupational measures. They are not cosmetic improvements to the streetscape. Lindberg and colleagues show that vegetation and geometry shape heatwave comfort at city scale [13]. The present result shows where that protection matters most at street scale.\n\nRemedies can be compared with the same arithmetic. If trees or awnings shade 70 percent of a waiting area, effective irradiance falls to 324 watts per square metre. The calculation is 0.3 multiplied by 800, plus 0.7 multiplied by 120. A 12 minute wait then gives 233.28 kilojoules per square metre. That is a 59.5 percent reduction from the unshaded wait. A continuous arcade treated as full shade gives 86.4. The arcade performs better in this proxy, but it may affect daylight and shopfront visibility. Trees also cool through evapotranspiration and improve the public realm. The proxy counts shade only, so it understates tree benefits.\n\nOrientation changes who bears the burden. On the modelled east-west street, the south sidewalk is the exposed side at midday. On a north-south street, morning and afternoon shadows fall on opposite sides. Each sidewalk receives a turn in shade and a turn in sun. That rotation may be fairer for fixed pitches on both sides. It can still leave a bus stop exposed during the hottest afternoon peak. A diagonal street spreads the shadow edge across more hours and positions. Zhang and colleagues found orientation to be the largest contributor in their Guangzhou simulations [10]. Orientation should therefore be audited before blaming individual behaviour.\n\nFacade exposure adds an indoor dimension to the same map. South-side buildings face north toward the midday sun. Their street rooms can gain heat while their sidewalk exposes pedestrians. North-side buildings face south and receive less direct facade gain. Their sidewalk is shaded and their street rooms are comparatively protected. The burden is thus doubled on one side of the street. Muniz-Gaal and colleagues linked planning parameters, canyon ratio and pedestrian comfort in Campinas [11]. The present audit suggests that zoning should also record facade-side burden. Averages for a block can hide a hot frontage facing a hot pavement.\n\nSensitivity analysis shows that the ranking is robust. If sunny irradiance is only 600 and shaded irradiance is 80, the walk doses are 300 and 40. If sunny irradiance is 1000 and shaded irradiance is 180, the doses are 500 and 90. The sunny-to-shaded ratio ranges from 5.56 to 7.5. The exact values change, but fixed waiting still dominates. A 12 minute wait remains longer than the 500 second walk. Duration is the decisive variable once the sunny-shaded contrast is large. That finding is the audit's main practical lesson.\n\nThe model also identifies where measurement should be placed. Sensors should be paired on both sidewalks at pedestrian height. They should record radiant load, air temperature, humidity and wind together. Counts should record who waits, who crosses and who cannot cross. Photographs of the shadow edge should be taken at several hours and seasons. Thorsson and colleagues warn that radiant temperature estimation is method-sensitive [4]. Paired placement matters more than a single prestigious instrument. A cheap globe thermometer on each side can reveal the territorial split. The composite audit tells the team where to put those instruments first.\n\nMorning and evening complicate the midday picture in a calculable way. When the sun is oblique, only part of the shadow length crosses the street. The cross-street component equals shadow length multiplied by the cosine of the deviation angle. At a solar altitude of 45 degrees, the full shadow length is 15 metres. With a deviation of 60 degrees, the cross-street component falls to 7.5 metres. The north sidewalk remains shaded, but more roadway enters sun. At a solar altitude of 35 degrees, full length is 21.42 metres. The same deviation gives a cross-street component of 10.71 metres. Oblique sun can therefore reopen the south sidewalk even in cooler seasons. It can also send long shadows along the street from crossroads and gaps.\n\nBus stops deserve separate treatment for each direction of travel. Stops on opposite sides serve different destinations and different passenger groups. Shading only the more visible stop leaves the return journey exposed. School and hospital routes may load one direction in the morning. The opposite direction may carry tired passengers in the afternoon heat. Timetables also change waiting time by direction and by hour. A route with a 20 minute headway can produce longer waits than the modelled 12 minutes. Shelter priority should therefore combine shadow, headway and passenger vulnerability. A stop with fewer passengers may still rank first if waits are long.\n\nCrossing spacing can change the practical meaning of the walking result. Suppose safe crossings are 200 metres apart. A pedestrian midway between them may detour 100 metres to cross. Returning to the original line can add another 100 metres. The extra 200 metres in shade add about 20 kilojoules per square metre. Radiant dose still favours crossing by a wide margin. Time, fatigue, traffic danger and dignity may not. A person with pain or a heavy load experiences distance differently. Planning should reduce the detour rather than praise individual adaptation."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit sidewalk choice, fixed waiting and solar access on one street. The method used a declared composite east-west canyon in the Southern Hemisphere. Shadow penetration, walking time and waiting time were calculated from stated assumptions. The results show that the north sidewalk can stay shaded while the south sidewalk is sunny. Crossing to shade reduces the walking dose proxy from 400 to about 74 kilojoules per square metre. That saving is real for a mobile pedestrian with a safe crossing. It does not solve the problem of fixed waiting.\n\nA 12 minute sunny wait gives 576 kilojoules per square metre. That exceeds the whole 600 metre sunny walk. Four hours of fixed work widen the gap to about 9.79 megajoules per square metre. Therefore the conclusion is that shade must be provided where people are required to stand. Bus stops, queues, school gates, vendor pitches and work posts come first. Crossings should be frequent, accessible and aligned with desire lines. Trees, awnings and arcades should be judged by the waiting dose they remove.\n\nThis contribution reframes one street as two thermal territories. The shaded side and the sunny side differ in radiation, facade gain and freedom to move. Planning by street average hides that inequality. A side-specific audit makes the burden visible and arithmetically checkable. Future work should pair the proxy with measured mean radiant temperature and user counts. It should also test winter daylight, night cooling, air quality and safety. Shade is not only a comfort feature. On a high-rise street, shade is a distributed public resource.\n\nFor teaching, the audit connects geometry, climate and citizenship in one street section. Students can measure widths, estimate heights and draw the shadow edge. They can calculate walking and waiting doses from declared assumptions. They can then ask who is free to move and who must remain. That sequence links spatial differentiation with everyday inequality. It also shows why a model must declare invented inputs. The numbers are useful because their limits are visible.\n\nMunicipal action can begin with a short priority list. Shade every fixed waiting point on the sunny side first. Align crossings with schools, stops, markets and health facilities. Protect vendor pitches and outdoor work posts during heat alerts. Require shadow studies for new towers on both sidewalks and facades. Repeat the audit in summer and winter before approving permanent structures. Those steps cost less than rebuilding the street. They direct investment to the metres where exposure is compulsory.\n\nThe final lesson is simple but not trivial. Crossing to the shade is good advice for a person who can cross. It is not a substitute for public shade where people must wait. One street contains two thermal territories, and policy should name both. When planners count fixed waiting, the sunny sidewalk stops looking like a personal choice. It becomes a measurable claim on trees, shelters, arcades and fair design [13].\n\nThe audit also gives residents a language for negotiation. They can point to a shadow edge, a waiting time and a dose difference. They need not rely only on impressions of heat. Developers can answer with measured shade, shelter and crossing improvements. That exchange is more productive than arguing about height in the abstract. Height matters through the territory it creates at ground level."
+    }
+  ],
+  "slug": "shaded-side-sunny-side-street-canyon-solar-access-sidewalk-choice-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite shadow penetration across an 18 metre east-west street with a 15 metre north building.",
+      "rows": [
+        [
+          "Solar altitude degrees",
+          "Shadow penetration m",
+          "North sidewalk",
+          "South sidewalk",
+          "Sunny width m"
+        ],
+        [
+          "35",
+          "21.42",
+          "Shaded",
+          "Shaded",
+          "0"
+        ],
+        [
+          "45",
+          "15.00",
+          "Shaded",
+          "Sunny",
+          "3.00"
+        ],
+        [
+          "60",
+          "8.66",
+          "Shaded",
+          "Sunny",
+          "9.34"
+        ],
+        [
+          "75",
+          "4.02",
+          "Shaded",
+          "Sunny",
+          "13.98"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; street, buildings and solar altitudes are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite radiant dose proxy for walking, crossing, waiting and fixed work.",
+      "rows": [
+        [
+          "Scenario",
+          "Time seconds",
+          "Irradiance W per m2",
+          "Dose kJ per m2",
+          "Main implication"
+        ],
+        [
+          "Walk 600 m sunny",
+          "500",
+          "800",
+          "400",
+          "Mobile exposure"
+        ],
+        [
+          "Walk 600 m shaded",
+          "500",
+          "120",
+          "60",
+          "85 percent lower"
+        ],
+        [
+          "Cross to shade and back",
+          "530",
+          "Mixed",
+          "74",
+          "Crossing cost is small"
+        ],
+        [
+          "Wait 12 min sunny",
+          "720",
+          "800",
+          "576",
+          "Exceeds sunny walk"
+        ],
+        [
+          "Wait 12 min shaded",
+          "720",
+          "120",
+          "86.4",
+          "Shelter matters most"
+        ],
+        [
+          "Wait 12 min 70 percent shade",
+          "720",
+          "324",
+          "233.28",
+          "Trees or awnings help"
+        ],
+        [
+          "Fixed work 4 h sunny",
+          "14400",
+          "800",
+          "11520",
+          "Occupational burden"
+        ],
+        [
+          "Fixed work 4 h shaded",
+          "14400",
+          "120",
+          "1728",
+          "Shade at pitch required"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; irradiance, speed, distance and durations are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "Cross to the Shade? Sidewalk Choice, Fixed Waiting and Solar Access in One Street"
+}
