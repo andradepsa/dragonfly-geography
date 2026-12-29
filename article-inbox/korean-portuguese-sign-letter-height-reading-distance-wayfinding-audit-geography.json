@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this theoretical study is to audit whether Korean and Portuguese shop signs remain legible across a street in an immigrant neighbourhood. The problem is that a sign can mark territory clearly while failing as wayfinding information for one group of readers. The method builds a declared composite block with 24 invented shopfronts in three sign types. Six signs show Korean only, ten are bilingual, and eight are Portuguese dominant with small Korean lettering. A declared legibility ratio converts letter height in millimetres into reading distance. The opposite sidewalk is fixed at 18 metres from each facade. Results show that Portuguese descriptors are readable across the street at 18 of 24 shops. Korean descriptors are readable across the street at only 16 of 24 shops. Both languages pass together at just 10 shops, or 41.7 percent. Address numerals pass at 18 shops and fail at the six Korean-only premises. A bilingual reader loses no search time in the model, while single-language readers lose 11.25 or 15 seconds per search on average. The conclusion is that territorial visibility and equal legibility are different achievements. Raising every descriptor and numeral to 180 millimetres would add 5.4 square metres of sign area. That small area buys a street that both language communities can actually read.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the block, shops, signs and readers are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Reading distance in metres = letter height in millimetres x 0.15",
+    "Pass threshold across 18 metres = 18 / 0.15 = 120 millimetres",
+    "Type C Hangul distance = 90 x 0.15 = 13.5 metres, below the 18 metre gap",
+    "Type A numeral distance = 80 x 0.15 = 12 metres, below the 18 metre gap",
+    "Joint legibility = 10 / 24 = 0.417 = 41.7 percent of shopfronts",
+    "Portuguese reader extra time = (6 / 24) x 45 = 11.25 seconds per search",
+    "Korean reader extra time = (8 / 24) x 45 = 15 seconds per search",
+    "Remedy area = 6 x 3 x 0.18 + 8 x 3 x 0.09 = 3.24 + 2.16 = 5.4 square metres",
+    "Remedy share of fascia = 5.4 / 108 = 0.05 = 5 percent",
+    "Night distance for 180 millimetre letters = 27 x 0.7 = 18.9 metres"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Korean neighbourhood",
+    "linguistic landscape",
+    "sign legibility",
+    "letter height",
+    "territoriality",
+    "wayfinding"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:45:54Z",
+  "references": [
+    {
+      "authors": "Choi, D. W.",
+      "database": "korea journal",
+      "source": "Korea Journal",
+      "source_site": "https://doi.org/10.25024/kj.2022.62.4.78",
+      "title": "Ethnic resources reviving: the case of the Korean ethnic economy in Bom Retiro, Sao Paulo",
+      "url": "https://doi.org/10.25024/kj.2022.62.4.78",
+      "year": 2022
+    },
+    {
+      "authors": "Montanari, F. B.",
+      "database": "scielo",
+      "source": "Geousp: Espaco e Tempo",
+      "source_site": "https://doi.org/10.11606/issn.2179-0892.geousp.2022.194312.en",
+      "title": "City branding, financialization and mercadification of the city: new strategies of capital reproduction",
+      "url": "https://doi.org/10.11606/issn.2179-0892.geousp.2022.194312.en",
+      "year": 2022
+    },
+    {
+      "authors": "Landry, R. and Bourhis, R. Y.",
+      "database": "sage journals",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://doi.org/10.1177/0261927X970161002",
+      "title": "Linguistic landscape and ethnolinguistic vitality: an empirical study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Gorter, D.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://doi.org/10.1080/14790710608668382",
+      "title": "Introduction: the study of the linguistic landscape as a new approach to multilingualism",
+      "url": "https://doi.org/10.1080/14790710608668382",
+      "year": 2006
+    },
+    {
+      "authors": "Cenoz, J. and Gorter, D.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://doi.org/10.1080/14790710608668386",
+      "title": "Linguistic landscape and minority languages",
+      "url": "https://doi.org/10.1080/14790710608668386",
+      "year": 2006
+    },
+    {
+      "authors": "Vertovec, S.",
+      "database": "taylor francis",
+      "source": "Ethnic and Racial Studies",
+      "source_site": "https://doi.org/10.1080/01419870701599465",
+      "title": "Super-diversity and its implications",
+      "url": "https://doi.org/10.1080/01419870701599465",
+      "year": 2007
+    },
+    {
+      "authors": "Blommaert, J.",
+      "database": "sage journals",
+      "source": "European Journal of Cultural Studies",
+      "source_site": "https://doi.org/10.1177/1367549413510421",
+      "title": "Infrastructures of superdiversity: conviviality and language in an Antwerp neighborhood",
+      "url": "https://doi.org/10.1177/1367549413510421",
+      "year": 2014
+    },
+    {
+      "authors": "Wessendorf, S.",
+      "database": "sage journals",
+      "source": "European Journal of Cultural Studies",
+      "source_site": "https://doi.org/10.1177/1367549413510415",
+      "title": "Being open, but sometimes closed: conviviality in a super-diverse London neighbourhood",
+      "url": "https://doi.org/10.1177/1367549413510415",
+      "year": 2014
+    },
+    {
+      "authors": "Roeder, R.",
+      "database": "elsevier",
+      "source": "Ampersand",
+      "source_site": "https://doi.org/10.1016/j.amper.2016.06.005",
+      "title": "The changing face of Dixie: Spanish in the linguistic landscape of an emergent immigrant community in the New South",
+      "url": "https://doi.org/10.1016/j.amper.2016.06.005",
+      "year": 2016
+    },
+    {
+      "authors": "Wu, D.",
+      "database": "ahfe open access",
+      "source": "Industrial Cognitive Ergonomics and Engineering Psychology",
+      "source_site": "https://doi.org/10.54941/ahfe1001608",
+      "title": "The relationship between simplified Chinese character height and cognition research in signage design",
+      "url": "https://doi.org/10.54941/ahfe1001608",
+      "year": 2022
+    },
+    {
+      "authors": "Ben-Rafael, E., Shohamy, E., Amara, M. H. and Trumper-Hecht, N.",
+      "database": "taylor francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://doi.org/10.1080/14790710608668383",
+      "title": "Linguistic landscape as symbolic construction of the public space: the case of Israel",
+      "url": "https://doi.org/10.1080/14790710608668383",
+      "year": 2006
+    },
+    {
+      "authors": "Rosa, A. A. and Lima, F.",
+      "database": "mdpi",
+      "source": "Buildings",
+      "source_site": "https://doi.org/10.3390/buildings15010125",
+      "title": "A framework for informing complete street planning: a case study in Brazil",
+      "url": "https://doi.org/10.3390/buildings15010125",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A street of Korean signs announces a neighbourhood before any map does. Churches, restaurants, wholesalers and small services gather behind those signs. In Bom Retiro, in the Brazilian metropolis, Korean garment businesses created a distinctive economic landscape over several decades [1]. Proposals to brand the district as a Koreatown show how visible that landscape has become [2]. Visibility, however, is not the same as legibility. A large Hangul name may guide one reader perfectly. The same sign may tell a Portuguese reader nothing about the service inside. Conversely, a Portuguese fascia with a tiny Korean line may welcome neighbours and strand a newcomer. This article audits that asymmetry with declared composite numbers.\n\nThe research problem sits inside territoriality. Immigrant signs claim presence, memory and a right to remain in central urban space. They also perform practical work. They identify a clinic, a bakery, a travel agent or a place of worship. They carry street numbers for deliveries, visitors and emergency services. When one language is large and the other is decorative, the territory is shared unequally. The inequality is measurable in millimetres. Letter height, viewing distance, viewing angle and light decide who can read from the opposite sidewalk. Who must cross the street, approach the window, or ask a stranger is also decided there.\n\nThree questions organise the audit. First, how many invented shopfronts can each language community read across an 18 metre street? Second, how much extra search time does illegibility impose on a single-language reader? Third, how much sign area would an equal-legibility remedy require? The answers use one composite block, three sign types and a transparent height-to-distance rule. No real shop, street or person was measured. Every count is an assumption stated before the calculation begins. The value of the exercise is the audit method, not a claim about any actual block.\n\nThe original contribution is to separate symbolic presence from informational access through a new framework. Linguistic landscape research often counts which languages appear on signs [3]. Counting appearances is necessary, but it is not sufficient. A language can appear on every fascia and still be unreadable from across the road. A language can also be absent as a descriptor yet present as a large proper name. Proper names identify; descriptors explain. A newcomer searching for a pharmacy needs the descriptor, not only the family name above the door. This distinction between name and descriptor drives the whole model.\n\nGeography gives the problem its spatial form. Reading happens from a position, at a distance, often while walking. The opposite sidewalk is a decision point. From there, a pedestrian chooses whether to cross, continue, or turn back. If the sign cannot be read at that point, the choice is made blind. The cost appears as extra crossings, backtracking and dependence on other people. Those costs fall unevenly on older residents, children, visitors and recent arrivals. A fair sign standard therefore belongs beside clear pavement width and safe crossings. Complete street thinking already treats pavement width and facade permeability as place indicators. This audit adds bilingual legibility to that family of indicators. A pavement can be wide, smooth and step-free. The street can still fail a reader who cannot decode any descriptor from the decision point. Physical access and informational access are separate layers of the same public realm. Both layers decide who uses the district with confidence. Both can be measured with simple instruments. Both can be repaired without rebuilding the street.\n\nCitation discipline mirrors sign discipline in this article. References appear in numerical order at first use. Later sections may reuse them freely. Readers can check the sequence in seconds. Order on the page and order on the fascia serve the same purpose. Each element should be findable without insider knowledge. A reference list that jumps around taxes the reader. A fascia that hides its descriptor taxes the pedestrian. The audit refuses both taxes on principle.\n\nThe composite block is deliberately ordinary. It has 24 shopfronts along 120 metres of frontage. Each shop receives 5 metres of frontage and a fascia 0.9 metres high. Six shops use Korean only, with 300 millimetre Hangul and 80 millimetre numerals. Ten shops are bilingual, with 240 millimetre Hangul, 180 millimetre Portuguese and 120 millimetre numerals. Eight shops are Portuguese dominant, with 260 millimetre Portuguese, 90 millimetre Hangul and 120 millimetre numerals. These heights are invented, but they are plausible fascia dimensions. Their consequences are exact once the legibility ratio is declared.\n\nThe headline result can be stated early. Portuguese readers can identify the service across the street at 75 percent of shops. Korean readers can do so at 66.7 percent. Both can do so at only 41.7 percent, the bilingual group. A bilingual reader, by contrast, can use whichever language is large. That reader succeeds everywhere in the model. The street thus rewards bilingualism while taxing the two monolingual publics it supposedly serves. The remedy is small in area and large in effect. Equal 180 millimetre descriptors and numerals need only 5.4 extra square metres across the whole block.\n\nThe street also teaches a quiet lesson about whose time counts. A forced crossing looks trivial in isolation. Forty-five seconds will not ruin a day. Repeated across clinics, churches, shops and offices, the seconds become a pattern of second-class access. Patterns are what geography is for. One small sign is an anecdote. Twenty-four signs with a joint legibility of 41.7 percent are a system. Systems can be audited, compared and repaired. That is why the composite block matters despite being invented. It shows the shape of a system that real districts can then measure in themselves.\n\nA further distinction separates residents from the wider city. Wholesale districts serve customers who arrive from far away. Those visitors navigate by signs, numbers and memory of a previous trip. If descriptors fail across the street, the district becomes legible only to insiders. Insider legibility protects established networks. It also raises the entry cost for new competitors and new customers. Equal legibility is therefore pro-competition as well as pro-access. A new Korean bakery and an old Portuguese cafe both gain when strangers can read both doors. The audit frame captures that shared interest. It is not a zero-sum contest between languages."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The linguistic landscape concept begins with public writing in a territory. Landry and Bourhis defined it through road signs, billboards, street names and shop signs [3]. They also linked visibility to ethnolinguistic vitality. A language seen in public signals that its speakers belong in that place. Gorter later framed landscape study as a new approach to multilingualism [4]. The field therefore reads signs as social evidence, not as decoration. Every fascia records a decision about audience, prestige and expected customers. Those decisions accumulate into a geography of recognition.\n\nMinority language visibility carries a double meaning. Cenoz and Gorter showed that landscape presence can support minority language status [5]. A Korean sign in central the Brazilian metropolis tells Korean speakers that services exist for them. It tells other residents that the district has a Korean history. It may also attract customers who value that history. Yet status and service information can diverge. A ceremonial line of small Hangul under a Portuguese name signals identity without guiding a Korean reader. A huge Hangul name without a Portuguese descriptor signals identity without guiding a Portuguese reader. Both signs count as bilingual or Korean in a simple inventory. Neither serves both publics across the street.\n\nSuper-diversity complicates any two-language picture. Vertovec argued that migration now combines many origins, statuses and trajectories in one place [6]. Blommaert treated neighbourhood signs as an infrastructure of super-diversity [7]. Signs index demographic change, commerce and conviviality at once. Bom Retiro itself hosts Korean, Bolivian, Brazilian and other histories in close proximity [1][2]. A two-language audit is therefore a simplification, openly declared. It isolates one mechanism, letter height against distance. Other languages would add rows to the table, not change the arithmetic. Any language set below the legibility threshold fails its readers in the same way.\n\nCommonplace diversity explains why unequal signs can go unnoticed. Wessendorf described diversity experienced as a normal part of social life [8]. Regulars learn the street by memory, routine and personal networks. They no longer read the signs they pass daily. The illegibility tax falls on those without that memory. New arrivals, elderly visitors, delivery riders and emergency crews pay it instead. Familiarity thus hides an access problem from the people best placed to demand a fix. An audit with a tape measure makes the hidden cost visible. It converts a feeling of exclusion into counts, seconds and square metres.\n\nEvidence from other immigrant commercial streets supports the descriptor distinction. Roeder examined Spanish and English signage in an emergent Latino area of Charlotte [9]. Signage there performed practical and indexical roles at the same time. Commercial signs addressed one language public while signalling identity to another. The same split appears in the composite block. Proper names carry identity and reputation. Descriptors carry the searchable category: pharmacy, clinic, bakery, remittance, church. A reader who cannot decode the descriptor must approach and inspect the window. Approach is possible, but it is not free. It costs time, crossings and sometimes confidence.\n\nSign legibility research supplies the physical side of the model. Wu studied character height and recognition distance in signage design [10]. Recognition distance rises with character height, other factors held constant. Stroke density, contrast, typeface and lighting also matter. Hangul syllable blocks are visually dense compared with Latin letters. A fair standard might therefore give Hangul extra height, not less. The composite model conservatively applies one ratio to both scripts. That choice favours the small-Hangul signs, if anything. Even under that generous rule, 90 millimetre Hangul fails across 18 metres.\n\nThe declared ratio is 150 to 1. Reading distance in metres equals letter height in millimetres multiplied by 0.15. A 120 millimetre letter is therefore readable at exactly 18 metres. A 180 millimetre letter reaches 27 metres. A 90 millimetre letter reaches only 13.5 metres. An 80 millimetre numeral reaches 12 metres. The ratio is an audit benchmark, not a universal law of vision. Sensitivity tests later vary it from 120 to 200. Those tests show which conclusions survive stricter or looser assumptions. Robust findings deserve policy weight; fragile findings deserve caution.\n\nTerritoriality ties the physical and social arguments together. Ben-Rafael and colleagues read linguistic landscapes as symbolic construction of public space [11]. Signs do not merely reflect who lives in a district. They actively construct whose presence is normal there. A fascia hierarchy is a small constitution of belonging. Large type says: this public is expected. Small type says: this public is acknowledged. Absent type says: this public must ask, guess or go elsewhere. The audit translates that constitution into distances. It asks from how far each public is expected, acknowledged or excluded.\n\nThree theoretical expectations follow. First, appearance counts will overstate equal access. Second, bilingual readers will enjoy an advantage invisible in language counts. Third, the remedy will be cheap in sign area relative to total fascia area. The composite test can confirm or refute each expectation arithmetically. If bilingual signs were already dominant, the tax would vanish. If the remedy needed huge fascias, the policy claim would weaken. The numbers below decide between those possibilities. Theory frames the questions; arithmetic answers them.\n\nScript difference adds a layer that simple language counts ignore. Hangul syllables pack several strokes into one square block. Latin words spread meaning across a horizontal sequence. At equal height, the two scripts present different visual densities. Recognition research on character height warns against treating all glyphs alike [10]. A generous standard would give the denser script more height, not less. The composite model gives both scripts the same ratio anyway. That simplification is stated, conservative and easy to relax. A field audit could apply a Hangul penalty factor and rerun the table. Every Type C verdict would worsen. No Type B verdict would flip until the penalty grew very large.\n\nPlace attachment completes the theory. Signs help residents narrate where they are and who they are. A Korean sign can carry migration memory in a few syllables. A Portuguese descriptor can carry neighbourhood continuity in a few words. Removing either would impoverish the street. The audit never proposes removal. It proposes enlargement of the weaker element until it works at decision distance. Heritage and access then reinforce each other. The district keeps its story and becomes easier to enter. That combination is the territorial ideal: a place marked by its people and readable by its guests."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. One invented block represents a Korean immigrant commercial street in a Brazilian metropolis. The catalogue theme is territoriality in such a neighbourhood, with Korean signs, churches and restaurants. The block is not Bom Retiro and no shop was surveyed. Composite construction protects real businesses from invented measurements. It also lets every input be stated, checked and varied. A reader who dislikes an assumption can substitute another value. The equations show exactly where that substitution belongs.\n\nGeometry comes first. The block has 120 metres of frontage and 24 shopfronts. Each shopfront is therefore 5 metres wide. Each fascia is 0.9 metres high, giving 4.5 square metres per shop. Total fascia area is 108 square metres. The facade-to-opposite-sidewalk distance is fixed at 18 metres. That distance bundles roadway, parking and both pavements into one reading gap. Same-side reading is fixed at 6 metres, a comfortable pavement position. A sign readable at 6 metres but not 18 metres forces an approach. A sign readable at 18 metres supports a decision before crossing.\n\nSign types come second. Type A contains six Korean-only shops. Their Hangul descriptor height is 300 millimetres. They carry no Portuguese descriptor. Their address numerals are 80 millimetres high. Type B contains ten bilingual shops. Hangul is 240 millimetres, Portuguese is 180 millimetres and numerals are 120 millimetres. Type C contains eight Portuguese-dominant shops. Portuguese is 260 millimetres, Hangul is 90 millimetres and numerals are 120 millimetres. Proper names are excluded from the audit. Only service descriptors and address numerals are tested. That exclusion is deliberate and conservative.\n\nThe legibility rule is distance equals height multiplied by 0.15. Height is measured in millimetres and distance in metres. The pass threshold across the street is therefore 120 millimetres. Any descriptor or numeral at or above 120 millimetres passes. Anything below 120 millimetres fails from the opposite sidewalk. At the same-side distance of 6 metres, the threshold falls to 40 millimetres. Every element in the model passes on the same side. The audit thus measures decision-point legibility, not absolute readability. A failing sign can still be read after crossing and approaching.\n\nReader groups come third. A Portuguese reader uses Portuguese descriptors. A Korean reader uses Hangul descriptors. A bilingual reader uses whichever descriptor is legible. Each group searches for one target service among the 24 shops. The target is equally likely to be any shopfront. If the descriptor is illegible across the street, the reader must approach that shop to check it. In the simplified model, only the target shop itself can trigger the extra approach. Wrong shops are assumed identifiable by window display or prior knowledge. That assumption understates the tax, because real searchers also check wrong candidates. Understatement is acceptable when the claim is that a tax exists.\n\nExtra approach cost is fixed at 45 seconds. Crossing 18 metres at 1.2 metres per second takes 15 seconds. Returning across the street takes another 15 seconds. Inspecting the window and descriptor takes 15 seconds. The total is 45 seconds per forced approach. Expected extra time equals the illegible share multiplied by 45 seconds. Portuguese readers face six illegible shops out of 24. Their expected extra time is one quarter of 45, or 11.25 seconds. Korean readers face eight illegible shops out of 24. Their expected extra time is one third of 45, or 15 seconds. Bilingual readers face no shop where both descriptors fail. Their expected extra time is zero.\n\nRemedy costing uses sign area. A descriptor strip is assumed to run 3 metres wide. Adding a 180 millimetre Portuguese strip to each Type A shop adds 0.54 square metres per shop. Six shops add 3.24 square metres. Raising Type C Hangul from 90 to 180 millimetres adds a 90 millimetre band. That band is 0.27 square metres per shop across eight shops, or 2.16 square metres. Numeral enlargement is treated as negligible repainting within existing panels. Total added area is 5.4 square metres. Against 108 square metres of fascia, the increase is exactly 5 percent.\n\nSensitivity tests vary three assumptions. The legibility ratio moves to 120 and to 200. Viewing angle moves to 45 and 60 degrees, compressing effective distance by the cosine. Night or poor contrast multiplies reading distance by 0.7. Each test asks whether pass and fail verdicts change. A remedy that survives all three tests is robust. A remedy that survives only the base case is fragile. The proposed 180 millimetre standard is checked against every test. Its reading distance is 27 metres in the base case. At 45 degrees it falls to about 19.1 metres and still passes. Under the night factor it falls to 18.9 metres and still passes. Only combined penalties defeat it, which the discussion examines.\n\nReference use follows the same transparency rule. Neighbourhood studies ground the setting [1][2]. Landscape theory frames visibility and belonging [3][4][5][11]. Super-diversity and conviviality explain mixed publics [7][6][8]. Comparative signage evidence supports the descriptor distinction [9]. Character-height research supports the distance rule [10]. Complete street research places legibility beside pavement quality [12]. No reference is asked to prove the composite numbers. Those numbers stand or fall by stated arithmetic alone.\n\nQuality checks guard the arithmetic. Shop counts sum to 24: six plus ten plus eight. Frontage divides exactly: 120 metres over 24 shops gives 5 metres each. Fascia area multiplies exactly: 24 shops by 4.5 square metres gives 108. Percentages use 24 as denominator throughout. Search costs use 45 seconds throughout. Remedy areas use a 3 metre strip throughout. No hidden rounding changes any verdict. The closest verdict is the 120 millimetre numeral passing at exactly 18 metres. That exact pass is flagged as fragile in the discussion. Fragile passes are precisely why the remedy targets 180 millimetres.\n\nAn alternative design was considered and rejected. Random sign heights could have been simulated for hundreds of shops. Simulation would produce smoother distributions and confidence intervals. It would also hide the mechanism behind statistical machinery. Three clean types expose the mechanism to any reader with a calculator. Transparency beats realism at the audit-design stage. Once the mechanism is understood, field measurement can supply real distributions. The composite types then become hypotheses about real clusters. A survey team can test whether actual fascias cluster near 90, 180 or 300 millimetres. Either result would refine the model without breaking it.\n\nThe procedure follows five explicit steps. Step one fixes the sample of 24 composite shopfronts and their selection criteria. Step two records descriptor and numeral heights as the core data. Step three applies the legibility protocol to each reader group. Step four compares pass shares and expected search costs across groups. Step five prices the remedy and tests sensitivity to ratio, angle and light. Inclusion covers descriptors and numerals only. Exclusion covers proper names, colours and window displays. This analysis protocol is deliberately small enough to replicate by hand."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 summarises the base case. Type A Hangul reaches 45 metres, far beyond the 18 metre gap. Its numerals reach only 12 metres and fail. Type B Hangul reaches 36 metres and Portuguese reaches 27 metres. Both pass, and its 120 millimetre numerals pass exactly at 18 metres. Type C Portuguese reaches 39 metres and passes easily. Its 90 millimetre Hangul reaches 13.5 metres and fails. Its numerals pass exactly at the threshold. The pattern is not random. Each type privileges one public and taxes another, except the bilingual type.\n\nCounting shops converts heights into access shares. Portuguese descriptors pass at ten Type B and eight Type C shops. That is 18 of 24, or 75 percent. Korean descriptors pass at six Type A and ten Type B shops. That is 16 of 24, or 66.7 percent. Both pass together only at the ten Type B shops. Joint legibility is therefore 41.7 percent. Address numerals pass at 18 shops, again 75 percent. The six failures are precisely the Korean-only premises. A delivery rider or ambulance crew faces the same gap as a Portuguese shopper. Numerals are language-neutral, yet their small size still excludes.\n\nAppearance counts would tell a rosier story. Korean appears on all 24 fascias in some form. Portuguese appears on 18 fascias. A simple inventory might report full Korean presence and strong Portuguese presence. It would miss that Hangul is unreadable across the street at eight shops. It would also miss that Portuguese descriptors are absent at six shops. Presence is a count of ink. Legibility is a relation among ink, distance and reader. The audit shows why landscape research needs both measures. Height-weighted presence would be a better indicator than presence alone.\n\nSearch time makes the inequality tangible. A Portuguese reader loses 11.25 seconds per search on average. A Korean reader loses 15 seconds per search on average. A bilingual reader loses nothing. Over 20 searches, the losses accumulate to 225 and 300 seconds. That is 3.75 and 5 minutes of pure illegibility tax. The tax excludes checking wrong candidates, which real searchers also do. It excludes rain, crowds, traffic signals and mobility limitations. A wheelchair user or an older pedestrian crosses more slowly than 1.2 metres per second. For them, each forced approach costs more than 45 seconds. The model therefore understates the burden on the most vulnerable readers.\n\nThe bilingual advantage deserves emphasis. Bilingualism is a genuine asset in a super-diverse district [7][6]. The audit does not argue against learning another language. It argues against designing a street that only bilinguals can read efficiently. Newcomers are precisely those who have not yet had time to learn. Elderly immigrants may never read Portuguese comfortably. Brazilian neighbours may never read Hangul. A just streetscape should not make full access depend on a skill that takes years. Signs can bridge the gap immediately, at trivial area cost. Language learning and legible signage are complements, not substitutes.\n\nThe remedy is correspondingly modest. Add a 180 millimetre Portuguese descriptor to each Type A shop. Raise Type C Hangul from 90 to 180 millimetres. Raise Type A numerals from 80 to at least 120 millimetres, preferably 180. The added descriptor area is 5.4 square metres. That equals 5 percent of total fascia area. No shop loses its name, language or identity. Korean-only shops remain Korean-led, with a readable Portuguese descriptor beneath. Portuguese-dominant shops remain Portuguese-led, with Hangul promoted from decoration to information. Hierarchy can stay; illegibility goes. The distinction matters for shopkeepers who fear forced uniformity.\n\nA stricter standard would set every descriptor and numeral at 180 millimetres. Its base reading distance is 27 metres. That gives a 9 metre safety margin over the 18 metre gap. The margin absorbs oblique viewing and poor light, within limits. At a 45 degree viewing angle, effective distance falls to about 19.1 metres. The sign still passes, with 1.1 metres to spare. Under the night factor of 0.7, distance falls to 18.9 metres. It still passes, with 0.9 metres to spare. Combined angle and night penalties multiply to about 13.4 metres. That combination fails, so blade signs perpendicular to the facade remain valuable. A perpendicular sign is read along the pavement, not across the road. It escapes the cosine penalty almost entirely.\n\nSensitivity to the legibility ratio is instructive. Under a conservative ratio of 120, the threshold height rises to 150 millimetres. Type B Portuguese at 180 millimetres still passes. Type B and C numerals at 120 millimetres now fail. Type C Hangul fails by a wider margin. Under a generous ratio of 200, the threshold falls to 90 millimetres. Type C Hangul then passes exactly. Type A numerals at 80 millimetres still fail. The numeral finding is therefore robust across all ratios. The small-Hangul finding depends on the ratio, but only at the generous extreme. The proposed 180 millimetre standard passes under every ratio tested. Robustness, not precision, is the argument for that standard.\n\nChurches and restaurants sharpen the point. A church sign is a territorial marker and a service directory. Service times, language of worship and food bank hours are descriptors in the audit sense. Small type for those details excludes the very newcomers the church hopes to welcome. Restaurants face a milder version of the same problem. A menu category readable across the street invites passing trade. An unreadable one relies on regulars and reputation. In both cases, the institution may sincerely intend welcome. Intention does not enlarge letters. The audit gives well-meaning institutions a measurable way to match sign to intention.\n\nPolicy translation is straightforward. Municipal sign codes usually regulate size, projection and illumination. They rarely regulate minimum bilingual descriptor height. A legibility clause could require descriptors in the locally relevant languages at 180 millimetres. Numerals could be required at the same height for emergency legibility. The clause would apply where a district is officially recognised as multilingual. It would not dictate language choice, name, colour or design. Shopkeepers would keep identity and gain passing customers. The cost is a strip of fascia, not a new sign. Enforcement needs a tape measure and the ratio table. Few planning rules are that cheap to verify.\n\nObjections can be answered in advance. One objection says customers already know the shops. Regulars do, but cities also serve strangers, and strangers become regulars by first finding the door. Another objection says digital maps have replaced signs. Maps help those with phones, data, battery and map literacy. They do not help a person standing across the street comparing three clinics. A third objection says large bilingual type looks cluttered. The added area is 5 percent of fascia, arranged as one clean strip. Clutter comes from competing messages, not from readable ones. Each objection protects familiarity at the expense of access.\n\nLimitations are clear. The block, heights and reader behaviour are composite inventions. Real Hangul and Latin legibility may differ at equal height [10]. Contrast, font weight, glare and obstruction were compressed into single factors. Search behaviour was simplified to one target shop. Other languages in the district were set aside. None of these limits rescues the failing signs. Most simplifications understated the tax rather than overstating it. A field version would measure real fascias, photograph sightlines and time real searches. The composite audit tells that field team exactly what to measure. Height, distance, angle, light, descriptor, numeral, reader, seconds. Eight variables turn a debate about belonging into evidence.\n\nThe wider geographical lesson travels beyond one neighbourhood. Any multilingual district can run the same audit. Replace Korean and Portuguese with the local language pair. Replace 18 metres with the local street width. Replace 24 shops with the local count. The equations remain identical. Territoriality then becomes comparable across districts and cities. A district where joint legibility is 90 percent differs measurably from one at 41.7 percent. That difference is a policy variable, not a cultural fate. Signs are built objects, and built objects can be rebuilt slightly larger.\n\nNumerals deserve a separate paragraph because they look neutral. Digits cross language barriers more easily than words. A Portuguese reader and a Korean reader both decode 247. That neutrality makes small numerals easy to overlook. Yet the six Korean-only shops fail the numeral test for everyone. Emergency crews, postal workers and delivery riders share that failure. The cost is not cultural; it is operational. A delayed delivery is annoying. A delayed ambulance is dangerous. Numeral height is therefore the least controversial part of the remedy. No identity argument defends an 80 millimetre address number. Raising numerals to 180 millimetres costs paint, not meaning.\n\nGenerational change will alter the reader mix over time. Second-generation residents often read both languages fluently. Their bilingual advantage will grow as a share of the population. New migration, however, continually replenishes single-language readers. Elderly first-generation residents remain, and their vision often weakens. Ageing eyes need larger letters at the same distance. The 180 millimetre standard thus serves the oldest readers best. A district that plans only for its bilingual young plans to exclude its founders. Sign policy is intergenerational policy in miniature. The audit numbers give that sentiment a concrete threshold.\n\nComparison with pavement standards clarifies the proposal scale. Complete street frameworks already specify clear widths and flow limits [12]. A minimum clear width of 1.2 metres is a familiar Brazilian benchmark in that literature. Nobody calls that width an attack on shop identity. It is a floor below which access fails. The 180 millimetre descriptor is the same kind of floor, rotated vertical. One floor governs bodies moving along the pavement. The other governs eyes reading across the road. Together they define a street that can be traversed and understood. Either floor alone leaves the other barrier standing.\n\nImplementation could begin with incentives rather than fines. A district association could fund descriptor strips for the smallest signs. Churches and clinics could be upgraded first, as high-need destinations. A simple before-and-after audit would publish joint legibility each year. Rising percentages would reward participating shops with public recognition. Regulation could follow once the standard proved cheap and popular. That sequence respects shopkeeper autonomy. It also produces evidence before coercion. The composite model predicts the evidence will be favourable. Five percent more sign area buys a street readable by both publics."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit bilingual sign legibility as a territorial question. The method used a declared composite block of 24 invented shopfronts. Three sign types represented Korean-only, bilingual and Portuguese-dominant fascias. A transparent ratio converted letter height into reading distance. The opposite sidewalk fixed the decision point at 18 metres. Results show Portuguese descriptors readable at 75 percent of shops. Korean descriptors are readable at 66.7 percent. Both languages are readable together at only 41.7 percent. Address numerals fail at the six Korean-only premises. The average search penalty reaches 11.25 seconds for Portuguese readers and 15 seconds for Korean readers. Bilingual readers lose nothing in the model.\n\nThe conclusion is that visibility and legibility are different achievements. A neighbourhood can announce itself loudly and still guide its publics unequally. Counting languages on fascias overstates equal access. Measuring descriptor height against street width reveals the real distribution. The remedy is small, specific and identity-preserving. Raise every descriptor and numeral to 180 millimetres. The added sign area is 5.4 square metres, or 5 percent of fascia. That standard survives conservative ratios, oblique viewing and night penalties taken singly. Perpendicular blade signs cover the combined-penalty case.\n\nFor geography, the audit turns territoriality into a measurable streetscape indicator. Joint legibility share, illegibility tax in seconds and remedy area in square metres form a compact trio. Any multilingual district can report them. Any council can verify them with a tape measure. Any shopkeeper can act on them without surrendering a name or a language. A street that both communities can read is a territory both communities genuinely share. The letters only need to grow by a few centimetres.\n\nThree practical recommendations follow for any similar district. First, measure descriptor and numeral heights, not only language presence. Presence counts flatter the street; heights tell the truth [3][5]. Second, publish joint legibility as a headline indicator. A single percentage focuses owners, associations and councils on the shared goal. Third, fund the smallest upgrades first. Numerals and tiny minority descriptors are cheap to enlarge and costly to leave small. Each recommendation is testable within one budget cycle. Each respects the identity that signs carry [11]. None requires a shop to surrender its name, script or story.\n\nThe theoretical contribution is equally compact. Territoriality is often discussed as claim, memory and belonging. Those meanings are real, and signs carry them powerfully [4][7]. This audit adds a physical corollary. A claim that cannot be read from the decision point is an unequal claim. Belonging announced in 90 millimetre letters reaches only those already close. Belonging announced in 180 millimetre letters reaches across the road. Distance is therefore a measure of welcome. Geography can quantify welcome without reducing it to numbers alone. The numbers point back to the human act of crossing a street with confidence.\n\nFuture work should take the tape measure into a real district. Field heights, real street widths and timed searches would replace composite values. Interviews would test whether readers feel the tax the model predicts. Other language pairs would test the indicator beyond Korean and Portuguese. The framework is ready for that work. Its equations are stated, its thresholds are explicit and its remedy is priced in square metres. Until then, the composite verdict stands on its stated assumptions. Equal letters make an equal street. A few centimetres of type decide who the territory is for.\n\nThis original audit offers a new framework for reading multilingual streets. Its novelty is modest and practical rather than grand. It joins landscape theory to a tape measure, a ratio and a stopwatch. That join is the advance claimed here. Districts already possess the signs, the readers and the street widths. They only lack a shared indicator that makes inequality visible. Joint legibility can be that indicator, reported beside pavement width and crossing safety. A city that reports it annually will watch welcome grow in percentages. A city that ignores it will keep taxing strangers in seconds. The choice is administrative, inexpensive and entirely within reach."
+    }
+  ],
+  "slug": "korean-portuguese-sign-letter-height-reading-distance-wayfinding-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite sign types: descriptor and numeral heights, reading distances and pass verdicts across an 18 metre street.",
+      "rows": [
+        [
+          "Sign type",
+          "Shops",
+          "Hangul mm",
+          "Hangul distance m",
+          "Portuguese mm",
+          "Portuguese distance m",
+          "Numerals mm",
+          "Numeral distance m"
+        ],
+        [
+          "A Korean only",
+          "6",
+          "300",
+          "45",
+          "0",
+          "0",
+          "80",
+          "12"
+        ],
+        [
+          "B Bilingual",
+          "10",
+          "240",
+          "36",
+          "180",
+          "27",
+          "120",
+          "18"
+        ],
+        [
+          "C Portuguese dominant",
+          "8",
+          "90",
+          "13.5",
+          "260",
+          "39",
+          "120",
+          "18"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all shops, heights and distances are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite reader outcomes, sensitivity checks and remedy area for equal legibility.",
+      "rows": [
+        [
+          "Measure",
+          "Portuguese reader",
+          "Korean reader",
+          "Bilingual reader",
+          "Implication"
+        ],
+        [
+          "Descriptor readable across street",
+          "18 of 24 = 75 percent",
+          "16 of 24 = 66.7 percent",
+          "24 of 24 = 100 percent",
+          "Joint legibility only 10 of 24"
+        ],
+        [
+          "Expected extra search seconds",
+          "11.25",
+          "15",
+          "0",
+          "Illegibility tax per search"
+        ],
+        [
+          "Loss over 20 searches seconds",
+          "225",
+          "300",
+          "0",
+          "3.75 and 5 minutes"
+        ],
+        [
+          "180 mm standard distance m",
+          "27",
+          "27",
+          "27",
+          "Passes 18 metre gap"
+        ],
+        [
+          "Remedy added sign area m2",
+          "3.24",
+          "2.16",
+          "5.4 total",
+          "5 percent of 108 m2 fascia"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; reader shares, search costs and remedy areas follow the stated assumptions."
+    }
+  ],
+  "title": "Readable From Across the Street: Korean and Portuguese Sign Height, Joint Legibility and the Search Tax"
+}

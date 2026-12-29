@@ -1,0 +1,270 @@
+{
+  "abstract": "The objective of this theoretical study is to audit the scale at a Friday street market. It asks how zero offset, bag tare and stall position change what buyers pay. The method builds a declared composite market with twenty-four invented stalls. Three zones combine different mean errors, sales volumes and queue pressure. Test weights separate constant offset from proportional gain error. The results show a sales-weighted excess of 63.36 kilograms each Friday. At twelve reais per kilogram, that excess equals 760.32 reais weekly. Entrance stalls produce 60.6 percent of the excess mass. They hold only one third of all stalls. A fixed thirty-two gram error also burdens small purchases most. It adds 12.8 percent to a 250 gram purchase. It adds only 1.6 percent to a two kilogram purchase. Zero resetting removes more excess than bag tare alone. The conclusion is that measurement fairness has a clear geography. Auditors should start where turnover, queues and error coincide. A short test-weight routine can protect buyers without closing stalls. It can also protect honest vendors from unfair suspicion.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the twenty-four stalls, zones, sales and errors are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Entrance excess = 8 x 240 x 20 g = 38400 g = 38.40 kg",
+    "Middle excess = 8 x 180 x 12 g = 17280 g = 17.28 kg",
+    "Far excess = 8 x 120 x 8 g = 7680 g = 7.68 kg",
+    "Total excess = 38.40 + 17.28 + 7.68 = 63.36 kg",
+    "Weekly value = 63.36 kg x 12 reais per kg = 760.32 reais",
+    "Sales-weighted mean error = 63360 g / 4320 sales = 14.67 g per sale",
+    "Small purchase burden = 32 g / 250 g x 100 = 12.8 percent",
+    "Large purchase burden = 32 g / 2000 g x 100 = 1.6 percent",
+    "Annual excess = 760.32 x 52 = 39536.64 reais"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Friday street market",
+    "scale zero offset",
+    "bag tare",
+    "test weight audit",
+    "market territoriality",
+    "consumer measurement"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:59:02Z",
+  "references": [
+    {
+      "authors": "Mascarenhas, G. and Dolzani, M. C. S.",
+      "database": "journal site",
+      "source": "Ateliê Geográfico",
+      "source_site": "https://doi.org/10.5216/ag.v2i2.4710",
+      "title": "Feira livre: territorialidade popular e cultura na metrópole contemporânea",
+      "url": "https://doi.org/10.5216/ag.v2i2.4710",
+      "year": 2008
+    },
+    {
+      "authors": "Sato, L.",
+      "database": "scielo",
+      "source": "Psicologia & Sociedade",
+      "source_site": "https://doi.org/10.1590/S0102-71822007000400013",
+      "title": "Processos cotidianos de organização do trabalho na feira livre",
+      "url": "https://doi.org/10.1590/S0102-71822007000400013",
+      "year": 2007
+    },
+    {
+      "authors": "Gerhard, F. and Peñaloza, V.",
+      "database": "scielo",
+      "source": "Interações",
+      "source_site": "https://doi.org/10.20435/inter.v19i4.1699",
+      "title": "Resilience in trade fairs: a study in Brazilian context",
+      "url": "https://doi.org/10.20435/inter.v19i4.1699",
+      "year": 2018
+    },
+    {
+      "authors": "Nogueira, M. and Shin, H. B.",
+      "database": "taylor francis",
+      "source": "City",
+      "source_site": "https://doi.org/10.1080/13604813.2022.2126208",
+      "title": "The right to the city centre: political struggles of street vendors in Belo Horizonte, Brazil",
+      "url": "https://doi.org/10.1080/13604813.2022.2126208",
+      "year": 2022
+    },
+    {
+      "authors": "Sack, R. D.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/us/universitypress/subjects/geography/historical-geography/human-territoriality-its-theory-and-history",
+      "title": "Human Territoriality: Its Theory and History",
+      "url": "https://www.cambridge.org/us/universitypress/subjects/geography/historical-geography/human-territoriality-its-theory-and-history",
+      "year": 1986
+    },
+    {
+      "authors": "Pereira, V. G., Pereira, M. S., Brito, T. P., Goulart, A. L. V. and Pereira, S. B.",
+      "database": "journal site",
+      "source": "Revista NUPEM",
+      "source_site": "https://doi.org/10.33871/nupem.2023.15.35.205-225",
+      "title": "Economic expressions in open-air fairs: vendors' profiles and perspectives",
+      "url": "https://doi.org/10.33871/nupem.2023.15.35.205-225",
+      "year": 2023
+    },
+    {
+      "authors": "Barbosa, A. R. R. P. and Santos, C. O.",
+      "database": "journal site",
+      "source": "Baraunas: Journal of History",
+      "source_site": "https://doi.org/10.13102/barh.v3i4.12496",
+      "title": "Street vendors and their experiences in the municipal market of Santo Estêvão (Bahia)",
+      "url": "https://doi.org/10.13102/barh.v3i4.12496",
+      "year": 2025
+    },
+    {
+      "authors": "Latoski, A. and Nogueira, E. E. S.",
+      "database": "scielo",
+      "source": "Cadernos EBAPE.BR",
+      "source_site": "https://doi.org/10.1590/1679-395120190129x",
+      "title": "Temporal and spatial dimensions of group entrepreneurship: the case of a craft fair as a community of practice",
+      "url": "https://doi.org/10.1590/1679-395120190129x",
+      "year": 2021
+    },
+    {
+      "authors": "Giroux, S., Blekking, J., Waldman, K., Resnick, D. and Fobi, D.",
+      "database": "elsevier",
+      "source": "Food Policy",
+      "source_site": "https://doi.org/10.1016/j.foodpol.2020.101997",
+      "title": "Informal vendors and food systems planning in an emerging African city",
+      "url": "https://doi.org/10.1016/j.foodpol.2020.101997",
+      "year": 2021
+    },
+    {
+      "authors": "Soratto, A. N., Pohlmann Filho, O., Paiva, M. R., Giordani, R. B. and Bringhenti, C.",
+      "database": "cambridge university press",
+      "source": "International Journal of Metrology and Quality Engineering",
+      "source_site": "https://doi.org/10.1051/ijmqe/2014013",
+      "title": "Development of a system to increase the legal metrological control of measuring instruments in Brazil",
+      "url": "https://doi.org/10.1051/ijmqe/2014013",
+      "year": 2014
+    },
+    {
+      "authors": "Kushitor, S. B., Alimohammadi, S. and Currie, P.",
+      "database": "plos",
+      "source": "PLOS Sustainability and Transformation",
+      "source_site": "https://doi.org/10.1371/journal.pstr.0000038",
+      "title": "Narrative explorations of the role of the informal food sector in food flows and sustainable transitions during the COVID-19 lockdown",
+      "url": "https://doi.org/10.1371/journal.pstr.0000038",
+      "year": 2022
+    },
+    {
+      "authors": "Brancoli, P., Makishi, F., Lima, P. G. and Rousta, K.",
+      "database": "mdpi",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su14127014",
+      "title": "Compositional Analysis of Street Market Food Waste in Brazil",
+      "url": "https://doi.org/10.3390/su14127014",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On Friday morning, a residential street changes its function. Crates arrive before the shops open. Canvas roofs rise over the asphalt. Neighbours become buyers, sellers, porters and inspectors. By Saturday, parked cars reclaim the same ground. Brazilian street markets have long been read through this temporary territoriality [1]. Their popular character joins commerce, culture and everyday sociability [1]. Yet the market also depends on a small metal instrument. The scale translates tomatoes, onions and fruit into money. A few grams of error can therefore become a social fact.\n\nThe research problem is narrower than the whole market. It concerns the fairness of each weighed transaction. What happens when the empty scale does not read zero? What happens when the plastic bag is weighed as food? Who bears that error across different purchase sizes? Where inside the market does the error concentrate? These questions join measurement to geography. They also avoid a lazy accusation against vendors. Error may come from drift, haste, equipment or routine. An audit must separate those possibilities before judging anyone.\n\nEveryday market work is organised through tacit rules [2]. Family ties, neighbourhood relations and competition operate together [2]. A vendor may know regular buyers by name. Credit, conversation and small gifts soften strict price relations. That familiarity can hide a systematic weighing error. It can also make a public accusation feel deeply unfair. A transparent test protects both sides of the counter. The buyer receives evidence rather than suspicion. The vendor receives a chance to correct the instrument. Trust becomes a procedure, not merely a reputation.\n\nTrade fairs also survive through adaptation and collective representation [3]. Their resilience is social and cultural, not only financial [3]. This resilience should not excuse inaccurate measurement. Nor should measurement control destroy the market's social value. The challenge is proportional oversight in a temporary territory. Inspectors cannot treat a Friday stall like a permanent supermarket. Vendors cannot ask buyers to ignore repeated overcharging. A short, visible and repeatable audit offers a middle path. It checks the instrument while respecting the market rhythm.\n\nStreet vendors often struggle for access to central urban space [4]. Rules about where they may stand shape their livelihoods [4]. Position inside a market has similar economic consequences. Entrance stalls meet the first and largest flow. Interior stalls depend on buyers who walk farther. Queue pressure therefore varies across a few dozen metres. Haste can vary with that pressure. The chance of skipping tare or zero checks may follow. Geography enters the scale through time, crowding and position.\n\nThis article contributes a novel audit framework for that problem. It combines territoriality, transaction arithmetic and test weights. All market numbers are declared composite teaching assumptions. No real stall, vendor or buyer was observed. The invented market contains twenty-four stalls in three zones. Each zone has eight stalls and different sales volumes. Mean error is divided into zero offset and bag tare. The analysis then compares correction scenarios and purchase sizes. Its original contribution is spatial prioritisation of measurement checks. Auditors should begin where error and turnover multiply each other.\n\nA scale reading looks objective because it appears as digits. Digits can nevertheless inherit a shifted starting point. They can also include packaging that nobody eats. The buyer sees a number and a price together. Challenging that pair requires confidence and vocabulary. Many buyers will simply pay and leave. Their silence should not be read as satisfaction. It may reflect hurry, embarrassment or unequal power. A public audit gives the question a legitimate form. It asks the instrument to answer before people argue.\n\nThe Friday timing also matters for household budgets. Wages, pensions and informal income may arrive unevenly. A market near home saves bus fare and time. Small purchases spread food spending across the week. Those purchases are exactly where fixed error bites hardest. A household buying 250 grams cannot dilute thirty-two grams. A restaurant buying twenty kilograms can absorb it easily. The same instrument therefore creates unequal proportional burdens. Geography, income and measurement meet at the stall counter. This article keeps that distributional point in view.\n\nThere is also a vendor side to inaccurate weighing. A scale reading low quietly transfers income away. Repeated losses can erase a thin daily margin. Vendors may respond by raising prices for everyone. Honest competitors then face pressure from distorted prices. Accurate instruments support fair competition inside the market. They also make price comparisons between stalls meaningful. A cheaper kilogram is not cheaper if mass is missing. A dearer kilogram may be honest and complete. Measurement quality underpins the market's price geography."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Territoriality means controlling access, behaviour or resources through area. Sack treated it as a geographical strategy, not an instinct [5]. A Friday market creates territory for only several hours. Barriers, stall lines and customary pitches organise that claim. The territory dissolves when vendors pack their crates. Its temporary character does not make it weak. Regulars know where each seller usually stands. Newcomers learn the order through gestures and negotiation. Measurement routines belong to this ordered territory. They signal who is careful, hurried or trusted.\n\nMascarenhas and Dolzani describe the street market as popular territoriality [1]. They connect the fair with culture in the contemporary metropolis [1]. That reading warns against reducing the market to prices. Food carries memory, regional identity and social recognition. Still, cultural value does not cancel arithmetic. A buyer paying for bag mass receives less food. The loss is small in one transaction. Repetition across thousands of sales changes its scale. Cultural interpretation and metrological audit should complement each other. One explains why the market matters. The other checks whether exchange remains fair.\n\nSato shows that market work mixes labour, family and friendship [2]. Tacit routines sustain cooperation beside competition [2]. Such routines can include placing the bag before zeroing. They can also include rounding in the buyer's favour. Informality therefore does not imply disorder. It implies rules that outsiders may not immediately see. An auditor must learn the routine before correcting it. A vendor might add an extra tomato after weighing. Another might subtract the bag from memory. The audit should record net delivered mass. It should not punish a visible shortcut that is compensated.\n\nGerhard and Penaloza link fair resilience to collective construction [3]. Vendors and buyers jointly represent the fair's value [3]. That collective dimension can support self-regulation. Stallholders may accept a shared test-weight kit. Market associations may schedule checks before opening. Public results can reward careful vendors. The same collectivity can resist external humiliation. Framing matters for compliance and dignity. A routine presented as protection differs from a raid. The first invites correction and learning. The second encourages concealment and conflict.\n\nAccess to urban space remains contested for street vendors [4]. Legal frameworks can remove them from public areas [4]. Measurement policy should not become another exclusion tool. Closing a stall over a small correctable offset may harm livelihoods. Ignoring persistent overcharging harms buyers instead. Proportionality requires graduated responses. First comes detection with a known test weight. Next comes adjustment, tare training or repair. Sanction belongs to refusal, tampering or repeated large error. This sequence protects consumers without criminalising poverty.\n\nOpen-air fairs express economic life through vendor trajectories [6]. Pereira and colleagues interviewed fifty-six vendors in Itajuba [6]. Their work presents markets as channels of socioeconomic integration [6]. A scale audit should therefore record vendor constraints. Old instruments may lack a working tare button. Batteries may weaken during a long morning. Uneven asphalt may tilt the weighing platform. Wind may move light produce and bags. These conditions do not erase buyer loss. They point toward practical remedies and shared equipment.\n\nBarbosa and Santos emphasise sociability beyond economic function [7]. Vendors in Santo Estêvão use articulation strategies to remain [7]. Remaining in place is itself a territorial achievement. A trusted pitch accumulates regular customers over years. That accumulated trust has economic value. Accurate weighing can strengthen it. Public verification may become part of a vendor's reputation. A small sign could show the last test date. The sign must not become a purchasable badge. It should follow an actual check with traceable weights.\n\nCraft fairs show temporal and spatial dimensions of group practice [8]. Territorialisation defines positioning, limits and new connections [8]. The Friday food market has a similar weekly rhythm. Setup, peak flow and closing each create different risks. Zero drift may grow as equipment warms or shifts. Queue pressure peaks before lunch. Closing discounts may compensate some earlier errors. A single morning check cannot capture every phase. Audits should sample peak and quieter periods. They should also revisit stalls after correction.\n\nInformal vendors are integrated into urban food systems [9]. Giroux and colleagues reject one-size-fits-all planning for them [9]. Spatial differences change vendor and consumer needs [9]. Measurement oversight should follow the same principle. Entrance stalls need faster and more frequent checks. Quiet stalls may need equipment support instead. Small-purchase buyers need special protection from fixed errors. A uniform rule can still have unequal effects. The audit framework therefore weights error by sales and purchase size. It treats fairness as distribution, not only average accuracy.\n\nLegal metrology gives this framework a technical backbone. Soratto and colleagues studied control of measuring instruments in Brazil [10]. Their system increased coverage of mandatory periodic verification [10]. Non-automatic weighing instruments were a central concern [10]. Periodic verification remains essential for instruments in trade. Yet a weekly street market moves between locations. The same scale may serve several neighbourhoods. A portable test-weight routine can bridge verification visits. It cannot replace formal metrological control. It can detect obvious offset between official inspections.\n\nTerritory is maintained through repeated practices and recognition. A pitch becomes familiar through weekly return. Customers learn routes, prices and preferred sellers. Vendors learn which corners flood or attract crowds. This practical knowledge is geographical knowledge. It is stored in bodies, routines and relationships. An external audit that ignores it may misread behaviour. For example, a vendor may weigh after adding a handful. The final bag may contain more than the display suggested. Net delivered mass must remain the decisive measure.\n\nInformality should not be confused with absence of regulation. Municipal rules may govern pitch allocation and closing times. Associations may mediate disputes between neighbouring stalls. Customers may punish perceived cheating by changing sellers. Reputation travels quickly along a market street. These informal sanctions can be powerful but uneven. A popular vendor may escape scrutiny longer. A newcomer may face suspicion without evidence. Formal test weights can equalise that scrutiny. They apply the same known mass to everyone.\n\nFood access depends on more than distance to a shop. Price, quality, credit and cultural familiarity also matter. Street markets can combine those advantages in one place. Their weekly rhythm may match household routines. Losing a market can therefore reduce real access. Policy should improve markets rather than merely restrict them. Measurement support fits that improvement agenda. It protects the transaction without removing the territory. It also gives municipalities a constructive role. Providing test kits differs from only issuing fines.\n\nMetrology adds concepts that everyday language often blends. Accuracy concerns closeness to the true mass. Repeatability concerns agreement between repeated readings. Resolution concerns the smallest displayed increment. A scale can display five gram steps and still drift. It can repeat the same wrong value very consistently. It can also be accurate on average but unstable. Each failure needs a different response. Auditors should name the pattern they observe. Vague claims of a bad scale help nobody."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with declared composite data. Every stall, zone, sale and error value is invented. The purpose is to expose mechanisms and compare remedies. No estimate describes a real Brazilian market. Readers can replace each assumption with field measurements. The equations remain usable after that substitution. This transparency is central to the study design. Composite data must never masquerade as observation. Tables therefore label assumptions and calculated results separately. The article tests reasoning, not a named place.\n\nThe composite market occupies one closed residential street. It contains twenty-four stalls selling weighed produce. Eight stalls stand near the two entrances. Eight occupy the middle section. Eight stand near the far end. Entrance stalls complete 240 sales each Friday. Middle stalls complete 180 sales. Far stalls complete 120 sales. Total transactions equal 4,320 per market day. These volumes represent queue pressure and customer flow. They are assumptions for arithmetic, not counted observations.\n\nMean error differs by zone in the model. Entrance stalls average twenty grams per sale. Middle stalls average twelve grams. Far stalls average eight grams. Each mean combines zero offset and untared bag mass. Entrance error contains fourteen grams of offset. It also contains six grams of bag tare. Middle error contains eight plus four grams. Far error contains five plus three grams. Positive error means the buyer pays for excess mass. Negative errors are examined separately in sensitivity discussion.\n\nThe reference price is twelve reais per kilogram. This round value simplifies checking by hand. It does not represent a specific product or city. Excess mass is multiplied by that price. Weekly results are multiplied by fifty-two Fridays. Annual figures assume the same error every week. That persistence is deliberately stark. It shows why small errors deserve correction. Real audits should measure variation across weeks and seasons. They should also separate products with different prices.\n\nThe proposed field protocol begins with an empty pan. The auditor records the zero reading three times. A 500 gram test weight is placed centrally. A 1,000 gram weight follows. A 2,000 gram weight completes the sequence. Each load is removed before the next placement. The auditor records displayed mass and visible bag use. A normal bag is then weighed alone. Finally, the vendor demonstrates the usual tare routine. The whole sequence should take about three minutes.\n\nThree patterns guide interpretation of test readings. Constant excess at every load indicates zero offset. Excess growing with load indicates gain error. Irregular readings indicate instability or placement problems. A bag weighed with food indicates missing tare. Compensation after weighing must also be recorded. Extra produce may offset a positive scale error. Rounding down may offset part of the excess. The audit therefore estimates net buyer loss. Instrument error alone does not prove unfair exchange.\n\nThe analysis uses four comparisons. First, it weights zone error by transaction volume. Second, it separates zero correction from tare correction. Third, it varies purchase size under a fixed error. Fourth, it tests price and residual drift sensitivity. Criteria for priority combine excess mass and correction cost. Entrance stalls rank first when both measures coincide. The protocol also records time added per transaction. Fairness gains should not create impossible queues. Practicality is part of the evaluation criteria.\n\nSelection of references followed the market's two dimensions. Geography sources explain territory, informality and urban access. Food-system sources explain vendor integration and waste. Metrology sources explain verification of weighing instruments. Each reference is cited where its claim is used. No source is treated as evidence for composite numbers. Those numbers come only from stated assumptions. This separation protects the audit from false authority. Literature frames interpretation, while arithmetic carries the model. Field replication would require consent and local permissions.\n\nThe composite zones are deliberately simple. Real streets have side entrances and uneven stall sizes. Some vendors sell by unit rather than weight. Others combine weighed and counted products. The model isolates weighed sales to clarify arithmetic. A field audit would classify transactions before sampling. It would exclude bunches sold at a fixed price. It would include produce weighed in bags or baskets. That classification prevents denominator errors. Excess per weighed sale is the relevant unit.\n\nBag mass deserves direct measurement in the protocol. Thin bags may weigh only a few grams. Thick reusable bags may weigh much more. Wet bags can gain mass during the morning. Baskets and crates create larger tare values. Vendors may use the same container repeatedly. A preset tare can then save time. The preset must match the actual container. Auditors should weigh several empty bags. They should record variation, not only the mean.\n\nThe audit flag used here is illustrative. A mean absolute error above ten grams triggers attention. That threshold equals two five-gram display steps. It is not presented as a legal limit. Formal verification follows applicable metrological rules [10]. The teaching threshold simply prioritises correction. Smaller errors still matter at high volume. Larger errors at quiet stalls still matter locally. Priority scores should combine magnitude, volume and vulnerability. No single threshold can capture every harm.\n\nData recording should be simple enough for market conditions. One page per stall can hold the readings. Columns can separate zero, loads, bag and compensation. Photographs should avoid faces and licence plates. Stall codes can replace vendor names in reports. Zone and time provide the geographical variables. Weather and surface condition provide context. A second visit can test whether correction persisted. Public summaries should show distributions by zone. Individual humiliation is not a research output."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is concentration, not uniform error. Entrance stalls generate 1,920 weekly transactions. Their twenty gram mean creates 38.40 kilograms of excess. Middle stalls generate 1,440 transactions. Their twelve gram mean creates 17.28 kilograms. Far stalls generate 960 transactions. Their eight gram mean creates 7.68 kilograms. Total excess reaches 63.36 kilograms each Friday. Entrance stalls supply 60.6 percent of that mass. They represent only 33.3 percent of stalls.\n\nSales weighting changes the meaning of average error. The simple stall average is 13.33 grams. The sales-weighted average is 14.67 grams. Busier stalls also carry larger assumed errors. Their customers therefore meet error more often. An audit reporting only stall averages understates exposure. It should report transactions and excess mass together. This distinction matters for inspection priorities. Checking eight entrance stalls addresses most modelled loss. Checking eight far stalls addresses only 12.1 percent. Equal inspection effort does not yield equal protection.\n\nAt twelve reais per kilogram, weekly excess equals 760.32 reais. Entrance stalls account for 460.80 reais. Middle stalls account for 207.36 reais. Far stalls account for 92.16 reais. The sum returns exactly to 760.32 reais. Across fifty-two Fridays, excess reaches 39,536.64 reais. That annual figure assumes unchanged behaviour and prices. It is a warning about persistence, not a forecast. Correction after one audit would break the sequence. The value of early detection is therefore substantial.\n\nZero offset contributes more than bag tare. Sales-weighted offset creates 43.20 kilograms weekly. Untared bags create 20.16 kilograms. Together they produce the 63.36 kilogram total. Offset represents 68.2 percent of excess mass. Tare represents 31.8 percent. A campaign focused only on plastic bags would miss most loss. A campaign focused only on zeroing would also remain incomplete. Both routines belong in vendor training. Their relative importance may differ in real markets.\n\nCorrection scenarios make the policy choice concrete. Tare correction alone leaves 43.20 kilograms. Weekly excess falls to 518.40 reais. Zero correction alone leaves 20.16 kilograms. Weekly excess falls to 241.92 reais. Correcting both removes the modelled excess entirely. A residual two gram drift would leave 8.64 kilograms. That residual equals 103.68 reais weekly. Perfect zero is therefore not the only useful target. Reducing systematic error already protects many buyers.\n\nFixed error has a regressive effect on purchase size. Consider twenty grams of offset plus a twelve gram bag. The combined excess is thirty-two grams. On 250 grams, it equals 12.8 percent. On 500 grams, it equals 6.4 percent. On one kilogram, it equals 3.2 percent. On two kilograms, it equals 1.6 percent. Small buyers pay the highest proportional penalty. They may buy little because money is limited. Measurement fairness is thus also distributional fairness.\n\nThis regressivity complicates simple tolerance rules. A thirty-two gram error may look tiny on a scale. It is not tiny beside a small bag of tomatoes. Conversely, the same error matters less in bulk purchases. Audit thresholds should consider typical transaction size. Stalls selling small quantities need tighter practical control. Their buyers may also have less ability to dispute. A visible test weight gives them a shared reference. It shifts argument from status to evidence.\n\nTest weights distinguish offset from gain error. One invented stall reads twenty grams when empty. It reads 520 grams under a 500 gram weight. It reads 1,020 grams under one kilogram. It reads 2,020 grams under two kilograms. Excess remains constant across loads. That pattern points to zero offset. Resetting zero should remove most of it. The auditor should retest after adjustment. A single reading would not reveal the pattern.\n\nAnother invented stall reads zero when empty. It reads 505 grams under 500 grams. It reads 1,010 grams under one kilogram. Under two kilograms, the display again reaches 2,020 grams. Excess grows in proportion to load. That pattern suggests one percent gain error. Zero resetting will not repair it. The instrument needs adjustment or technical service. Treating both stalls alike would waste effort. Diagnosis must precede remedy and sanction.\n\nRepeatability adds a third diagnostic pattern. Three placements of one kilogram might read differently. Readings of 1,015, 1,020 and 1,025 grams average 1,020. Their range is ten grams. The mean suggests twenty grams of offset. The spread suggests instability around that offset. Uneven ground, wind or pan contact may contribute. The auditor should level the scale and repeat. A stable mean after levelling supports correction. Persistent spread requires maintenance or replacement.\n\nQueue time is the main practical objection. Entrance stalls average forty sales per hour. That allows ninety seconds per transaction. Adding five seconds for tare consumes twenty minutes daily. Middle stalls would add fifteen minutes. Far stalls would add ten minutes. These totals assume every sale needs the extra step. A tare button pressed during bag placement may add less. Pre-weighed standard bags could reduce delay further. The remedy should be designed with vendors, not imposed blindly.\n\nInformal food vendors support access and urban sustainability [11]. Kushitor and colleagues found buffering during lockdown disruption [11]. That social role strengthens the case for support. Shared test kits cost less than repeated fines. Market associations can store weights near entrances. Vendors can check scales before peak flow. A two-person team could audit twenty-four stalls quickly. At three minutes each, total work is seventy-two minutes. Two auditors could finish in about thirty-six minutes. Setup time offers a natural checking window.\n\nFood waste research adds another reason for accurate mass. Brancoli and colleagues analysed street market waste in Brazil [12]. They sorted 4.1 tonnes into twenty-seven fractions [12]. Average generation reached 23.7 kilograms per stall [12]. Those findings concern waste, not sales accuracy. Still, both questions depend on credible weighing. Excess charged mass is not physical waste. It is food value transferred without delivery. Accurate scales help vendors manage stock and losses. They also help buyers plan household food budgets.\n\nSensitivity analysis shows which assumptions drive money results. At eight reais per kilogram, weekly excess is 506.88 reais. At sixteen reais, it reaches 1,013.76 reais. The physical excess remains 63.36 kilograms. Price changes alter harm without changing instrument error. Higher-value produce therefore deserves closer attention. Sales volume has a similar multiplying effect. Halving transactions would halve excess mass. Doubling error would double it. Auditors should record price, volume and error together.\n\nNegative error must not be hidden by averaging. A scale reading ten grams low benefits buyers. It harms the vendor on every sale. Another stall reading thirty grams high harms buyers. Their average is ten grams high. That average conceals two different injustices. Audit reports should show distribution and sign. They should count stalls above and below tolerance. Compensation practices should enter the net calculation. Fairness protects vendors as well as consumers.\n\nThe model has clear limits. It assumes stable mean error within each zone. It assumes one price for all produce. It assumes no compensation through extra items. It assumes sales volumes remain fixed after correction. It also treats every Friday as identical. Real markets vary by weather, payday and season. Product density and bag type also vary. These limits do not invalidate the mechanism. They define what fieldwork must measure next.\n\nA field version would sample stalls by zone and time. Auditors would record zero, test loads and bag mass. They would observe whether tare is actually used. They would note compensation and rounding practices. Transaction counts would replace assumed sales volumes. Product prices would replace the single reference price. Repeat visits would estimate drift between Fridays. Results would be reported without naming individual vendors. Correction would be checked before any sanction. That design respects both evidence and livelihood.\n\nEntrance concentration also affects audit sequencing. Beginning at the far end may feel administratively tidy. It would delay correction where most excess occurs. Beginning at entrances protects more transactions sooner. It also makes the procedure visible to arriving buyers. Visibility can build confidence in the whole market. Vendors deeper inside may prepare before auditors arrive. That preparation is not necessarily evasion. If scales are corrected, buyers benefit immediately. The goal is accurate exchange, not catching people.\n\nA shared test-weight kit creates a small infrastructure. Weights need protection from drops and corrosion. Their mass should be checked against a reference. A carrying case can keep the set complete. The association can log who borrowed the kit. Training should cover placement and reading stability. Auditors should wait for the display to settle. They should not press on the pan. They should repeat suspicious readings before recording. Careful handling preserves both evidence and trust.\n\nPrice display interacts with weighing accuracy. A sign may promise a round price per kilogram. The scale then converts mass into the amount due. If mass is overstated, the sign becomes misleading. Buyers compare signs while walking between stalls. They rarely compare delivered mass at home. A stall with honest weighing may look expensive. A stall with positive error may look cheap. Over time, error can reward the wrong competitor. Accurate measurement protects market competition as well as buyers.\n\nCompensation practices complicate the moral picture. Some vendors add one extra fruit after weighing. Others round the price down for regulars. These gestures may exceed the scale excess. They may also be selective and unpredictable. New buyers may not receive the same treatment. A fair system should not depend on personal favour. Still, auditors must count net delivered value. Ignoring compensation would overstate buyer loss. Recording it also reveals local norms of generosity.\n\nSeasonality can change every parameter in the model. Rain reduces footfall and wets packaging. Harvest peaks increase volume and lower some prices. Holidays shift shopping toward larger purchases. Heat may affect batteries and vendor fatigue. A single Friday cannot represent the year. Repeated audits should sample contrasting weeks. They should keep the same zone definitions. Changes in excess can then be interpreted carefully. Geography includes temporal rhythm, not only location.\n\nThe annual figure should be read with that caution. Multiplying by fifty-two assumes no correction. It also assumes identical volume and price. Its purpose is to reveal cumulative scale. Even ten unchanged Fridays would create 7,603.20 reais. That amount could matter greatly to local households. Early correction prevents most of the sequence. Audit cost should be compared with avoided loss. A kit and training may pay for themselves quickly. The exact payback requires local prices and wages.\n\nEquity also concerns who performs audit labour. Vendors should not lose peak selling time without reason. Checks before opening reduce that burden. Association representatives can witness the readings. Buyers can observe without crowding the stall. Results can be explained in plain language. Technical terms should be translated into grams and reais. A vendor should receive the readings immediately. Correction and retesting should happen on the spot. This immediacy turns inspection into learning."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the Friday street market scale. Zero offset, bag tare and stall position shaped payment. The method used twenty-four invented stalls in three zones. Test weights separated constant offset from proportional gain error. Results showed 63.36 kilograms of sales-weighted excess weekly. At twelve reais per kilogram, excess equalled 760.32 reais. Entrance stalls produced 60.6 percent of excess mass. They held only one third of all stalls. Measurement fairness therefore has a clear geography.\n\nSmall purchases carried the highest proportional burden. A fixed thirty-two gram error added 12.8 percent. That burden applied to a 250 gram purchase. It fell to 1.6 percent at two kilograms. Zero resetting removed more excess than tare alone. Offset created 43.20 kilograms of weekly excess. Untared bags created another 20.16 kilograms. Correcting both routines removed the modelled loss. Residual drift still deserved monitoring after correction.\n\nAuditors should start where turnover and queues coincide. Entrance stalls offer the largest protection per inspection. A short test-weight routine can protect buyers. It can also protect honest vendors from suspicion. Diagnosis should distinguish offset, gain and instability. Remedies should include adjustment, training and repair. Sanction should follow refusal or repeated large error. Support preserves the market's social and territorial value. Accuracy strengthens trust inside that temporary territory.\n\nThe conclusion is practical rather than accusatory. Composite numbers cannot condemn any real vendor. They show how grams become kilograms through repetition. They also show how position multiplies measurement error. Future field audits should measure distribution, compensation and drift. They should report sales-weighted exposure beside stall averages. They should protect small buyers from fixed errors. A fair Friday market needs both sociability and credible scales. The test weight belongs beside the crate and canvas.\n\nThe framework can travel to other weekly markets. Its numbers must be replaced by local measurements. Its questions remain stable across places. Where does error concentrate inside the territory? Which component creates most excess mass? Who buys in the smallest quantities? What correction costs the least time? Those questions join geography to consumer protection. They also respect vendors as workers with constraints. Fair measurement should strengthen, not weaken, the market.\n\nEntrance stalls should receive the first test-weight checks. Their turnover multiplies zero offset and bag tare. Middle and far stalls still need regular verification. A fair audit distributes attention according to exposure. It does not ignore quieter corners of the street. Small buyers deserve protection in every zone. Their fixed error burden remains proportionally highest. Vendors deserve diagnosis before judgement in every zone. Offset, gain and instability require different remedies.\n\nThe Friday street market is a temporary territory. Its scale is a small instrument with large repetition. Grams become kilograms across thousands of transactions. Kilograms become hundreds of reais each week. Correction becomes valuable because the market returns weekly. A shared kit, plain records and visible retesting can help. Those tools protect buyers without closing honest stalls. They also protect vendors from unfair suspicion. Measurement fairness can strengthen market territoriality rather than weaken it.\n\nFuture audits should replace composite assumptions with field evidence. They should count transactions and measure bag tare directly. They should record compensation, rounding and residual drift. They should compare entrance, middle and far zones. They should report sales-weighted excess beside stall averages. That evidence would refine the present theoretical framework. Until then, the conclusion remains deliberately conditional. Where error and turnover coincide, audit first. Where small purchases dominate, protect buyers first.\n\nThat sequence keeps the Friday street market open, trusted and measurably fair for buyers, vendors and neighbours who return to the same temporary territory each week."
+    }
+  ],
+  "slug": "friday-street-market-scale-zero-tare-test-weight-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite Friday street market: zone error, sales volume and excess mass.",
+      "rows": [
+        [
+          "Zone",
+          "Stalls",
+          "Sales per stall",
+          "Transactions",
+          "Mean error g",
+          "Excess kg",
+          "Excess reais"
+        ],
+        [
+          "Entrance",
+          "8",
+          "240",
+          "1920",
+          "20",
+          "38.40",
+          "460.80"
+        ],
+        [
+          "Middle",
+          "8",
+          "180",
+          "1440",
+          "12",
+          "17.28",
+          "207.36"
+        ],
+        [
+          "Far end",
+          "8",
+          "120",
+          "960",
+          "8",
+          "7.68",
+          "92.16"
+        ],
+        [
+          "Total",
+          "24",
+          "180 average",
+          "4320",
+          "14.67 weighted",
+          "63.36",
+          "760.32"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all stalls, sales, errors and prices are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite correction scenarios for zero offset and bag tare.",
+      "rows": [
+        [
+          "Scenario",
+          "Excess kg per Friday",
+          "Excess reais per Friday",
+          "Reduction percent"
+        ],
+        [
+          "No correction",
+          "63.36",
+          "760.32",
+          "0"
+        ],
+        [
+          "Bag tare only",
+          "43.20",
+          "518.40",
+          "31.8"
+        ],
+        [
+          "Zero reset only",
+          "20.16",
+          "241.92",
+          "68.2"
+        ],
+        [
+          "Zero and tare corrected",
+          "0",
+          "0",
+          "100"
+        ],
+        [
+          "Residual drift 2 g",
+          "8.64",
+          "103.68",
+          "86.4"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article from the stated zone assumptions and twelve reais per kilogram."
+    }
+  ],
+  "title": "The Scale at the Friday Street Market: Zero Offset, Bag Tare and Test-Weight Audits"
+}
