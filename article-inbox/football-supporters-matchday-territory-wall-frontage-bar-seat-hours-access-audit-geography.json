@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this theoretical study is to audit matchday football territory as measurable time and area. Painted walls announce belonging before any crowd arrives. Neighbourhood bars then concentrate supporters for a few intense hours. A closed street segment can turn that gathering into temporary control of public space. The method builds a declared composite neighbourhood beside an invented stadium. Every place, count, price, occupancy rate and walking speed is an explicit assumption. The audit measures painted frontage, bar seat-hours, occupied square metre-hours, clear sidewalk width and resident detour time. Results show painted walls covering 360 of 1,300 metres of block perimeter. Derby bars supply 1,020 seat-hours against 420 on an ordinary Saturday. Occupied public space reaches 9,060 square metre-hours during a five-hour derby window. Clear sidewalk width falls to 0.9 metres, below the declared 1.5 metre audit threshold. A resident detour adds 120 metres and about 600 person-minutes across 360 assumed trips. The conclusion is that fan territory should be reported with duration, area and access costs. Colour alone cannot describe who gains room, who loses passage, or for how long.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the neighbourhood, stadium, bars, walls and residents are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Block perimeter = 2 x (400 + 250) = 1300 metres",
+    "Painted frontage share = 360 / 1300 x 100 = 27.7 percent",
+    "Painted wall area = 360 x 2.2 = 792 square metres",
+    "Derby bar seat-hours = 240 x 0.85 x 5 = 1020 seat-hours",
+    "Ordinary bar seat-hours = 240 x 0.35 x 5 = 420 seat-hours",
+    "Occupied footprint = 252 + 600 + 960 = 1812 square metres",
+    "Occupied public space = 1812 x 5 = 9060 square metre-hours",
+    "Clear sidewalk width = 3.0 - 1.2 - 0.9 = 0.9 metres",
+    "Resident detour time = 360 x 120 / 1.2 / 60 = 600 person-minutes",
+    "Annual occupation = 4 x 9060 + 14 x 852 x 4 = 83952 square metre-hours"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "football supporters",
+    "matchday territory",
+    "painted walls",
+    "neighbourhood bars",
+    "seat-hours",
+    "resident access"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:26:56Z",
+  "references": [
+    {
+      "authors": "Sack, R. D.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/us/universitypress/subjects/geography/historical-geography/human-territoriality-its-theory-and-history",
+      "title": "Human Territoriality: Its Theory and History",
+      "url": "https://www.cambridge.org/us/universitypress/subjects/geography/historical-geography/human-territoriality-its-theory-and-history",
+      "year": 1986
+    },
+    {
+      "authors": "Painter, J.",
+      "database": "wiley",
+      "source": "Antipode",
+      "source_site": "https://doi.org/10.1111/j.1467-8330.2010.00795.x",
+      "title": "Rethinking territory",
+      "url": "https://doi.org/10.1111/j.1467-8330.2010.00795.x",
+      "year": 2010
+    },
+    {
+      "authors": "Giulianotti, R.",
+      "database": "sage",
+      "source": "Journal of Sport and Social Issues",
+      "source_site": "https://doi.org/10.1177/0193723502261003",
+      "title": "Supporters, followers, fans, and flaneurs: A taxonomy of spectator identities in football",
+      "url": "https://doi.org/10.1177/0193723502261003",
+      "year": 2002
+    },
+    {
+      "authors": "Armstrong, G. and Giulianotti, R.",
+      "database": "cambridge core",
+      "source": "Social Anthropology",
+      "source_site": "https://doi.org/10.1017/S0964028202000149",
+      "title": "Avenues of contestation: Football hooligans running and ruling urban spaces",
+      "url": "https://doi.org/10.1017/S0964028202000149",
+      "year": 2002
+    },
+    {
+      "authors": "Bale, J.",
+      "database": "taylor francis",
+      "source": "Soccer and Society",
+      "source_site": "https://doi.org/10.1080/14660970008721251",
+      "title": "The changing face of football: Stadiums and communities",
+      "url": "https://doi.org/10.1080/14660970008721251",
+      "year": 2000
+    },
+    {
+      "authors": "Madgin, R., Bradley, L. and Hastings, A.",
+      "database": "springer",
+      "source": "Journal of Housing and the Built Environment",
+      "source_site": "https://doi.org/10.1007/s10901-016-9495-4",
+      "title": "Connecting physical and social dimensions of place attachment: What can we learn from attachment to urban recreational spaces?",
+      "url": "https://doi.org/10.1007/s10901-016-9495-4",
+      "year": 2016
+    },
+    {
+      "authors": "Medway, D., Warnaby, G., Gillooly, L. and Millington, S.",
+      "database": "taylor francis",
+      "source": "Urban Geography",
+      "source_site": "https://doi.org/10.1080/02723638.2018.1446585",
+      "title": "Scalar tensions in urban toponymic inscription: The corporate (re)naming of football stadia",
+      "url": "https://doi.org/10.1080/02723638.2018.1446585",
+      "year": 2019
+    },
+    {
+      "authors": "Tavares, A. B. C. O., Telles, S. C. C. and Votre, S. J.",
+      "database": "scielo",
+      "source": "Motriz",
+      "source_site": "https://doi.org/10.1590/S1980-6574201800040012",
+      "title": "Maracana stadium: Place of carioca sport",
+      "url": "https://doi.org/10.1590/S1980-6574201800040012",
+      "year": 2018
+    },
+    {
+      "authors": "Costa, P. R. M. and Dozena, A.",
+      "database": "geograficidade",
+      "source": "Geograficidade",
+      "source_site": "https://doi.org/10.22409/geograficidade2014.41.a12889",
+      "title": "Paredes que falam: Simbolismo e transgressao espacial na cidade de Natal-RN",
+      "url": "https://doi.org/10.22409/geograficidade2014.41.a12889",
+      "year": 2014
+    },
+    {
+      "authors": "Motta, L., Rocha, R., Rizia, A. and Amorim, A.",
+      "database": "scielo",
+      "source": "Dilemas: Revista de Estudos de Conflito e Controle Social",
+      "source_site": "https://doi.org/10.4322/dilemas.v15nesp4.46076",
+      "title": "Fora do crime no mundo do crime: Experiencias juvenis em meio a guerra em periferias de Maceio e Belo Horizonte",
+      "url": "https://doi.org/10.4322/dilemas.v15nesp4.46076",
+      "year": 2022
+    },
+    {
+      "authors": "Fujak, H. and Joachim, G.",
+      "database": "taylor francis",
+      "source": "Sport in Society",
+      "source_site": "https://doi.org/10.1080/17430437.2020.1807953",
+      "title": "Examining territorialization in competitive sport markets",
+      "url": "https://doi.org/10.1080/17430437.2020.1807953",
+      "year": 2022
+    },
+    {
+      "authors": "Harvey, D.",
+      "database": "new left review",
+      "source": "New Left Review",
+      "source_site": "https://doi.org/10.64590/fmh",
+      "title": "The right to the city",
+      "url": "https://doi.org/10.64590/fmh",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A painted wall can claim a street before breakfast. Club colours cover brick, render, gates and low boundary walls. A crest tells a passer-by whose neighbourhood this is meant to be. On derby day, bodies arrive to defend that message socially. Bars fill, pavements narrow, songs spill across junctions, and police barriers appear. By midnight, most people have gone home. The paint, however, remains visible on Monday morning. This difference between permanent marks and temporary occupation is the starting point. A geography of fan territory needs both clocks, not only a photograph.\n\nTerritoriality is often treated as a feeling of belonging. Feelings matter, but they leave material traces in urban space. Robert Sack defined territoriality as a strategy for controlling people through area [1]. His account stresses classification, communication and enforcement. A painted crest classifies the wall by allegiance. It communicates that classification to rivals, residents and visitors. Enforcement may be social, commercial or occasionally coercive. Counting only the crest misses the hours when classification becomes occupation. Counting only the crowd misses the sign that survives the crowd.\n\nLater geographical work warns against treating territory as a fixed container [2]. Territory is made through practices, relations and repeated performances. A supporters' corner is therefore not simply a polygon on a map. It expands before kick-off and contracts after the final whistle. It may be strong at one bar and weak two streets away. It can include residents who support the club and exclude neighbours who do not. The same pavement can be a route to school at noon and a gathering floor at four. Time is not decoration added to territory. Time is part of its boundary.\n\nFootball identities also differ in intensity and spatial habit [3]. Giulianotti distinguishes supporters, followers, fans and flaneurs. The traditional supporter has a thick, local and emotional attachment. Such a supporter returns to familiar bars, corners and walking routes. A consumer-oriented visitor may enjoy the spectacle without defending the corner. An audit that counts every person in colours as an equal territorial actor would blur this difference. Seat-hours in neighbourhood bars are useful because they capture duration. They distinguish passing through from staying, gathering and being recognised.\n\nResearch on supporter formations shows that urban space around matches is actively contested [4]. Avenues, pubs, stations and stadium approaches become resources in that contest. Control need not involve violence, and this article does not romanticise confrontation. Ordinary mechanisms include table placement, queue formation, chanting, banners and informal expectations about clothing. A rival shirt may attract stares long before any formal rule excludes it. A resident pushing a pram may choose another street without being told to leave. Such quiet avoidance is still a spatial effect. It deserves measurement rather than anecdote alone.\n\nStadiums bring benefits and disbenefits to surrounding communities at the same time [5]. Bale described spill-over effects such as congestion, crowding and disorder near grounds. Bars may gain a profitable afternoon while residents lose quiet and passage. A club may gain atmosphere while a bus passenger loses a stop. These gains and losses fall on different people. Adding them into one vague claim about vibrancy hides distribution. The audit proposed here separates beneficiaries, cost bearers and duration. It asks how much space is claimed, how long the claim lasts, and whose ordinary route becomes longer.\n\nThe study uses a declared composite neighbourhood, not a real district. Its numbers are invented teaching assumptions with visible arithmetic. This design allows every ratio to be checked by hand. It also prevents a familiar club or city from smuggling in unexamined reputation. Three questions organise the analysis. First, how large is the permanent painted claim relative to the block? Second, how much temporary occupation do bars and a street closure produce? Third, what simple design changes restore resident passage without abolishing gathering? The answer is a reporting format, not a ban on celebration.\n\nA derby also changes the meaning of ordinary street furniture. A kerb becomes a seat, a shutter becomes a backdrop, and a bus stop becomes a meeting landmark. Shopkeepers may move crates to protect windows or to invite customers. Residents may time shopping trips to avoid the loudest hour. These small adjustments rarely appear in stadium impact reports. Yet they show territory being negotiated through daily routines. The composite audit captures the largest adjustments in area and time. It leaves smaller adaptations for interviews and observation in a field version.\n\nThe contribution of this article is a new framework for reporting that claim. It joins painted frontage, seat-hours, square metre-hours, clear width and detour time in one audit card. The framework is deliberately modest and checkable. It does not rank clubs, neighbourhoods or supporter cultures. It gives each side the same units before argument begins."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sack's framework remains useful because it separates three linked operations [1]. Classification assigns people or places to categories. Communication makes the assignment legible through signs and boundaries. Enforcement gives the boundary consequences. Painted walls perform the first two operations very efficiently. A crest, nickname or colour band can be read from a moving bus. Bars perform classification through clientele, decoration, television choice and memory. Enforcement ranges from a landlord refusing rival colours to friends saving seats for regulars. None of these mechanisms requires a fence.\n\nPainter's rethinking of territory adds a necessary caution [2]. Boundaries are effects of practice rather than natural lines waiting to be discovered. A supporters' territory may follow a wall on one side and dissolve at a bakery on the other. Its edge may move when a police cordon shifts by fifty metres. It may also move when rain drives the crowd under awnings. A fixed catchment radius around a stadium would miss these changes. The audit therefore records frontage, occupied area and hours separately. Each measure has a different geometry and a different social meaning.\n\nSpectator identity explains why some places become charged with loyalty [3]. For the traditional supporter, the club represents community as much as entertainment. Returning to the same bar is a ritual of recognition. The bar owner knows names, songs, anniversaries and old defeats. Photographs and scarves turn a commercial room into a memory archive. A seat occupied for five hours carries more territorial weight than a brief purchase. This is why seat-hours are preferable to a single headcount. They approximate repeated presence, although they cannot measure emotion directly.\n\nArmstrong and Giulianotti place gatherings within wider contests over urban space [4]. Their work directs attention to routes, meeting points and police strategies. A crowd does not appear at the turnstile by magic. It assembles through stations, bars, corners and side streets. Each node can become a small centre of control. The spaces between nodes also matter because movement itself displays numbers and confidence. In the composite audit, the closed street is the clearest node. The bar frontages are smaller nodes with longer commercial opening hours. Painted walls connect those nodes visually even when nobody is standing there.\n\nBale's account of stadiums and communities introduces the resident who is not a supporter [5]. Proximity to a ground can mean pride, income and identity. It can also mean blocked driveways, litter, noise and fear of confrontation. The balance changes by street, tenure, age, disability and match schedule. A landlord above a bar experiences derby day differently from a nurse returning from a night shift. A child walking to a friend's house experiences it differently again. Territorial audits should therefore avoid a single neighbourhood voice. They should state whose access is being measured and during which hours.\n\nPlace attachment research shows that sporting spaces can bind people to neighbourhoods [6]. Madgin, Bradley and Hastings studied recreational spaces in Parkhead, Glasgow. Their work links physical settings with social memory and everyday routines. A bar corner may hold attachment even when its architecture is ordinary. Removing every sign of that attachment in the name of neutrality could damage local belonging. Yet attachment held by one group does not cancel access needs held by another. The policy problem is coexistence under peak load. Measurement helps identify the peak instead of arguing from identity alone.\n\nNames and inscriptions provide another layer of territorial meaning [7]. Medway and colleagues examined corporate renaming of football stadia in Greater Manchester. Supporters resisted names that weakened locally rooted identity. Painted walls work at a smaller scale but with a similar logic. A nickname written by residents can outlast an official sponsor board. It asserts that the neighbourhood, not only the club company, owns the story. At the same time, an inscription can warn outsiders away. The audit treats paint as communication, not as proof of legal ownership.\n\nBrazilian stadium research also treats the ground as a place of memory and ritual [8]. Tavares, Telles and Votre studied representations of the Maracana among supporters. Their account connects architecture, emotion and collective celebration. A neighbourhood bar can borrow some of that stadium aura on matchday. Television, colours and songs turn it into a satellite of the ground. People without tickets may still participate in the event geography. This satellite role explains why occupation extends beyond the stadium fence. It also explains why a ticket count alone underestimates the territorial footprint.\n\nWall writing in Brazilian cities has been read as spatial symbolism and transgression [9]. Costa and Dozena examined graffiti, tagging and symbolic territories in Natal. They showed how crews mark areas and communicate presence through surfaces. Football painting shares this surface logic, although its symbols are usually club based. A wall can announce arrival, commemorate victory or challenge a rival area. Overpainting becomes a reply in a slow visual conversation. Measuring frontage captures the extent of that conversation. It does not decide whether each painting was authorised, artistic or welcome.\n\nOrganised supporter groups can also be entangled with wider territorial conflicts [10]. Motta and colleagues describe youth lives crossed by criminal governance in Brazilian peripheries. Their study records supporter graffiti being crossed out and overwritten by faction signs. That evidence warns against a purely festive reading of painted walls. In some places, a crest may be read through dangers that the painter did not intend. Context therefore matters before any authority removes or protects a mark. The composite model isolates access and occupation. It does not claim that every painted wall carries the same risk.\n\nTerritorial boundaries can shape football preference even at metropolitan scale [11]. Fujak and Joachim found localised patterns of interest across Australian territories. Their results show that citywide identity is internally uneven. A club may dominate one district and remain weak in another. Bars and walls are micro-geographies within that larger pattern. They reveal where preference becomes public and repeatable. A city marketing claim about one united fan base may hide these seams. The seam is precisely where derby territory becomes visible.\n\nThe right to the city adds a normative test to these descriptions [12]. Harvey presents that right as collective power to reshape urbanisation. Supporters exercising collective presence are part of city life. Residents demanding safe passage are also exercising a claim to the city. Neither claim automatically defeats the other. A fair arrangement protects gathering while keeping an accessible route open. It also gives affected residents a voice before barriers and licences are set. The audit numbers are tools for that negotiation, not substitutes for it."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented inputs. No real neighbourhood, club, bar or resident was observed. The composite block measures 400 metres by 250 metres. Its area is therefore 100,000 square metres, or ten hectares. The perimeter is 1,300 metres. Six bars stand along one main street. Each bar has forty seats and twenty metres of frontage. The block contains an assumed 720 residents. These values were chosen for transparent arithmetic, not copied from a survey.\n\nPainted territory is measured as frontage and surface area. Eighteen invented wall segments carry club colours or crests. Their combined length is 360 metres. Average painted height is assumed to be 2.2 metres. Painted surface area is therefore 792 square metres. The frontage share uses total block perimeter as its denominator. This denominator is conservative because not every metre of perimeter is a paintable wall. A field audit should also record blank walls, authorised murals and rival marks. The composite keeps one allegiance to isolate the calculation.\n\nBar occupation is measured in seat-hours. Six bars with forty seats provide 240 seats in total. The derby window lasts five hours. Average derby occupancy is assumed to be eighty-five percent. That produces 1,020 seat-hours. An ordinary Saturday uses the same five-hour window for comparison. Average ordinary occupancy is assumed to be thirty-five percent. That produces 420 seat-hours. The comparison isolates matchday intensity without changing opening hours or seat supply.\n\nPublic-space occupation is measured in square metre-hours. Bar tables and standing supporters occupy a strip outside each bar. Each strip is twenty metres long and 2.1 metres deep. Six strips therefore cover 252 square metres. A corner gathering covers an assumed 600 square metres. A closed street segment measures 120 metres by eight metres. That closure covers 960 square metres. Together, the three components cover 1,812 square metres. Multiplied by five hours, they produce 9,060 square metre-hours.\n\nSidewalk access is measured by clear width. The main sidewalk is assumed to be 3.0 metres wide. Bar tables occupy 1.2 metres of that width. Standing supporters occupy another 0.9 metres. The remaining clear width is 0.9 metres. The audit threshold is declared in advance as 1.5 metres. This threshold is a teaching rule for the composite, not a legal claim. It represents room for two people, including a wheelchair user and a companion, to pass with less conflict. Local standards should replace it in any real application.\n\nResident detour cost is measured in extra metres and person-minutes. The closed segment is 120 metres long. A parallel street lies sixty metres away. A resident who would walk straight through must detour around the closure. The detour route is 240 metres, so the extra distance is 120 metres. Average walking speed is assumed to be 1.2 metres per second. Each affected trip therefore gains 100 seconds. The model assumes 360 resident trips during the window. Total extra time is 600 person-minutes, or ten person-hours.\n\nThree scenarios test whether the conclusion depends on one fragile assumption. The first pulls bar tables back by 0.6 metres. The second shortens the street closure from 120 to sixty metres. The third combines both changes. Each scenario keeps the painted walls unchanged. This separation matters because paint, seating and closure are governed by different actors. A council can move barriers more easily than it can erase memory from a wall. A bar can rearrange tables more easily than a supporter group can abandon its corner.\n\nAnnualisation uses an invented calendar of eighteen home matches. Four are derbies with the full closure. Fourteen are ordinary home matches without a street closure. For ordinary home matches, occupied public area is 852 square metres. That figure combines bar strips and the corner gathering. The ordinary home window lasts four hours. Annual totals therefore combine four derby events and fourteen smaller events. The calendar is illustrative, not a league fixture list. Its purpose is to show how a short peak becomes a recurring annual burden.\n\nThe audit follows Sack by separating classification, communication and enforcement [1]. It follows Painter by refusing a single fixed boundary [2]. It follows Harvey by asking who can still use the city during the peak [12]. Several limits are explicit. Seat-hours do not measure singing, fear, friendship or spending quality. Square metre-hours treat a quiet closure and a dense crowd as equal if area and time match. Painted frontage does not record consent from wall owners. These limits argue for pairing counts with interviews in real research. They do not make the counts useless.\n\nSensitivity checks use simple one-at-a-time changes. If derby bar occupancy falls from eighty-five to seventy percent, seat-hours fall to 840. The derby total would still double the ordinary Saturday total. If painted frontage were only 180 metres, its perimeter share would fall to 13.8 percent. The access problem would remain unchanged because paint does not block the pavement. If resident trips doubled to 720, detour time would double to twenty person-hours. These checks show which conclusions are robust and which depend on local counts. Access failure depends mainly on table depth and standing crowd depth.\n\nField application would require a short observation protocol. Two observers would measure clear width every thirty minutes at fixed points. They would count occupied seats without recording faces or names. They would photograph walls only where permission and safety allowed. They would log barrier positions, bus diversions and reopening times. Residents would be asked about routes avoided, not only about noise. Supporters would be asked which places matter and why. That pairing respects both the arithmetic audit and the lived meanings behind it [6][12].\n\nThe procedure follows five steps with explicit criteria. First, selection of the composite block fixes area, perimeter and resident count. Second, data inputs for walls, seats and closures are declared as assumptions. Third, each source measure is calculated separately before any comparison. Fourth, inclusion and exclusion rules state which costs enter each total. Fifth, the analysis compares derby, ordinary and remedy scenarios under the same window."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Painted walls claim more than one quarter of the composite perimeter. The calculation is 360 divided by 1,300 metres. The result is 27.7 percent. This is a substantial visual presence for one allegiance. A resident walking around the block encounters colour on roughly every fourth metre. The painted surface covers 792 square metres at the assumed height. That area is larger than many small urban squares. Yet it occupies vertical surface rather than ground space. Its main cost is symbolic and visual, not a direct loss of passage.\n\nDuration separates paint from crowd occupation. Paint remains visible for 365 days in the composite year. Derby gathering with full closure occurs four times for five hours. That is twenty hours of peak occupation. The wall therefore communicates for about 438 times as many hours as the derby peak lasts. This ratio explains why residents may feel surrounded even on quiet days. It also explains why supporters value walls as proof of continuity. A policy focused only on matchday policing leaves the permanent message untouched. A policy focused only on paint leaves the peak access problem untouched.\n\nBar seat-hours rise sharply on derby day. The derby total is 1,020 seat-hours. The ordinary Saturday total is 420 seat-hours. The difference is 600 seat-hours. Derby occupation is about 2.43 times the ordinary level. This increase occurs without adding a single seat. It comes entirely from fuller rooms sustained for longer. The result supports Giulianotti's emphasis on thick supporter attachment [3]. Regulars do not merely pass the bar; they inhabit it. Their presence turns a business into a territorial institution.\n\nA simple spending illustration shows why bars defend the arrangement. Assume average spending of eighteen reais per occupied seat-hour. Derby seat-hours then correspond to 18,360 reais of gross spending. Ordinary Saturday seat-hours correspond to 7,560 reais. The difference is 10,800 reais for one five-hour window. These are invented values, not observed prices or profits. Rent, wages, stock and taxes are excluded. Even so, the illustration clarifies incentives. A bar owner may experience supporter territory as survival, while a resident experiences it as noise.\n\nPublic-space occupation is dominated by the street closure. The closure contributes 960 of 1,812 occupied square metres. That is 53.0 percent of the occupied footprint. The corner gathering contributes 600 square metres, or 33.1 percent. Bar strips contribute 252 square metres, or 13.9 percent. Over five hours, the closure alone produces 4,800 square metre-hours. Bar strips produce 1,260 square metre-hours. The corner produces 3,000 square metre-hours. Barrier placement is therefore the largest single lever in the model.\n\nThe occupied footprint is small beside the whole ten-hectare block. It covers 1.812 percent of total block area. That percentage can mislead if quoted alone. Occupation is concentrated on the main street and one corner. Those are precisely the spaces residents need for movement and access. Averages across the block dilute the peak where conflict occurs. This is a common territorial measurement error. The relevant denominator is usable public route space during the window. By that measure, the closure removes an entire street segment from ordinary circulation.\n\nClear sidewalk width falls below the declared threshold. Tables and standing supporters leave 0.9 metres clear. The shortfall against 1.5 metres is 0.6 metres. That is a forty percent deficit relative to the threshold. Two adults may still squeeze past each other. A wheelchair user, a person with a guide dog, or a parent with a double pram faces a harder negotiation. The issue is not absolute impossibility. The issue is unequal ease of passage. Territory often works through such unequal ease rather than formal prohibition.\n\nResident detour time looks modest for one trip and larger in aggregate. Each affected trip gains 120 metres. At the assumed speed, that is 100 seconds. Across 360 trips, the total is 600 person-minutes. Ten person-hours disappear into one derby afternoon. A slower walker at 0.8 metres per second gains 150 seconds per trip. If all 360 trips were made at that speed, the total would be fifteen person-hours. The model therefore understates cost for people with limited mobility. It also excludes missed buses, delayed deliveries and anxiety about confrontation.\n\nNoise could be added, but the composite keeps it as a warning example. Suppose facade sound rises from 62 to 78 decibels. The sixteen-decibel increase implies about forty times the sound intensity. That calculation follows the logarithmic decibel scale. It does not by itself prove harm, illegality or sleep disturbance. Duration, time of day, building insulation and repetition would matter. Including noise without those details could create false precision. The audit instead recommends measuring it separately in a real study. A single index should not swallow every cost.\n\nPulling tables back is the most direct access remedy. Moving each bar strip back by 0.6 metres restores clear width to 1.5 metres. Occupied bar-strip area falls by seventy-two square metres. Total occupied footprint falls from 1,812 to 1,740 square metres. Square metre-hours fall from 9,060 to 8,700. The reduction is only 4.0 percent. Yet the access gain is decisive because it crosses the declared threshold. This shows why percentage change alone is a poor policy guide. A small area returned at the right place can restore a route.\n\nShortening the closure has a larger area effect. A sixty-metre closure covers 480 square metres instead of 960. Total occupied footprint falls to 1,332 square metres. Square metre-hours fall to 6,660. That is a 26.5 percent reduction from the derby baseline. The resident detour, however, may remain 120 extra metres. The parallel street is still sixty metres away. Area improves while route cost stays similar. Managers must therefore track both measures. A shorter closure helps gathering space but does not automatically shorten the walk around it.\n\nCombining both remedies produces the strongest improvement. Tables pulled back save seventy-two square metres. The shorter closure saves 480 square metres. Combined occupied footprint becomes 1,260 square metres. Over five hours, occupation becomes 6,300 square metre-hours. The reduction from baseline is 2,760 square metre-hours, or 30.5 percent. Clear width reaches the 1.5 metre threshold. Bars keep their seats, and supporters keep a gathering street. The model suggests coexistence is possible without pretending the peak has vanished.\n\nAnnual totals show why repetition matters. Four derbies produce 36,240 square metre-hours. Fourteen ordinary home matches produce 47,712 square metre-hours. The annual total is 83,952 square metre-hours. Ordinary home matches contribute more than derbies because they are more frequent. A resident may therefore experience the season as a rhythm, not a single festival. This rhythm supports Bale's warning about spill-over effects [5]. It also supports place attachment, because repeated rituals deepen memory [6]. The same repetition creates both belonging and burden.\n\nDividing annual occupation by residents gives a scale check. The total is 83,952 square metre-hours for 720 residents. That equals about 116.6 square metre-hours per resident per year. The figure does not mean each resident loses that area personally. It is a normalisation for comparing neighbourhoods of different population. A district with twice the residents and the same footprint would show half the value. A district with the same residents and two closures would show double. Normalisation helps comparison, but it must not replace street-level access measures.\n\nThe painted wall and the bar also interact. Paint directs newcomers toward the correct gathering places. Bars give the painted claim a living population on matchday. Songs from the bar refresh the meaning of the crest outside. Photographs taken against the wall circulate the territory online. Medway and colleagues show how inscriptions carry identity at stadium scale [7]. Here, inscription and occupation reinforce each other at street scale. Removing paint while keeping the crowd would weaken continuity. Removing the crowd while keeping paint would leave a quieter but still claimed street.\n\nBrazilian evidence adds caution about reading every mark as harmless folklore. Costa and Dozena link wall writing to symbolic territory and transgression [9]. Motta and colleagues show supporter signs being overwritten in violent territorial disputes [10]. Those contexts differ from the invented composite. They still remind auditors to ask who painted, who consented and who feels threatened. A mural commissioned by residents is not the same as a warning painted overnight. Frontage alone cannot distinguish celebration from intimidation. Interviews and local history must accompany the tape measure.\n\nThe audit also clarifies what supporters gain. They gain recognition, safety in numbers, memory and a place to gather without a ticket. Tavares and colleagues show how stadium places carry collective emotion [8]. The bar extends that emotion into the neighbourhood. Fujak and Joachim show that football preference itself is territorially patterned [11]. A supporter corner makes that pattern visible at walking scale. Any fair policy should name these gains honestly. Treating supporters only as a nuisance would miss why the territory is defended.\n\nA practical reporting card follows from the calculations. Report painted frontage as metres and as a share of perimeter. Report bar occupation as seat-hours for derby and ordinary days. Report public occupation as square metre-hours, split by closure, corner and frontage. Report minimum clear sidewalk width at the narrowest point. Report resident detour metres and aggregate person-minutes. State every assumption beside the result. This card fits the territoriality framework without reducing belonging to a number [1]. It also respects territory as practice rather than fixed container [2].\n\nThe corner gathering deserves separate attention because it has no till. Bars can point to jobs, taxes and rent when defending their frontage. A corner crowd produces atmosphere and safety in numbers, but no direct revenue. Its 600 square metres may nevertheless be the social heart of the territory. Songs often start where people can see each other in a loose circle. Newcomers learn chants there before entering a bar or stadium. Removing the corner to a distant fan zone could weaken that learning. Keeping it while protecting a clear crossing route is a more precise aim.\n\nTransport stops can turn a local claim into a citywide cost. Suppose one bus stop inside the closure serves forty passengers during the window. If each passenger walks an extra 200 metres to a temporary stop, the added distance totals eight kilometres. At 1.2 metres per second, that is about 111 person-minutes. This transport cost is excluded from the resident detour total. Including it would raise aggregate delay from 600 to about 711 person-minutes. The example shows why barrier plans need transport operators at the table. A street closure is also a network intervention, not only a local party boundary.\n\nGender, age and disability change the experience of the same footprint. A confident young supporter may read a dense bar frontage as welcome. An older resident may read the same crowd as a wall of noise and elbows. A woman returning alone may calculate lighting, sightlines and escape routes. A blind pedestrian may lose the building line used for orientation when tables move outward. These differences cannot be averaged away by total square metre-hours. The audit should therefore report minimum clear width and route continuity. Those measures protect the person for whom passage is hardest, not only the average walker."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Fan territory is neither only paint nor only crowd. In the composite, paint covers 360 metres of perimeter. Bars supply 1,020 derby seat-hours. Public occupation reaches 9,060 square metre-hours in five hours. Clear sidewalk width falls to 0.9 metres. Resident detours add ten person-hours in one afternoon. Each number describes a different dimension of the same claim. Together, they show classification, communication, gathering and enforcement in action [1]. No single photograph could carry all four dimensions.\n\nThe strongest policy lever is not erasing colour. It is managing the peak where bodies, tables and barriers narrow public routes. Pulling tables back by 0.6 metres restores the declared clear width. Shortening the closure cuts occupied area by more than one quarter. Combining both changes reduces square metre-hours by 30.5 percent. Supporters still gather, bars still trade, and residents regain a usable pavement. This is coexistence measured in metres rather than slogans.\n\nResidents and supporters both hold claims to the city [12]. Supporters claim memory, recognition and collective presence. Residents claim passage, rest and access to their own homes. A fair derby plan should protect both claims explicitly. It should publish barrier locations, clear-width rules and reopening times in advance. It should also record complaints and access failures after each match. Without that record, every derby restarts the same argument from memory.\n\nThe composite design is a teaching model, not evidence about a real street. Its value lies in making assumptions visible and arithmetic checkable. A field version would measure walls, seats, widths and routes directly. It would interview supporters, residents, bar workers and disabled pedestrians. It would separate authorised murals from unauthorised warnings. It would also record policing, transport changes and weather. Those additions would test whether the categories survive contact with a real neighbourhood.\n\nGeography teaching can use the model to connect territory with everyday space. Students can pace a school corridor and calculate clear width under different uses. They can map signs that classify a place without entering it. They can compare a festival afternoon with an ordinary afternoon. The exercise shows that territory is produced by marks, bodies, time and rules. It also shows that a boundary can be social before it is legal. That lesson travels far beyond football.\n\nThe conclusion is therefore a measurement rule. Never report fan territory by colour alone. Report how much frontage is painted, how many seat-hours are occupied, and how much public space is held for how long. Report whose route becomes narrower or longer. Then judge whether the celebration and the neighbourhood can share the street. Bale's stadium community, Sack's territorial strategy and Harvey's city right meet in that judgement [5][1][12]. The wall may keep its colours. The pavement must keep its passage.\n\nThe model also offers a fairer language for negotiation. Supporters can defend seat-hours, memory and painted continuity with evidence. Residents can defend clear width, detour time and reopening discipline with evidence. Bar owners can show how much trade depends on the peak. Councils can compare remedies by area, access and duration instead of by complaint volume alone. That shared language does not end disagreement. It makes disagreement specific enough to solve.\n\nA final caution concerns consent and care for the wall itself. Some paintings are commissioned murals that residents protect with pride. Others are unauthorised marks that owners must pay to remove. The audit card should record that difference beside frontage. It should also record who cleans litter, who repairs planters, and who reopens the street. Territory is maintained by labour after the singing ends. Naming that labour makes the celebration more honest, not less joyful.\n\nThat honesty also protects supporters from blanket blame. When the route stays clear and the street reopens on time, celebration can be defended with a clean record."
+    }
+  ],
+  "slug": "football-supporters-matchday-territory-wall-frontage-bar-seat-hours-access-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite matchday territory audit: painted frontage, bar seat-hours, occupied public space and resident access.",
+      "rows": [
+        [
+          "Measure",
+          "Derby day",
+          "Ordinary Saturday",
+          "Unit or note"
+        ],
+        [
+          "Painted wall frontage",
+          "360",
+          "360",
+          "metres of 1300 metre perimeter"
+        ],
+        [
+          "Painted frontage share",
+          "27.7",
+          "27.7",
+          "percent"
+        ],
+        [
+          "Bar seat-hours",
+          "1020",
+          "420",
+          "240 seats over 5 hours"
+        ],
+        [
+          "Occupied public footprint",
+          "1812",
+          "144",
+          "square metres"
+        ],
+        [
+          "Occupied public space",
+          "9060",
+          "720",
+          "square metre-hours over 5 hours"
+        ],
+        [
+          "Clear sidewalk width",
+          "0.9",
+          "1.8",
+          "metres; audit threshold 1.5"
+        ],
+        [
+          "Resident detour",
+          "120",
+          "0",
+          "extra metres per affected trip"
+        ],
+        [
+          "Aggregate detour time",
+          "600",
+          "0",
+          "person-minutes over 360 trips"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; the neighbourhood, bars, walls, residents and all inputs are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite remedies for the derby peak: table pullback, shorter closure and both changes combined.",
+      "rows": [
+        [
+          "Scenario",
+          "Occupied m2",
+          "Square metre-hours",
+          "Clear width m",
+          "Main implication"
+        ],
+        [
+          "Derby baseline",
+          "1812",
+          "9060",
+          "0.9",
+          "Threshold failed"
+        ],
+        [
+          "Tables pulled back 0.6 m",
+          "1740",
+          "8700",
+          "1.5",
+          "Access restored"
+        ],
+        [
+          "Closure shortened to 60 m",
+          "1332",
+          "6660",
+          "0.9",
+          "Area falls, detour remains"
+        ],
+        [
+          "Both remedies combined",
+          "1260",
+          "6300",
+          "1.5",
+          "30.5 percent less occupation"
+        ],
+        [
+          "Annual season total",
+          "83952 square metre-hours",
+          "4 derbies plus 14 home matches",
+          "not applicable",
+          "Repetition creates the burden"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; all geometry, occupancy and access values are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "Painted Walls, Full Bars, Narrow Pavements: A Matchday Territory Audit"
+}

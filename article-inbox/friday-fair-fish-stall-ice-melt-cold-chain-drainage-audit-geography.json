@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how ice melt, drainage and shade shape the cold chain of a fish stall at a Friday street fair. The method builds a declared composite stall trading for seven hours with eighty kilograms of fish, then compares shaded, sunny and low-ice scenarios using transparent arithmetic for melt rate, ice duration, margin hours, meltwater volume, pooled drainage and cost. The results show that ninety kilograms of ice leave a three-hour margin in shade but run out one hour before closing on a sunny pitch, while sixty kilograms in sun last only four hours. Extra ice protects the fish yet increases pooled meltwater, whereas awning shade with an insulated tray improves thermal margin and drainage together. The conclusion is that pitch allocation is cold-chain allocation, because fair geography assigns sun exposure, meltwater burden and food safety cost before any individual vendor decision is made.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the fish stall, street, fish, ice, prices and drainage are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Shaded melt = 9 x 7 = 63 kg; remaining ice = 90 - 63 = 27 kg; margin = 90 / 9 - 7 = 3 hours",
+    "Sunny demand = 15 x 7 = 105 kg; ice duration = 90 / 15 = 6 hours; uncovered time = 7 - 6 = 1 hour",
+    "Low-ice duration = 60 / 15 = 4 hours; uncovered time = 7 - 4 = 3 hours",
+    "Sunny peak pooling = (15 - 10) x 6 = 30 litres; closing pool = 30 - 10 x 1 = 20 litres",
+    "Awning melt reduction = (15 - 7) / 15 = 0.533, about 53.3 percent; duration = 90 / 7 = about 12.9 hours",
+    "Extra-ice duration = 120 / 15 = 8 hours; meltwater = 15 x 7 = 105 litres; closing pool = 105 - 10 x 7 = 35 litres",
+    "Ice cost share = (90 x 2.50) / (80 x 40) = 225 / 3200 = about 7.0 percent of gross fish value",
+    "Low-ice warming illustration = 1 + 3 x 3 = 10 degrees Celsius; exposure above 4 degrees = 0.5 x 2 x 6 = 6 degree-hours"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Friday street fair",
+    "fish stall ice melt",
+    "cold chain drainage",
+    "temporary territory",
+    "street market shade",
+    "food safety audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:18:20Z",
+  "references": [
+    {
+      "authors": "Vedana, V. M.",
+      "database": "scielo",
+      "source": "Horizontes Antropológicos",
+      "source_site": "https://doi.org/10.1590/S0104-71832013000100003",
+      "title": "Fazer a feira e ser feirante: a construção cotidiana do trabalho em mercados de rua no contexto urbano",
+      "url": "https://doi.org/10.1590/S0104-71832013000100003",
+      "year": 2013
+    },
+    {
+      "authors": "Peimani, N. and Kamalipour, H.",
+      "database": "taylor francis",
+      "source": "Journal of Urbanism: International Research on Placemaking and Urban Sustainability",
+      "source_site": "https://doi.org/10.1080/17549175.2022.2150267",
+      "title": "Mapping the Spatiality of Informal Street Vending",
+      "url": "https://doi.org/10.1080/17549175.2022.2150267",
+      "year": 2022
+    },
+    {
+      "authors": "Lira Neto, J. C. G., Gaspar, M. W. G., Gasque, K. C. S. and Araújo, M. F. M.",
+      "database": "scielo",
+      "source": "Saúde em Debate",
+      "source_site": "https://doi.org/10.1590/2358-28982024E18573P",
+      "title": "Reflexos da pandemia de covid-19 na venda de alimentos em feiras livres no Maciço de Baturité-CE",
+      "url": "https://doi.org/10.1590/2358-28982024E18573P",
+      "year": 2024
+    },
+    {
+      "authors": "Huss, H. H.",
+      "database": "fao",
+      "source": "FAO Fisheries Technical Paper No. 348",
+      "source_site": "https://www.fao.org/4/V7180E/V7180E10.htm",
+      "title": "Quality and quality changes in fresh fish",
+      "url": "https://www.fao.org/4/V7180E/V7180E10.htm",
+      "year": 1995
+    },
+    {
+      "authors": "Menezes, D. L. A., Rezende-de-Souza, J. H., Moura, G. F., Almeida Filho, E. S., Hoshiba, M. A. and Savay-da-Silva, L. K.",
+      "database": "crossref",
+      "source": "Segurança Alimentar e Nutricional",
+      "source_site": "https://doi.org/10.20396/san.v28i00.8663769",
+      "title": "Quality of fresh native fish in supermarkets in Cuiabá, Mato Grosso, Brazil",
+      "url": "https://doi.org/10.20396/san.v28i00.8663769",
+      "year": 2021
+    },
+    {
+      "authors": "Chen, J., Ye, H., Li, H. and Wang, Y.",
+      "database": "crossref",
+      "source": "Food Science of Animal Products",
+      "source_site": "https://doi.org/10.26599/FSAP.2023.9240057",
+      "title": "Effects of temperature fluctuations on the quality and characteristic volatile compounds of large yellow croaker (Pseudosciaena crocea) during cold chain logistics",
+      "url": "https://doi.org/10.26599/FSAP.2023.9240057",
+      "year": 2024
+    },
+    {
+      "authors": "Prayetno, E., Suhendra, T. and Saputra, J. L.",
+      "database": "crossref",
+      "source": "E3S Web of Conferences",
+      "source_site": "https://doi.org/10.1051/e3sconf/202132401011",
+      "title": "Monitoring System of The Temperature for Mini Fish Storage using Internet of Things",
+      "url": "https://doi.org/10.1051/e3sconf/202132401011",
+      "year": 2021
+    },
+    {
+      "authors": "Koumassa, O. A. B., Ouétchéhou, R., Hounsou, M., Zannou, O. and Dabadé, D. S.",
+      "database": "springer",
+      "source": "Discover Food",
+      "source_site": "https://doi.org/10.1007/s44187-025-00286-w",
+      "title": "Factors influencing street-vended foods quality and safety in developing countries: a review",
+      "url": "https://doi.org/10.1007/s44187-025-00286-w",
+      "year": 2025
+    },
+    {
+      "authors": "Desye, B., Tesfaye, A. H., Daba, C. and Berihun, G.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0287996",
+      "title": "Food safety knowledge, attitude, and practice of street food vendors and associated factors in low-and middle-income countries: A Systematic review and Meta-analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0287996",
+      "year": 2023
+    },
+    {
+      "authors": "Xu, L., Bardhan, R., Mei, H., Gopalakrishnan, S., Zheng, X. and Schroepfer, T.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "https://doi.org/10.1016/j.scitotenv.2024.177864",
+      "title": "Harnessing street shade to mitigate heat stress: An in-situ parallel investigation under extreme heat conditions in tropical Singapore",
+      "url": "https://doi.org/10.1016/j.scitotenv.2024.177864",
+      "year": 2025
+    },
+    {
+      "authors": "Ni, Y., Lin, L., Xia, H. and Wang, X.",
+      "database": "mdpi",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su17031026",
+      "title": "Urban Street Greening and Resident Comfort: An Integrated Approach Based on High-Precision Shadow Distribution and Facade Visual Assessment",
+      "url": "https://doi.org/10.3390/su17031026",
+      "year": 2025
+    },
+    {
+      "authors": "Sepadi, M. M. and Hutton, T.",
+      "database": "pubmed",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph22081239",
+      "title": "Health and Safety Practices as Drivers of Business Performance in Informal Street Food Economies: An Integrative Review of Global and South African Evidence",
+      "url": "https://doi.org/10.3390/ijerph22081239",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Before dawn on Friday, a residential street begins to change its job. Crates arrive, stall frames rise, awnings open and neighbours surrender the kerb for one trading day. By the time shoppers appear, the asphalt has become a market with pitches, aisles, queues and unwritten rules. Brazilian research on street markets shows that this transformation is social as well as commercial, built through repeated gestures, supplier networks and trust with regular customers [1]. The fish stall sits inside that temporary territory, yet its most important boundary is not painted on the road. It is the cold boundary between melting ice and warm morning air.\n\nThat boundary is easy to miss because ice looks like a simple heap. In practice, the heap is a clock. Every kilogram that melts carries heat away from the fish, and every litre of meltwater must go somewhere. When the ice lasts beyond closing time, the stall has a safety margin that nobody needs to discuss. When it runs out at ten in the morning, the remaining hours become a different kind of territory. The pitch is still occupied, the awning still stands and customers still arrive, but the cold chain has quietly left the street.\n\nThe problem examined here is therefore geographical before it is technical. Two fish stalls can sell the same species, charge the same price and open for the same seven hours. One may stand under trees and building shade for most of the morning. The other may sit at a sunny street corner where the awning edge stops short of the display tray. Their ice bills, meltwater puddles and end-of-day risks will not be equal. A pitch map that records only frontage metres cannot see that difference. A fair audit should ask where the sun falls, where the water flows and how long the cold lasts.\n\nInformal street vending research has shown that small spatial details govern whether trade can thrive in public space. Pedestrian flow, the interface between public and private frontage and the mixture of nearby uses all shape where vendors can work [2]. At a Friday fair, shade belongs on that list of governing details. Shade is not decoration for a fish stall. It changes the rate at which a purchased input disappears. It also changes whether meltwater becomes a thin sheet across the aisle or a contained stream in a hose.\n\nFood sales in Brazilian open-air fairs have been described as sustainable social and economic territories that still need attention from managers and health professionals [3]. That attention often focuses on licences, waste collection and the return of the street on Saturday. Those matters remain important, but they do not exhaust the geography of the fair. A stall can be fully licensed and still lose its ice before noon. A street can be swept clean after closing and still have carried fish meltwater past a neighbour's gate all morning. The audit proposed here follows the cold and the water rather than only the licence.\n\nClassic fish quality guidance explains why temperature discipline matters so much. Chilling slows microbial and enzymatic activity, and storage near the temperature of melting ice protects shelf life [4]. The same guidance treats hygiene during handling as part of quality, not as an optional extra. At a street stall, however, the refrigerator is a tray, a heap of crushed ice and a piece of shade cloth. There is no compressor to compensate when the sun moves. The vendor buys time in kilograms and spends it at a rate set partly by pitch location.\n\nThis article asks a precise question with a deliberately modest model. How much ice margin does a declared composite fish stall keep or lose under shaded, sunny and low-ice conditions? The question is not whether one invented stall represents every Brazilian fair. It plainly does not. The question is whether simple, checkable arithmetic can make an invisible territorial inequality visible. If the same ice load lasts ten hours in shade and six hours in sun, pitch allocation is also cold-chain allocation. That claim can be tested, disputed and improved with field measurements.\n\nThe contribution is a new audit framework linking temporary territory, solar exposure, ice melt and drainage in one ledger. It treats kilograms of ice, hours of margin, litres of meltwater and metres of pitch as connected geographical quantities. It also separates three judgements that are often confused. A stall may have enough ice but poor drainage. It may drain well but run out of ice early. It may survive a normal Friday yet fail when melt rates rise by one fifth. Each failure has a different remedy and a different person who should pay for it.\n\nThe argument proceeds from theory to method and then to a worked composite audit. All stall numbers are invented teaching assumptions, declared openly and computed step by step. No real vendor, street, fish lot or customer was measured. The value of the exercise lies in the structure of the ledger. A municipality, vendor association or school class could replace every assumption with timed observations from one real Friday. The equations would remain useful even when every input changed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Territory at a weekly fair is real although it lasts only a few hours. Vendors defend pitches, recognise neighbours, inherit positions and learn which corners carry the best flow of shoppers. Vedana's account of street markets in Brazil and France shows that making the fair also makes the vendor, through skills, sociability and knowledge of food circulation [1]. That insight matters for the fish stall because ice knowledge is part of the trade. An experienced vendor reads the sky, the awning angle and the remaining heap together. The audit translates part of that embodied knowledge into numbers without pretending to replace it.\n\nSpatial studies of informal vending add a second lens. Peimani and Kamalipour mapped how vending relates to pedestrian movement, public and private interfaces and functional mixture in Tehran [2]. Their setting differs from a Brazilian feira livre, but the geographical lesson travels well. A pitch is not an abstract rectangle. Its value depends on what passes beside it, what stands behind it and what flows across it. For fish, sunlight and meltwater are flows as consequential as shoppers. A corner pitch may win customers and lose ice at the same time.\n\nBrazilian fair research also warns against treating the market as disorder to be removed. Studies of food fairs in Ceará describe them as social and economic territories that support quality of life and local income, while still needing sanitation and management attention [3]. That balance shapes the present audit. The aim is not to blame a vendor for standing in the sun. The aim is to show when fair organisation quietly assigns the highest cold-chain cost to the pitch with the least shade. Fairness then becomes a measurable property of the street layout.\n\nFish science supplies the thermal reason for caring. Huss explained that microbial activity drives spoilage in most fresh fish and that low temperature markedly extends shelf life [4]. Storage in melting ice holds fish near zero degrees Celsius while ice remains present. Once the ice is gone, that thermal anchor disappears. The surface can then warm toward air temperature, and quality loss accelerates in ways a shopper cannot see. The audit therefore treats ice exhaustion time as a threshold, not as a minor inconvenience.\n\nRetail evidence from Brazil shows that temperature failure is not hypothetical. Menezes and colleagues found fresh native fish in Cuiabá supermarkets at temperatures from 0.7 to 7.9 degrees Celsius, with some values above adequate storage conditions [5]. Their setting had roofs, cabinets and formal management, unlike an open street. That contrast strengthens the case for auditing the fair stall carefully. If a supermarket can drift above the desired range, an unshaded tray deserves at least as much scrutiny. The point is not that every fair fish is unsafe. The point is that safety depends on a chain of small controls.\n\nCold-chain experiments confirm that temperature fluctuation itself damages quality. Chen and colleagues simulated logistics conditions for large yellow croaker and found that warmer fluctuations increased microbial counts and spoilage indicators [6]. A fair stall experiences a daily fluctuation written by the sun rather than by a truck door. Morning shade can become late-morning exposure as shadows shorten. The relevant exposure is therefore a time integral, not a single thermometer reading at opening. Pitch geography determines how that integral accumulates across the trading day.\n\nMonitoring technology offers one possible response, although it is not the only one. Prayetno and colleagues built an Internet of Things system to monitor temperature in mini fish storage and signal when ice should be replaced [7]. A sensor can warn a vendor before the heap disappears. Yet a warning helps only if extra ice, shade or a shorter display is available. Geography still decides whether the warning arrives at a stall with options or at a corner with none. The audit keeps the low-technology ledger first and treats sensors as a later refinement.\n\nStreet food safety reviews place the stall inside a wider system of water, waste, handling and environment. Koumassa and colleagues found that vendor knowledge, raw material sources, storage practices and the sales environment all influence street-vended food quality and safety [8]. Ice belongs to storage practice, while meltwater belongs to the sales environment. A puddle under the tray is therefore not merely untidy. It can carry fish residue toward neighbouring stalls, drains and pedestrians' shoes. Drainage is part of food safety geography, not a cosmetic afterthought.\n\nKnowledge and practice gaps also matter. Desye and colleagues pooled studies from low- and middle-income countries and found that good food safety practice among street vendors was far from universal [9]. Their result should not be read as a verdict on any individual Brazilian vendor. It does suggest that systems should make the safe action easier. A shaded pitch, a drain hose and a fair ice price are system supports. Exhorting a vendor to be careful while assigning the sunniest pitch is a weaker intervention.\n\nUrban shade research explains why pitch position can change exposure so sharply. Xu and colleagues measured paired sunlit and shaded sites in tropical Singapore and found lower air temperature, mean radiant temperature and thermal stress under street shade [10]. Fish trays do not feel comfort, but they receive radiation through the same geometry. An awning that shades the vendor's head may still leave the tray edge in direct sun. The audit therefore asks about shade over the ice surface, not shade somewhere inside the pitch.\n\nStreet greening and shadow studies reinforce the importance of timing. Ni and colleagues showed that shadow distribution through the day affects thermal comfort and that trees and buildings modify street temperatures [11]. At a fair, a tree shadow that covers the tray at seven may retreat by ten. The vendor's ice plan must survive the whole shadow journey. A pitch that looks protected during setup can become exposed before the busiest hour. Recording sun hours over the tray is thus more honest than labelling a pitch simply shaded or sunny.\n\nFinally, health and safety practice can support rather than undermine informal food business. Sepadi and Hutton reviewed informal street food economies and found that hygiene compliance was often associated with customer trust and better business performance [12]. That finding reframes ice spending. Extra ice is not only a cost subtracted from margin. It is also visible evidence that the vendor protects the product. Customers can see a deep, clean ice bed more easily than they can judge bacterial load. The ledger should therefore count trust and avoided loss alongside the ice invoice.\n\nTogether, these literatures justify a combined audit. Territory theory explains why pitch position is governed and contested. Fish science explains why ice duration matters. Street food research explains why water, waste and practice belong in the same frame. Shade research explains why two pitches on one street can impose different thermal costs. The missing piece is a simple accounting method that joins those insights at stall scale. The next section builds that method with declared assumptions and explicit limits."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field survey. Every stall quantity in this section is an invented teaching assumption. The composite stall sells fish at a Friday street fair from six in the morning until one in the afternoon. Trading therefore lasts seven hours, excluding setup before opening and packing after closing. The stall holds eighty kilograms of whole fish on a display tray four metres long and nought point eight metres wide. The tray area is consequently three point two square metres. These values were chosen for transparent arithmetic, not copied from a real vendor.\n\nThe first step defines the ice load and the melt rate for each scenario. In the shaded scenario, the tray receives direct sun for one and a half of the seven trading hours. The assumed melt rate is nine kilograms of ice per hour. In the sunny corner scenario, direct sun reaches the tray for five of the seven hours. The assumed melt rate rises to fifteen kilograms per hour. Both scenarios begin with ninety kilograms of ice, giving an ice-to-fish ratio of one point one two five. A third scenario keeps the sunny pitch but starts with only sixty kilograms of ice. Its ice-to-fish ratio falls to nought point seven five.\n\nThe selection of scenarios follows a simple criteria rule. One scenario changes place while holding ice constant. Another changes ice while holding place constant. Remedies then change shade, insulation or ice load one at a time. This design separates territorial effects from purchasing effects. It also prevents a common audit error in which a vendor is blamed for a shortfall caused by pitch exposure. The comparison is deliberately narrow so that each difference has an identifiable cause. Wider questions about species, price and customer flow enter only after the thermal ledger is clear.\n\nThe core analysis uses four linked calculations. Melted ice equals melt rate multiplied by trading hours, capped at the starting load. Remaining ice equals starting load minus melted ice, with a floor of zero. Ice duration equals starting load divided by melt rate. Margin equals ice duration minus the seven trading hours. A positive margin means ice remains at closing. A negative margin means the tray spends part of the day without its cold anchor. Meltwater volume is approximated as one litre per kilogram of melted ice. That approximation is adequate for a street ledger, although real density and retained water would alter the last litre.\n\nDrainage is audited as a flow rather than as a final puddle alone. The composite stall has one drain hose able to carry ten litres per hour to a street drain. When meltwater arrives faster than ten litres per hour, the excess pools under or beside the tray. When melting stops or slows, the hose can clear part of that pool. The audit therefore reports both peak pooled water and water still pooled at closing. This distinction matters because a stall can end the day tidy after spending the busiest hour beside a spreading puddle. Neighbours experience the peak, not only the final state.\n\nA temperature illustration is included with strong caution. After ice exhaustion, the composite fish surface is assumed to warm linearly by three degrees Celsius per hour from one degree. This is not a microbiological model and must not be used to declare fish safe or unsafe. Its only purpose is to show how uncovered hours accumulate exposure. Under that invented rule, one uncovered hour reaches four degrees at closing. Three uncovered hours reach ten degrees and produce six degree-hours above four degrees. Real warming would depend on species, thickness, wind, tray material and handling. The audit keeps that uncertainty visible instead of hiding it inside a false precision.\n\nCosts use equally declared prices. Ice costs two reais and fifty centavos per kilogram in the composite. Fish sells at an average of forty reais per kilogram. Eighty kilograms therefore represent three thousand two hundred reais of gross fish value before other costs. Ninety kilograms of ice cost two hundred and twenty-five reais, or about seven percent of that gross value. An extra thirty kilograms cost seventy-five reais. These prices are illustrative, not a market survey. Their role is to compare remedies on a common scale and to show that ice is neither free nor ruinous in the model.\n\nThe source base combines peer-reviewed studies, a classic FAO technical paper and Brazilian fair research. Inclusion required a direct link to street markets, fish chilling, street food safety or street shade. Exclusion removed general urban theory with no bearing on pitch, temperature or water. The review procedure was narrative rather than systematic, so it cannot claim exhaustive coverage. Citations support mechanisms and context, while all stall arithmetic remains the author's declared composite. That separation protects the reader from mistaking literature values for measurements of the invented stall.\n\nSensitivity checks test whether conclusions survive plausible error. Melt rates are varied by twenty percent in both directions for the sunny scenario. The audit also compares an awning and insulated tray remedy against simply buying more ice. The awning remedy lowers melt rate to seven kilograms per hour while keeping ninety kilograms of ice. The extra-ice remedy raises the load to one hundred and twenty kilograms while keeping the sunny melt rate. Both remedies can protect the fish, but they distribute cost and meltwater differently. That distributional difference is central to the geographical argument.\n\nThe protocol for field replacement is straightforward. An observer would record pitch position, tray shade every thirty minutes, starting ice mass and any midday top-up. A bucket and scale could measure meltwater leaving the hose each hour. A probe thermometer could record fish surface temperature without relying on the linear illustration. Vendor interviews would establish ice price, pitch rules and who controls awning placement. Resident interviews would establish where meltwater actually goes. The composite audit is thus a template for measurement, not a substitute for listening to the people who work the street [1][3]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that place alone can consume the whole safety margin. In the shaded scenario, nine kilograms per hour for seven hours melt sixty-three kilograms of ice. Twenty-seven kilograms remain at closing, and the ninety kilogram load would last ten hours. The margin is therefore three hours beyond the trading day. In the sunny corner scenario, fifteen kilograms per hour demand one hundred and five kilograms across seven hours. The same ninety kilogram load is exhausted after six hours. The stall then trades for one hour with no ice anchor, despite starting with an identical purchase. Pitch position has converted a comfortable margin into a shortfall.\n\nThat contrast is the central finding of the audit. It shows that equal ice loads do not guarantee equal cold-chain protection. The shaded vendor ends with spare ice that could cover a late customer, a delayed pack-up or a hotter-than-expected morning. The sunny vendor ends with a decision that should never be forced by layout alone. The remaining fish can be discounted, moved, re-iced at extra cost or sold while warming. Each option carries economic or safety consequences. The street plan has quietly entered the food safety chain [4][5].\n\nThe low-ice sunny scenario sharpens the warning. Sixty kilograms divided by fifteen kilograms per hour last only four hours. Ice disappears at ten in the morning if trading begins at six. Three of the seven trading hours then pass without the melting-ice anchor. Under the declared linear warming illustration, the fish surface reaches ten degrees Celsius by closing. The accumulated exposure above four degrees is six degree-hours. Those numbers are not a laboratory verdict on any real fish. They are a clear signal that the schedule and the ice load do not fit each other.\n\nMeltwater tells a second story that a temperature probe alone would miss. The shaded stall produces sixty-three litres of meltwater across the day. Its hose can carry seventy litres in seven hours, and the hourly inflow of nine litres stays below hose capacity. No pool forms in the model. The sunny stall melts all ninety kilograms and produces ninety litres. Inflow exceeds hose capacity by five litres per hour during the six melting hours. Peak pooled water reaches thirty litres, and twenty litres remain pooled at closing after one hour of drainage. The sunny pitch therefore exports a visible water problem to the aisle.\n\nThe low-ice stall appears cleaner only if the audit looks at the wrong moment. It produces sixty litres of meltwater, less than the sunny ninety kilogram scenario. Peak pooling still reaches twenty litres because inflow exceeds drainage during the first four hours. By closing, three drainage hours have cleared the pool in the model. A photograph taken at one in the afternoon would show a dry pitch and hide the late-morning puddle. This is why the audit reports peak pooling alongside final pooling. Temporary territory must be judged across its rhythm, not only in its final cleaned state [1][2].\n\nRemedies separate into buying time and reducing the rate at which time is spent. Adding thirty kilograms of ice to the sunny stall raises the load to one hundred and twenty kilograms. At fifteen kilograms per hour, one hundred and five kilograms melt and fifteen remain. The margin becomes one hour, so the fish stay iced until closing. The cost is seventy-five reais at the declared ice price. Meltwater, however, rises to one hundred and five litres. Drainage capacity remains seventy litres, leaving thirty-five litres pooled at closing in the simple flow model. Extra ice protects the fish while worsening the water burden.\n\nThe awning and insulated tray remedy attacks the melt rate instead. Lowering melt from fifteen to seven kilograms per hour is a reduction of about fifty-three percent. Ninety kilograms then last about twelve point nine hours, giving a margin of about five point nine hours. Only forty-nine kilograms melt during trading, producing forty-nine litres of water. Hourly inflow stays below hose capacity, so no pool forms. Forty-one kilograms of ice remain at closing. Shade and insulation therefore protect fish, aisle and neighbours at the same time. This result aligns with street shade research showing that shade changes the thermal environment, not merely human comfort [10][11].\n\nThe comparison matters for who should pay. Extra ice is a recurring purchase borne by the vendor every Friday. An awning extension, insulated tray or better pitch assignment may require association or municipal coordination. If the sunny corner is allocated by the fair, the cost of coping with that corner should not automatically fall on one stallholder. Rotating fish stalls between shaded and sunny pitches could share exposure across weeks. Alternatively, the fair could reserve the shadiest pitches for the most temperature-sensitive foods. That rule would treat shade as food safety infrastructure rather than as a prize for seniority alone.\n\nSensitivity analysis shows that the sunny stall is fragile even when the melt estimate is wrong. If the true sunny melt rate is twenty percent lower, it falls to twelve kilograms per hour. Ninety kilograms then last seven and a half hours, barely covering trading with a half-hour margin. If the true rate is twenty percent higher, it rises to eighteen kilograms per hour. The load then lasts only five hours, leaving two uncovered hours. A plan that works only under the optimistic rate is not a robust plan. The shaded stall, by contrast, keeps a margin across a wider range of error.\n\nIce-to-fish ratios give vendors and inspectors a quick screening language. The shaded and sunny ninety kilogram scenarios both start at one point one two five kilograms of ice per kilogram of fish. That identical ratio hides opposite outcomes because melt rate differs. The low-ice ratio of nought point seven five fails quickly in sun. The extra-ice ratio of one point five succeeds thermally but creates more meltwater. Ratio alone is therefore insufficient. A useful fair standard would combine ratio, expected sun hours over the tray and drainage capacity. Three numbers describe the stall better than one heap judged by eye.\n\nCost shares put the remedies in proportion. Ninety kilograms of ice cost two hundred and twenty-five reais in the composite. That equals about seven percent of the three thousand two hundred reais gross fish value. The extra thirty kilograms cost seventy-five reais, or about two point three percent of gross value. Those shares do not prove that every vendor can afford more ice. Margins also pay transport, pitch fees, labour, packaging and unsold fish. They do show that the audit should compare ice cost with the value placed at risk. Losing confidence in the last hour of fish can cost more than the ice that would have protected it [12].\n\nCustomer trust is part of that value. Shoppers may not know the exact safe temperature for fish. They can see whether fish lie in a deep bed of clean ice or in shallow warm water. They can smell whether meltwater has been standing beside the tray. Street food research links hygiene practice with trust and business performance, although context always matters [8][12]. A visible ice margin is therefore also a sign of care. The vendor who ends the day with ice remaining has protected both product and reputation.\n\nDrainage design deserves the same seriousness as ice purchase. A hose that carries ten litres per hour is adequate for the shaded and awning scenarios. It is inadequate when melt inflow reaches fifteen litres per hour. Raising hose capacity, adding a second outlet or routing water to a proper drain would reduce pooling. Simply sweeping meltwater toward the kerb moves the problem to neighbours and pedestrians. Fair organisation should map drain points before assigning fish pitches. A pitch far from a drain may need a longer hose, a sealed container or a different food category.\n\nThe audit also reveals a scheduling option. A vendor who cannot obtain shade or extra ice could display less fish at opening and keep the rest in an insulated box. Smaller display batches reduce the surface exposed to sun and may slow the loss of quality. That strategy requires discipline because a full tray looks abundant to shoppers. It also requires storage space behind the stall, which pitch rules may not allow. Once again, a private coping tactic depends on territorial permission. The fair layout either supports safe practice or makes it awkward.\n\nTemperature monitoring could make the ledger live rather than retrospective. A low-cost probe or data logger could warn when fish surface temperature rises after ice exhaustion [7]. The warning would be most useful before the heap disappears, while top-up ice can still help. Vendor associations could hold a shared emergency ice reserve near the fish row. That reserve would convert an individual shortfall into a collective insurance system. It would also create a record of which pitches repeatedly need rescue. Repeated rescue at the same corner would prove that layout, not carelessness, is the problem.\n\nEquity across food types should guide pitch allocation. Leafy greens wilt in sun, cheese softens and cooked food faces its own time limits. Fish is unusually dependent on a melting input that becomes wastewater. Giving fish stalls priority for shade and drainage is therefore a risk-based rule, not favouritism. Other vendors may reasonably ask for compensation in frontage, flow or fee. The audit gives the fair a language for that negotiation. Sun hours, melt litres and margin hours can be discussed openly instead of traded as rumours.\n\nThe model has clear limits. Melt rates are assumed constant, although real rates change with wind, humidity, tray colour and fish load. Ice may be added during the day, and fish mass falls as sales proceed. Meltwater may be retained in the tray, absorbed by packaging or removed in buckets. The linear warming illustration is not a safety prediction. Prices are declared examples, not surveyed market data. These limits do not invalidate the ledger. They define the measurements needed to replace each assumption with evidence from a real Friday.\n\nEven with those limits, the direction of the evidence remains robust. Higher melt rate shortens ice duration for any fixed load. Faster meltwater inflow overwhelms any fixed drain. Shade that lowers melt rate improves both thermal margin and drainage. Those relationships follow from arithmetic and from the cited fish and shade literature [4][6][10]. Fieldwork would change the numbers, but it would need extraordinary evidence to reverse the ordering. The audit is therefore useful as a planning screen before expensive instrumentation arrives.\n\nA practical fair standard emerges from the scenarios. Fish pitches should be mapped for tray sun hours before licences are renewed. Each fish stall should state starting ice, expected top-ups and drainage route. The fair should keep emergency ice within a short carry of the fish row. Awnings should shade the tray surface, not only the vendor. Drain hoses should reach a drain or sealed container without crossing the main aisle. Inspectors should record ice remaining at closing as well as cleanliness after sweeping. Those steps respect the fair as a working territory rather than treating it as weekly disorder [3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to follow ice, meltwater and shade across one Friday fish stall. The method used a declared composite stall, seven trading hours and transparent arithmetic for melt, margin, drainage and cost. The results show that the same ninety kilograms of ice can leave a three-hour margin in shade or run out one hour before closing in sun. A sixty kilogram load on the sunny pitch lasts only four hours and leaves three uncovered hours. Extra ice protects the fish but increases meltwater pooling, while awning shade and insulation improve margin and drainage together.\n\nThe conclusion is that pitch allocation is cold-chain allocation. A fair that assigns shade, drainage and frontage without considering melt rate assigns food safety cost by geography. That cost can be made visible with kilograms, hours and litres before any sensor is installed. The ledger also gives vendors, associations and municipalities a shared language for negotiation. Sun hours over the tray, ice remaining at closing and peak pooled meltwater are simple indicators with clear remedies.\n\nThis contribution extends temporary territory research by treating cold as a territorial resource. It also extends street food safety discussion by joining storage practice to the sales environment in one stall-scale account [8][9]. The composite numbers must not be quoted as measurements of a real fair. Their purpose is to show what to measure and how the quantities connect. A single real Friday with scales, shade records, drain buckets and vendor interviews could replace every assumption.\n\nFuture work should test the ledger across seasons, species and street orientations. It should also ask who controls awning height, pitch rotation and emergency ice. Those governance questions decide whether the audit becomes a fairer layout or merely a stricter inspection. The Friday street becomes a market through collective choreography, and it returns to neighbours through cleaning labour [1][3]. Protecting the cold boundary during trading belongs inside that choreography. When the ice lasts, the drainage holds and the shade covers the tray, the temporary territory serves shoppers, vendors and residents at once.\n\nThe practical message is deliberately ordinary. Map the tray shade before assigning the pitch. State the starting ice and the drainage route before trading begins. Keep emergency ice close enough to rescue a stall before its heap disappears. Record ice remaining at closing with the same care given to sweeping. Those habits cost little, yet they reveal whether the fair layout protects temperature-sensitive food or quietly taxes it [3][8].\n\nThe wider lesson reaches beyond fish. Temporary markets concentrate many small infrastructures into a few crowded hours. Water, shade, waste, power and passage all compete for the same asphalt. A geographical audit that follows one flow can expose connections that a licence map hides. In this case, meltwater connects the ice heap to the neighbour's gate, and shade connects the tree canopy to the price of food safety [10][11]. Governing the Friday fair well means governing those connections together, while respecting the vendor knowledge that makes the market work [1].\n\nNone of this requires turning the fair into a supermarket. The stall can remain open, sociable and rooted in the street. What changes is the quality of attention paid to invisible flows. Ice, shade and meltwater become part of fair planning rather than private worries carried by one vendor. That shift protects customers without erasing the market culture that draws them there [1][12]. It also gives residents a clearer promise about the street they lend each Friday. The audit ledger is ready for that conversation because every number can be checked, challenged and replaced by a measured Friday value from the street itself, with vendor and resident voices included in the final shared public judgement together."
+    }
+  ],
+  "slug": "friday-fair-fish-stall-ice-melt-cold-chain-drainage-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite fish stall scenarios: ice load, melt rate, duration, margin and meltwater over seven trading hours.",
+      "rows": [
+        [
+          "Scenario",
+          "Ice kg",
+          "Melt kg per hour",
+          "Ice duration hours",
+          "Margin hours",
+          "Meltwater litres",
+          "Peak pooled litres"
+        ],
+        [
+          "Shaded pitch",
+          "90",
+          "9",
+          "10.0",
+          "+3.0",
+          "63",
+          "0"
+        ],
+        [
+          "Sunny corner",
+          "90",
+          "15",
+          "6.0",
+          "-1.0",
+          "90",
+          "30"
+        ],
+        [
+          "Sunny low ice",
+          "60",
+          "15",
+          "4.0",
+          "-3.0",
+          "60",
+          "20"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; the stall, fish, ice, sun hours, melt rates and drain are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite remedies for the sunny fish stall and their drainage consequences.",
+      "rows": [
+        [
+          "Remedy or indicator",
+          "Result",
+          "Implication"
+        ],
+        [
+          "Extra ice, sunny pitch",
+          "120 kg lasts 8.0 hours; 105 litres meltwater",
+          "Fish protected, 35 litres pooled at closing"
+        ],
+        [
+          "Awning plus insulated tray",
+          "90 kg at 7 kg per hour lasts about 12.9 hours",
+          "Margin about 5.9 hours, no pooling"
+        ],
+        [
+          "Ice cost, 90 kg",
+          "90 x 2.50 = 225 reais",
+          "About 7.0 percent of 3200 reais fish value"
+        ],
+        [
+          "Extra ice cost, 30 kg",
+          "30 x 2.50 = 75 reais",
+          "About 2.3 percent of gross fish value"
+        ],
+        [
+          "Sunny sensitivity, melt plus 20 percent",
+          "90 / 18 = 5.0 hours",
+          "Two uncovered trading hours"
+        ],
+        [
+          "Sunny sensitivity, melt minus 20 percent",
+          "90 / 12 = 7.5 hours",
+          "Only half an hour of margin"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; ice price, fish value, awning effect and hose capacity are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "Ice at the Friday Fish Stall: Melt, Drainage and Cold-Chain Territory in a Street Fair Audit"
+}
