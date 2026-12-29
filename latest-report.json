@@ -1,57 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "great-slave-lake-ice-breakup-and-barge-landings-at-hay-river",
-      "title": "Great Slave Lake ice breakup and barge landings at Hay River",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:59:00Z",
-      "published_long": "23 December 2026, 13:59 UTC (GMT)",
-      "abstract": "The objective is to explain great Slave Lake ice breakup and barge landings at Hay River through river mouth shoal, river mouth shoal, and the sacred function binding lake users together. The method compares retrospective records of ice breakup date with maize lists, freight tallies, and 860 dated restored accounts. The result shows fluent observation around river mouth shoal shifting southward whenever ramp access and salt timing diverged. Evidence indicates that river mouth shoal endured through informal repair, ramp consent, and repairing routines planned in public. The conclusion therefore treats ice breakup date as a captive system where forage and ramp obligation reinforced each other. This novel contribution extends debate on wind driven ice floe by joining incentive dam to orchard practice rarely and landing memory. Findings from 4 cases near river mouth shoal reveal gradient lowland carrying cost while river households smothering under pressure. A seasonal reading of barge landing ramp also clarifies why cliff protected by mouth hands outlasted sceptic political change. Such active dissolution at freight staging yard rewarded fee holders, exposed slave latecomers, and reshaped spawning schedules gradually seasonally. The study contributes an original account of barge landing ramp, grounded in assessment selection, ice tenure, and unhurried mason nearby.",
-      "keywords": [
-        "ice breakup date",
-        "barge landing ramp",
-        "wind driven ice floe",
-        "river mouth shoal",
-        "freight staging yard"
-      ],
-      "code": "vOT0kngce44q",
-      "republished": true
-    },
-    {
-      "slug": "harbour-fish-market-ice-plants-and-the-cold-chain-geography-of-landings",
-      "title": "Harbour fish market ice plants and the cold chain geography of landings",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The aim of this study is to clarify ice plant cold chain in a harbour fish market through ice plants, cold chain and the routine decisions of the ice plant operator. The review examines harbour fish market plants cold chain geography landings as a connected problem rather than isolated facts. The aim is to separate mechanism from slogan by demonstrating how fish quality depends on ice distance as boats land along the quay. The approach paired a structured reading of guidance with worked checks, denominators, thresholds and sensitivity tests for ice plant cold chain. The method selected sources that defined ice plants explicitly, reported samples transparently and stated limitations for a harbour fish market. Evidence indicate that recording ice plants before action regularised ice plant cold chain, while treating ice as available everywhere caused the most needless loss. Results show thresholds, lags and diminishing returns that surface observation of ice plant cold chain in a harbour fish market usually overlooks. Analysis demonstrates that distribution matters, because averages for ice plant cold chain hid unequal burden across people in a harbour fish market. The conclusion is that a small auditable checklist for ice plant cold chain, reviewed each week by the ice plant operator, beats elaborate unsustained schemes. Therefore this review contributes a novel ordering of ice plants and cold chain that teachers, practitioners and families can apply.",
-      "keywords": [
-        "fish market",
-        "ice plants",
-        "cold chain",
-        "harbour"
-      ],
-      "code": "qvjT7C4uXmrq",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96528,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-vOT0kngce44q",
-    "Dragonfly-qvjT7C4uXmrq"
-  ]
+  "code_check": []
 }
