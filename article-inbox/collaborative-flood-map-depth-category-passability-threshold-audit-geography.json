@@ -1,0 +1,283 @@
+{
+  "abstract": "The objective of this theoretical study is to audit depth categories in a collaborative flood map. Residents often report floodwater as ankle, shin, knee, or waist deep. A map then converts each word into a colour and a passability threshold. That conversion looks simple, yet it hides interval width, body size, and travel mode. The method builds a declared composite storm with 120 invented street segments. It assigns each segment one resident category and one stated depth interval. It then compares midpoint conversion with interval arithmetic under bicycle, pedestrian, and car thresholds. The results show a midpoint mean depth of 0.2375 metres. Interval bounds place the same mean between 0.155 and 0.320 metres. Midpoint counting closes 10 percent of segments to cars. Interval counting closes 15 percent under a uniform within-category assumption. Pedestrian closure ranges from 25 to 40 percent when the threshold shifts by five centimetres. The conclusion is that a collaborative flood map should publish intervals, not false precision. It should separate passability by travel mode and add a fixed street reference. Depth words remain valuable local evidence, provided the map shows their uncertainty.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the street segments, resident reports and storm are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Midpoint mean = (48 x 0.075 + 36 x 0.225 + 24 x 0.40 + 12 x 0.60) / 120 = 0.2375 metres",
+    "Lower mean bound = (48 x 0 + 36 x 0.15 + 24 x 0.30 + 12 x 0.50) / 120 = 0.155 metres",
+    "Upper mean bound = (48 x 0.15 + 36 x 0.30 + 24 x 0.50 + 12 x 0.70) / 120 = 0.320 metres",
+    "Car closures by midpoint = 12 / 120 = 10 percent",
+    "Knee share above car threshold = (0.50 - 0.45) / (0.50 - 0.30) = 0.25",
+    "Car closures by interval = (12 + 0.25 x 24) / 120 = 18 / 120 = 15 percent",
+    "Pedestrian closures at 0.25 metres = (36 + 12) / 120 = 40 percent",
+    "Depth-velocity product at knee midpoint = 0.40 x 1.5 = 0.60 square metres per second"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "collaborative flood map",
+    "depth category",
+    "passability threshold",
+    "volunteered geographic information",
+    "flood depth",
+    "street flooding"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T05:00:51Z",
+  "references": [
+    {
+      "authors": "Goodchild, M. F.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-007-9111-y",
+      "title": "Citizens as sensors: the world of volunteered geography",
+      "url": "https://doi.org/10.1007/s10708-007-9111-y",
+      "year": 2007
+    },
+    {
+      "authors": "Horita, F. E. A., Porto de Albuquerque, J., Degrossi, L. C., Mendiondo, E. M. and Ueyama, J.",
+      "database": "elsevier",
+      "source": "Computers and Geosciences",
+      "source_site": "https://doi.org/10.1016/j.cageo.2015.04.001",
+      "title": "Development of a spatial decision support system for flood risk management in Brazil that combines volunteered geographic information with wireless sensor networks",
+      "url": "https://doi.org/10.1016/j.cageo.2015.04.001",
+      "year": 2015
+    },
+    {
+      "authors": "Fohringer, J., Dransch, D., Kreibich, H. and Schroter, K.",
+      "database": "copernicus publications",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/nhess-15-2725-2015",
+      "title": "Social media as an information source for rapid flood inundation mapping",
+      "url": "https://doi.org/10.5194/nhess-15-2725-2015",
+      "year": 2015
+    },
+    {
+      "authors": "Senaratne, H., Mobasheri, A., Ali, A. L., Capineri, C. and Haklay, M.",
+      "database": "taylor francis",
+      "source": "International Journal of Geographical Information Science",
+      "source_site": "https://doi.org/10.1080/13658816.2016.1189556",
+      "title": "A review of volunteered geographic information quality assessment methods",
+      "url": "https://doi.org/10.1080/13658816.2016.1189556",
+      "year": 2017
+    },
+    {
+      "authors": "Schnebele, E. and Cervone, G.",
+      "database": "copernicus publications",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/nhess-13-669-2013",
+      "title": "Improving remote sensing flood assessment using volunteered geographical data",
+      "url": "https://doi.org/10.5194/nhess-13-669-2013",
+      "year": 2013
+    },
+    {
+      "authors": "Rosser, J. F., Leibovici, D. G. and Jackson, M. J.",
+      "database": "springer",
+      "source": "Natural Hazards",
+      "source_site": "https://doi.org/10.1007/s11069-017-2755-0",
+      "title": "Rapid flood inundation mapping using social media, remote sensing and topographic data",
+      "url": "https://doi.org/10.1007/s11069-017-2755-0",
+      "year": 2017
+    },
+    {
+      "authors": "Rollason, E., Bracken, L. J., Hardy, R. J. and Large, A. R. G.",
+      "database": "elsevier",
+      "source": "Journal of Hydrology",
+      "source_site": "https://doi.org/10.1016/j.jhydrol.2018.05.002",
+      "title": "The importance of volunteered geographic information for the validation of flood inundation models",
+      "url": "https://doi.org/10.1016/j.jhydrol.2018.05.002",
+      "year": 2018
+    },
+    {
+      "authors": "Silva, L. S. L. and Camboim, S. P.",
+      "database": "scielo",
+      "source": "Bulletin of Geodetic Sciences",
+      "source_site": "https://doi.org/10.1590/s1982-21702021000100003",
+      "title": "Authoritative cartography in Brazil and collaborative mapping platforms: challenges and proposals for data integration",
+      "url": "https://doi.org/10.1590/s1982-21702021000100003",
+      "year": 2021
+    },
+    {
+      "authors": "Karmegam, D., Ramamoorthy, S. and Mappillairaju, B.",
+      "database": "springer",
+      "source": "Geoenvironmental Disasters",
+      "source_site": "https://doi.org/10.1186/s40677-021-00195-x",
+      "title": "Near real time flood inundation mapping using social media data as an information source: a case study of 2015 Chennai flood",
+      "url": "https://doi.org/10.1186/s40677-021-00195-x",
+      "year": 2021
+    },
+    {
+      "authors": "Hultquist, C. and Cervone, G.",
+      "database": "doaj",
+      "source": "Remote Sensing",
+      "source_site": "https://doi.org/10.3390/rs12050834",
+      "title": "Integration of crowdsourced images, USGS networks, remote sensing, and a model to assess flood depth during Hurricane Florence",
+      "url": "https://doi.org/10.3390/rs12050834",
+      "year": 2020
+    },
+    {
+      "authors": "Chow, T. E., Chien, J. and Meitzen, K.",
+      "database": "doaj",
+      "source": "Hydrology",
+      "source_site": "https://www.mdpi.com/2306-5338/10/5/113",
+      "title": "Validating the quality of volunteered geographic information (VGI) for flood modeling of Hurricane Harvey in Houston, Texas",
+      "url": "https://www.mdpi.com/2306-5338/10/5/113",
+      "year": 2023
+    },
+    {
+      "authors": "Pregnolato, M., Ford, A., Wilkinson, S. M. and Dawson, R. J.",
+      "database": "elsevier",
+      "source": "Transportation Research Part D: Transport and Environment",
+      "source_site": "https://doi.org/10.1016/j.trd.2017.06.020",
+      "title": "The impact of flooding on road transport: a depth-disruption function",
+      "url": "https://doi.org/10.1016/j.trd.2017.06.020",
+      "year": 2017
+    },
+    {
+      "authors": "Jonkman, S. N. and Penning-Rowsell, E.",
+      "database": "wiley",
+      "source": "Journal of the American Water Resources Association",
+      "source_site": "https://doi.org/10.1111/j.1752-1688.2008.00217.x",
+      "title": "Human instability in flood flows",
+      "url": "https://doi.org/10.1111/j.1752-1688.2008.00217.x",
+      "year": 2008
+    },
+    {
+      "authors": "Bernardini, G., Lagona, F., Mingione, M. and Postacchini, M.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-025-25267-y",
+      "title": "Probabilistic assessment of human instability in urban areas exposed to flood events",
+      "url": "https://doi.org/10.1038/s41598-025-25267-y",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A collaborative flood map begins with a neighbour looking at water. The neighbour sees a kerb disappear, a shoe fill, or a car hesitate. A phone form then asks for one quick category. Ankle deep sounds clear in conversation. Knee deep also sounds clear across a fence. Waist deep needs no technical training to understand. The trouble starts when software treats those words as measurements. A colour on the map must mean something repeatable. A route planner must decide whether a street is passable. A resident must decide whether a child, bicycle, or car should enter. The research problem is therefore a translation problem. How much decision error hides inside friendly depth words? This article asks that question with explicit arithmetic [1].\n\nVolunteered geographic information turned residents into distributed observers. Goodchild described citizens as sensors in volunteered geography [1]. The phrase captured speed, local presence, and dense spatial coverage. It never promised that every observation arrived as calibrated data. Flood mapping makes that distinction unusually visible. Water depth changes across a street crown within metres. It also changes minute by minute during intense rain. A sensor network may miss the flooded side street entirely. A resident standing there may report the decisive detail first. Brazilian flood systems have combined volunteer reports with sensor networks [2]. That combination improves coverage where instruments are sparse [2]. It also forces designers to state how unlike observations become comparable.\n\nSocial media photographs can carry depth clues in familiar objects. Fohringer and colleagues derived inundation extent and water depth from eyewitness posts [3]. A submerged bench, wheel, or doorway gives the eye a scale. Yet the scale belongs to that object, place, and moment. A resident category carries a scale from the reporter's own body. An adult knee and a child knee sit at different heights. A seated wheelchair user reads depth against footrests and wheels. A cyclist reads depth against pedals, hubs, and balance. A driver reads depth against sills, intake height, and traction. One word can therefore encode several different physical situations. The map interface often erases those differences with one pin colour.\n\nPassability adds a second translation on top of depth. A street can be wet, unpleasant, slow, damaging, or dangerous. Those states do not share one threshold for every traveller. Shallow moving water may stop a pedestrian before a bus. Standing water may stall a small car while walkers pass on a raised pavement. A bicycle may fail through hidden kerbs rather than depth alone. Emergency vehicles have still another operating envelope. If the map shows only flooded or not flooded, it compresses all modes together. That compression is a cartographic choice with safety consequences. It deserves the same scrutiny as pin location or report timing. This study isolates category width and threshold placement as the mechanism.\n\nThe contribution is a transparent audit framework for depth categories. It is novel in treating each resident word as an interval first. Only after that step does it test passability decisions. The framework separates three questions that interfaces often merge. What depth range could the word plausibly mean? What threshold belongs to each travel mode? How many street segments change status under honest uncertainty? A declared composite storm supplies numbers that readers can recompute. No real neighbourhood, resident, or storm is represented. The invented setting is a teaching instrument, not field evidence. Its value lies in exposing arithmetic that real systems should disclose. The objective is better map language, not a universal safety rule.\n\nThree cautions frame the whole argument. First, depth alone never proves that crossing water is safe. Velocity, debris, hidden holes, and contamination can dominate risk. Second, thresholds in the composite model are provisional audit values. They are not guidance for entering floodwater in a real event. Third, resident knowledge should not be dismissed as imprecise. Local observers often know drainage behaviour that instruments miss. The audit criticises silent conversion, not the people reporting. A respectful interface can keep simple words at entry. It must then carry uncertainty visibly into analysis and display. That distinction guides every calculation that follows.\n\nA street segment is the natural unit for this decision. Residents rarely need a flood surface for its own sake. They need to know whether this corner, bridge, or underpass can be crossed. A segment also matches how reports arrive in practice. One observer sees one stretch of road at one moment. The next observer may see the adjoining stretch minutes later. Joining those observations into a route multiplies every conversion choice. A single straddling segment can break an otherwise open route. A single false opening can send travellers toward deeper water. Segment-level honesty therefore matters more than a smooth citywide average. The composite audit keeps that unit visible throughout [2].\n\nThe timing of a report interacts with category width as well. Water rising through a category interval changes meaning quickly. A knee report near 0.31 metres differs from one near 0.49 metres. Both pins display the same word and colour. Ten minutes later, the deeper segment may reach waist level. The shallower segment may still sit inside the knee interval. A map that hides position inside the interval cannot show that divergence. Follow-up prompts could ask whether water is rising, steady, or falling. That trend cue would help without demanding a numeric depth. It would also warn users that a category is a moving target. Static colours should not imply static water [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Volunteered geographic information has a mature quality literature. Senaratne and colleagues reviewed quality assessment methods across VGI types [4]. Their dimensions include completeness, consistency, and positional accuracy [4]. Thematic accuracy matters just as much for a depth category. A pin can sit on the correct street corner. Its timestamp can be fresh and its photograph genuine. The depth word can still span a wide physical interval. Quality assessment must therefore inspect attribute meaning, not only geometry. A collaborative flood map is a measurement system in disguise. Its categories, defaults, and colours all shape the recorded phenomenon. Treating the form as neutral misses a major source of error.\n\nFlood studies repeatedly show the value of volunteered observations. Schnebele and Cervone fused volunteered data with remote sensing flood assessment [5]. Even limited ground observations improved the resulting flood picture [5]. Rosser and colleagues combined social media, remote sensing, and topography [6]. Their probabilistic model weighed each source rather than trusting one layer [6]. Rollason and colleagues used volunteered information to validate inundation models [7]. Resident accounts reconstructed event dynamics that instruments alone missed [7]. These studies support a central premise of this article. Local reports are evidence, especially where gauges and imagery are absent. The open question is how their uncertainty should travel downstream.\n\nIntegration is now the normal design pattern for flood information. Sensors give continuity at fixed points. Satellites give extent across broad areas after suitable passes. Hydraulic models give physically structured estimates between observations. Residents give street-level timing, depth cues, and impact details. Each source fails in a different way. A gauge can be precise about the wrong place. A satellite can be timely but blind under cloud or canopy. A model can be smooth where a blocked drain creates a local pond. A resident can be exact about presence but vague about metres. Good integration keeps those failure modes visible. Bad integration averages them into a confident surface.\n\nBrazilian collaborative mapping raises an additional governance question. Silva and Camboim examined authoritative cartography and collaborative platforms in Brazil [8]. They discussed challenges and proposals for integrating the two data worlds [8]. Integration is not only a technical matching exercise. Official maps carry authority, maintenance duties, and legal consequences. Community maps carry lived knowledge and rapid local correction. When a resident pin changes a route recommendation, authority is being shared. The interface should say who defined the category boundaries. It should also say who set the passability threshold. Otherwise, an anonymous software default acquires public authority. Cartographic language becomes policy without a visible author.\n\nDepth categories are ordinal, but passability thresholds are cardinal. Ordinal words preserve order from shallow to deep. They do not guarantee equal spacing between categories. Ankle to shin may represent fifteen centimetres in one scheme. Knee to waist may represent forty centimetres in the same scheme. Midpoint conversion quietly invents equal-looking numeric precision. Interval arithmetic refuses that invention. It keeps every value inside the category as a possibility. The result is a range of means and closure counts. That range can look less satisfying on a dashboard. It is, however, the honest output of the input language. A map that needs a single number should collect a better measurement.\n\nBody landmarks are socially accessible because bodies are familiar rulers. That accessibility is a genuine design strength. A frightened resident should not need a staff gauge. A quick category can be entered with wet hands and poor light. Yet bodies differ by age, height, posture, and mobility aid. Clothing and footwear change where water first feels ankle deep. A person standing on a kerb reports from a raised datum. A person in a doorway reports from a threshold step. The category therefore mixes water depth with observer position. Fixed street references can reduce that mixture. Kerbs, drain grates, and painted depth boards stay put between reporters.\n\nTravel mode turns depth into different physical problems. Pedestrian stability depends on depth, velocity, footing, and body characteristics. Bicycle stability depends on hidden surface defects and lateral balance. Car passability depends on clearance, intake position, waves, and traction. A wheelchair route can fail at a flooded dropped kerb. A bus route can fail through passenger access at a stop. One flooded polygon cannot express those distinct failures. Mode-specific thresholds are therefore a minimum requirement. Even then, a threshold is a decision rule, not a natural constant. It encodes acceptable delay, damage, and danger. Publishing the rule lets users challenge it before a storm.\n\nThe theoretical gap is narrow but consequential. Flood VGI research often asks whether reports are present, timely, and located well. It less often audits the arithmetic hidden inside category conversion. A category can be thematically correct and decisionally misleading. For example, every knee report may truly mean knee deep. The map can still undercount car closures inside that category. No reporter made an error in that scenario. The error belongs to midpoint conversion at a threshold inside the interval. This article names that mechanism threshold straddling. A category straddles a threshold when its interval crosses the decision line. Straddling categories deserve special display and follow-up questions.\n\nCartographic classification theory predicts this problem in another form. Every class boundary creates neighbours that look different despite similar values. It also creates classmates that look identical despite different values. Flood depth categories inherit both effects at once. A segment at 0.29 metres is shin deep in the composite scheme. A segment at 0.31 metres becomes knee deep. The two-centimetre difference changes the displayed class completely. Meanwhile, segments at 0.31 and 0.49 metres share one class. Their eighteen-centimetre difference disappears from view. Classification is necessary for readable maps. The ethical task is to disclose what the classes conceal. Interval labels and hatching are disclosure devices, not decoration [4].\n\nEquity enters through whose body becomes the implicit ruler. Interface designers often imagine an average adult reporter. Children, older adults, and wheelchair users then become edge cases. Their depth experience is translated through somebody else's landmarks. A flooded dropped kerb can end a wheelchair journey early. The same water may look merely ankle deep to a standing adult. A child walking to school faces a different stability problem. Caregivers need information scaled to the traveller, not the reporter. Mode-specific and traveller-specific thresholds address part of that gap. Fixed street references address another part. Both changes move the map away from one imagined standard body [8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. Every street segment, report, and storm value is invented. No resident was interviewed and no flood was observed. The design holds location and timing perfect by construction. That control isolates category conversion as the only error source. Real systems face additional errors in position, duplication, and delay. Those extra errors would widen uncertainty further. The composite therefore gives a conservative demonstration. If decisions move here, they can move more in practice. Readers can recompute each result from the stated inputs. The analysis uses counts, intervals, midpoints, and threshold sensitivity.\n\nThe invented map receives reports for 120 street segments. Forty-eight segments are reported as ankle deep. Thirty-six segments are reported as shin deep. Twenty-four segments are reported as knee deep. Twelve segments are reported as waist deep. The counts sum to 120 segments exactly. Each segment receives one category and no duplicate reports. That simplification removes confirmation and clustering effects. It also removes disagreement between neighbours on the same street. The audit asks what remains uncertain after those problems vanish. Category width remains, and it is enough to move decisions.\n\nEach word receives a stated depth interval in metres. Ankle means greater than zero and at most 0.15. Shin means greater than 0.15 and at most 0.30. Knee means greater than 0.30 and at most 0.50. Waist means greater than 0.50 and at most 0.70. The waist cap is an explicit modelling assumption. Without a cap, the open-ended category has no finite midpoint. Midpoints are 0.075, 0.225, 0.40, and 0.60 metres. These intervals are teaching assumptions, not anthropometric standards. A real platform must publish its own definitions. It should test them with the community that uses the form.\n\nThree passability thresholds structure the decision test. The bicycle provisional threshold is 0.15 metres. The pedestrian provisional threshold is 0.30 metres. The ordinary car provisional threshold is 0.45 metres. A segment counts as closed when depth reaches the threshold. These values align with category boundaries for bicycles and pedestrians. The car threshold deliberately falls inside the knee interval. That placement exposes threshold straddling in its clearest form. None of the three values is a safety recommendation. Real guidance must consider velocity and local authority advice. The audit only shows how a stated rule interacts with categories.\n\nTwo conversion methods are compared throughout the analysis. Midpoint conversion replaces each category with its centre value. Interval conversion keeps the full stated range. For closure counts, interval conversion needs a within-category assumption. The baseline assumption is a uniform distribution inside each interval. Uniformity is transparent and easy to recompute by hand. It is not claimed as a law of flood behaviour. Sensitivity tests then move thresholds by five centimetres. Those tests show whether conclusions depend on one exact line. A separate depth-velocity calculation checks the limits of depth-only language. Together, the steps form a small replicable audit protocol.\n\nRecent flood mapping studies justify attention to derived depth. Karmegam and colleagues mined social media for water height points [9]. Their Chennai case derived 95 water height points from posts [9]. Hultquist and Cervone integrated crowdsourced images with gauges and models [10]. They compared flood depth across several independent data sources [10]. Chow and colleagues validated volunteered flood information against modelled inundation [11]. Their Houston study found differences in depth and inundated roads [11]. These examples show why conversion rules deserve publication. Derived depth is never just found in a post or pin. It is produced by definitions, references, and assumptions.\n\nThe audit criteria are stated before the results. A conversion passes only if it preserves interval uncertainty. A passability display passes only if modes remain separate. A threshold passes only if its owner and purpose are visible. A category passes only if a fixed reference can calibrate it. A mean depth passes only with lower and upper bounds. These criteria are deliberately stricter than visual plausibility. A beautiful map can fail every one of them. The criteria also give platform designers a practical checklist. Each criterion points to a concrete interface or data change. The results section applies the checklist to the composite storm.\n\nThe segment counts were chosen to make fractions easy to audit. Forty-eight ankle segments form exactly forty percent of the total. Thirty-six shin segments form exactly thirty percent. Twenty-four knee segments form exactly twenty percent. Twelve waist segments form exactly ten percent. Round shares let readers check percentages without a calculator. They also prevent rounding from hiding the conversion effect. Every closure count in the results section is an exact integer. Every percentage follows directly from division by 120. That transparency is deliberate for a theoretical audit. A field dataset would need confidence intervals for sampling as well. The composite removes sampling noise to expose language uncertainty [11].\n\nA second check guards against a misleading uniform assumption. Uniform depth inside a category is only one possible distribution. Water could cluster near the lower edge of each interval. It could also cluster near the upper edge during a rising flood. The interval bounds already cover those extreme possibilities. Lower-bound counting gives the smallest defensible closure total. Upper-bound counting gives the largest defensible closure total. The uniform estimate sits between those extremes. Reporting all three values would be better than reporting one. A platform could show possible, likely, and certain closures separately. That three-state display matches the evidence residents actually supplied [6].\n\nOne final protocol rule concerns language in the legend itself. The legend should repeat the interval beside each category name. Ankle should appear with its stated metre range. Knee should appear with its wider stated range. Waist should show the explicit cap used for calculations. Readers then learn the conversion before trusting the colours. Screenshots shared outside the platform should retain that legend. Cropped images often travel farther than the original map. A legend embedded in the image protects the uncertainty message. Good cartographic practice treats the legend as part of the evidence [8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The midpoint mean depth is 0.2375 metres. Ankle segments contribute 48 times 0.075, or 3.6 metre-segments. Shin segments contribute 36 times 0.225, or 8.1 metre-segments. Knee segments contribute 24 times 0.40, or 9.6 metre-segments. Waist segments contribute 12 times 0.60, or 7.2 metre-segments. The total is 28.5 metre-segments across 120 segments. Division gives the midpoint mean of 0.2375 metres. The number looks precise to a tenth of a millimetre. That precision came from arithmetic, not from measurement. Reporting four decimal places would mislead every map reader. The evidence supports a range, not a point estimate.\n\nInterval bounds tell a more honest story. Lower bounds give 0, 5.4, 7.2, and 6.0 metre-segments. Their total is 18.6 metre-segments across the same 120 segments. The lower mean is therefore 0.155 metres. Upper bounds give 7.2, 10.8, 12.0, and 8.4 metre-segments. Their total is 38.4 metre-segments across 120 segments. The upper mean is therefore 0.320 metres. The interval width for the mean is 0.165 metres. That width equals about 69 percent of the midpoint mean. A dashboard showing only 0.24 metres hides most of that spread. The result demonstrates why category means need bounds.\n\nBicycle and pedestrian closures look deceptively stable. At the 0.15 metre bicycle threshold, shin and deeper categories close. That gives 36 plus 24 plus 12, or 72 segments. Seventy-two of 120 segments equal 60 percent. At the 0.30 metre pedestrian threshold, knee and waist close. That gives 24 plus 12, or 36 segments. Thirty-six of 120 segments equal 30 percent. Midpoint and interval methods agree at these aligned boundaries. Agreement occurs because thresholds sit exactly on category edges. Real thresholds rarely respect interface categories so neatly. The car test removes that convenient alignment.\n\nThe car threshold straddles the knee category. Midpoint conversion assigns every knee segment 0.40 metres. That value sits below the 0.45 metre car threshold. Only the 12 waist segments count as closed to cars. Midpoint counting therefore reports 10 percent car closure. Interval conversion asks how much of the knee interval exceeds 0.45. The knee interval runs from 0.30 to 0.50 metres. The portion above 0.45 is 0.05 of a 0.20 interval. Under uniformity, one quarter of 24 knee segments close. That adds 6 segments to the 12 waist segments. Interval counting reports 18 closures, or 15 percent.\n\nThe difference is five percentage points, but fifty percent relatively. A transport planner reading 10 percent sees one network state. The same planner reading 15 percent sees half again as many closures. No resident changed a report between those readings. No water rose between the two calculations. Only the conversion rule changed. This finding is the centre of the audit. Midpoint conversion systematically hides closures inside straddling categories. It can also hide openings when a midpoint sits above a threshold. The direction of bias depends on threshold placement. Interval display reveals the bias instead of choosing it silently. Straddling categories should therefore be coloured as uncertain, not safe.\n\nThreshold sensitivity widens the pedestrian result further. Lowering the pedestrian threshold to 0.25 metres enters the shin interval. One third of the 36 shin segments then exceed the line. That adds 12 closures to the original 36. Pedestrian closure becomes 48 segments, or 40 percent. Raising the threshold to 0.35 metres enters the knee interval. Three quarters of the 24 knee segments exceed that line. That gives 18 knee closures plus 12 waist closures. Pedestrian closure becomes 30 segments, or 25 percent. A five-centimetre policy shift moves closure between 25 and 40 percent. The map should show that sensitivity beside any headline percentage.\n\nCar sensitivity shows the same pattern at a different line. At a 0.40 metre threshold, half the knee interval closes. That adds 12 knee segments to 12 waist segments. Car closure becomes 24 segments, or 20 percent. At a 0.50 metre threshold, the knee interval no longer exceeds the line. Only waist segments remain closed to cars. Car closure returns to 12 segments, or 10 percent. The plausible car closure range is therefore 10 to 20 percent. Midpoint counting at 0.45 metres reported the bottom of that range. A single percentage concealed a factor-of-two decision spread. Network planning needs the range before choosing detours.\n\nVehicle research supports treating depth as a gradient, not a switch. Pregnolato and colleagues built a depth-disruption function for road transport [12]. Their function relates standing water depth to vehicle speed [12]. Speed falls progressively before a road becomes fully impassable. A binary closed label discards that progressive disruption. It also treats every car as the same machine. Ground clearance and intake height vary across the fleet. Waves from passing vehicles add local depth spikes. A collaborative map could show slow, risky, and closed bands. Those bands should still carry interval uncertainty from resident categories. Gradient language matches both vehicle behaviour and category evidence.\n\nPedestrian risk depends on moving water, not depth alone. Jonkman and Penning-Rowsell reviewed human instability in flood flows [13]. They distinguished toppling and sliding mechanisms in floodwater [13]. Bernardini and colleagues modelled toppling probability from depth and speed [14]. Their probabilistic approach treats instability as a function of both variables [14]. The composite knee midpoint is 0.40 metres. At 0.5 metres per second, the depth-velocity product is 0.20. At 1.0 metres per second, the product doubles to 0.40. At 1.5 metres per second, the product reaches 0.60. One knee pin can therefore hide a threefold hazard product. Depth categories need a velocity cue before any safety language appears.\n\nA simple velocity cue could use observable street references. Residents can report whether water moves leaves, bins, or neither. They can report flow across the road or along the kerb. Photographs can show bow waves, foam lines, and submerged markings. None of those cues measures velocity precisely. Each cue can still separate standing water from dangerous flow. The interface should ask for movement only when safe to observe. It must never encourage entering water to complete a form. A missing velocity field should display as unknown. Unknown must not default to calm. That default would manufacture safety from silence.\n\nFixed references can narrow categories without burdening reporters. A standard kerb offers one visible datum on many streets. A drain grate, step, or painted board offers another. The form can ask whether water covers the kerb. It can ask whether water reaches a car wheel centre. It can ask whether a doorway step is submerged. Each answer ties depth to a stable object. Photographs with those objects allow later verification. Reference-based categories also travel better between neighbourhoods. Body landmarks remain useful as a first quick report. The audit recommends pairing them with one fixed reference. Pairing preserves speed while reducing observer scaling error.\n\nDisplay design should make uncertainty legible at a glance. Straddling segments can use hatching over the category colour. Interval labels can replace single depth numbers in popups. Mode tabs can separate bicycle, pedestrian, and car views. A threshold note can name the authority that set each line. Sensitivity ranges can accompany closure percentages in summaries. These choices resist the false clarity of one red pin. They also teach residents how their words are used. Transparency can improve future reports through feedback. People report better when they see the conversion rule. Hidden conversion wastes that learning opportunity.\n\nThe audit has clear limits that bound its claims. The composite counts are invented and evenly structured. Uniform within-category depth is a stated assumption, not evidence. Category intervals are teaching values, not measured anthropometry. Thresholds are provisional values, not operational safety guidance. Velocity, debris, contamination, and hidden damage remain outside the counts. Real reports also contain duplicates, delays, and location errors. Those omissions mean the demonstration is conservative. It shows a minimum uncertainty from category language alone. A field platform should replace every assumption with local calibration. Until then, interval honesty is the defensible default.\n\nThree-state closure language clarifies the car result further. Waist segments are certainly above the 0.45 metre threshold. Their interval begins at 0.50 metres, beyond the line. Knee segments are possibly above the threshold. Their interval crosses the line at its upper quarter. Ankle and shin segments are certainly below the threshold. Their intervals end at 0.15 and 0.30 metres respectively. Certain closures therefore total 12 segments, or 10 percent. Possible closures add 24 knee segments, reaching 36 segments. That upper possibility equals 30 percent of the network. The uniform estimate of 15 percent sits inside that wider range. A cautious routing engine should treat possible closures as warnings [12].\n\nRoute consequences magnify segment uncertainty in a network. Suppose a journey needs ten independent segments in sequence. Suppose each segment has a 90 percent chance of staying open. The whole route then has about a 35 percent chance of staying open. That calculation uses 0.9 raised to the tenth power. Real flood closures are correlated, so independence is only illustrative. Correlation can make whole districts fail together. It can also leave one raised corridor reliably open. Either way, segment percentages do not translate linearly into journeys. A map should therefore test routes, not only count pins. Straddling segments on critical corridors deserve priority verification [7].\n\nVerification effort should follow decision sensitivity, not pin density alone. A waist segment far above every threshold needs little confirmation. An ankle segment far below every threshold also needs little confirmation. A knee segment near the car threshold changes route advice. That segment deserves a photograph, a fixed reference, or a second observer. The same logic applies near school crossings and hospital routes. Critical destinations raise the cost of a wrong classification. Platforms can rank follow-up requests by threshold overlap and route importance. Such ranking respects volunteer time during an emergency. It also avoids flooding residents with prompts for already certain segments. Smart verification is therefore part of category design, not an afterthought [9][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Ankle, shin, knee, and waist are good words for rapid reporting. They are poor substitutes for measured depth in decision arithmetic. The collaborative flood map audit shows why that distinction matters. Midpoint conversion produced a mean depth of 0.2375 metres. Interval bounds placed the mean between 0.155 and 0.320 metres. Midpoint counting closed 10 percent of segments to cars. Interval counting closed 15 percent under the stated uniform assumption. Pedestrian closure ranged from 25 to 40 percent under threshold sensitivity. Those results follow from declared composite inputs. Every number can be recomputed from the categories and thresholds.\n\nThe contribution is a practical rule for map design. Treat resident depth words as intervals from the start. Separate passability thresholds by travel mode. Mark categories that straddle a decision threshold as uncertain. Add a fixed street reference to calibrate body landmarks. Ask for a safe velocity cue, or display velocity as unknown. Publish who set each threshold and why. Show closure percentages with sensitivity ranges, not lone points. These steps keep the speed of collaborative reporting. They remove the false precision that silent conversion creates. Local knowledge becomes stronger when its uncertainty is visible.\n\nFuture work should calibrate categories with consenting communities. Researchers can compare resident words with staff gauges during controlled exercises. Platforms can test kerb, step, and wheel references for consistency. Transport agencies can publish mode-specific disruption bands with reasons. Flood scientists can add velocity cues without endangering reporters. Each improvement should preserve the simple first report. Complexity belongs in the analysis layer, not on a wet phone screen. The conclusion is therefore constructive, not dismissive. Resident observers already supply the hardest evidence to obtain. A careful collaborative flood map should honour that evidence with honest intervals.\n\nThe collaborative flood map remains worth building and trusting carefully. Resident reports arrive where instruments are absent and decisions are urgent. Their depth words carry local knowledge that satellites cannot supply. The audit does not ask platforms to abandon those words. It asks platforms to stop pretending that words are exact measurements. Interval arithmetic preserves the evidence without inflating it. Mode-specific thresholds preserve the traveller in the decision. Fixed references and velocity cues strengthen the next report. Sensitivity ranges show officials where judgement, not data, drives a percentage. That separation protects both residents and decision makers. Nobody should be blamed for uncertainty created by software defaults.\n\nFor teaching, the composite storm offers a compact classroom exercise. Students can recompute the midpoint mean by hand in minutes. They can then derive the lower and upper interval bounds. Changing one threshold shows how policy enters a map. Changing one category interval shows how language enters the same map. Comparing bicycle, pedestrian, and car views shows why one colour fails. The exercise joins cartography, arithmetic, and civic responsibility. It also fits the digital and cartographic language expected at secondary level. Learners see that a map is an argument with numbers inside. Questioning the conversion rule becomes a geographic skill, not a technical extra.\n\nThe final recommendation is simple enough to print on the interface. Show the word the resident chose. Show the interval that word represents. Show the threshold for the selected travel mode. Mark every segment where interval and threshold overlap. Never call such a segment simply safe or simply closed. Invite a fixed-reference photograph when observation is safe. Record whether the water is rising, steady, or falling. Publish the threshold owner beside the legend. Those eight habits would transform category uncertainty from a hidden flaw. It would become visible, teachable, and governable information for every flood map user.\n\nA last distinction separates uncertainty from indecision. Showing an interval does not prevent a city from acting. Officials can still close a straddling segment as a precaution. They can still open a route with warnings and monitoring. The difference is that the precaution becomes explicit and reviewable. Residents can see whether closure came from measured depth or cautious policy. That visibility supports trust after the water recedes. It also creates a record for improving categories before the next storm. Honest intervals therefore strengthen decisions rather than weakening them. A collaborative flood map earns authority by showing its reasoning, not by hiding it."
+    }
+  ],
+  "slug": "collaborative-flood-map-depth-category-passability-threshold-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite storm: resident depth categories, stated intervals, midpoints and segment counts.",
+      "rows": [
+        [
+          "Category",
+          "Interval m",
+          "Midpoint m",
+          "Segments",
+          "Share percent"
+        ],
+        [
+          "Ankle",
+          "0.00-0.15",
+          "0.075",
+          "48",
+          "40"
+        ],
+        [
+          "Shin",
+          "0.15-0.30",
+          "0.225",
+          "36",
+          "30"
+        ],
+        [
+          "Knee",
+          "0.30-0.50",
+          "0.40",
+          "24",
+          "20"
+        ],
+        [
+          "Waist",
+          "0.50-0.70",
+          "0.60",
+          "12",
+          "10"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all street segments, reports, intervals and thresholds are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite passability audit: midpoint counting versus interval counting by travel mode.",
+      "rows": [
+        [
+          "Mode and threshold",
+          "Midpoint closures",
+          "Interval closures",
+          "Interval share percent",
+          "Main implication"
+        ],
+        [
+          "Bicycle 0.15 m",
+          "72",
+          "72",
+          "60",
+          "Threshold on category edge"
+        ],
+        [
+          "Pedestrian 0.30 m",
+          "36",
+          "36",
+          "30",
+          "Threshold on category edge"
+        ],
+        [
+          "Car 0.45 m",
+          "12",
+          "18",
+          "15",
+          "Knee category straddles line"
+        ],
+        [
+          "Pedestrian 0.25 m",
+          "36",
+          "48",
+          "40",
+          "Sensitivity raises closure"
+        ],
+        [
+          "Pedestrian 0.35 m",
+          "36",
+          "30",
+          "25",
+          "Sensitivity lowers closure"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; thresholds are provisional audit values, not safety guidance, and within-category depth is assumed uniform for interval counts."
+    }
+  ],
+  "title": "Ankle, Knee, or Waist? Depth Categories and Passability Thresholds in a Collaborative Flood Map"
+}
