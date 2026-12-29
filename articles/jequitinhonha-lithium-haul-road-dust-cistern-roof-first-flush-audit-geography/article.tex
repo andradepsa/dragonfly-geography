@@ -1,0 +1,268 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Geography (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-NSiLb5PZjlli
+% Published: 29 December 2026, 16:17 UTC (GMT) (2026-12-29T16:17:46Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GEOGRAPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Dust on the Roof, Sediment in the Cistern: A First-Flush Audit Beside a Jequitinhonha Lithium Haul Road},pdfauthor={Dragonfly Journal of Geography},
+  pdfsubject={Dragonfly Journal of Geography},pdfkeywords={Jequitinhonha lithium, haul road dust, cistern roof, first flush, rainwater harvesting, dust deposition}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GEOGRAPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Dust on the Roof, Sediment in the Cistern: A First-Flush Audit Beside a Jequitinhonha Lithium Haul Road\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 16:17 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Geography\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical study is to audit how haul road dust changes rainwater stored in a household cistern. The setting is an invented composite beside a lithium corridor in the Jequitinhonha Valley. Three identical houses stand 50, 150 and 400 metres from an unpaved road. Each roof covers 40 square metres and drains into the same cistern design. The method fixes a 60 day dry spell, declared dust deposition rates, one 20 millimetre storm, and three first flush options. Deposition is set at 2.0, 0.8 and 0.3 grams per square metre per day. Results show roof dust loads of 4,800, 1,920 and 720 grams before the storm. Without diversion, incoming sediment reaches 7.06, 2.82 and 1.06 grams per litre. An 80 litre diverter cuts those values to 0.80, 0.32 and 0.12 grams per litre. That protection sacrifices 11.8 percent of the harvest from this single storm. Road watering plus a 40 litre diverter gives the nearest house a similar result. The conclusion is that cistern audits near lithium haul roads must report distance, dry days, roof load and diverted volume together. Identical tanks exposed to unequal dust cannot be treated as storing identical water.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Jequitinhonha lithium, haul road dust, cistern roof, first flush, rainwater harvesting, dust deposition}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-NSiLb5PZjlli} (\url{https://andradepsa.github.io/dragonfly-geography/articles/jequitinhonha-lithium-haul-road-dust-cistern-roof-first-flush-audit-geography/})\\[3pt]
+\textbf{Published:} 29 December 2026, 16:17 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Dust on the Roof, Sediment in the Cistern: A First-Flush Audit Beside a Jequitinhonha Lithium Haul Road. Dragonfly Journal of Geography. Published 29 December 2026, 16:17 UTC (GMT). \texttt{Dragonfly-NSiLb5PZjlli}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A cistern looks like a simple promise. Rain falls on a roof, a pipe guides the runoff, and a covered tank keeps water for dry weeks. The promise changes when the roof also works as a dust collector. Beside an unpaved haul road, every passing truck can lift fine material into the air. Some of that material settles on tiles, gutters and yards between rains. The first storm then washes weeks of accumulated dust toward storage. A map showing equal cisterns can therefore hide unequal water.
+
+The Jequitinhonha Valley gives this problem a concrete territorial setting. Lithium extraction has placed local communities inside a fast moving energy transition frontier \cite{ref1}. Research on the valley links the new mining cycle to older patterns of inequality and external dependence \cite{ref2}. Those accounts usually follow ore, income, land and decision making. This article follows a smaller and more domestic pathway. It asks what happens when mineral transport dust reaches the roof of a house that depends on harvested rain.
+
+Household cisterns matter because rainfall in semi-arid Brazil is seasonal and uncertain. Stored rainwater can support drinking, cooking, hygiene, animals and small gardens during long dry spells \cite{ref3}. The technology is often judged by tank capacity and roof area alone. Capacity says how much water could be stored. Roof area says how much rain could be captured. Neither measure says how much sediment arrives with the first runoff after a dusty interval. That missing quantity is the problem examined here.
+
+Road dust is not a minor cosmetic nuisance in this setting. Vehicles travelling on unpaved surfaces generate particulate matter through tyre shear, turbulence and surface breakup \cite{ref4}. Emission factors vary with silt content, vehicle weight, speed and moisture in semi-arid road studies \cite{ref5}. A loaded ore truck and a light pickup therefore do not create the same plume. Nor does a damp road behave like a dry road at midday. Any honest audit must state its traffic and surface assumptions instead of hiding them.
+
+The roof converts airborne dust into a water quality question. Studies of first flush roof runoff show that early runoff can carry a disproportionate share of accumulated pollutants \cite{ref6}. Rooftop harvested rainwater in environmental justice communities has also been assessed for metal contamination linked to surrounding sources \cite{ref7}. Those findings do not prove that a particular Jequitinhonha roof is contaminated. They do show why the pathway deserves measurement before reassurance is offered. Dust quantity, dust composition and household exposure are separate questions.
+
+Water quantity in the Jequitinhonha Valley has long been shaped by human activities and seasonal scarcity \cite{ref8}. A lithium corridor adds another layer to that older geography. Mines need roads, roads need maintenance, and trucks need predictable routes between pits, plants and highways. Houses near those routes receive noise, vibration, safety risks and dust. Houses farther away may receive the same regional benefits with fewer daily burdens. Distance from the road thus becomes a form of unequal infrastructure exposure.
+
+This article makes a novel contribution by joining three literatures that rarely meet. It connects lithium territorial change, unpaved road dust and cistern first flush design in one auditable model. The contribution is not a claim about a real named household. Every house, deposition rate and storm in the model is a declared composite invention. The value lies in showing which variables must be reported before equal tanks can be called equal protection. A new framework is proposed for that reporting task.
+
+The research question is deliberately narrow. How much sediment would enter three identical cisterns after the same dry spell, the same storm and different distances from a haul road? A second question follows from the first. How much harvested water must be diverted, or how much road dust must be suppressed, to bring the nearest house near the farthest house? The answers are arithmetic, transparent and open to replacement with field data. That transparency is the point of the audit.
+
+Three cautions frame the whole exercise. First, sediment concentration is not a complete measure of safety. Chemical composition, microbes, roof material and tank cleaning also matter. Second, the deposition rates used here are assumptions, not measurements from the valley. Third, an internal comparison benchmark is not a drinking water standard. The model can rank scenarios and reveal trade-offs. It cannot certify that any real cistern water is safe or unsafe to drink.
+
+The theme belongs to the geography of production chains and natural resources. Lithium does not travel from valley to battery by abstraction. It moves on roads, through towns, past schools and beside houses that harvest rain. Each link in that chain redistributes benefits and burdens across space. A battery assembled far away begins, in part, as dust management near a rural roof. Following the chain to the cistern makes that connection concrete for students and planners alike. It also prevents the energy transition from being described only at national scale.
+
+\section{Theoretical Background}
+Geography begins with location, but location is never only a coordinate. A house 50 metres from a haul road occupies a different environment from an identical house 400 metres away. Wind direction, slope, vegetation and road surface modify that difference. Still, distance remains a useful first variable for an audit. It is visible on a map, easy to verify and directly related to deposition. The model therefore treats distance as an exposure gradient rather than a destiny.
+
+Lithium mining in the Jequitinhonha Valley has been described as a source of psychosocial harm and territorial pressure \cite{ref1}. That literature reminds us that extraction reorganises everyday life, not only export statistics. Trucks passing a kitchen window are part of that reorganisation. So are dust on laundry, dust on solar panels and dust on a rainwater roof. A territorial audit that stops at the mine gate misses these domestic pathways. The household roof is one place where the corridor becomes intimate.
+
+The reproduction of inequality around lithium development has also been analysed at regional scale \cite{ref2}. Value can leave a valley while environmental costs remain near homes and water sources. Dust deposition fits that pattern in a quiet way. The benefit of a battery metal is realised far away, often in another country. The cost of cleaning a gutter or discarding first runoff is paid locally. Geography should make that transfer visible without exaggerating what a composite model proves.
+
+Cisterns belong to a longer history of adaptation to semi-arid conditions. Rainwater management by rural communities in Northeast Brazil has been presented as a drought resilience practice \cite{ref3}. A plate cistern stores water close to the house and reduces dependence on distant sources. Its performance depends on rainfall timing as much as annual totals. A single intense storm after drought can fill space quickly. That same storm can also deliver the dirtiest runoff of the season.
+
+Human activities have affected water quantity in the Jequitinhonha Valley for decades \cite{ref8}. Land cover change, withdrawals and seasonal flow variation all shape scarcity. Mining traffic does not replace those older drivers. It adds a new source of particulate material near some homes. The correct comparison is therefore incremental. What extra burden does the haul road place on a roof that already faces dry season dust from soil, wind and domestic activity? The model isolates that increment by holding everything else equal.
+
+Roads themselves can be instruments for rainwater harvesting and climate resilience in dry regions \cite{ref9}. Road runoff can be guided toward fields, ponds and recharge structures. That positive possibility should not be confused with uncontrolled dust deposition. A road designed to shed clean runoff into a landscape is different from a road shedding dust onto roofs. Both are road water relationships. One is planned capture, the other is unplanned transfer. The distinction matters for policy design.
+
+Unpaved road emissions arise when tyres crush and throw surface material into moving air \cite{ref4}. Fine particles stay suspended longer and travel farther than coarse grains. Vehicle speed, load and road silt all influence the plume. A simple distance decay curve cannot capture every gust or passing convoy. It can still show why near and far houses should not be averaged together. Averaging would erase the very inequality the audit wants to reveal.
+
+Particulate emission factors from unpaved roads in a semi-arid border region underline the role of surface conditions \cite{ref5}. Dry, silty surfaces produce more dust than compacted or moist surfaces. Watering, gravel, chemical suppressants and paving can reduce emissions. Each remedy has costs, water demands and maintenance needs. In a water scarce valley, using water to suppress dust creates its own trade-off. The audit therefore compares source control with household diversion rather than assuming one remedy.
+
+Atmospheric deposition and roof material jointly influence harvested rainwater quality \cite{ref10}. A smooth metal roof, a rough tile roof and a thatched roof do not retain dust in the same way. Gutters can store sediment between storms and release it in pulses. Leaves, bird droppings and insects add organic material to mineral dust. The composite model uses one identical roof to isolate distance. Real fieldwork would need to record material, slope, age and cleaning history for every house.
+
+First flush diversion rests on a simple observation about wash-off timing. The earliest runoff often carries much of the material accumulated during dry weather \cite{ref6}. Diverting that early volume can protect the tank, but it also discards water. In a wet climate the sacrifice may be trivial. In a semi-arid household, every litre diverted during a small storm can matter. The design question is therefore not whether diversion works in principle. It is how much diversion is enough for a given roof load.
+
+Recent work on first flush in roof based harvesting separates water quality from soil accumulation effects \cite{ref11}. That separation is useful here because dust is both a sediment load and a possible carrier of other substances. Characterisation studies in buildings likewise show that first flush volume depends on roof and rainfall conditions \cite{ref12}. A universal litre rule copied from another climate may be too small or wastefully large. Local dry spell length and nearby dust sources should enter the sizing calculation.
+
+Environmental justice research on rooftop rainwater adds a social warning to the technical literature \cite{ref7}. Communities already burdened by pollution may depend on harvested rain while facing higher contamination risks. That combination can turn a self-help technology into another unequal burden. The warning applies as a question, not as a conclusion about the Jequitinhonha. Who lives closest to the haul road, and who can afford larger diverters, filters or roof cleaning? Those distributional facts belong in any serious audit.
+
+The theoretical claim of this article is modest. Equal storage hardware does not guarantee equal stored water when exposure differs. Distance, dry days, deposition, roof area, storm size and diversion volume jointly determine the sediment entering a tank. Reporting only tank capacity hides most of that chain. Reporting the full chain allows residents, companies and regulators to argue about evidence instead of slogans. The next section turns that claim into a reproducible composite calculation.
+
+Scale is the final theoretical caution. National lithium strategy, municipal road maintenance and household water storage operate at different scales. Decisions at the largest scale can create costs at the smallest scale without appearing in national accounts. Geography connects those scales by tracing material flows across them. Dust is a material flow, however small each particle may be. When it settles on a roof and enters a tank, a global commodity chain reaches a family's drinking water container. That connection justifies the audit even before field data replace the composite assumptions.
+
+\section{Approach}
+The method is a declared composite audit, not a field survey. No real house, mine, road segment or resident was studied. Three invented houses share the same roof, gutter, pipe and cistern design. Only distance from the unpaved lithium haul road changes between them. That controlled comparison isolates the effect of a dust exposure gradient. Every input is stated before the results so another reader can repeat the arithmetic.
+
+The sample consists of a near house at 50 metres, a middle house at 150 metres and a far house at 400 metres. Each roof has a horizontal collecting area of 40 square metres. Each cistern is assumed to have space for the storm being modelled. Roof material, slope and gutter condition are held identical across the three cases. Wind is assumed to carry road dust toward the houses during the dry spell. That wind assumption is a boundary condition, not a weather forecast.
+
+The dry spell lasts 60 days without rain washing the roof. Declared deposition rates are 2.0 grams per square metre per day at the near house. The middle rate is 0.8 grams per square metre per day. The far rate is 0.3 grams per square metre per day. These values are invented for audit comparison and must not be quoted as valley measurements. They create a clear gradient while keeping the arithmetic easy to inspect.
+
+Roof dust load is calculated by multiplying deposition rate, roof area and dry days. The near load is therefore 2.0 times 40 times 60, giving 4,800 grams. The middle load is 0.8 times 40 times 60, giving 1,920 grams. The far load is 0.3 times 40 times 60, giving 720 grams. No cleaning, wind removal or gutter storage is included in the base case. Those omissions are tested later as remedy scenarios.
+
+The storm delivers 20 millimetres of rain over the roof. Gross rainfall volume is 0.020 metres times 40 square metres, equal to 0.80 cubic metres. That volume is 800 litres before losses. A runoff coefficient of 0.85 is applied for wetting, splash and gutter losses. Harvested runoff before diversion is therefore 680 litres. The same storm reaches all three houses, so rainfall does not explain any difference in results.
+
+Three first flush options are compared for each house. The first option diverts nothing and sends all 680 litres to the cistern. The second diverts 40 litres, equal to one litre per square metre of roof. The third diverts 80 litres, equal to two litres per square metre. Diverted water is assumed to be discarded from drinking storage, though it could serve other uses. The analysis counts it as sacrificed harvest for comparability.
+
+Wash-off fractions are declared in advance. The first 40 litres are assumed to remove 70 percent of the roof dust load. The next 40 litres remove a further 20 percent of the original load. Together, an 80 litre diversion removes 90 percent before water enters the tank. The remaining load is divided by the remaining volume to estimate incoming sediment concentration. This is a teaching model of front loaded wash-off, consistent with first flush reasoning \cite{ref6}.
+
+An internal benchmark of 1.0 gram per litre is used only to compare scenarios. It is not a health standard, a legal limit or a potability judgement. Sediment mass alone cannot tell whether water contains harmful metals or microbes. The benchmark simply asks which combinations bring the near house close to the far house. Readers can substitute another benchmark and repeat the same calculations. The ranking of scenarios is more important than the exact threshold.
+
+Remedy scenarios test source control and household action. Road watering is assumed to cut deposition by 60 percent during the dry spell. Roof cleaning just before the storm is assumed to remove 80 percent of accumulated dust. A smaller 10 millimetre storm and a larger 40 millimetre storm test rainfall sensitivity. A 30 day dry spell tests whether shorter exposure changes the ranking. Each scenario changes one variable at a time from the base case.
+
+The analysis procedure follows five steps. First, roof load is computed for each distance. Second, storm runoff volume is computed from rainfall and roof area. Third, remaining sediment and remaining volume are computed for each diverter size. Fourth, concentration and sacrificed harvest share are compared across houses. Fifth, remedy scenarios are checked against the same internal benchmark. No statistical inference is attempted because the inputs are declared assumptions, not observations.
+
+Selection criteria for references favoured exact theme relevance over generic mining commentary. Sources cover lithium in the Jequitinhonha, cisterns in semi-arid Brazil, unpaved road dust and first flush harvesting. Inclusion required a verifiable bibliographic record with a DOI. Exclusion removed generic energy transition pieces that did not touch territory, dust or rainwater. This selection supports the mechanism chain rather than decorating the argument. The composite numbers remain the author's stated assumptions throughout.
+
+Reproducibility is protected by rounding rules stated here. Concentrations are reported to two decimal places in grams per litre. Percentages are reported to one decimal place. Loads and volumes are reported as whole grams and litres because inputs are round assumptions. A reader using the stated inputs should obtain the same values within rounding. Sensitivity checks change one input at a time so their effects remain interpretable. Combined worst cases are avoided because they would dramatise rather than audit the gradient.
+
+\section{Development and Discussion}
+The first result is the size of the roof load gradient. After 60 dry days, the near roof carries 4,800 grams of invented composite dust. The middle roof carries 1,920 grams under the same weather. The far roof carries 720 grams, less than one sixth of the near load. Distance therefore changes the starting condition before any rain falls. A cistern audit that begins at the storm has already missed the main inequality. The dry spell is part of the water system, not a pause between events.
+
+The storm itself is identical for every house. Twenty millimetres of rain on 40 square metres gives 800 litres gross. After the 0.85 runoff coefficient, 680 litres reach the diverter. That equality is deliberate and useful. It shows that different incoming sediment cannot be blamed on different rainfall. The difference comes from what the roof collected while the sky was dry. In territorial terms, the road has been writing on the roof for two months.
+
+Without first flush diversion, the near cistern receives 7.06 grams of sediment per litre. The calculation is 4,800 grams divided by 680 litres. The middle house receives 2.82 grams per litre from 1,920 grams. The far house receives 1.06 grams per litre from 720 grams. All three values exceed the internal 1.0 gram benchmark, though the far house only slightly. The near house exceeds it by more than seven times. Equal tanks clearly do not receive equal water in this scenario.
+
+A 40 litre diverter changes the picture but does not erase it. It removes 70 percent of the load and leaves 640 litres for storage. Remaining sediment is 1,440 grams at the near house, giving 2.25 grams per litre. The middle house falls to 0.90 grams per litre, below the internal benchmark. The far house falls to 0.34 grams per litre. One litre per square metre is therefore enough for the middle and far houses here. It is not enough for the house closest to the road.
+
+An 80 litre diverter removes 90 percent of the original load. It leaves 600 litres for the cistern after diversion. Near house concentration falls to 0.80 grams per litre, below the benchmark. Middle and far values fall to 0.32 and 0.12 grams per litre respectively. The technical remedy works inside the model assumptions. Its cost is water: 80 litres from a 680 litre harvest is 11.8 percent. The near household pays that cost because of where it stands.
+
+The sacrificed share deserves attention in a semi-arid setting. Eleven point eight percent of one storm may be acceptable if later storms refill the tank. It may be painful if the 20 millimetre event is the only rain for weeks. A 40 litre diverter sacrifices 5.9 percent of the same harvest. That smaller sacrifice protects the middle house but leaves the near house at 2.25 grams per litre. Design guidance copied from a less dusty place would quietly under-protect the nearest residents. Sizing must follow exposure, not habit.
+
+Annualising the trade-off makes the burden clearer. Suppose ten similar dusty storms occur in a year, purely as an illustration. The near house using an 80 litre diverter discards 800 litres across those events. The middle house using 40 litres discards 400 litres for similar protection. The far house could also use 40 litres and discard 400 litres, or accept a slightly higher load. These are not forecasts for the Jequitinhonha climate. They show how a repeated small sacrifice becomes a distributional cost.
+
+Road watering attacks the problem at the source instead of the roof. If watering cuts deposition by 60 percent, the near rate falls from 2.0 to 0.8 grams. That equals the untreated middle house rate in the base case. The near roof load then falls from 4,800 to 1,920 grams. With a 40 litre diverter, remaining sediment is 576 grams in 640 litres. Concentration becomes 0.90 grams per litre, under the internal benchmark. Source control plus modest diversion matches the larger diverter alone.
+
+That finding matters for responsibility. A household diverter places cost, maintenance and water loss on the resident. Road watering places cost and organisation on the road operator. Both can work arithmetically, but they assign burden differently. Lithium territorial research warns that costs can remain local while value leaves \cite{ref2}. The dust pathway is a small example of that larger pattern. Policy should ask who pays for clean storage, not only which device works.
+
+Watering is not free in a dry valley, however. Suppressing dust with water consumes a scarce resource and needs repeated application. Emission studies show that surface moisture and silt strongly affect unpaved road dust \cite{ref5}. A single morning watering may fail by a hot afternoon with heavy traffic. Chemical suppressants, gravel surfacing, speed control and eventual paving each carry other costs. The audit does not choose among them. It shows the deposition reduction that any source remedy must achieve.
+
+Roof cleaning before the storm is another household option. If cleaning removes 80 percent of the near roof load, 960 grams remain. With no diverter, concentration would be 1.41 grams per litre. With a 40 litre diverter removing 70 percent of the remainder, 288 grams enter 640 litres. That gives 0.45 grams per litre, comfortably below the benchmark. Cleaning can therefore substitute for a larger diverter in the model. It demands labour, safe roof access, water for rinsing and timely weather knowledge.
+
+Labour is not equally available to every household. Older residents, people with disabilities and single caregivers may not clean a roof safely. Hiring help costs money that mining wages may not reach. A remedy that looks cheap in a spreadsheet can be expensive in a household budget. Environmental justice research on rooftop harvesting warns against ignoring who bears such burdens \cite{ref7}. The audit should therefore record labour and safety alongside litres and grams.
+
+Storm size changes concentration in a counterintuitive way. A smaller 10 millimetre storm yields 340 litres after runoff losses. If the same near roof load washed off completely, concentration without diversion would double. In practice, a small storm may not wash the whole roof, leaving dust for later. The model does not claim complete wash-off for tiny events. It warns that first rains after drought deserve special caution. Early season runoff is exactly when first flush protection matters most.
+
+A larger 40 millimetre storm yields 1,360 litres after losses. The same 4,800 gram near load would give 3.53 grams per litre without diversion. Dilution helps, but the near house still exceeds the benchmark by far. With an 80 litre diverter, 480 grams would enter 1,280 litres, giving 0.38 grams per litre. Large storms also fill cisterns and may overflow, flushing some sediment. Overflow behaviour depends on tank level before the storm. That variable should be recorded in field audits.
+
+Dry spell length scales the load linearly in this simple model. A 30 day spell halves every roof load compared with the base case. Near load becomes 2,400 grams and no diversion concentration becomes 3.53 grams per litre. A 40 litre diverter then leaves 720 grams in 640 litres, or 1.13 grams per litre. Even half the dry spell leaves the near house above the benchmark with modest diversion. Shorter exposure helps, but proximity still dominates the ranking.
+
+The wash-off fractions are the most sensitive assumption after deposition. If the first 40 litres removed only 50 percent instead of 70 percent, near concentration would be higher. Remaining sediment would be 2,400 grams in 640 litres, or 3.75 grams per litre. If it removed 85 percent, remaining sediment would be 720 grams, or 1.13 grams per litre. First flush studies show that removal depends on roof, rainfall intensity and pollutant type \cite{ref11}\cite{ref12}. Field calibration is therefore essential before sizing real devices.
+
+Composition is the largest unknown that mass alone cannot resolve. Road dust near a lithium operation may contain ordinary soil minerals, tyre and brake particles, and ore related material. Each component carries different health and treatment implications. Rooftop rainwater studies in burdened communities show why metal analysis matters \cite{ref7}. Atmospheric deposition research likewise separates dust quantity from chemical content \cite{ref10}. A gram of inert sand and a gram of metal rich dust are not equivalent. The audit ranks sediment burden; it does not diagnose toxicity.
+
+That limitation strengthens rather than weakens the case for monitoring. Deposition gauges on roofs at several distances would replace invented rates with evidence. First flush samples could measure turbidity, suspended solids and selected metals. Truck counts, speed, watering logs and wind records would explain variation between storms. Household interviews would capture cleaning labour, water use and perceived dust. Such a protocol is feasible without turning residents into unpaid laboratory staff. Companies benefiting from the corridor could fund independent sampling.
+
+The results also speak to cistern programme design beyond mining areas. Any dusty road, quarry, cement plant or unpaved industrial route can create a similar gradient. Programme targets usually count tanks built and families served. Those counts say nothing about roof exposure after construction. Adding distance to major dust sources would improve targeting of larger diverters and filters. It would also prevent a false equality claim based only on identical hardware. Infrastructure justice needs exposure data, not only delivery counts.
+
+Roads as rainwater harvesting instruments offer a constructive contrast \cite{ref9}. A corridor could be designed to capture road runoff for dust suppression ponds or recharge. That would turn a liability into part of the remedy. Care is needed because road runoff itself may carry sediment and contaminants. Treatment and safe disposal would have to precede reuse. Still, the idea reframes the road as a water actor with obligations. It should not only export dust to roofs and import water for suppression.
+
+The comparison with far houses also guards against alarmism. At 400 metres, the invented load is modest and a 40 litre diverter performs well. Distance, vegetation buffers and road treatment can genuinely reduce exposure. The model does not say every house near lithium mining has dirty cistern water. It says exposure must be measured along the gradient before general claims are made. Reassurance without deposition data is as unsupported as alarm without sampling. Both fail the audit standard proposed here.
+
+A practical reporting framework follows from the calculations. Every cistern audit near a haul road should state distance, roof area and material, dry days, deposition estimate, storm size, diverter volume and cleaning history. It should report incoming sediment concentration with its assumptions, not as a hidden fact. It should state who pays for diversion water loss, cleaning labour and road suppression. Those items turn a tank count into a territorial water account. That is the framework this composite exercise was built to demonstrate.
+
+Vegetation buffers and house orientation could soften the gradient in real settlements. Trees between road and roof may intercept coarse particles and reduce wind speed. A roof slope facing away from the road may collect less direct deposition. Fences and walls can also alter local airflow. None of these features appears in the composite model, which keeps houses identical. Field audits should map them because they may explain why two houses at the same distance differ. They may also offer low cost remedies, though planting takes time and water in dry areas.
+
+Filters after the diverter add another layer that the model does not price. A sediment filter can protect taps and reduce tank sludge. It also needs replacement cartridges, pressure and maintenance knowledge. If the household pays for cartridges caused by road dust, burden shifts again to the resident. If the operator funds them, accountability becomes visible in budgets. Technology choice therefore cannot be separated from payment responsibility. The cheapest device for a programme may be the most expensive arrangement for the nearest family.
+
+\section{Conclusion}
+The objective was to audit how haul road dust changes rainwater stored in identical household cisterns. The composite method held roof, storm and tank constant while varying distance from a lithium corridor. That design isolated exposure as the reason equal hardware stored unequal water. The Jequitinhonha setting matters because lithium development already raises questions about local costs and distant benefits \cite{ref1}\cite{ref2}. Dust on a cistern roof is one domestic pathway through which those questions become measurable.
+
+Results showed a steep gradient after 60 dry days. Roof loads were 4,800 grams at 50 metres, 1,920 grams at 150 metres and 720 grams at 400 metres. Without diversion, incoming sediment reached 7.06, 2.82 and 1.06 grams per litre. A 40 litre first flush diverter protected the middle and far houses under the internal benchmark. The near house needed an 80 litre diverter, sacrificing 11.8 percent of the storm harvest. Road watering that cut deposition by 60 percent let the near house succeed with 40 litres instead.
+
+The conclusion is that cistern audits near lithium haul roads must report the full exposure chain. Distance, dry days, deposition, roof area, storm size, diverter volume and cleaning labour belong in the same account. Tank capacity alone cannot prove equal protection. Sediment mass alone cannot prove safety or danger. Composition, microbes and treatment still require direct sampling. The composite numbers here are declared assumptions for comparison, never measurements of a real valley household.
+
+The contribution of this article is a transparent framework that residents and regulators can reuse. Replace the invented deposition rates with gauge data and the arithmetic still stands. Replace the wash-off fractions with sampled first flush curves and the ranking can be tested. Ask who pays for lost harvest, roof cleaning and road watering, and the territorial question stays visible. Equal cisterns beside unequal dust exposure do not store equal water. That sentence should guide monitoring before any corridor claims that its water burden is shared fairly.
+
+For education, the case shows why production chains must be read from both ends. From the battery end, lithium appears as climate solution and industrial strategy. From the cistern end, it appears as truck traffic, dust deposition and diverted rainwater. Neither view cancels the other. A mature geography holds both views together and asks how burdens can be reduced and fairly assigned. Students can repeat the arithmetic, challenge the assumptions and design a sampling plan. That exercise teaches territory, resources and evidence in a single local problem.
+
+For policy, three actions follow without waiting for perfect data. First, map cisterns by distance from unpaved haul roads before claiming equal coverage. Second, size first flush diverters by exposure and dry spell length, not by a universal rule. Third, require deposition monitoring and public reporting where heavy mineral traffic passes homes. These actions are modest compared with mine and road investment. They protect the domestic water security that development promises often invoke. A corridor that cannot account for dust on roofs has not finished accounting for its territory.
+
+Future work should begin with measurement rather than larger models. Simple deposition gauges, roof wash samples and truck counts would test every assumption used here. Sampling should cover near, middle and far houses across at least one full dry season. Results should be returned to residents in plain language before they are used in corporate reports. Independent analysis would protect trust where mining income and water anxiety coexist. Until such evidence exists, the honest statement is conditional. If deposition resembles the declared gradient, then equal cisterns store unequal water and remedies must follow exposure.
+
+The audit also leaves a clear test for any future claim of fairness along the corridor. Show the deposition gradient, show the first flush sizing, and show who pays each recurring cost. If those three records are public, residents can judge whether protection is truly shared. If they are absent, tank counts and export values tell only half the territorial story. Geography earns its place in the energy transition by keeping that missing half in view, house by house and roof by roof.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared composite houses: distance, dust deposition, roof load and incoming sediment by first flush option. Source: Declared composite teaching model computed in this article; all houses, deposition rates, storm and wash-off fractions are invented assumptions, not measurements.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule House & Distance m & Deposition g/m2/day & Roof load g & No diversion g/L & 40 L diverter g/L & 80 L diverter g/L \\ Near & 50 & 2.0 & 4800 & 7.06 & 2.25 & 0.80 \\ Middle & 150 & 0.8 & 1920 & 2.82 & 0.90 & 0.32 \\ Far & 400 & 0.3 & 720 & 1.06 & 0.34 & 0.12 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared composite remedies for the near house and their water or labour costs. Source: Declared composite scenarios computed in this article; watering, cleaning and sensitivity values are stated assumptions for audit comparison.}\begin{tabularx}{\linewidth}{>{\hsize=1.141\hsize\raggedright\arraybackslash}X>{\hsize=0.821\hsize\raggedright\arraybackslash}X>{\hsize=0.807\hsize\raggedright\arraybackslash}X>{\hsize=0.807\hsize\raggedright\arraybackslash}X>{\hsize=1.425\hsize\raggedright\arraybackslash}X}\toprule Scenario & Remaining sediment g & Stored volume L & Concentration g/L & Main cost \\ 80 L diverter only & 480 & 600 & 0.80 & 11.8 percent of harvest \\ Road watering plus 40 L diverter & 576 & 640 & 0.90 & Operator watering and 5.9 percent of harvest \\ Roof cleaning plus 40 L diverter & 288 & 640 & 0.45 & Household labour and roof access risk \\ 40 L diverter only & 1440 & 640 & 2.25 & 5.9 percent of harvest, benchmark missed \\ No diversion & 4800 & 680 & 7.06 & No water loss, highest sediment load \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Near roof load = 2.0 x 40 x 60 = 4800 grams\end{equation}
+\begin{equation}Middle roof load = 0.8 x 40 x 60 = 1920 grams\end{equation}
+\begin{equation}Far roof load = 0.3 x 40 x 60 = 720 grams\end{equation}
+\begin{equation}Harvested runoff = 0.020 x 40 x 1000 x 0.85 = 680 litres\end{equation}
+\begin{equation}Near concentration without diversion = 4800 / 680 = 7.06 grams per litre\end{equation}
+\begin{equation}Near concentration with 80 litre diverter = 480 / 600 = 0.80 grams per litre\end{equation}
+\begin{equation}Sacrificed harvest share = 80 / 680 x 100 = 11.8 percent\end{equation}
+\begin{equation}Watering plus 40 litre diverter = 576 / 640 = 0.90 grams per litre\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or personal data were involved; the three houses, haul road segment, deposition rates and storm are declared composite teaching constructions, and no real place or person was studied.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.
+\paragraph{Author Contributions} The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Pessanha, P. H. C. and Sulzbacher, A. W. (2026). Besieged Territories: Examining Psychosocial Harms in Communities Affected by Lithium Mining in the Jequitinhonha Valley. \textit{Estudos de Psicologia (Campinas)}. \url{https://doi.org/10.1590/1982-0275202643e15433en}
+\bibitem{ref2} Paula Oliveira, M., Guimaraes de Siqueira, L. P. and Ramos, L. (2026). Lithium Mining Advancement in Jequitinhonha Valley (MG) and the Reproduction of Inequalities and International Dependencies. \textit{The Palgrave Handbook on Geopolitics of Energy Cooperation}. \url{https://doi.org/10.1007/978-981-92-2412-8_43-1}
+\bibitem{ref3} Gnadlinger, J. (2020). Smart rainwater management and its impacts on drought resilience by Rural Semi-Arid communities: a case study of Northeast Brazil. \textit{International Rainwater Catchment Systems Experiences}. \url{https://doi.org/10.2166/9781789060584_0207}
+\bibitem{ref4} Williams, D. S., Shukla, M. K. and Ross, J. (2008). Particulate matter emission by a vehicle running on unpaved road. \textit{Atmospheric Environment}. \url{https://doi.org/10.1016/j.atmosenv.2008.02.003}
+\bibitem{ref5} Kavouras, I., DuBois, D., Nikolich, G., Corral Avittia, A. and Etyemezian, V. (2016). Particulate dust emission factors from unpaved roads in the U.S.-Mexico border semi-arid region. \textit{Journal of Arid Environments}. \url{https://doi.org/10.1016/j.jaridenv.2015.07.015}
+\bibitem{ref6} Gikas, G. D. and Tsihrintzis, V. A. (2012). Assessment of water quality of first-flush roof runoff and harvested rainwater. \textit{Journal of Hydrology}. \url{https://doi.org/10.1016/j.jhydrol.2012.08.020}
+\bibitem{ref7} Chukwuonye, G. N., Palawat, K., Root, R. A., Cortez, L. I., Foley, T., Carella, V., Beck, C. and Ramirez-Andreotta, M. D. (2025). Using the pollution load index to evaluate rooftop harvested rainwater metal(loid) contamination in environmental justice communities. \textit{Environmental Research}. \url{https://doi.org/10.1016/j.envres.2025.122187}
+\bibitem{ref8} Nogueira de Andrade, L. and Garcia Praca Leite, M. (2013). An analysis of the human activities impact on water quantity in the Jequitinhonha Valley, MG/Brazil. \textit{Management of Environmental Quality: An International Journal}. \url{https://doi.org/10.1108/14777831311322677}
+\bibitem{ref9} van Steenbergen, F., Woldearegay, K., Agujetas Perez, M., Manjur, K. and Al-Abyadh, M. A. (2017). Roads: Instruments for Rainwater Harvesting, Food Security and Climate Resilience in Arid and Semi-arid Areas. \textit{Rainwater-Smart Agriculture in Arid and Semi-Arid Areas}. \url{https://doi.org/10.1007/978-3-319-66239-8_7}
+\bibitem{ref10} Sanjeeva, A. and Puttaswamaiah, S. G. (2018). Influence of Atmospheric Deposition and Roof Materials on Harvested Rainwater Quality. \textit{Journal of Environmental Engineering}. \url{https://doi.org/10.1061/(ASCE)EE.1943-7870.0001460}
+\bibitem{ref11} Lay, J. J., Vogel, J. R., Belden, J. B., Brown, G. O. and Storm, D. E. (2024). Water Quality and the First-Flush Effect in Roof-Based Rainwater Harvesting, Part II: First Flush. \textit{Water}. \url{https://doi.org/10.3390/w16101421}
+\bibitem{ref12} Maykot, J. K., Martins Vaz, I. C. and Ghisi, E. (2025). Characterisation of First Flush for Rainwater Harvesting Purposes in Buildings. \textit{Water}. \url{https://doi.org/10.3390/w17121772}
+\end{thebibliography}
+\end{document}
