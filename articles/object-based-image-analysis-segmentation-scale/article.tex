@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -81,7 +81,7 @@ The objective of this article is to examine the role of object-based examination
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-bfM0empIblhz} (\url{https://d-fly.pages.dev/r/Dragonfly-bfM0empIblhz})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-bfM0empIblhz} (\url{https://andradepsa.github.io/dragonfly-geography/articles/object-based-image-analysis-segmentation-scale/})\\[3pt]
 \textbf{Published:} 21 December 2026, 15:30 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Object-Based Image Analysis: Segmentation Scale and the Shift from Pixels to Objects. Dragonfly Journal of Geography. Published 21 December 2026, 15:30 UTC (GMT). \texttt{Dragonfly-bfM0empIblhz}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -172,7 +172,7 @@ More defensible cadastral boundaries, openly documented, would improve every sta
 
 Geography's craft lies exactly there: in knowing how the role of shape features shapes what we claim to see, in atlases, dashboards and field judgements alike \cite{ref1}. It extends earlier treatments by connecting the working logic of over-segmentation to equity, governance and everyday operations, for specialists and lay readers alike \cite{ref5}. Documentation from informal settlement structure mapping demonstrates both the value of shape features and the cost of scale parameter chosen by trial and error, before budgets or protections are allocated \cite{ref2}. Until then, the honest chart is the one that shows its workings, its object count and its limits. In conclusion, how segmentation should be judged deserves treatment as a central geographic problem, not a software detail, whatever the institutional context \cite{ref8}.
 
-\begin{table}[htbp]\centering\caption{Audit dimensions for object-based analysis: methods, indicators and risks. Source: Analysis proposed in this article from the compared evidence.}\begin{tabular}{llll}\toprule Dimension & Approach or indicator & What it reveals & Main risk \\ Multiresolution segmentation & Segmentation scale parameter & Behaviour of object-based analysis under audit & Scale parameter chosen by trial and error \\ Scale parameter tuning & Object count & Behaviour of object-based analysis under audit & Over-segmentation fragmenting real objects \\ Object feature extraction & Under-segmentation error & Behaviour of object-based analysis under audit & Shape features encoding analyst bias \\ Rule-based and machine-learning classification & Classification accuracy gain & Behaviour of object-based analysis under audit & Transferability across cities assumed \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Audit dimensions for object-based analysis: methods, indicators and risks. Source: Analysis proposed in this article from the compared evidence.}\begin{tabularx}{\linewidth}{>{\hsize=1.097\hsize\raggedright\arraybackslash}X>{\hsize=0.775\hsize\raggedright\arraybackslash}X>{\hsize=1.097\hsize\raggedright\arraybackslash}X>{\hsize=1.030\hsize\raggedright\arraybackslash}X}\toprule Dimension & Approach or indicator & What it reveals & Main risk \\ Multiresolution segmentation & Segmentation scale parameter & Behaviour of object-based analysis under audit & Scale parameter chosen by trial and error \\ Scale parameter tuning & Object count & Behaviour of object-based analysis under audit & Over-segmentation fragmenting real objects \\ Object feature extraction & Under-segmentation error & Behaviour of object-based analysis under audit & Shape features encoding analyst bias \\ Rule-based and machine-learning classification & Classification accuracy gain & Behaviour of object-based analysis under audit & Transferability across cities assumed \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}object homogeneity = weighted spectral variance + shape compactness penalty\end{equation}
 
 \section*{Declarations}
@@ -189,12 +189,12 @@ Geography's craft lies exactly there: in knowing how the role of shape features 
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Jensen, J. R. (2016). Introductory Digital Image Processing: A Remote Sensing Perspective, Fourth Edition. \textit{Pearson}. \url{https://www.pearson.com/}
-\bibitem{ref2} Campbell, J. B.; Wynne, R. H. (2011). Introduction to Remote Sensing, Fifth Edition. \textit{Guilford Press}. \url{https://www.guilford.com/}
+\bibitem{ref2} Kovács, B.; Pál, M.; Vörös, F. (2021). Object-based image segmentation in photogrammetry for cartographic use. \textit{Copernicus GmbH}. \href{https://doi.org/10.5194/egusphere-egu21-11843}{https://doi.org/10.5194/egusphere-egu21-11843}
 \bibitem{ref3} Foody, G. M. (2002). Status of land cover classification accuracy assessment. \textit{Remote Sensing of Environment}. \href{https://doi.org/10.1016/S0034-4257(02)00070-2}{https://doi.org/10.1016/S0034-4257(02)00070-2}
-\bibitem{ref4} Olofsson, P. et al. (2014). Good practices for estimating area and assessing accuracy of land change. \textit{Remote Sensing of Environment}. \href{https://doi.org/10.1016/j.rse.2014.02.015}{https://doi.org/10.1016/j.rse.2014.02.015}
+\bibitem{ref4} Hötter, M.; Thoma, R. (1988). Image segmentation based on object oriented mapping parameter estimation. \textit{Signal Processing}. \href{https://doi.org/10.1016/0165-1684(88)90021-7}{https://doi.org/10.1016/0165-1684(88)90021-7}
 \bibitem{ref5} Gorelick, N. et al. (2017). Google Earth Engine: planetary-scale geospatial analysis for everyone. \textit{Remote Sensing of Environment}. \href{https://doi.org/10.1016/j.rse.2017.06.031}{https://doi.org/10.1016/j.rse.2017.06.031}
-\bibitem{ref6} Pebesma, E.; Bivand, R. (2023). Spatial Data Science: With Applications in R. \textit{CRC Press}. \url{https://r-spatial.org/book/}
-\bibitem{ref7} QGIS Development Team (2024). QGIS Geographic Information System: Documentation. \textit{QGIS Project}. \url{https://docs.qgis.org/}
-\bibitem{ref8} GDAL/OGR Contributors (2024). GDAL Geospatial Data Abstraction Library: Documentation. \textit{Open Source Geospatial Foundation}. \url{https://gdal.org/}
+\bibitem{ref6} Gueguen, L.; Soille, P.; Pesaresi, M. (2010). Differential Morphological Decomposition Segmentation: A Multi-Scale Object Based Image Description. \textit{2010 20th International Conference on Pattern Recognition}. \href{https://doi.org/10.1109/icpr.2010.235}{https://doi.org/10.1109/icpr.2010.235}
+\bibitem{ref7} Chen, Q.; Chen, Y.; Du, M. (2026). Image Object Generation and Optimal Segmentation Parameter Selection. \textit{Multiple Feature Object-Based Change Detection Technology for Very High-Resolution Remote Sensing Image}. \href{https://doi.org/10.1007/978-981-95-3917-8\_3}{https://doi.org/10.1007/978-981-95-3917-8\_3}
+\bibitem{ref8} Im, J.; Quackenbush, L.; Li, M.; Fang, F. (2014). Optimum Scale in Object‐Based Image Analysis. \textit{Scale Issues in Remote Sensing}. \href{https://doi.org/10.1002/9781118801628.ch10}{https://doi.org/10.1002/9781118801628.ch10}
 \end{thebibliography}
 \end{document}
