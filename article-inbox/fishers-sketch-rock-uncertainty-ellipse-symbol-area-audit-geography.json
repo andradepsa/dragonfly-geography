@@ -1,0 +1,268 @@
+{
+  "abstract": "The objective of this theoretical study is to audit what a rock point hides when it is copied from a fishers' sketch map onto a nautical chart. The method builds a declared composite passage with three invented rocks at 300, 600 and 900 metres from one landmark, converts bearing uncertainty of five degrees and distance uncertainty of fifteen percent into uncertainty ellipses, and compares ellipse area with symbol footprint, channel width, overlap, tide clearance and current drift. The results show that ellipse area grows from 3696 to 14786 and then 33268 square metres, a ninefold increase, while identical symbols suggest equal certainty. At 1:25000 the farthest ellipse is about 16.9 times the symbol footprint, and remaining channel width falls to 63.1 metres. The conclusion is that sketch hazards should be published as labelled danger areas with stated uncertainty, tide rules and current arrows, not as bare points. This contribution protects local ecological knowledge from both dismissal and false precision.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the estuary, rocks, sketch and inputs are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Cross-track semi-axis b = d x sin(5 degrees)",
+    "b for R3 = 900 x sin(5 degrees) = 78.4 metres",
+    "Along-track semi-axis a = 0.15 x d",
+    "Ellipse area = pi x a x b",
+    "Area R1 = pi x 45 x 26.1 = 3696 square metres",
+    "Area R3 = pi x 135 x 78.4 = 33268 square metres",
+    "Blocked width R3 = 2 x (78.4 + 10) = 176.9 metres",
+    "Remaining width R3 = 240 - 176.9 = 63.1 metres",
+    "Required tide = 1.2 - 0.4 = 0.8 metres",
+    "Current drift = 0.8 x 120 = 96 metres"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "fishers sketch map",
+    "rock uncertainty ellipse",
+    "nautical chart symbol",
+    "participatory mapping",
+    "positional accuracy",
+    "local ecological knowledge"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:59:16Z",
+  "references": [
+    {
+      "authors": "Leopold, M., Guillemot, N., Rocklin, D. and Chen, C.",
+      "database": "oxford academic",
+      "source": "ICES Journal of Marine Science",
+      "source_site": "https://doi.org/10.1093/icesjms/fst204",
+      "title": "A framework for mapping small-scale coastal fisheries using fishers' knowledge",
+      "url": "https://doi.org/10.1093/icesjms/fst204",
+      "year": 2014
+    },
+    {
+      "authors": "Risley, S. C., Britsch, M. L., Stoll, J. S. and Leslie, H. M.",
+      "database": "springer",
+      "source": "Ambio",
+      "source_site": "https://doi.org/10.1007/s13280-025-02170-4",
+      "title": "Mapping local knowledge supports science and stewardship",
+      "url": "https://doi.org/10.1007/s13280-025-02170-4",
+      "year": 2025
+    },
+    {
+      "authors": "Alexopoulos, K. et al.",
+      "database": "elsevier",
+      "source": "Ocean and Coastal Management",
+      "source_site": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "title": "Is sparse local ecological knowledge accurate enough for policy? A seagrass mapping case study from five Greek islands in the Eastern Aegean Sea",
+      "url": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "year": 2025
+    },
+    {
+      "authors": "Pineiro-Corbeira, C., Barrientos, S., Barreiro, R., Aswani, S., Pascual-Fernandez, J. J. and De la Cruz-Modino, R.",
+      "database": "springer",
+      "source": "Human-Nature Interactions",
+      "source_site": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "title": "Can local knowledge of small-scale fishers be used to monitor and assess changes in marine ecosystems in a European context?",
+      "url": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "year": 2022
+    },
+    {
+      "authors": "Zare Zardiny, A. and Hakimpour, F.",
+      "database": "taylor francis",
+      "source": "Spatial Cognition and Computation",
+      "source_site": "https://doi.org/10.1080/13875868.2020.1841202",
+      "title": "Integration of sketch maps in community mapping activities",
+      "url": "https://doi.org/10.1080/13875868.2020.1841202",
+      "year": 2021
+    },
+    {
+      "authors": "Quesnot, T. and Guelton, S.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/10.3389/fpsyg.2025.1541363",
+      "title": "Remembering routes: confronting spatial behaviours and sketch maps in individual and collective contexts",
+      "url": "https://doi.org/10.3389/fpsyg.2025.1541363",
+      "year": 2025
+    },
+    {
+      "authors": "Ferreira, I. O., Oliveira, J. C., Santos, A. P., Silva, A. A. and Medeiros, N. G.",
+      "database": "scielo",
+      "source": "Bulletin of Geodetic Sciences",
+      "source_site": "https://doi.org/10.1590/s1982-21702021000200012",
+      "title": "Point to point: an alternative method for extracting homologous points in bathymetric data collected with a multibeam system",
+      "url": "https://doi.org/10.1590/s1982-21702021000200012",
+      "year": 2021
+    },
+    {
+      "authors": "Calder, B. R., Dijkstra, S. J., Hoy, S., Himschoot, K. and Schofield, A.",
+      "database": "taylor francis",
+      "source": "Marine Geodesy",
+      "source_site": "https://doi.org/10.1080/01490419.2020.1718255",
+      "title": "A design for a trusted community bathymetry system",
+      "url": "https://doi.org/10.1080/01490419.2020.1718255",
+      "year": 2020
+    },
+    {
+      "authors": "Haklay, M., Basiouka, S., Antoniou, V. and Ather, A.",
+      "database": "taylor francis",
+      "source": "The Cartographic Journal",
+      "source_site": "https://doi.org/10.1179/000870410X12911304958827",
+      "title": "How many volunteers does it take to map an area well? The validity of Linus' law to volunteered geographic information",
+      "url": "https://doi.org/10.1179/000870410X12911304958827",
+      "year": 2010
+    },
+    {
+      "authors": "Fairbairn, D. and Al-Bakri, M.",
+      "database": "mdpi",
+      "source": "ISPRS International Journal of Geo-Information",
+      "source_site": "https://doi.org/10.3390/ijgi2020349",
+      "title": "Using geometric properties to evaluate possible integration of authoritative and volunteered geographic information",
+      "url": "https://doi.org/10.3390/ijgi2020349",
+      "year": 2013
+    },
+    {
+      "authors": "Uyeda, K. A., Stow, D. A. and Richart, C. H.",
+      "database": "springer",
+      "source": "Environmental Monitoring and Assessment",
+      "source_site": "https://doi.org/10.1007/s10661-020-08522-9",
+      "title": "Assessment of volunteered geographic information for vegetation mapping",
+      "url": "https://doi.org/10.1007/s10661-020-08522-9",
+      "year": 2020
+    },
+    {
+      "authors": "Klonner, C. et al.",
+      "database": "mdpi",
+      "source": "ISPRS International Journal of Geo-Information",
+      "source_site": "https://doi.org/10.3390/ijgi10030130",
+      "title": "The sketch map tool facilitates the assessment of OpenStreetMap data for participatory mapping",
+      "url": "https://doi.org/10.3390/ijgi10030130",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hand-drawn sketch can save a boat. Fishers mark a rock that no official survey has recorded. They draw a current arrow beside a narrow passage. The drawing carries knowledge earned through repeated crossings. It also carries a quiet cartographic danger. Once copied onto a clean chart, the rock becomes a point. A point looks exact, settled, and small. The knowledge behind it may be none of those things.\n\nThis article audits that transformation. The problem is not whether fishers know the water. Research on fishers' knowledge shows that map-based interviews can supply precise spatial information [1]. Participatory mapping can also reveal fine-scale features missing from official datasets [2]. In one seagrass case, fishers' maps approached satellite accuracy [3]. The open question is different. What happens to uncertainty when local knowledge changes graphic form?\n\nA sketch usually shows relations before it shows coordinates. A rock is drawn beyond a beacon, left of a channel, or near a bend. Distance may come from travel time, memory, or comparison with known landmarks. Direction may come from a shoreline alignment or a compass bearing. Neither source yields a mathematical point. Each yields a range of plausible positions. Copying only the centre of that range deletes the range itself.\n\nThe gap addressed here is therefore graphic as much as geographic. Official charts need symbols that fit on paper or screen. A rock symbol must remain legible at the chosen scale. Legibility, however, can be mistaken for accuracy. A two-millimetre symbol may cover only a few metres of ground. The uncertainty behind a copied sketch mark may cover tens of metres. Readers rarely see that mismatch unless the map states it.\n\nThe research question is direct. How large is the area hidden behind a rock point copied from a fishers' sketch? A second question follows from the first. How much navigable width remains once that hidden area is drawn honestly? A third question concerns practice. What should a school, harbour office, or community mapping team draw instead?\n\nThe contribution of this study is a new audit model for that translation. It converts declared bearing and distance uncertainty into an uncertainty ellipse. It then compares ellipse area with symbol footprint at common chart scales. It also tests channel width, neighbouring rocks, tide clearance, and current drift. The model is theoretical and fully declared. Every place, rock, and input in the worked example is invented.\n\nThat declaration matters for honesty. No real fisher was interviewed for this article. No real estuary was surveyed or named. The numbers are a teaching construction, not field measurements. Their purpose is to expose a scale relation that real projects can test. A real project would replace each assumption with observed error estimates. The arithmetic structure would remain available for checking.\n\nThe argument is not that sketches are unreliable. That reading would waste valuable local knowledge. Fishers may know exactly which alignment keeps a hull off a rock. Their practical route knowledge can be safer than a sparse official chart. The audit instead separates existence knowledge from position knowledge. A sketch can be right that a rock exists. It can still be uncertain about where the rock lies within tens of metres.\n\nThis distinction protects both knowledge systems. It prevents officials from dismissing a sketch because it lacks coordinates. It also prevents copyists from upgrading a sketch into false precision. The honest object is not a point. It is a danger area with a most likely centre. Drawing that area respects the warning without overstating the fix.\n\nGeography teaching gains a concrete lesson from the same object. Cartographic language is not decoration added after knowledge is complete. Symbol size, scale, and omission shape what readers believe. A point symbol teaches certainty even when no certainty was measured. An ellipse teaches caution, provenance, and the need for verification. Students can compute both objects with basic trigonometry and area formulas.\n\nThe article proceeds in four steps. First, it reviews local knowledge, sketch maps, and chart uncertainty. Second, it states the composite audit method and its criteria. Third, it computes ellipses for three invented rocks at increasing distances. Finally, it draws rules for copying sketch hazards without hiding their area. The conclusion returns to the opening warning. A point is not a place, and a symbol is not a survey.\n\nA familiar classroom map exercise hides the same issue. Students copy symbols from an atlas onto blank outlines. The exercise rewards neat placement and correct names. It rarely asks how well the source located each feature. A copied rock, well, or boundary then looks equally certain. Geography should teach the opposite habit. Every symbol has a source, a scale, and a margin of doubt.\n\nThe estuary setting makes that habit urgent rather than abstract. Channels shift, banks erode, and storms move sediment. A rock, by contrast, usually stays where geology placed it. Fishers may therefore know a fixed hazard inside a changing passage. Their sketch joins stable and moving knowledge on one page. Copying must preserve which part is stable. It must also preserve which part changes with tide and current."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Local ecological knowledge is accumulated through repeated practice in a place. Small-scale fishers observe habitats, seasons, currents, and hazards over many trips. Such knowledge can complement scientific assessment where long-term datasets are absent [4]. It can identify coastal landscapes and changes that instruments miss. It can also preserve names and relations that formal surveys never record. Treating it as mere anecdote therefore wastes evidence.\n\nParticipatory mapping turns part of that knowledge into a shared spatial object. Map-based interviews have been used to chart fishing areas, effort, and catch [1]. Fine-scale local mapping can support stewardship decisions in coastal systems [2]. Fishers have also mapped seagrass habitat with high agreement against satellite data [3]. These results justify taking sketch hazards seriously. They do not justify treating every sketch mark as a coordinate.\n\nA sketch map is a selective representation of spatial memory. Sketch maps are known to be generalized, incomplete, and schematic. Their strength often lies in topology and sequence. A drawer may preserve order along a route very well. The same drawer may compress a long reach and stretch a short one. Direction can rotate toward a familiar shoreline or road. Distance can follow effort, danger, or travel time rather than metres.\n\nCommunity mapping research therefore studies how sketches are integrated with metric maps. Integration requires matching features, resolving names, and handling conflicting geometry [5]. Route knowledge also shapes what people draw and in which order [6]. A fisher drawing a safe route may place hazards relative to that route. The drawing may be excellent for repeating the route. It may be weaker as an absolute position source for strangers.\n\nThat difference is central to cartographic language. A route-relative warning says to stay left of a visible alignment. A chart point says that danger occupies one coordinate pair. The second statement travels farther from its original context. It can be copied into software, printed at another scale, or read by a visitor. Each transfer strips away gestures, stories, and local reference points. Uncertainty should travel with the mark during those transfers.\n\nOfficial nautical charts have their own uncertainty history. A chart is a compiled product, not a direct photograph of the seabed. Its accuracy depends on survey quality, age, coverage, and processing. Hydrographic work must state confidence in depths and positions [7]. Modern multibeam surveys can achieve very small uncertainties. Older or sparse surveys leave larger gaps between sounding lines. A clean chart face can hide that mixed ancestry.\n\nCrowdsourced and community bathymetry sits between sketch and survey. Volunteer vessels can collect depths during routine operations. Trusted systems add calibration, metadata, and uncertainty estimates [8]. That design lesson applies beyond electronic sounders. Community data become chartable when provenance and error are documented. A pencil sketch can follow the same principle at lower precision. It needs an error statement, not a false upgrade.\n\nPositional accuracy research in volunteered geographic information makes a similar point. Many contributors can improve positional accuracy under some conditions [9]. Authoritative and volunteered datasets still differ in geometry and quality [10]. Positional uncertainty must be measured before datasets are merged confidently [11]. Sketch mapping tools likewise formalize local knowledge while exposing data quality [12]. The common lesson is procedural. Integration is an audit, not a tracing exercise.\n\nThree kinds of uncertainty meet in a copied rock symbol. The first is source uncertainty in the sketch itself. Bearing and distance estimates each carry error. The second is graphic uncertainty from symbol size and map scale. A legible symbol always covers some ground area. The third is environmental uncertainty from tide and current. A rock that is harmless at high water may strike a hull at low water.\n\nThese uncertainties do not cancel one another by default. A larger chart scale reduces symbol footprint in ground metres. It does not reduce the original bearing error. A precise satellite position for the boat does not move the rock. It only tells the navigator exactly where the boat is. If the rock position is vague, exact boat position can create false confidence. The distance between boat and danger remains uncertain.\n\nThe ellipse is a useful audit shape for this problem. Bearing error spreads position across the line of sight. Distance error spreads position along the line of sight. The two spreads usually differ in size. Their combination forms an elongated area around the nominal point. The long axis points along the bearing direction in this model. The short axis points across it.\n\nEllipse area also reveals a non-linear effect. If distance doubles while angular error stays constant, cross-track spread doubles. If percentage distance error also stays constant, along-track spread doubles. Area then grows by a factor of four. A rock three times farther away produces nine times the area. Intuition often expects a modest increase instead. That mismatch is the heart of the audit.\n\nSymbol area behaves differently. At a fixed chart scale, every rock symbol has the same footprint. Near and far sketch marks therefore look equally certain. The graphic system equalizes what the source did not. Only a note, halo, or danger area can restore the difference. Without such a device, scale performs a silent act of persuasion.\n\nTerritorial knowledge adds another caution. A fishing ground is not only a set of hazards. It is a worked space with routes, seasons, rights, and memories. Copying one rock into an official layer can detach it from that whole. The copied point may invite outsiders into a route they cannot read. It may also expose sensitive places that fishers shared for safety only. Consent and purpose must govern any transfer.\n\nThe theoretical claim can now be stated plainly. Existence, position, and safe passage are three different claims. A sketch may support the first claim strongly. It may support the second claim only within an area. It may support the third claim through route instructions rather than coordinates. A responsible chart translation keeps those claims separate. The ellipse audits the second claim without denying the first or third.\n\nScale is often taught as a ratio between map and ground. That definition is correct but incomplete for hazard mapping. Scale also governs how much doubt a symbol can display. A small-scale chart must generalize coastlines and dangers. Generalization selects, simplifies, and sometimes displaces features. Displacement may move a symbol so that labels remain readable. Each operation is defensible when documented. Each becomes misleading when the reader assumes survey precision.\n\nDigital mapping intensifies the same temptation. A point stored with many decimal places looks exact. Software may display coordinates to the nearest centimetre. That display precision says nothing about source accuracy. A sketch mark digitized carefully is still a sketch mark. Its coordinate pair inherits bearing and distance error. Metadata fields exist precisely to carry that inheritance. Leaving them blank converts ignorance into apparent knowledge.\n\nThe ellipse also has a social meaning in participatory mapping. It shows contributors that their warning was heard. It shows officials that the warning still needs checking. It shows visitors why local guidance remains necessary. A bare point, by contrast, can extract knowledge without returning credit. It can also expose a community route to unprepared traffic. Drawing uncertainty is therefore an ethical act as well as a geometric one [2][12].\n\nUncertainty language must remain understandable outside specialist circles. Terms such as semi-axis and datum need plain explanations. A harbour notice can say that the rock may lie anywhere inside the shaded area. It can add the tide height needed for the stated draft. It can warn that current pushes boats toward the shaded area. Such wording translates cartographic language into decisions. That translation is the practical test of the theory."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field survey. It builds one invented estuary passage and three invented rocks. Each rock is copied from an imaginary fishers' sketch. The sketch gives a bearing and distance from one landmark. The audit then asks what area those two estimates plausibly cover. All inputs are stated before any result is computed.\n\nThe sample is deliberately small and controlled. Rock R1 lies 300 metres from the landmark. Rock R2 lies 600 metres from the same landmark. Rock R3 lies 900 metres from it. The three distances form a simple one, two, three sequence. That sequence isolates the effect of distance on uncertainty. No other input changes between the three cases.\n\nThe first selection criterion is transparency. Every number must be reproducible with a pocket calculator. The second criterion is geographic relevance. Inputs must resemble sketch copying rather than instrument surveying. The third criterion is comparability. Symbol footprint, ellipse area, and channel width must share ground units. The fourth criterion is caution. Results must guide verification, not replace a hydrographic survey.\n\nBearing uncertainty is set at plus or minus five degrees. This is an assumption for audit comparison, not a measured fisher error. Distance uncertainty is set at plus or minus fifteen percent. That value represents estimation by travel time or visual comparison. Both values are intentionally moderate. Sensitivity tests later halve and enlarge them. Readers can substitute local estimates without changing the procedure.\n\nCross-track semi-axis b equals distance multiplied by the sine of five degrees. Along-track semi-axis a equals fifteen percent of distance. Ellipse area equals pi multiplied by a and b. These three formulas form the core analysis protocol. They treat the stated errors as semi-axes of a plausible area. They do not claim a statistical confidence level. That restraint is important because no error distribution was observed.\n\nThe symbol comparison uses a declared two-millimetre diameter rock symbol. At scale 1:10000, that symbol covers 20 metres of ground. At scale 1:25000, it covers 50 metres. At scale 1:50000, it covers 100 metres. Symbol footprint area is computed as a circle with the matching radius. The comparison asks how much uncertainty the visible mark represents. It also asks how much uncertainty remains invisible.\n\nChannel analysis uses an invented navigable width of 240 metres. Each rock is placed at the channel centre for the test. A further safety margin of ten metres is added on each side. Blocked width therefore equals twice the cross-track semi-axis plus margin. Remaining width equals 240 metres minus blocked width. This is a stress test, not a navigation rule. Real channels have banks, bends, traffic, and uneven depth.\n\nThree additional checks test whether the ellipse changes decisions. The overlap check places two rocks 180 metres apart along one bearing line. Their along-track semi-axes are summed and compared with separation. The tide check places a rock summit 0.4 metres below chart datum. A boat draft of 1.2 metres is then compared with tide height. The current check crosses the 240-metre channel under a lateral current.\n\nThe current scenario is also fully declared. Boat speed across the channel is two metres per second. Crossing time is therefore 120 seconds. Lateral current speed is 0.8 metres per second. Drift during crossing equals current speed multiplied by time. That drift is compared with remaining width for the farthest rock. The test shows why a current arrow belongs beside the rock symbol.\n\nData sources for the theoretical frame are published studies. They cover fishers' knowledge, participatory mapping, sketch integration, and chart quality [1][2][5][7]. Volunteered geographic information studies supply the positional accuracy frame [9][10][11]. No source is used as a measurement of the invented estuary. Sources justify the audit questions and the handling rules. Arithmetic supplies the worked results.\n\nInclusion and exclusion rules are simple. A hazard enters the audit only with a stated bearing and distance. A hazard without either estimate remains a named warning area. It is not converted into a point by guessing. Current arrows enter as direction and speed scenarios. They are not treated as permanent properties of the passage. Tide values enter as heights above chart datum only.\n\nThe procedure has seven steps. First, record who drew the sketch and for what purpose. Second, preserve the original drawing and its local names. Third, state bearing and distance estimates with uncertainty. Fourth, compute the ellipse and draw it at chart scale. Fifth, compare ellipse area with symbol footprint. Sixth, test channel width, overlap, tide, and current. Seventh, decide whether verification survey is required before publication.\n\nThis method can be repeated in a classroom or harbour office. It needs graph paper, a protractor, and basic trigonometry. Digital mapping software can draw the same ellipses more neatly. Software must not hide the assumptions behind a default buffer. A circular buffer would also misrepresent the geometry. Bearing and distance errors create an elongated area, not a uniform circle.\n\nThe main limitation is declared openly. Five degrees and fifteen percent are teaching assumptions. Real sketch error may be smaller for a daily route. It may be larger for a rarely visited rock. Error may also be systematic rather than symmetric. A rotated sketch would shift all rocks together. The audit therefore estimates plausible area, not probability of striking.\n\nRounding rules were fixed before results were reported. Semi-axes are reported to one decimal place in metres. Areas are reported to the nearest square metre. Ratios are reported to one decimal place. Small differences from hand calculation may follow rounding order. They do not affect any decision in the audit. The exact formulas remain available for independent checking.\n\nA worked check illustrates the protocol for R2. Distance is 600 metres from the landmark. Cross-track semi-axis equals 600 multiplied by sine of five degrees. That product is 52.3 metres after rounding. Along-track semi-axis equals fifteen percent of 600 metres. That product is exactly 90 metres. Ellipse area equals pi multiplied by 90 and 52.3. The result is about 14786 square metres using unrounded inputs.\n\nThe audit also records what was not modelled. Wave action, squat, steering error, and visibility are excluded. Rock size and surrounding shoal shape are excluded. Magnetic variation and compass deviation are excluded. Each excluded factor could widen the real danger area. The composite ellipse is therefore a minimum honest area. It is not a complete safety margin for navigation."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep distance effect. For R1 at 300 metres, cross-track semi-axis is 26.1 metres. Along-track semi-axis is 45 metres. Ellipse area is 3696 square metres. For R2 at 600 metres, the semi-axes are 52.3 and 90 metres. Ellipse area rises to 14786 square metres. For R3 at 900 metres, the semi-axes are 78.4 and 135 metres. Ellipse area reaches 33268 square metres.\n\nThe sequence is exact in structure. Doubling distance from R1 to R2 multiplies area by four. Tripling distance from R1 to R3 multiplies area by nine. This finding follows directly from the two proportional errors. It does not depend on any hidden statistical model. A copyist who sees three identical points misses a ninefold difference. The chart face equalizes dangers that the source located unequally.\n\nSymbol footprint makes the concealment visible. A two-millimetre symbol at 1:25000 covers 50 metres across. Its circular footprint area is about 1963 square metres. The R1 ellipse is about 1.9 times that footprint. The R2 ellipse is about 7.5 times that footprint. The R3 ellipse is about 16.9 times that footprint. The visible mark therefore represents only a small part of plausible position.\n\nChanging chart scale does not repair the source error. At 1:10000, the symbol footprint falls to about 314 square metres. The ellipse areas remain exactly the same on the ground. Enlarging the chart only makes the mismatch easier to see. At 1:50000, symbol footprint rises to about 7854 square metres. That larger footprint still covers less than one quarter of the R3 ellipse. Generalization can hide uncertainty, but it cannot reduce it.\n\nPencil width adds a smaller graphic effect. Suppose the sketch spans 12 centimetres for 900 metres. Its nominal scale is then 1:7500. A half-millimetre pencil line represents 3.75 metres of ground. That line width is minor beside a 78.4-metre cross-track semi-axis. The main uncertainty is not the pencil. It is the bearing and distance estimation behind the mark. Blaming drawing neatness would misdiagnose the problem.\n\nChannel width turns area into a passage decision. With R1 at the centre, blocked width is 72.3 metres. Remaining width is 167.7 metres across both sides. With R2, blocked width rises to 124.6 metres. Remaining width falls to 115.4 metres. With R3, blocked width reaches 176.9 metres. Remaining width is only 63.1 metres in total. The farthest copied rock consumes most of the invented channel.\n\nThat result does not mean the real passage is closed. It means the copied point cannot prove where safe water lies. Local route knowledge may still thread the passage safely. Fishers may use alignments that the audit does not model. The ellipse marks the limit of the copied evidence. Beyond that limit, the chart should ask for verification. It should not silently promise a clear lane beside a point.\n\nOverlap creates a second decision problem. Two rocks are placed 180 metres apart along one bearing line. If each lies about 600 metres from the landmark, each semi-major axis is 90 metres. Their semi-axes sum to exactly 180 metres. The ellipses touch, leaving no proven gap between them. If each lies about 900 metres away, each semi-major axis is 135 metres. Their sum is 270 metres, exceeding separation by 90 metres. The ellipses overlap and merge into one danger area.\n\nA point map would show two rocks with water between them. The ellipse map shows that the gap may be an artefact of copying. That difference can change a route choice. A visiting boat might aim for the apparent gap. Local fishers might never use that gap at all. Their sketch may have shown sequence along a route, not a gate. Translation into points invents the gate.\n\nSensitivity tests show which assumption matters most. At 600 metres, bearing error of three degrees gives cross-track spread of 31.4 metres. Ellipse area falls to about 8879 square metres. Bearing error of eight degrees gives spread of 83.5 metres. Area rises to about 23610 square metres. Better bearings therefore shrink the danger area substantially. A second landmark alignment could be the cheapest improvement.\n\nDistance error has a parallel effect. At ten percent, along-track semi-axis is 60 metres. Ellipse area is about 9857 square metres. At twenty percent, semi-axis rises to 120 metres. Area rises to about 19714 square metres. Timing a known route or measuring a baseline could improve distance. The audit identifies which field check buys the most certainty. That is a practical contribution beyond warning.\n\nIndependent repetition can also help, within limits. If two independent bearing estimates are averaged, random error may fall. Under a simple square-root rule, 52.3 metres becomes about 37.0 metres. That gain assumes independence and no shared bias. Two fishers using the same wrong landmark would not be independent. Crowd size alone does not guarantee accuracy [9]. Provenance and method still matter more than count.\n\nTide adds a vertical gate to the horizontal ellipse. The invented rock summit lies 0.4 metres below chart datum. Water depth over it equals tide height plus 0.4 metres. A boat drawing 1.2 metres needs tide of at least 0.8 metres. At tide 0.6 metres, clearance is minus 0.2 metres. The hull would strike if it crossed the summit. At tide 1.4 metres, clearance is 0.6 metres. At tide 2.0 metres, clearance is 1.2 metres.\n\nA point symbol cannot show that time dependence. Neither can a static ellipse by itself. The hazard label needs a drying height or least depth. It also needs the datum to which that depth refers. Fishers often encode this knowledge as tide rules. They may say to cross only after a certain mark is covered. Copying the rock without the rule deletes half the warning.\n\nCurrent adds a moving boundary to the same passage. Crossing 240 metres at two metres per second takes 120 seconds. A lateral current of 0.8 metres per second drifts the boat 96 metres. That drift exceeds the 63.1 metres remaining beside R3. Even a correct rock position would not make a straight crossing safe. The navigator must aim upstream or wait for weaker current. The sketch current arrow is therefore operational data, not decoration.\n\nThis result reconnects the audit with the original variant. Fishers drew rocks and currents together for a reason. The rock says where not to be. The arrow says where the water will push the boat. Removing either element weakens the other. A chart layer that stores only rock points loses the dynamic half. A teaching map should keep hazard, tide rule, and current arrow together.\n\nSeveral publication rules follow from the evidence. First, never copy a sketch hazard as a bare point. Draw the uncertainty ellipse or a labelled danger area. Second, state bearing and distance uncertainty beside the feature. Third, preserve the original sketch, names, and route instructions. Fourth, record tide condition and current direction with the hazard. Fifth, mark the feature as unverified until surveyed or repeatedly fixed.\n\nVerification can be staged rather than absolute. A first stage records multiple independent alignments from known landmarks. A second stage fixes the rock with satellite positioning at low water. A third stage sounds least depth and surrounding bottom. Each stage shrinks a different part of the uncertainty. The ellipse should shrink only when evidence earns that change. It should not shrink because the map was redrawn neatly.\n\nSchools can use the same audit without entering dangerous water. Students can sketch a schoolyard obstacle from one landmark. They can estimate bearing and distance, then measure the true position. Their errors can replace the declared five degrees and fifteen percent. The class can then compare point, symbol, and ellipse. That exercise teaches scale as an ethical choice. It also shows why local knowledge deserves careful translation.\n\nHarbour offices face a harder version of the same choice. Publishing an unverified point may create liability and false confidence. Publishing nothing may withhold a life-saving warning. The ellipse offers a middle path. It warns early while admitting positional limits. It also prioritizes survey work where remaining width is smallest. In this model, R3 deserves verification before R1.\n\nThe audit has limits that must remain visible. Ellipse semi-axes are declared bounds, not confidence intervals. Real errors may cluster near the centre or skew to one side. Rocks also have physical size, slope, and surrounding shoals. A summit point does not describe the whole obstruction. Currents vary with tide, wind, river flow, and season. The model is a screening device, not a navigation product.\n\nThose limits do not weaken the central finding. They define how the finding should be used. The area behind a copied point grows with distance squared. Symbol footprint does not grow with source distance at all. Channel room and apparent gaps can vanish once area is drawn. Tide and current can close a passage that geometry leaves open. Honest cartography must show those effects together [2][7][12].\n\nA second landmark can change the geometry more than neat redrawing. One bearing gives a line of possible positions. Distance along that line remains weakly constrained by estimation. A crossing bearing from another landmark cuts the line. The intersection area depends on the crossing angle. A near-right-angle crossing gives the strongest fix. A shallow crossing leaves a long, thin uncertainty area. Field teams should therefore choose landmarks for geometry, not convenience alone.\n\nThe same principle explains why route alignments are valuable. Fishers often keep two marks in line while crossing a bar. That alignment constrains cross-track position continuously. It may be more accurate than a single bearing to the rock. Copying only the rock point discards the alignment that made passage safe. A better chart note would preserve the transit line. It would name both marks and the safe side of the line.\n\nThe audit can rank verification tasks by expected gain. R3 has the largest ellipse and the smallest remaining width. It should receive the first independent fix. R2 deserves the second fix because its ellipse may touch neighbours. R1 can wait if resources are scarce. That ranking is more useful than a general call for more data. It directs scarce survey time toward the largest hidden area."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to audit a copied rock point. The method converted declared bearing and distance uncertainty into ellipses. It compared ellipse area with symbol footprint and channel width. It also tested overlap, tide clearance, and current drift. The results show that distance changes uncertainty faster than intuition suggests. A rock at 900 metres hid nine times the area of one at 300 metres.\n\nThe main result is graphic and geographic at once. Identical symbols can represent radically different positional knowledge. At 1:25000, the farthest ellipse was about 16.9 times the symbol footprint. Remaining channel width fell to 63.1 metres in the composite test. Two apparent rocks could merge into one danger area. A point map would have hidden each of those conclusions.\n\nThe conclusion is not to discard fishers' sketch maps. Their local ecological knowledge can identify hazards missing from official charts. The conclusion is to copy that knowledge without false precision. Draw the uncertainty ellipse, state the assumptions, and preserve route instructions. Keep tide rules and current arrows beside the rock symbol. Mark unverified hazards clearly until better fixes are earned.\n\nThis contribution extends participatory mapping practice in a small, checkable way. It gives teachers, harbour teams, and community mappers a shared audit. The arithmetic needs only sine, percentage, and ellipse area. The judgement needs consent, provenance, and respect for local names. Together they prevent a warning from becoming a false coordinate. That distinction should travel with every copied hazard.\n\nThe audit also clarifies what better evidence would change. A second crossing bearing would shrink cross-track uncertainty. A measured distance would shrink along-track uncertainty. A least-depth sounding would replace the invented tide threshold. Current observations across seasons would replace the single drift scenario. Each improvement targets a named part of the ellipse. None is achieved by tracing the sketch more neatly.\n\nFor participatory mapping teams, the practical rule is simple. Publish the warning early, but publish its limits with it. Show the ellipse, the assumptions, and the date of the sketch. Keep the fishers' route instructions beside the symbol. Invite correction from people who use the passage. Revise the danger area only when new evidence earns revision.\n\nFor geography education, the lesson reaches beyond estuaries. Wells, boundaries, flood marks, and sacred places all carry positional doubt. Copying them as points can manufacture certainty anywhere. Students who compute an uncertainty area learn to ask better questions. Who located this feature, by what method, and with what error? Those questions are the beginning of cartographic literacy.\n\nThe final claim returns to the title. A point is a graphic device, not a place itself. A rock symbol is a warning, not a survey. An uncertainty ellipse keeps faith with both truths. It honours the fishers who marked the danger. It also protects strangers who might trust the mark too literally.\n\nThe composite estuary will never be navigated, because it does not exist. Its three rocks nevertheless expose a real cartographic mechanism. Distance quietly multiplies doubt while symbols stay the same size. Channel room, apparent gaps, tide windows, and current drift all change once doubt is drawn. Real projects can replace every invented input with measured error. The audit structure will still ask the right questions in the right order.\n\nA final practical test can be applied before any sketch hazard is published. Cover the point symbol and look only at the ellipse. If the remaining map still warns the reader clearly, the translation is honest. If the warning collapses without the point, false precision was carrying it. That simple test protects fishers, visitors, students, and chart makers alike. It keeps local knowledge visible without pretending that visibility is accuracy."
+    }
+  ],
+  "slug": "fishers-sketch-rock-uncertainty-ellipse-symbol-area-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite audit: bearing and distance uncertainty, ellipse area and remaining channel width for three invented sketch rocks.",
+      "rows": [
+        [
+          "Rock",
+          "Distance m",
+          "Cross semi-axis m",
+          "Along semi-axis m",
+          "Ellipse area m2",
+          "Blocked width m",
+          "Remaining width m"
+        ],
+        [
+          "R1 near",
+          "300",
+          "26.1",
+          "45",
+          "3696",
+          "72.3",
+          "167.7"
+        ],
+        [
+          "R2 middle",
+          "600",
+          "52.3",
+          "90",
+          "14786",
+          "124.6",
+          "115.4"
+        ],
+        [
+          "R3 far",
+          "900",
+          "78.4",
+          "135",
+          "33268",
+          "176.9",
+          "63.1"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all rocks, distances and inputs are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite stress tests: symbol footprint, sensitivity, overlap, tide and current checks.",
+      "rows": [
+        [
+          "Scenario",
+          "Key input",
+          "Computed result",
+          "Implication"
+        ],
+        [
+          "Symbol at 1:25000",
+          "2 mm diameter",
+          "1963 m2 footprint",
+          "R3 ellipse is 16.9 times larger"
+        ],
+        [
+          "Bearing error 3 degrees",
+          "600 m distance",
+          "8879 m2 ellipse",
+          "Better bearings shrink danger area"
+        ],
+        [
+          "Bearing error 8 degrees",
+          "600 m distance",
+          "23610 m2 ellipse",
+          "Weak bearings expand danger area"
+        ],
+        [
+          "Two rocks at 900 m",
+          "180 m separation",
+          "90 m ellipse overlap",
+          "Apparent gap is not proven"
+        ],
+        [
+          "Tide 0.6 m",
+          "Draft 1.2 m",
+          "Minus 0.2 m clearance",
+          "Summit crossing would strike"
+        ],
+        [
+          "Lateral current",
+          "0.8 m per second",
+          "96 m drift",
+          "Drift exceeds R3 remaining width"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; every value follows the stated assumptions in the Approach section."
+    }
+  ],
+  "title": "A Point Is Not a Place: Uncertainty Ellipses Behind Rock Symbols Copied from a Fishers' Sketch"
+}
