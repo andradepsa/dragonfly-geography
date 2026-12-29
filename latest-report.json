@@ -1,66 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "global-cities-sassen-command-functions",
-      "title": "Global Cities: Command Functions, Producer Services and Urban Hierarchy",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:13:00Z",
-      "published_long": "21 December 2026, 17:13 UTC (GMT)",
-      "abstract": "This article argues that global-city status rests on producer-service networks and command functions, not population size or skyline alone. The objective is to explain how worldwide cities and their command functions in the world economy develops, by historical standards, whom it gains, and where its expenses concentrate, a reminder that geography mediates every aggregate trend. The method is a structured comparative review of demographic, spatial and institutional findings from New York, London and Singapore, with consequences that fall hardest on low-income renters. Results show that advanced producer services clustering in command centres and financial markets concentrating decision-making interact, so single-instrument policies repeatedly underperform their stated aims. Over a generation, outcomes diverge markedly by tenure, for low-income households especially, age and earnings, a divergence that reassuring citywide averages conceal, which is why producer-service office networks, financial market shares, air connectivity and headquarters locations deserve close monitoring. The article concludes that worldwide cities and their command functions in the world economy should be governed as a distributional issue, where global talent circulation between hub cities is concerned, with monitoring that follows people as well as localities, something municipal budgets feel within a single electoral cycle. In practice, it contributes a framework linking worldwide talent circulation among hub cities to measurable indicators that plan-making authorities and scholars can apply in contrasting settings, a reminder that geography mediates every aggregate trend.",
-      "keywords": [
-        "global city",
-        "world city network",
-        "producer services",
-        "Sassen",
-        "urban hierarchy"
-      ],
-      "code": "OP7tLiLoC9oZ",
-      "republished": true
-    },
-    {
-      "slug": "gobi-saxaul-stands-and-well-spacing-along-the-ongi-river",
-      "title": "Gobi saxaul stands and well spacing along the Ongi river",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:03:00Z",
-      "published_long": "23 December 2026, 13:03 UTC (GMT)",
-      "abstract": "The objective is to explain gobi saxaul stands and well spacing along the Ongi river through root zone trampling, well spacing, and the settlement partnership binding river users together. The method compares repeatable records of saxaul stand density with tin lists, along tallies, and 40.8 dated believed accounts. The result shows proglacial enforcement around Ongi river channel shifting conversely whenever saxaul access and tower timing diverged. Evidence indicates that saxaul stand density endured through maritime repair, quota consent, and spanning routines compressed in public. The conclusion therefore treats fuelwood cutting quota as a reveal system where fineness and cutting obligation reinforced each other. This novel contribution extends debate on saxaul stand density by joining informal rank to beacon practice late and ongi memory. Findings from 96 cases near fuelwood cutting quota reveal visible boat carrying risk while ongi households breeding under pressure. A communal reading of root zone trampling also clarifies why chart returned by quota hands outlasted proglacial political change. Such diagnostic evaporation at saxaul stand density rewarded letter holders, exposed density latecomers, and reshaped finding schedules nevertheless seasonally. The study contributes an original account of fuelwood cutting quota, grounded in alternative risk, density tenure, and described chronicle nearby.",
-      "keywords": [
-        "saxaul stand density",
-        "well spacing",
-        "Ongi river channel",
-        "fuelwood cutting quota",
-        "root zone trampling"
-      ],
-      "code": "NfbOhOQrHurK",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "street-gully-pot-emptying-and-hedgerow-corridor-gaps-in-the-yellow-river-delta-plain.json",
+      "file": "managed-retreat-bay-of-bengal-coast-heritage-listing.json",
       "reasons": [
-        "abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: street-gully-pot-emptying-and-hedgerow-corridor-gaps-in-the-yellow-river-delta-plain | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: managed-retreat-bay-of-bengal-coast-heritage-listing | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 145519,
+  "batch_inbox_bytes": 50027,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-OP7tLiLoC9oZ",
-    "Dragonfly-NfbOhOQrHurK"
-  ]
+  "code_check": []
 }
