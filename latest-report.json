@@ -1,44 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "glass-facade-frit-pattern-spacing-bird-collision-daylight-geography",
-      "title": "Stripes birds can see: glass façade frit pattern spacing, bird collision and daylight",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:11:00Z",
-      "published_long": "29 December 2026, 02:11 UTC (GMT)",
-      "abstract": "Objective: This study examines how glass façade frit pattern spacing trades bird collision risk against daylight transmittance and view, and which spacing protects birds without darkening rooms unnecessarily. Method: A transparent scenario analysis models vertical frit stripes six millimetres wide at spacings of 5, 10, 15, 20 and 30 centimetres, computing pattern coverage, daylight transmittance and a collision-risk index relative to unmarked glass. Result: Collision risk falls from 52.2 at 30 centimetre spacing to 38.6 at 20 centimetres, 29.2 at 15 centimetres, 18.2 at 10 centimetres and 9.1 at 5 centimetres, where unmarked glass scores 100. Daylight transmittance declines only from 86.2 percent to 85.4, 84.5, 82.7 and 77.4 percent over the same range, while pattern coverage rises from 2 to 12 percent. Conclusion: Spacing near 10 centimetres therefore removes most collision risk for a small daylight cost, before tighter patterns meet diminishing returns. This contribution gives urban geography a measurable spacing rule for bird-safe glass.",
-      "keywords": [
-        "bird-window collision",
-        "frit pattern",
-        "glass facade",
-        "pattern spacing",
-        "daylight transmittance",
-        "urban biodiversity"
-      ],
-      "code": "mL8yxmmPCT5v"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "enhanced-weathering-rock-dust-application-rate-soil-carbon-yield-geography.json",
+      "file": "groundwater-dependent-ecosystems-and-fisheries-nursery-closures-in-the-darling-floodplain.json",
       "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref7' on page 6 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref7' on page 6 undefined on input line 168.\n\n[6]\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 184.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enhanced-weathering-rock-dust-application-rate-soil-carbon-yield-geography | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref7' on page 6 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref6' on page 6 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref7' on page 6 undefined on input line 168.\n\n[6]\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 184.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: groundwater-dependent-ecosystems-and-fisheries-nursery-closures-in-the-darling-floodplain | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 87175,
+  "batch_inbox_bytes": 46747,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-mL8yxmmPCT5v"
-  ]
+  "code_check": []
 }
