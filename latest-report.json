@@ -1,80 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "dengue-heat-map-onset-notification-lag-week-boundary-visit-audit-geography",
-      "title": "The Coldest Block Was Hottest: Onset-to-Entry Lag Reversing a Dengue Heat Map",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T16:53:57Z",
-      "published_long": "29 December 2026, 16:53 UTC (GMT)",
-      "abstract": "The objective of this theoretical study is to audit how onset-to-entry lag can reverse a dengue heat map used to prioritise health-agent visits by city block. The method builds a declared composite neighbourhood with three invented blocks of 400 households each, onset cases of 8, 10 and 12 in one week, and Monday map entries of 8, 6 and 3 cases. The results show a complete ranking reversal, because the entry-date map ranks the blocks A, B and C while onset incidence ranks them C, B and A. Choosing the two hottest mapped blocks covers 18 of 30 onset cases, whereas choosing the two hottest onset blocks covers 22 of 30. A completeness nowcast using prior entry fractions of 0.90, 0.65 and 0.30 restores the onset ranking in point estimates, although small counts leave wide uncertainty. The conclusion is that a dengue heat map should display its date rule, block completeness and nowcast uncertainty beside colour, so visit priority follows illness timing rather than clerical speed.",
-      "keywords": [
-        "dengue heat map",
-        "onset notification lag",
-        "block visit priority",
-        "disease mapping",
-        "reporting delay",
-        "community health agent"
-      ],
-      "code": "zNLeab770SXB"
-    },
-    {
-      "slug": "extractive-reserve-brazil-nut-harvest-fraction-agouti-seed-cache-regeneration-audit-geography",
-      "title": "Leaving Fruit for the Agouti: A Harvest-Fraction and Seed-Cache Regeneration Audit in an Extractive Reserve",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T17:07:03Z",
-      "published_long": "29 December 2026, 17:07 UTC (GMT)",
-      "abstract": "The objective of this theoretical audit is to find the Brazil nut harvest fraction at which an extractive reserve colocacao stops replacing its adult trees. The method builds a declared composite grove of forty adults producing two thousand fruits and forty thousand seeds yearly. It follows seeds left after harvest through agouti opening, caching, forgetting, germination, and sapling survival. Results show expected saplings of 1.80, 1.08, 0.54, and 0.18 at harvest fractions of fifty, seventy, eighty-five, and ninety-five percent. Replacement demand is 0.40 saplings yearly, so the break-even harvest fraction is about 88.9 percent. A poor fruit year, scarce agoutis, or fewer forgotten caches each push the eighty-five percent scenario below replacement. The conclusion is that leaving fruit for the agouti is a regeneration budget, not waste. A per-tree leaving rule, adjusted to the crop and spread across trails, protects renewal while the no-felling rule protects adult capital in the extractive reserve.",
-      "keywords": [
-        "extractive reserve",
-        "Brazil nut harvest fraction",
-        "agouti seed cache",
-        "colocacao territoriality",
-        "Bertholletia excelsa regeneration",
-        "rubber tappers"
-      ],
-      "code": "W7yjzH2DUo7L"
-    },
-    {
-      "slug": "friday-street-market-canopy-drip-line-wet-lane-width-audit-geography",
-      "title": "The Drip Line Narrows the Market: Canopy Runoff, Wet Lane Width and Rainy Friday Passage",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T17:00:34Z",
-      "published_long": "29 December 2026, 17:00 UTC (GMT)",
-      "abstract": "The objective of this theoretical study is to audit how stall canopies shrink a Friday street market when rain begins. The research problem is that a market measured on a dry morning can pass every width test and still fail at noon under a shower. The method builds one declared composite market street, invented for teaching, with a 4.4 metre aisle between stall fronts. It subtracts browsing bands, canopy overhang, drip avoidance and umbrella width, then checks pedestrian capacity and canopy runoff volume. Results show a dry through lane of 3.2 metres carrying 64 people per minute at the declared comfort rate. Under flat canopies without gutters, the dry centre falls to 2.1 metres and capacity drops to about 29 people per minute. That value sits well below the declared peak demand of 45 people per minute. Each canopy also concentrates about 160 litres per hour onto its drip line during 20 millimetres per hour of rain. Gutters recover part of the lane, while pulling canopies back recovers more lane but exposes goods. The conclusion is that rainy width, not dry width, should govern market layout rules. A drip line is a moving boundary of territory, and governance must measure it before approving a pitch plan.",
-      "keywords": [
-        "friday street market",
-        "canopy drip line",
-        "wet lane width",
-        "territoriality",
-        "pedestrian capacity",
-        "rain runoff"
-      ],
-      "code": "2vp7ScFG8sem"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 136192,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-zNLeab770SXB",
-    "Dragonfly-W7yjzH2DUo7L",
-    "Dragonfly-2vp7ScFG8sem"
-  ]
+  "code_check": []
 }
