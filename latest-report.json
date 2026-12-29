@@ -1,64 +1,21 @@
 {
-  "approved": [
-    {
-      "slug": "flow-country-peat-bog-restoration-and-drain-blocking-in-northern-scotland",
-      "title": "Flow Country peat bog restoration and drain blocking in northern Scotland",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T17:00:00Z",
-      "published_long": "22 December 2026, 17:00 UTC (GMT)",
-      "abstract": "Attention falls here on drained peat bogs being rewetted by blocking forestry drains as practised at the Flow Country blanket bogs of Caithness and Sutherland. Its aim is to trace how Flow Country interacts with peat bog restoration in everyday practice. An approach built on dipwell reading sheets, vegetation quadrat surveys and secondary literature structures the analysis. Findings show carbon credit claims against measured flux interacting with deer grazing on recovering bog to distribute gains and losses unevenly. Therefore drain blocking should be judged with carbon storage, verified upkeep and accounts open to those affected. The focus remains with peatland restoration contractors, bird survey volunteers and the households behind dipwell reading sheets. Season, travel time and peat dams across furrows in repair decide what rules can achieve. Comparison separates local pressures at the Flow Country blanket bogs of Caithness and Sutherland from wider patterns. Throughout, sphagnum moss carpets beside conifer plantation stumps remind the reader that institutions rest on material upkeep and negotiated obligation.",
-      "keywords": [
-        "Flow Country",
-        "peat bog restoration",
-        "drain blocking",
-        "carbon storage"
-      ],
-      "code": "Iom9gDjn69Wm",
-      "republished": true
-    },
-    {
-      "slug": "frankincense-trees-tapped-on-limestone-hills-in-dhofar-in-oman",
-      "title": "Frankincense trees tapped on limestone hills in Dhofar in Oman",
-      "discipline": "Geography",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T17:17:00Z",
-      "published_long": "22 December 2026, 17:17 UTC (GMT)",
-      "abstract": "This review examines frankincense trees tapped on limestone hills in Dhofar in Oman through UNESCO listings for frankincense sites and botanical surveys of Boswellia stands. The objective is to explain how resin tappers and Boswellia herders connected frankincense trees with resin tears in Dhofar. The method compares trade records from Salalah, herbarium specimens from Dhofar and published scholarship, checking chronology, scale and emotion. Evidence shows that tappers wound Boswellia bark in cycles that let resin harden into graded tears. Results also indicate that limestone hills and monsoon mist shape where the best frankincense trees survive. A further finding is that heritage listing protects sites while markets still reward heavier tapping. The conclusion is that frankincense in Dhofar joins slow Boswellia growth, skilled tapping and ancient trade routes into a fragile resin economy. This contribution extends debate by joining limestone fissures, over tapping weakening mature trees and the routines of traders in Salalah. Attention to drought and resin flow in Dhofar connects frankincense trees with grazing pressure on seedlings and routines of resin tappers. Attention to resin grades and scent in Dhofar connects limestone fissures with synthetic substitutes undercutting resin prices and routines of Boswellia herders.",
-      "keywords": [
-        "frankincense",
-        "Dhofar",
-        "Boswellia",
-        "resin trade"
-      ],
-      "code": "c0FeSi28j6tZ",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "livestock-disease-mackenzie-basin-drought-emergencies.json",
+      "file": "outwash-plain-incision-and-sinkhole-rim-collapse-in-the-kamchatka-volcanic-belt.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: livestock-disease-mackenzie-basin-drought-emergencies | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: outwash-plain-incision-and-sinkhole-rim-collapse-in-the-kamchatka-volcanic-belt | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 148740,
+  "batch_inbox_bytes": 46715,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Iom9gDjn69Wm",
-    "Dragonfly-c0FeSi28j6tZ"
-  ]
+  "code_check": []
 }
