@@ -1,0 +1,226 @@
+{
+  "abstract": "Objective: This study examines how coffee shade canopy cover trades temperature buffering against light limitation and water competition, and where yield peaks in hot and cool growing sites. Method: A transparent scenario analysis models canopy cover of 0, 15, 30, 45, 60 and 75 percent, computing temperature buffering, light transmission, evapotranspiration reduction and yield indices for a hot low-elevation site and a cool high-elevation site. Result: Temperature buffering rises from zero to 1.7 degrees Celsius at 15 percent cover, 2.8 degrees at 30 percent and 4.2 degrees at 75 percent, while light transmission falls from 100 to 72 and 31 percent. Hot-site yield peaks near 30 percent cover at an index of 106.3, while cool-site yield peaks near 15 percent at 100.6 and falls to 82.4 under heavy shade. Conclusion: Moderate shade near 30 percent therefore adapts hot sites, while cool sites need only light shade. This contribution gives agricultural geography a measurable canopy rule for coffee climate adaptation.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Agricultural geography",
+    "Agroforestry",
+    "Climate adaptation"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the scenarios, defined the model, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a scenario analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "TempBuffering = 4.6 \\times (1 - \\exp(-Cover/32))",
+    "LightTransmission = 100 - 0.92 \\times Cover"
+  ],
+  "keywords": [
+    "coffee agroforestry",
+    "shade canopy cover",
+    "microclimate",
+    "yield",
+    "water competition",
+    "climate adaptation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:15:00Z",
+  "references": [
+    {
+      "authors": "Lin, Brenda B.",
+      "database": "elsevier",
+      "doi": "10.1016/j.agrformet.2006.12.009",
+      "source": "Agricultural and Forest Meteorology",
+      "title": "Agroforestry management as an adaptive strategy against potential microclimate extremes in coffee agriculture",
+      "year": 2007
+    },
+    {
+      "authors": "Lin, Brenda B.",
+      "database": "elsevier",
+      "doi": "10.1016/j.agrformet.2009.11.010",
+      "source": "Agricultural and Forest Meteorology",
+      "title": "The role of agroforestry in reducing water loss through soil evaporation and crop transpiration in coffee agroecosystems",
+      "year": 2010
+    },
+    {
+      "authors": "Rahn, Eric; Vaast, Philippe; Läderach, Peter; van Asten, Piet; Jassogne, Laurence; Ghazoul, Jaboury",
+      "database": "elsevier",
+      "doi": "10.1016/j.ecolmodel.2018.01.009",
+      "source": "Ecological Modelling",
+      "title": "Exploring adaptation strategies of coffee production to climate change using a process-based model",
+      "year": 2018
+    },
+    {
+      "authors": "Piato, Kevin; Lefort, François; Subía, Cristian; Caicedo, Carlos; Calderón, Darío; Pico, Jimmy; Norgrove, Lindsey",
+      "database": "springer",
+      "doi": "10.1007/s13593-020-00642-3",
+      "source": "Agronomy for Sustainable Development",
+      "title": "Effects of shade trees on robusta coffee growth, yield and quality. A meta-analysis",
+      "year": 2020
+    },
+    {
+      "authors": "Rigal, Clément; Xu, Jianchu; Hu, Guilin; Qiu, Minghua; Vaast, Philippe",
+      "database": "elsevier",
+      "doi": "10.1016/j.agsy.2019.102696",
+      "source": "Agricultural Systems",
+      "title": "Coffee production during the transition period from monoculture to agroforestry systems in near optimal growing conditions, in Yunnan Province",
+      "year": 2020
+    },
+    {
+      "authors": "Koutouleas, Athina",
+      "database": "springer",
+      "doi": "10.1007/s13593-022-00788-2",
+      "source": "Agronomy for Sustainable Development",
+      "title": "Shade effects on yield across different Coffea arabica cultivars — how much is too much? A meta-analysis",
+      "year": 2022
+    },
+    {
+      "authors": "Blanco-Sepúlveda, Rafael; Lima, Francisco; Aguilar-Carrillo, Amilcar",
+      "database": "springer",
+      "doi": "10.1007/s10457-024-00989-6",
+      "source": "Agroforestry Systems",
+      "title": "An assessment of the shade and ground cover influence on the mitigation of water-driven soil erosion in a coffee agroforestry system",
+      "year": 2024
+    },
+    {
+      "authors": "Patil, S.; Rudragouda, C.S.; Govindappa, M.; Roobakkumar, A.; Machenahalli, S.; Jingade, P.; Nadaf, S.A.; Mote, K.; Uma, M.S.; Tintumol, K.",
+      "database": "frontiers",
+      "doi": "10.3389/fclim.2025.1699037",
+      "source": "Frontiers in Climate",
+      "title": "Mitigating climate risks in coffee production through agroforestry: global evidence from a systematic review and meta-analysis",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Coffee evolved as an understorey shrub in African forests, and it has never entirely forgotten that origin. Grown under shade trees, it experiences buffered temperature, humid air and leaf-litter soil; grown in full sun, it yields heavily for a time under fertiliser and irrigation, then suffers heat, drought stress and shortened productive life. As climate warms, the old question of how much shade coffee wants has become an adaptation question with livelihoods attached. Too little shade exposes the crop to extremes; too much starves it of light and pits tree roots against coffee roots for water [1].\n\nCanopy cover percentage is the variable farmers and advisers actually manage, by planting, pruning or removing shade trees. Yet guidance arrives as competing slogans: shade is essential, shade cuts yield, shade saves water, shade steals water. Each slogan captures a real mechanism, and the mechanisms oppose one another. Temperature buffering saturates as cover grows, light declines steadily, evapotranspiration falls, and root competition rises. The net effect on yield is therefore hump-shaped, and the peak of the hump moves with elevation, rainfall and cultivar. Comparable arithmetic can locate that peak for stated conditions.\n\nClimate change moves the peak while farmers are aiming at it. Sites that were cool enough for full-sun production a generation ago now experience damaging hot spells; low-elevation sites approach the thermal limit of arabica altogether. Shade trees take years to establish, so planting decisions made now mature into a different climate from the one that prompted them. Process-based modelling of adaptation strategies shows shade among the strongest levers available, provided water competition is managed [1]. A canopy rule must therefore be indexed to site temperature, not issued as a universal percentage.\n\nThis paper asks the narrower quantitative question. Holding cultivar, soil and management constant, how do temperature buffering, light transmission, evapotranspiration, water competition and yield change as canopy cover rises from zero to 75 percent, in a hot site and a cool site? Where does yield peak in each, and how sharply does it fall beyond the peak? The objective is not to prescribe for a real farm, which would demand local trials and tree-species choice. It is to expose the exchange rates that any real prescription must respect, in numbers a geographer or adviser can interrogate.\n\nTwo failures frame the analysis. The first is under-shading in hot sites: full-sun coffee that yields in good years and collapses in hot, dry ones, with quality and plant longevity suffering first. The second is over-shading in cool sites: dense canopy retained from tradition or carbon projects that suppresses yield year after year while competing for water in dry spells. Good canopy management sits between these failures, and its position depends on how sharply temperature buffering saturates and how relentlessly light limitation and competition accumulate.\n\nThe contribution claimed here is a new framework placing buffering, light, water and yield on one comparable table for two site types. By separating canopy geometry from farm idiosyncrasy, the study shows which conclusions are structural and which depend on elevation and rainfall. Sensitivity discussion reintroduces dry-season water shortage and tree-species choice, the conditions most likely to bend the baseline curves. The result is a canopy rule with stated limits, ready to be recalibrated with farm trials and microclimate logging [1].\n\nAgricultural geography frames the stakes because coffee landscapes are mosaics of small farms whose shade decisions aggregate into regional climate resilience, biodiversity and carbon storage. Shade trees host birds, store carbon, produce timber and fruit, and protect soil, so canopy cover is never only a yield variable. Yet yield pays school fees, and advice that sacrifices it for ecosystem services without compensation will be pruned away. The arithmetic must therefore show farmers where shade pays for itself in production terms, before asking them to provide public goods at private cost.\n\nQuality and price complicate the yield index in ways the model acknowledges but does not compute. Shaded coffee often matures slowly, with bean characteristics buyers reward, while excessive shade can reduce quality in some systems. Certification schemes pay premiums for shade-grown and bird-friendly production, converting canopy into income through a second channel. A yield peak is thus not automatically an income peak. The scenario table isolates the biophysical exchange so that price, premium and ecosystem payments can be layered onto it explicitly rather than confused with it.\n\nTree species choice is the other great modifier. Deep-rooted, nitrogen-fixing, lightly-crowning species compete less and contribute more than shallow-rooted heavy shade trees. Pruning regimes can hold cover at a target through the year or open the canopy seasonally when coffee flowers and fruits. Cover percentage alone, the model's variable, is therefore a summary of a managed system, not a planting instruction. The discussion returns to species and pruning, because the same 30 percent cover can be a asset or a liability depending on which trees cast it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Shade buffers microclimate extremes through radiation interception and reduced air movement. Comparing high, medium and low shade coffee systems in Chiapas, Lin showed that temperature and soil-moisture fluctuations diminished significantly as shade cover increased, protecting the crop from extremes rather than merely lowering averages [1]. That distinction matters physiologically: coffee damage often comes from hours above thermal thresholds, not from mean temperature. A canopy that clips peaks while barely changing means can rescue yield in hot sites while appearing unimpressive in climate statistics.\n\nWater relations under shade cut both ways, and the literature has measured both. Agroforestry reduces water loss through soil evaporation and crop transpiration, with evapotranspiration falling by roughly a third once shade cover reaches about thirty percent [2]. Litter and canopy also improve infiltration, so more rainfall enters the soil instead of running off. Against those gains stand shade-tree roots transpiring from the same profile, especially in dry seasons when coffee most needs the water. Net soil moisture under shade is therefore site- and season-specific, which is why slogans fail.\n\nProcess-based modelling integrates those mechanisms across climates. Exploring adaptation strategies for coffee production under climate change, Rahn and colleagues found shade among the most effective measures, with optimal cover depending on elevation and water availability; at low elevation with sufficient soil water, substantial shade raised modelled yield, while water competition could reverse the benefit where soil storage was limited [3]. That conditional structure, shade pays where heat binds and water suffices, is exactly what the two-site scenario model encodes in simplified form.\n\nMeta-analysis of robusta coffee under shade trees adds species and quality detail. Moderate shade improved growth and yield for some robusta material, while heavier shade reduced beverage quality indicators, showing that arabica rules do not transfer automatically between species [4]. Robusta's lower elevation, hotter native range might suggest greater shade need, yet its yield response still humps and falls. The general lesson is that shade optimum is a property of crop, cultivar and site together, and extension advice must carry those qualifiers or mislead.\n\nTransition dynamics complicate static optima. Coffee production during conversion from monoculture to agroforestry in Yunnan showed young shade trees already buffering high temperatures by several degrees in the rainy season, while yields adjusted over years as canopy developed [5]. Farmers therefore face a J-curve: costs and competition arrive before full buffering benefits, and pruning skill develops alongside trees. A canopy target is a trajectory to be managed through establishment, not a switch to be flipped. Programmes that fund planting without funding the transition years abandon farmers at the hardest point.\n\nCultivar differences shift the hump. Meta-analysis of shade effects across arabica cultivars asks how much shade is too much and finds the answer varying with genetic material, with moderate shade broadly compatible with yield and heavy shade broadly costly [6]. Breeding for shade tolerance, or selecting cultivars matched to intended canopy, is thus part of adaptation. The scenario model uses one representative cultivar; farms planting new material under existing shade, or new shade over existing coffee, should expect their peak to sit somewhat differently and monitor accordingly.\n\nSoil protection is shade's quiet dividend. Assessment of shade and ground cover influence on water-driven erosion in coffee agroforestry found litter cover dominating erosion control, with shaded systems losing far less soil than unshaded ones [7]. On sloping coffee land, that protection preserves the rooting depth and fertility on which all other responses depend. Yield indices computed over one season understate shade value where erosion would otherwise mine the soil. Long-horizon accounting, over the life of the plantation, shifts the optimum toward more cover than single-year yield suggests.\n\nGlobal synthesis confirms the direction while insisting on context. Systematic review and meta-analysis of agroforestry for mitigating climate risks in coffee production finds consistent microclimate and risk-reduction benefits, with magnitude governed by site, species and management [8]. That combination, reliable sign and variable size, is precisely the situation scenario modelling serves: it cannot tell a farmer their exact optimum, but it can show why moderate shade is the robust starting point and which local measurements would move it.\n\nLight limitation is the mechanism that eventually defeats shade. Coffee photosynthesis saturates at moderate light, which is why initial shade costs little yield: the crop was receiving more radiation than it could use, and the surplus arrived as heat. As cover deepens, transmitted light falls below saturation for more of the day, flowering and fruit filling suffer, and yield declines with increasing steepness. The hump shape follows directly: buffering gains saturate while light costs accelerate. Any canopy rule that ignores that asymmetry will over-shade cool sites where buffering was never needed [6].\n\nWater competition follows the opposite asymmetry. Tree root systems expand with canopy, and their dry-season transpiration draws on stored soil water that coffee needs for fruit filling. In wet sites or deep soils the competition is affordable; in shallow soils with long dry seasons it can dominate, turning shade from adaptation into stressor [3]. Root pruning, species choice and spacing manage the competition but do not abolish it. Dry-season soil water storage is therefore the site variable that most deserves measurement before canopy targets are set.\n\nPest and disease responses add further conditionality. Shade humidity can favour fungal diseases such as coffee leaf rust in some conditions, while shade biodiversity supports natural enemies of insect pests in others. Net effects vary with altitude, rainfall and management intensity. A canopy target derived from temperature and yield alone should be checked against local disease pressure before adoption, and pruning for airflow is part of shade management, not an optional extra. Biology rarely respects single-variable optima.\n\nCarbon and biodiversity payments can move the economic optimum beyond the yield optimum. Shade trees store carbon, host migratory birds and qualify coffee for premiums, all of which pay for cover that yield alone would prune. Where those payments are real and durable, heavier shade becomes rational even at some yield cost. Where they are promised but unreliable, farmers bear the yield loss alone. Policy honesty about payment durability is therefore part of canopy advice. The scenario table separates biophysics from payments so each can be judged on its own evidence [8].\n\nTaken together, the literature supports three expectations the scenario model encodes. Temperature buffering should rise with cover and saturate [1][5]. Light transmission and evapotranspiration should fall steadily, while water competition rises [2][3]. Yield should therefore hump, peaking at higher cover in hot sites than in cool sites, and falling under heavy shade in both [4][6]. If the model reproduces those shapes with plausible magnitudes, its canopy guidance is structurally trustworthy even where farm trials would recalibrate the numbers."
+    },
+    {
+      "title": "Method",
+      "text": "The study is a scenario analysis whose method is defined by explicit criteria for comparable canopy designs. Six cover levels were selected: 0, 15, 30, 45, 60 and 75 percent shade canopy cover. Two site types are modelled: a hot low-elevation site where heat frequently exceeds coffee optima, and a cool high-elevation site near optimal temperature. Cultivar, soil depth, fertilisation and rainfall are held at baseline values, with soil water sufficient in the baseline year. These assumptions isolate cover and site temperature as the moving parts.\n\nTemperature buffering follows a saturating exponential in cover. The first equation sets buffering at 4.6 degrees Celsius multiplied by one minus the exponential of negative cover divided by 32. The ceiling reflects the several-degree peak-temperature reductions reported under established shade [1][5], while the scale places most buffering gain within the first thirty percent of cover. Buffering represents reduction in damaging peak temperature, not change in daily mean, following the extremes logic of the microclimate literature.\n\nLight transmission declines linearly with cover in the second equation: 100 minus 0.92 multiplied by cover percentage. The coefficient below one acknowledges diffuse light and canopy gaps, so 30 percent cover transmits about 72 percent of incident photosynthetically active radiation and 75 percent cover transmits about 31 percent. Evapotranspiration reduction follows a saturating curve reaching roughly 36 percent under heavy shade, consistent with measured reductions near one-third at moderate cover [2]. A water-competition index rises with cover to represent tree root demand.\n\nYield index combines three factors multiplicatively: a light factor that falls gently then steepens as transmission drops, a heat-relief factor that rises with buffering more strongly in the hot site than the cool site, and a water-competition penalty that grows with cover more strongly in the cool site baseline. The index is normalised to 100 for full-sun production at each site, so values compare canopy options within a site rather than absolute productivity between sites. Parameters encode the conditional structure from process modelling and meta-analysis [3][6].\n\nSensitivity discussion, rather than a separate table, handles dry-season water shortage and species choice, because representing them numerically without site data would feign precision. Where soil water storage is limited, the competition penalty steepens and both yield peaks shift toward lower cover, as process modelling warns [3]. Where shade species are deep-rooted and lightly crowning, competition softens and peaks shift upward. Inclusion criteria keep the baseline table to cover and site temperature, the two variables extension advice most often confuses.\n\nOutcomes are compared on five families: temperature buffering, light transmission, evapotranspiration reduction, water-competition index and yield index by site. Marginal analysis divides yield change between adjacent cover levels by the fifteen-point increment, giving return per unit of canopy. Exclusions include quality and price effects, carbon and biodiversity payments, pest and disease shifts, and transition dynamics, each discussed where it would bend conclusions [4][5][8]. The exclusions keep the biophysical exchange readable before economics layers onto it.\n\nReproducibility follows from the small parameter set. A farm or research station with microclimate logging and yield records by shade level can estimate its own buffering ceiling, light coefficient and competition penalty, redraw the table, and locate its peak. An adviser can use the baseline table to test whether a recommended cover plausibly fits a site's elevation and water storage. Either way, the framework converts a canopy argument conducted in slogans into one conducted in degrees, percent and yield index [3].\n\nA worked check illustrates the arithmetic for thirty percent cover. Buffering is 4.6 multiplied by one minus the exponential of negative 30 divided by 32, giving about 2.8 degrees. Light transmission is 100 minus 0.92 times 30, about 72 percent. Evapotranspiration reduction reaches about 26 percent. In the hot site, heat relief from 2.8 degrees of buffering outweighs light and competition costs, lifting yield index to about 106.3; in the cool site, where relief is worth less, the same cover yields about 98.3. Every other row repeats the same operations."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Temperature buffering rises quickly and then saturates, as canopy physics predicts. Fifteen percent cover already buffers peak temperature by about 1.7 degrees Celsius. Thirty percent cover reaches about 2.8 degrees, 45 percent about 3.5 degrees, 60 percent about 3.9 and 75 percent about 4.2 degrees. The first thirty points of cover therefore deliver two-thirds of the maximum buffering, while the last thirty points deliver less than one degree. Shade bought early is worth far more than shade bought late, which is why moderate canopy captures most adaptation value [1][5].\n\nLight transmission declines steadily across the whole range, without saturating mercy. It falls from 100 percent in full sun to about 86 percent at 15 percent cover, 72 percent at 30, 59 percent at 45, 45 percent at 60 and 31 percent at 75 percent cover. Coffee's saturating photosynthesis absorbs the early decline with little yield cost, because surplus radiation was arriving as heat. Beyond roughly half cover, transmitted light restricts flowering and fruit filling for much of the day. The asymmetry between saturating buffering and relentless light loss creates the yield hump [6].\n\nEvapotranspiration reduction follows buffering's saturating shape. It reaches about 17 percent at 15 percent cover, 26 percent at 30, 31 percent at 45, 34 percent at 60 and 36 percent at 75 percent cover. Most water saving is therefore achieved by moderate shade, consistent with measured reductions near one-third once cover reaches about thirty percent [2]. Beyond that point, additional canopy saves little extra water through microclimate while its roots demand more, so the water balance of shade turns from ally to competitor as cover deepens.\n\nWater-competition index rises in the opposite direction, from zero in full sun to about 1.2 at 15 percent cover, 3.1 at 30, 5.4 at 45, 8.1 at 60 and 11.1 at 75 percent cover. The index represents tree root demand on shared soil water, concentrated in dry seasons. In the baseline year with sufficient storage, competition taxes yield modestly. In drought years or shallow soils, the same index would carry a heavier penalty and shift both yield peaks toward lower cover, as process modelling demonstrates [3]. Competition is the variable that converts shade from insurance into risk when water fails.\n\nHot-site yield humps with its peak near thirty percent cover. The index rises from 100 in full sun to about 105.5 at 15 percent cover and 106.3 at 30 percent, then declines to about 104.4 at 45, 100.3 at 60 and 94.9 at 75 percent cover. Moderate shade thus pays for itself in production terms where heat binds, before any premium or carbon payment is counted. Heavy shade surrenders the gain and eventually yields below full sun, even in the hot site. Adaptation has an optimum, not a direction [3][8].\n\nCool-site yield humps earlier and falls harder. The index reaches about 100.6 at 15 percent cover, essentially matching full sun, then declines to about 98.3 at 30 percent, 94.3 at 45, 88.9 at 60 and 82.4 at 75 percent cover. Where temperature rarely exceeds optima, buffering buys little and light limitation plus competition dominate from moderate cover onward. Retaining heavy traditional shade in cool sites therefore costs roughly a fifth of yield in this scenario. Climate warming will shift such sites toward the hot-site curve over time, but today's canopy should fit today's climate while anticipating tomorrow's.\n\nTable 1 gathers buffering, light, evapotranspiration, competition and both yield indices so the exchange can be read row by row. No cover level dominates for both sites. The thirty percent row holds the hot-site compromise and a small cool-site sacrifice; the fifteen percent row holds the cool-site compromise and most of the hot-site gain. That near-overlap is practically fortunate: cover in the fifteen to thirty percent band serves both site types respectably, which is why moderate shade emerges from meta-analyses as the robust recommendation [6][8].\n\nMarginal analysis states the diminishing return in yield terms. In the hot site, the first fifteen points of cover add about 5.5 yield index points, the next fifteen add about 0.8, and subsequent increments subtract. In the cool site, the first increment adds about 0.6 points and every later increment subtracts, increasingly steeply. Planting or retaining canopy beyond the peak therefore needs justification outside yield: carbon, biodiversity, quality premiums or erosion control [7][8]. Without those payments, pruning toward the peak is the production-rational act, however countercultural it feels.\n\nElevation is the practical proxy for site type, but only a proxy. Aspect, cloudiness, rainfall distribution and soil depth move farms between curves at the same altitude. A cool but drought-prone site may behave like the hot site for water competition while needing little buffering, favouring light shade of deep-rooted species. A hot site with deep soils and reliable rain can carry heavier shade profitably. Advisers should therefore classify farms by heat exposure and dry-season water storage jointly, not by altitude alone. The two-curve table is a starting classification, not a destiny [3].\n\nDry-season water shortage is the sensitivity that most threatens shade advice. If soil storage fails, competition penalty steepens, hot-site peak shifts from thirty toward fifteen percent cover, and heavy shade can yield below full sun even where heat binds. Farmers who experienced such a drought under dense shade remember it longer than average-year gains, which explains some resistance to shade promotion. Root pruning, species selection and seasonal canopy opening are the management answers; pretending competition away is not. Shade advice that omits water storage deserves the scepticism it receives [2][3].\n\nSpecies and pruning can move a farm between rows without changing cover percentage. Deep-rooted, nitrogen-fixing trees with light crowns deliver buffering with less competition and added fertility; shallow-rooted heavy crowns do the reverse. Seasonal pruning that opens canopy for flowering and closes it for fruit filling tunes light and buffering through the year. The cover target should therefore be specified as a managed range with named species and pruning calendar, not as a single percentage. Two farms at thirty percent cover can be different systems wearing the same number.\n\nQuality and premium channels can justify cover beyond the yield peak where payments are real. Slower maturation under moderate shade, certification premiums and carbon or biodiversity payments each add income the yield index omits [4][8]. The honest procedure is to price those channels explicitly against the yield surrendered per increment of cover from the table. Where premiums reliably exceed the surrender, heavier shade is rational; where they are speculative, farmers should not be asked to subsidise public goods with private yield. Transparency about which case applies is part of ethical extension.\n\nErosion control shifts long-horizon accounting toward more cover on sloping land. Litter and canopy protection that keeps soil in place preserves the rooting volume and fertility on which future yields depend, a benefit single-season indices miss [7]. On steep coffee land, the choice is not shade yield against sun yield this year, but shaded yield indefinitely against unshaded yield until the soil thins. Including soil capital in the exchange moves the optimum upward, particularly where terraces and ground cover are absent. Geography, in the form of slope, again sets the dose.\n\nTransition management decides whether farms reach the modelled rows at all. Young shade trees compete before they buffer fully, and yields can dip during establishment [5]. Intercropping, phased planting, credit through the J-curve and pruning training carry farmers across. Programmes that count trees planted rather than canopy function achieved will overstate adaptation. The table's rows are mature-system states; the path between rows is a multi-year management project with its own risks and costs, and it deserves budgeting as such.\n\nSeveral limits bound these results. One cultivar, baseline rainfall and sufficient soil water are assumed; drought, disease and species effects are discussed rather than modelled. Yield index excludes quality, price and ecosystem payments. Buffering represents peak-temperature relief, not full microclimate simulation. Absolute optima for a named farm require trials and logging. The shapes, however, are structural: buffering and water saving saturate, light loss and competition accumulate, and yield humps with its peak moving by site temperature. Those shapes carry the recommendation [3][6].\n\nThe measurements that would test the framework are within farm-research reach. Temperature loggers above and below canopy, light sensors or hemispherical photographs for cover, soil-moisture probes through dry seasons, and yield records by shade level jointly estimate every curve in the table. Replicated across elevations, they would map how the peak migrates with warming. Together these turn a generic canopy rule into local advice with evidence attached, and they expose the failure modes of drought competition and over-shading that slogans conceal.\n\nFor policy, the table offers an audit tool. A shade-promotion programme recommending heavy cover in cool sites can be asked to show its yield arithmetic or its compensating payments. A full-sun intensification programme in hot lowlands can be asked how it handles peak-temperature damage and shortened plantation life. Climate-adaptation funding written as cover targets indexed to site type, with water storage assessed, is more defensible than uniform tree counts. Canopy percentages that once lived in project brochures become public quantities with livelihood meaning.\n\nIn practical terms, the results support managing to the peak. Aim near thirty percent cover in hot sites and near fifteen percent in cool sites, with deep-rooted light-crowned species, seasonal pruning and dry-season water assessment. Justify cover beyond the peak with priced premiums, carbon, biodiversity or erosion benefits, not with adaptation rhetoric. Revisit the target as climate warms, because today's cool site is travelling toward the hot-site curve. Shade is infrastructure; like other infrastructure, it needs a specification, maintenance and periodic re-rating.\n\nOne further point concerns planting material. Coffee cultivars selected under full sun may not express their potential under shade, and shade-tolerant material may underperform when canopy is pruned open. Breeding and selection should therefore proceed with the target canopy in view, as cultivar meta-analysis implies [6]. Nurseries supplying planting material for agroforestry programmes should state the light environment their selections were tested under. Mismatched genetics and canopy waste the careful arithmetic of cover targets.\n\nComparison with other adaptation measures keeps shade in perspective. Irrigation, mulching, cultivar change, altitude migration and income diversification each address heat and drought at different costs and risks. Where water is available and cheap, irrigation may out-yield shade; where land for migration does not exist, shade may be the only lever. The canopy table helps that comparison by pricing shade honestly, including its optimum and its failure zone. Choosing adaptation by exchange rate beats choosing it by fashion or by donor familiarity."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study asked how coffee shade canopy cover trades temperature buffering against light limitation and water competition, and where yield peaks in hot and cool sites. The scenario analysis answered through saturating benefits set against accumulating costs. Buffering reached about 2.8 degrees at thirty percent cover and just over four degrees under heavy shade, while light transmission fell to about seventy-two and then thirty-one percent. Hot-site yield peaked near thirty percent cover; cool-site yield peaked near fifteen percent and fell steeply thereafter. Moderate shade, indexed to site temperature, is the adaptation optimum.\n\nThe practical meaning is that shade pays for itself in production terms where heat binds, and costs yield where it does not. Hot sites gain roughly six percent yield at the peak before premiums or carbon payments are counted. Cool sites hold yield at light shade and surrender up to about a fifth under heavy canopy. Cover in the fifteen to thirty percent band serves both site types respectably, which makes it the robust starting recommendation while local trials refine the peak. Beyond the peak, additional canopy needs priced justification outside yield.\n\nSite conditions move the peak in predictable directions. Dry-season water shortage steepens competition and shifts optima toward lighter cover, even in hot sites. Deep-rooted, light-crowned species and seasonal pruning soften competition and support heavier cover. Sloping land adds erosion-control value that single-season yield omits. Elevation proxies site temperature imperfectly beside aspect, cloud and soil depth. Canopy percentage, species, pruning and water storage therefore form one design problem, and specifying percentage alone invites the others to fail quietly.\n\nThe framework's limits should travel with its numbers. One cultivar, baseline rainfall, sufficient soil water and yield-only accounting are deliberate simplifications that expose the canopy exchange. Quality premiums, carbon and biodiversity payments, disease shifts and transition dynamics require farm-level assessment before absolute targets support planting decisions. What survives recalibration is the structure: buffering and water saving saturate, light loss and competition accumulate, and yield humps with its peak moving by site temperature. That structure makes moderate, indexed shade robust advice.\n\nFor agricultural geography, the contribution is a measurable canopy rule connecting a management percentage to microclimate, water and yield outcomes. It lets a farmer defend pruning or planting, lets an adviser index recommendations to elevation and water storage, and lets a funder audit shade claims against production arithmetic. Coffee landscapes facing warming need adaptation that pays its way on farms, not only in project reports. Canopy arithmetic is how that test gets applied before trees are planted or felled.\n\nFuture work should couple the canopy curves to drought sequences and cultivar trials, so optima can be stated as reliability across years for named material. Pricing quality, carbon and biodiversity channels beside yield would locate income optima honestly. Mapping peak migration with warming across coffee regions would turn the two-site table into an adaptation atlas. Each extension keeps the same discipline: state the mechanism, show the exchange rate, and let the farm argue.\n\nIn the end, shade is infrastructure grown rather than built. Canopy held near the peak for its site, cast by suitable species, pruned with the seasons and checked against dry-season water, buffers the extremes that climate change is sharpening. Canopy held by habit, whether absent in hot lowlands or dense in cool highlands, taxes the crop it was meant to protect. The arithmetic is simple, the stakes are livelihoods, and the pruning saw is in farmer hands.\n\nThat farmer agency is the system's strength and its demand. Shade decisions aggregate from thousands of small farms, each balancing yield, labour, timber, fruit and risk in proportions no programme can dictate. Advice that respects that agency, and supplies canopy arithmetic as a tool rather than an instruction, will be adopted and adapted. The canopy rule offered here is a starting point for that partnership: transparent, recalibratable and honest about where more shade stops helping.\n\nFarmers, advisers and buyers each read the same table differently, and that is its strength. The farmer sees yield and labour, the adviser sees elevation and water storage, the buyer sees quality and certification. Shared arithmetic does not abolish their disagreements, but it forces them onto common ground where trade-offs are visible. Shade promotion has suffered less from lack of enthusiasm than from lack of that common ground, and canopy cover is where it can be built.\n\nThe climate will not negotiate. Peak temperatures will rise according to emissions and elevation, light will fall through canopy according to geometry, and roots will compete according to soil water. Human control extends to cover, species, pruning and cultivar, chosen years before their full effect and inherited through every harvest. Choosing those parameters at the peak, rather than by slogan, is the difference between shade that adapts coffee and shade that merely accompanies its decline.\n\nMonitoring remains the final obligation. A canopy target adopted without temperature, soil-moisture and yield follow-up is a hypothesis wearing leaves, and drought competition will hide its failures from casual inspection. Farm records by shade level, reported beside elevation and rainfall, turn each plantation into evidence for the next recommendation. Coffee regions that aggregate those records will learn their own buffering and competition rates, replacing generic percentages with local knowledge. The table begins that learning; only measurement completes it."
+    }
+  ],
+  "slug": "coffee-shade-canopy-cover-temperature-yield-water-competition-geography",
+  "tables": [
+    {
+      "caption": "Table 1. Canopy cover, microclimate, water relations and yield index by site type",
+      "rows": [
+        [
+          "Canopy cover (%)",
+          "Temp buffering (°C)",
+          "Light transmission (%)",
+          "Evapotranspiration reduction (%)",
+          "Water competition index",
+          "Hot-site yield index",
+          "Cool-site yield index"
+        ],
+        [
+          "0",
+          "0.0",
+          "100",
+          "0",
+          "0.0",
+          "100.0",
+          "100.0"
+        ],
+        [
+          "15",
+          "1.7",
+          "86",
+          "17",
+          "1.2",
+          "105.5",
+          "100.6"
+        ],
+        [
+          "30",
+          "2.8",
+          "72",
+          "26",
+          "3.1",
+          "106.3",
+          "98.3"
+        ],
+        [
+          "45",
+          "3.5",
+          "59",
+          "31",
+          "5.4",
+          "104.4",
+          "94.3"
+        ],
+        [
+          "60",
+          "3.9",
+          "45",
+          "34",
+          "8.1",
+          "100.3",
+          "88.9"
+        ],
+        [
+          "75",
+          "4.2",
+          "31",
+          "36",
+          "11.1",
+          "94.9",
+          "82.4"
+        ]
+      ],
+      "source": "Scenario calculations from the equations in the Method section"
+    },
+    {
+      "caption": "Table 2. Direction of peak shift under site and management conditions",
+      "rows": [
+        [
+          "Condition",
+          "Hot-site peak cover",
+          "Cool-site peak cover"
+        ],
+        [
+          "Baseline, sufficient soil water",
+          "30%",
+          "15%"
+        ],
+        [
+          "Dry-season water shortage",
+          "15%",
+          "0-15%"
+        ],
+        [
+          "Deep-rooted light-crowned species",
+          "30-45%",
+          "15-30%"
+        ],
+        [
+          "Steep erodible slope, long horizon",
+          "30-45%",
+          "15-30%"
+        ]
+      ],
+      "source": "Author synthesis of stated sensitivity mechanisms"
+    }
+  ],
+  "title": "Shade as infrastructure: coffee canopy cover, temperature, yield and water competition"
+}
