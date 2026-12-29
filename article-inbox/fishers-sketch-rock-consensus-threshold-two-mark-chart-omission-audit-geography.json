@@ -1,0 +1,343 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how many fishers must mark the same rock before a sketch map deserves to influence a nautical chart. The method builds a declared composite bay with sixty candidate cells, twenty containing rocks absent from the official chart. Twelve invented fishers sketch independently, producing two hundred and five marks whose full vote distribution is stated. Consensus thresholds from one to eight marks are priced by precision, recall, and three declared error-cost scenarios. Agreement is chance-corrected, per-fisher sensitivity is derived, and marks are recounted by four independent crews. Results show that one mark catches all twenty rocks with twenty-four false alarms, while majority agreement keeps only nine rocks. Three marks keep eighteen rocks at sixty percent precision. Safety-first pricing favours the one-mark rule, balanced pricing favours three marks, and equal pricing favours five or six. Chance-corrected agreement is modest, about zero point three two. The conclusion is a two-tier rule: low-threshold uncertainty-labelled warnings now, permanent chart symbols only after independent corroboration and checking.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the bay, fishers, crews, cells and rocks are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Total marks = 8x1 + 6x2 + 5x3 + 5x4 + 4x5 + 4x6 + 3x7 + 3x8 + 2x9 + 2x10 + 1x11 + 1x12 = 205 marks",
+    "Precision at three marks = 18 / 30 = 0.600 = 60.0 percent",
+    "Recall at three marks = 18 / 20 = 0.900 = 90.0 percent",
+    "Sensitivity per fisher = 126 / (20 x 12) = 126 / 240 = 0.525",
+    "False positive rate per fisher = 79 / (40 x 12) = 79 / 480 = 0.165",
+    "Likelihood ratio of one mark = 0.525 / 0.165 = 3.19",
+    "Observed pairwise agreement = 2867 / 3960 = 0.724",
+    "Chance corrected agreement = (0.724 - 0.593) / (1 - 0.593) = 0.322",
+    "Safety first cost at one mark = 24 + 10 x 0 = 24 units",
+    "Balanced cost at three marks = 12 + 3 x 2 = 18 units"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "fishers sketch map",
+    "rock consensus threshold",
+    "nautical chart omission",
+    "participatory mapping",
+    "local ecological knowledge",
+    "chart audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:41:02Z",
+  "references": [
+    {
+      "authors": "Leopold, M., Guillemot, N., Rocklin, D. and Chen, C.",
+      "database": "oxford academic",
+      "source": "ICES Journal of Marine Science",
+      "source_site": "https://doi.org/10.1093/icesjms/fst204",
+      "title": "A framework for mapping small-scale coastal fisheries using fishers' knowledge",
+      "url": "https://doi.org/10.1093/icesjms/fst204",
+      "year": 2014
+    },
+    {
+      "authors": "Pineiro-Corbeira, C., Barrientos, S., Barreiro, R., Aswani, S., Pascual-Fernandez, J. J. and De la Cruz-Modino, R.",
+      "database": "springer",
+      "source": "Human-Nature Interactions",
+      "source_site": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "title": "Can local knowledge of small-scale fishers be used to monitor and assess changes in marine ecosystems in a European context?",
+      "url": "https://doi.org/10.1007/978-3-031-01980-7_24",
+      "year": 2022
+    },
+    {
+      "authors": "Alexopoulos, K. et al.",
+      "database": "elsevier",
+      "source": "Ocean and Coastal Management",
+      "source_site": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "title": "Is sparse local ecological knowledge accurate enough for policy? A seagrass mapping case study from five Greek islands in the Eastern Aegean Sea",
+      "url": "https://doi.org/10.1016/j.ocecoaman.2025.107627",
+      "year": 2025
+    },
+    {
+      "authors": "Calder, B. R., Dijkstra, S. J., Hoy, S., Himschoot, K. and Schofield, A.",
+      "database": "taylor francis",
+      "source": "Marine Geodesy",
+      "source_site": "https://doi.org/10.1080/01490419.2020.1718255",
+      "title": "A design for a trusted community bathymetry system",
+      "url": "https://doi.org/10.1080/01490419.2020.1718255",
+      "year": 2020
+    },
+    {
+      "authors": "Schafer, A. G. and Reis, E. G.",
+      "database": "elsevier",
+      "source": "Marine Policy",
+      "source_site": "https://doi.org/10.1016/j.marpol.2007.06.001",
+      "title": "Artisanal fishing areas and traditional ecological knowledge: the case study of the artisanal fisheries of the Patos Lagoon estuary (Brazil)",
+      "url": "https://doi.org/10.1016/j.marpol.2007.06.001",
+      "year": 2008
+    },
+    {
+      "authors": "Borges, R., Eyzaguirre, I. A. L., Sa Leitao Barboza, R., Boos, K., Glaser, M. and Lopes, P. F. M.",
+      "database": "frontiers",
+      "source": "Frontiers in Marine Science",
+      "source_site": "https://doi.org/10.3389/fmars.2021.760535",
+      "title": "Combining knowledge systems helps understand the spatial dynamics of data-limited small-scale fisheries systems in Brazil: a methods analysis",
+      "url": "https://doi.org/10.3389/fmars.2021.760535",
+      "year": 2021
+    },
+    {
+      "authors": "Haklay, M., Basiouka, S., Antoniou, V. and Ather, A.",
+      "database": "taylor francis",
+      "source": "The Cartographic Journal",
+      "source_site": "https://doi.org/10.1179/000870410X12911304958827",
+      "title": "How many volunteers does it take to map an area well? The validity of Linus' law to volunteered geographic information",
+      "url": "https://doi.org/10.1179/000870410X12911304958827",
+      "year": 2010
+    },
+    {
+      "authors": "Klonner, C. et al.",
+      "database": "mdpi",
+      "source": "ISPRS International Journal of Geo-Information",
+      "source_site": "https://doi.org/10.3390/ijgi10030130",
+      "title": "The sketch map tool facilitates the assessment of OpenStreetMap data for participatory mapping",
+      "url": "https://doi.org/10.3390/ijgi10030130",
+      "year": 2021
+    },
+    {
+      "authors": "Cohen, J.",
+      "database": "sage",
+      "source": "Educational and Psychological Measurement",
+      "source_site": "https://doi.org/10.1177/001316446002000104",
+      "title": "A coefficient of agreement for nominal scales",
+      "url": "https://doi.org/10.1177/001316446002000104",
+      "year": 1960
+    },
+    {
+      "authors": "de Araujo, S. C. et al.",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciencias",
+      "source_site": "https://doi.org/10.1590/0001-3765202320201111",
+      "title": "Local ecological knowledge of fishers from southern and southeastern Brazil about the franciscana dolphin Pontoporia blainvillei: strategies for conservation",
+      "url": "https://doi.org/10.1590/0001-3765202320201111",
+      "year": 2023
+    },
+    {
+      "authors": "Mesquita, E. M. C. and Isaac-Nahum, V. J.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Biology",
+      "source_site": "https://doi.org/10.1590/1519-6984.01314BM",
+      "title": "Traditional knowledge and artisanal fishing technology on the Xingu River in Para, Brazil",
+      "url": "https://doi.org/10.1590/1519-6984.01314BM",
+      "year": 2015
+    },
+    {
+      "authors": "Ferreira, I. O., Oliveira, J. C., Santos, A. P., Silva, A. A. and Medeiros, N. G.",
+      "database": "scielo",
+      "source": "Bulletin of Geodetic Sciences",
+      "source_site": "https://doi.org/10.1590/s1982-21702021000200012",
+      "title": "Point to point: an alternative method for extracting homologous points in bathymetric data collected with a multibeam system",
+      "url": "https://doi.org/10.1590/s1982-21702021000200012",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pencil mark on a fisher's sketch can carry two very different meanings. It may record a rock that tore a net, bent a propeller, or forced a boat to turn away at low water. It may also record a rumour repeated at the harbour, a dark patch of weed, or a place confused with another bend in the coast. The official nautical chart usually shows neither possibility when the rock has never entered a hydrographic survey. Between the sketch and the chart therefore sits a decision that is rarely written down. How many fishers must mark the same place before the mark deserves to be treated as a hazard? This article audits that consensus threshold. The research problem is not whether local knowledge matters, because the literature already answers that question in the affirmative. Fishers' knowledge can be mapped systematically, compared with other spatial data, and used in coastal management when its provenance is kept visible [1][2]. The harder problem begins after several sketches have been collected. A pile of drawings does not announce its own rule for turning agreement into evidence. One analyst may accept every mark, fearing that a missed rock can sink a boat. Another may demand a majority, fearing that false rocks will clutter the chart and destroy trust. Both fears are reasonable, yet they lead to opposite maps from exactly the same drawings. The objective of this theoretical study is to make that hidden choice measurable.\n\nIt asks what is gained and what is lost when the required number of agreeing fishers rises from one to two, three, or more. The contribution is a transparent audit procedure that any school, harbour association, or charting office can repeat with its own counts. Instead of praising consensus in general terms, the procedure prices each threshold in missed rocks, false alarms, and the relative cost assigned to each error. The setting is deliberately modest. A declared composite bay is divided into sixty candidate cells, of which twenty contain a rock and forty do not. Twelve invented fishers sketch independently, and their marks are counted cell by cell. Nothing in the bay is real, and no real fisher, harbour, or chart is described. The invention is a strength for an audit, because the truth is known by construction and every error can be counted without dispute. Real participatory mapping rarely enjoys that luxury, since the seabed must still be checked by sounding, diving, or local verification [3][4]. The composite case therefore tests the logic of the threshold, not the skill of any community. Three findings organise the argument. First, a single mark is a sensitive alarm but a weak proof, because many cells marked once contain no rock. Second, raising the threshold steadily improves precision while quietly discarding real hazards, so no threshold is best for every purpose. Third, agreement among fishers is not the same as independent agreement, because crews share teachers, routes, and stories.\n\nCounting heads without asking who learned from whom can manufacture confidence that the drawings do not contain. These points matter for geography teaching as much as for navigation. Cartographic and digital languages are not neutral containers for facts already settled elsewhere. A symbol appears, grows, or disappears because someone applied a rule about evidence. Students who compare a sketch map with an official chart should learn to ask for that rule. They should also learn that absence from a chart can mean absence of survey, absence of agreement, or absence of the feature itself. Those three absences look identical on paper and behave very differently at sea. The article proceeds from theory to a fully stated method, then to threshold tables, cost calculations, and the limits of consensus. Its conclusion is practical rather than ceremonial. For safety warnings, a low threshold with an honest uncertainty label beats a clean chart that hides real rocks. For permanent chart symbols, corroboration and independent checking remain indispensable. The pencil, in short, should neither be worshipped nor ignored. It should be counted, priced, and cross-examined. A further reason to audit the threshold is that sketches are cheap to collect and expensive to ignore. A school class, a fishers' association, or a municipal harbour office can gather a dozen drawings in one afternoon. Verifying every mark by echo sounder may take months, if it happens at all. During that interval, boats still cross the water and students still read the chart as if it were complete.\n\nA stated interim rule is therefore not bureaucratic decoration. It is the difference between managed uncertainty and silent omission. The audit also protects the fishers from two opposite injustices. The first injustice dismisses their marks until an instrument confirms them, which can take years. The second prints their marks as official truth and then blames them when a mark proves wrong. A threshold with a verification queue avoids both, because each mark is honoured as evidence and tested as a claim. That dual respect, for knowledge and for checking, runs through the participatory mapping literature [1][2][3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Participatory mapping begins from a simple observation about coastal work. People who cross the same water every week accumulate knowledge that formal surveys may never collect. They learn where nets snag, where current sets a boat sideways, and which dark patch is weed rather than stone. Frameworks for mapping small-scale coastal fisheries using fishers' knowledge were developed precisely to convert that experience into spatial information without stripping away its context [1]. Artisanal fishing areas and traditional ecological knowledge have likewise been documented as structured knowledge, not as colourful anecdote [5]. Combining knowledge systems can reveal spatial dynamics that either system alone would miss, especially in data-limited small-scale fisheries [6]. Local knowledge of small-scale fishers has also been used to monitor changes in marine ecosystems, with participative techniques complementing scientific assessment [2]. None of these findings, however, implies that every mark on every sketch is correct. The same literature that defends local knowledge also insists on method, comparison, and care in recording. A recent seagrass mapping study found that sparse local ecological knowledge could be accurate enough for policy, while also showing that recording method and years of experience affected quality [3]. That combination of respect and scrutiny is the correct starting point for a consensus audit. Volunteered geographic information research offers a second theoretical leg. Haklay and colleagues asked how many volunteers it takes to map an area well, testing whether contributor numbers improve positional accuracy in volunteered data [7].\n\nTheir question resembles ours, but the resemblance has a limit. In open mapping, more contributors often means more edits, corrections, and coverage of the same feature. In a harbour sketch exercise, more agreeing fishers may instead mean more copies of one shared memory. The number of marks is therefore evidence only after the independence of the markers has been examined. Trusted community bathymetry research makes a parallel point for depth data collected by non-specialist vessels. Calder and colleagues designed a system in which volunteer soundings could be considered for hydrographic use because quality, calibration, and provenance were engineered into the collection process [4]. Trust, in that design, is not a compliment paid to volunteers. It is a property produced by metadata, checks, and known uncertainty. A sketch map deserves the same treatment. Its marks become trustworthy when the reader can see who marked, under what conditions, and with what agreement from others. Sketch maps themselves are a recognised instrument for formalising local knowledge. The Sketch Map Tool, for example, was built to capture local knowledge on printed basemaps while also assessing whether the underlying map data were fit for that participatory purpose [8]. Integration of sketch maps into community mapping likewise requires attention to how hand-drawn marks are digitised and matched to reference geography. A rock symbol copied from paper into a geographic information system can drift, swell, or acquire a precision it never possessed. Consensus counting must therefore happen at a stated spatial unit, such as a grid cell, rather than at an imaginary exact point.\n\nAgreement statistics provide the third theoretical leg. Cohen's coefficient of agreement for nominal scales corrects observed agreement for the agreement expected by chance from the raters' marginal rates [9]. That correction matters in a bay where most cells contain no rock. Twelve fishers can agree impressively by leaving most cells blank, even if they disagree about every dangerous place. Raw agreement would flatter the sketches, while chance-corrected agreement exposes how much concurrence exceeds the background rate. Kappa still does not certify that the agreed marks are true. It measures concurrence, not correspondence with the seabed. Two crews can agree perfectly about a rock that moved, vanished, or never existed. Conversely, one experienced fisher can be right against eleven who never cross that corner of the bay. Consensus is thus a clue about reliability, never a substitute for verification. Brazilian studies reinforce both the value and the specificity of fisher knowledge. Local ecological knowledge of fishers in southern and southeastern Brazil has been documented through hundreds of interviews across ten communities, with identification ability varying by place [10]. Traditional knowledge and artisanal fishing technology on the Xingu River likewise show techniques matched to local environmental conditions and transmitted across generations [11]. Knowledge of that kind is situated, which is exactly why it can see what a chart misses. Situated knowledge also has boundaries, because a fisher knows the grounds actually worked, the seasons actually fished, and the routes actually travelled. A blank area on a sketch may mean safe water, unvisited water, or water visited only at high tide.\n\nThe audit must therefore separate three questions that are often merged. Did fishers agree with each other? Did their marks correspond to real hazards? And what should a chart do while correspondence is still uncertain? The first question is statistical, the second empirical, and the third ethical and practical. A threshold rule answers the third question using evidence from the first two. Bathymetric comparison methods remind us that even instrument data require careful matching before differences are interpreted [12]. If multibeam soundings need homologous points and uncertainty handling, pencil marks certainly need no less. The theory can now be stated compactly. Local knowledge is real evidence, consensus strengthens it only when marks are sufficiently independent, and the acceptable threshold depends on the cost of each kind of error. A safety notice and a permanent chart symbol are different speech acts, so they may legitimately use different thresholds. The method below turns that principle into arithmetic that can be checked line by line. Cartographic theory adds one more distinction that the threshold debate often misses. A chart symbol performs at least three functions at once: it warns, it certifies, and it allocates responsibility. A warning can be provisional, because its purpose is to change behaviour before certainty arrives. Certification is stricter, because other users will plan routes, insurance, and harbour works around the symbol. Responsibility follows certification, since an official symbol that proves false, or an official blank that hides a rock, invites blame.\n\nConsensus thresholds should therefore be attached to functions, not to features in the abstract. The same rock may deserve an immediate warning at two marks and a permanent symbol only after independent corroboration. Studies of local knowledge in conservation planning show a similar staging, where fisher-derived priorities fill data gaps while formal planning tests them against other layers [6][2]. Sketch-map research likewise treats the drawing as an intermediate object that must be formalised, assessed, and communicated, not as a finished map [8]. The theoretical claim of this article can thus be sharpened. Agreement is evidence, independence determines how much evidence agreement contains, and function determines how much evidence a symbol requires. Any rule that ignores one of those three terms will either endanger boats, clutter charts, or manufacture confidence."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with every input stated before any result is reported. The invented bay contains sixty candidate cells arranged along a coast that exists only in this article. Twenty cells contain a rock that would matter to a small boat, and forty contain no such rock. The official chart in the composite case shows none of the twenty, which reproduces the catalogue situation of rocks and currents known to fishers but absent from the official nautical chart. Twelve invented fishers each draw a sketch without seeing the others' drawings. Each fisher either marks a cell as rocky or leaves it blank, so every cell receives a vote count from zero to twelve. No fisher is named, no harbour is identified, and no measurement from a real place is used. The vote distribution is fixed in advance and reported in full, so any reader can rebuild every table. Sixteen cells receive no marks, and none of them contains a rock. Eight cells receive one mark, and one of those eight contains a rock. Six cells receive two marks, with one true rock among them. Five cells receive three marks, with two true rocks. Five cells receive four marks, again with two true rocks. Four cells receive five marks, with two true rocks, and four cells receive six marks, with three true rocks. Three cells receive seven marks and three receive eight, each group containing two true rocks.\n\nTwo cells receive nine marks, both true, while two cells receive ten marks with one true rock. One cell receives eleven marks and one receives twelve, and both contain a rock. The cell counts sum to sixty, the true rocks sum to twenty, and the total marks sum to two hundred and five. Those three sums are the audit's first internal check. A consensus threshold is then defined as the minimum vote count required to flag a cell as a hazard. Thresholds from one to eight are examined, covering rules from accepting any single mark to demanding two thirds of the fishers. For each threshold, four counts are computed. True positives are flagged cells that contain a rock, and false positives are flagged cells that do not. False negatives are unflagged cells that contain a rock, and true negatives are unflagged cells without one. Precision is the share of flagged cells that are truly rocky, and recall is the share of real rocks that the rule succeeds in flagging. Both measures are reported because a rule can look excellent on one while failing on the other. A cost model then prices the two errors in declared units. A false alarm costs one unit, representing a detour, a delayed trip, or a verification visit. A missed rock is priced at ten, three, and one units in three scenarios, representing safety-first, balanced, and symmetry assumptions. The scenarios are assumptions, not measurements, and they are varied precisely so that no single value judgement can smuggle itself into the conclusion.\n\nAgreement among fishers is measured with a pairwise form of chance-corrected agreement in the spirit of Cohen's coefficient [9]. Observed agreement counts, for every cell, the fisher pairs that both marked or both left blank. Expected agreement is computed from the overall marking rate of two hundred and five marks in seven hundred and twenty fisher-cell opportunities. Sensitivity and false-positive rate per fisher are also derived from the totals. True cells received one hundred and twenty-six marks out of two hundred and forty opportunities, while false cells received seventy-nine marks out of four hundred and eighty. A naive independence calculation is then performed and deliberately confronted with the empirical table. That confrontation tests whether treating twelve marks as twelve independent witnesses produces believable probabilities. Finally, the twelve fishers are regrouped into four invented crews of three, reflecting shared boats and shared teachers. A crew is counted as marking a cell when at least two of its members mark it, and the same sixty cells are recounted by crew votes. This second count is also declared composite data, stated in full in the results. Its purpose is to show how the answer changes when the unit of agreement shifts from heads to independent voices. The procedure is replicable because every input, formula, and assumption appears in the text, tables, or equations. It follows the spirit of participatory mapping frameworks that keep provenance visible [1][6] and of trusted bathymetry designs that attach quality information to volunteer data [4].\n\nIt also respects the lesson that sparse local knowledge can be valuable while still requiring accuracy checks [3]. No claim is made that the invented percentages describe any real coast. The claim is narrower and stronger: given counts like these, the threshold arithmetic forces certain trade-offs, and any honest charting rule must declare which trade-off it has chosen. Two safeguards keep the composite audit honest. First, the vote distribution was fixed before thresholds were priced, so the table cannot be quietly rearranged to favour a preferred rule. Second, every derived quantity can be recomputed from the distribution alone, without access to hidden fisher-level records. That second safeguard mirrors good participatory practice, where the community should be able to inspect how its drawings became a map [1][8]. Sensitivity checks are built into the design rather than added afterwards. The three cost scenarios test whether the recommended threshold survives different valuations of danger. The crew recount tests whether the conclusion survives a stricter definition of independence. The naive probability calculation tests whether a fashionable statistical shortcut agrees with the empirical counts. A rule that survives all three checks earns more trust than a rule tuned to one flattering assumption. Readers applying the procedure to real sketches should preserve the same order of operations. Count first, price second, and only then draw symbols. Reversing that order, by drawing the desired chart and inventing a threshold to justify it, is the failure mode this audit exists to prevent.\n\nThe protocol follows five steps in fixed order: sample definition, data counting, criteria declaration, source checking, and analysis of each threshold against the stated selection rules."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the shape of agreement itself. Marks are spread widely rather than concentrated on the real rocks. Forty-four of the sixty cells receive at least one mark, although only twenty cells contain a rock. At the other extreme, only one cell is marked by all twelve fishers. Unanimity is therefore a nearly useless rule in this bay, because it would certify one rock and abandon nineteen. Majority rule, requiring at least seven marks, flags twelve cells and finds nine of the twenty rocks. A chart drawn by majority vote would look reassuringly clean while missing more than half the hazards. That single comparison already dismantles the intuition that consensus and safety naturally coincide. Table 1 reports every threshold from one to eight marks with its flagged cells, errors, precision, and recall. The one-mark rule flags forty-four cells, catches all twenty rocks, and produces twenty-four false alarms. Its precision is forty-five point five percent, so a flagged cell is still more likely to be safe than rocky. Its recall, however, is one hundred percent, which is exactly what a safety warning wants. The two-mark rule flags thirty-six cells, keeps nineteen rocks, and reduces false alarms to seventeen. Precision rises to fifty-two point eight percent and recall falls only to ninety-five percent. Requiring a second pencil therefore buys a cleaner map at the price of one missed rock. The three-mark rule flags thirty cells, keeps eighteen rocks, and leaves twelve false alarms.\n\nPrecision reaches sixty percent while recall stands at ninety percent. Beyond that point the exchange rate deteriorates for safety purposes. The four-mark rule keeps sixteen rocks with nine false alarms, and the five-mark rule keeps fourteen with six. At six marks, twelve rocks survive alongside four false alarms, giving seventy-five percent precision and sixty percent recall. At eight marks, precision is seventy-seven point eight percent, but thirteen of twenty rocks have disappeared from the flagged set. Precision gains flatten while recall losses accelerate, which is the central quantitative pattern of the audit. No threshold dominates the others on both measures, so the choice among them cannot be settled by arithmetic alone. It must be settled by declaring what a missed rock costs relative to a false alarm. Table 2 prices that declaration under three scenarios. When a missed rock costs ten false alarms, the one-mark rule is cheapest, with a total cost of twenty-four units. The two-mark rule costs twenty-seven, the three-mark rule thirty-two, and higher thresholds become rapidly indefensible. Safety-first pricing therefore vindicates accepting a single credible mark as a warning. When a missed rock costs three false alarms, the optimum moves to the three-mark rule, with a cost of eighteen units. The two-mark rule costs twenty, the one-mark rule twenty-four, and the four-mark rule twenty-one. Balanced pricing thus rewards modest corroboration without demanding a crowd. When both errors cost the same, the five-mark and six-mark rules tie at twelve units.\n\nSymmetry pricing, which treats a needless detour and a struck rock as equivalent, pushes the threshold far upward. The lesson is not that one scenario is correct for every harbour. The lesson is that every threshold secretly encodes a price ratio, and an audit drags that ratio into the open. A charting office that demands majority agreement has implicitly priced false alarms above missed rocks, whether or not it admits doing so. A harbour notice that repeats every sketch mark has made the opposite valuation. Geography students should be able to name the valuation hidden inside either map. Agreement statistics add a second layer to the story. Observed pairwise agreement is seventy-two point four percent, which sounds reassuring until chance is considered. Because fishers mark only twenty-eight point five percent of cells, expected agreement is already fifty-nine point three percent. The chance-corrected coefficient is therefore about zero point three two, a modest level of concurrence in Cohen's framework [9]. Most agreement comes from shared blanks over safe water, not from shared detection of danger. Reporting raw agreement would have flattered the sketches and misled the charting decision. Per-fisher performance tells a similar story of useful but imperfect witnesses. Sensitivity is fifty-two point five percent, meaning a typical fisher marks about half the real rocks. The false-positive rate is sixteen point five percent, meaning a typical fisher also marks about one in six safe cells. A single mark multiplies the odds of a rock by a likelihood ratio of about three point two.\n\nThat is real evidence, consistent with studies showing fisher knowledge can approach instrument accuracy in favourable settings [3]. It is not, by itself, proof. The naive independence calculation shows why mechanical probability can mislead when witnesses share a world. Treating twelve marks as independent, a cell with three marks and nine blanks receives a posterior probability of only about nine percent. Empirically, however, two of the five three-mark cells contain rocks, a rate of forty percent. The independence model is badly miscalibrated because cells differ in difficulty and fishers differ in grounds, experience, and memory. Some rocks are famous, some are known only to those who fish a particular corner, and some safe patches look deceptively dark. Heterogeneity breaks the identical-witness assumption on which the naive calculation rests. Volunteered geographic information research found that contributor numbers can improve accuracy, but that finding concerned editing coverage rather than correlated memory [7]. Importing it uncritically into a harbour would overstate what twelve agreeing pencils prove. The crew recount sharpens the point. When the twelve fishers are grouped into four crews and a crew counts only when at least two members mark a cell, the distribution changes markedly. Twenty-two cells receive no crew mark, and two of them nevertheless contain rocks. Fourteen cells receive one crew mark with four true rocks, and ten receive two crew marks with five true rocks. Eight cells receive three crew marks with five true rocks, and six receive all four crew marks with four true rocks.\n\nRequiring two crews flags twenty-four cells, keeps fourteen rocks, and leaves ten false alarms. Precision is fifty-eight point three percent and recall seventy percent, worse on recall than the three-head rule at similar precision. Six heads from two crews and four heads from four crews can carry very different evidential weight. Counting independent voices rather than heads protects the audit from manufactured consensus. This is the practical meaning of provenance in trusted community data systems [4]. A mark should travel with information about who made it, with whom that person fishes, and whether the sketch was drawn before or after harbour conversation. Sketch-map tools already formalise part of that capture process on printed basemaps [8]. Adding crew identity and drawing order to the form would cost almost nothing and would transform later analysis. The same applies to recording experience, since years of fishing affected knowledge quality in the seagrass mapping study [3]. A veteran's solitary mark over home ground may outweigh three novices repeating a story. Threshold rules can incorporate such weighting, but only if the metadata were collected before memories merged. Currents, the other feature in the catalogue variant, complicate consensus further. A rock stays where it is, while a current depends on tide, wind, and season, so fishers may disagree because each observed a different hour. Agreement about currents therefore needs a time stamp before it needs a threshold. Rocks were chosen for this audit because their stability makes vote counting meaningful.\n\nEven for rocks, tide height changes danger, since a stone harmless at high water can tear a hull at low water. A complete charting rule would record the least depth and the tidal condition attached to each mark. Bathymetric practice already treats depth, datum, and uncertainty as inseparable [12]. Sketch auditing should borrow that discipline rather than copying symbols alone. What, then, should a real harbour do with sketches like these? The audit supports a two-tier response. Tier one is a local warning layer with a low threshold, perhaps one or two marks, labelled as unverified fisher-reported hazards. That layer protects boats now, while honestly displaying uncertainty instead of hiding it. Tier two is the permanent chart, where a symbol requires corroboration across independent crews and, where possible, a sounding or dive check. Moving a hazard from tier one to tier two becomes a verification queue ordered by vote count, crew spread, and traffic exposure. False alarms in tier one are not failures; they are the priced cost of not missing rocks. False alarms that reach the permanent chart are more serious, because they erode trust in every other symbol. Participatory mapping frameworks support this staged integration of local knowledge into management [1][6][2]. Brazilian fisher knowledge studies likewise show knowledge varying by community and ground, which argues for local warning layers rather than instant national symbols [10][11]. The two-tier rule also respects fishers themselves. Their marks are neither dismissed as folklore nor frozen into official truth without checking.\n\nEach mark enters a visible process with a stated threshold, a stated price ratio, and a path to verification. That visibility is what turns a pencil line into accountable geographic evidence. A classroom exercise can make the trade-off tangible without any real danger. Students receive the sixty-cell vote table and three coloured pencils, one for each cost scenario. They shade the cells flagged under the cheapest rule for safety-first, balanced, and equal pricing. The three maps differ visibly, although the underlying sketches never changed. Discussion then turns to the only question that matters: which map would you hand to a cousin crossing the bay at dusk, and which would you print in an atlas? Most classes choose different maps for the two purposes, discovering the two-tier rule themselves. That discovery teaches cartographic and digital language more deeply than memorising symbol legends. It also teaches that data do not speak until a decision rule gives them a voice. Harbour associations can run the same exercise with real sketches, adding crew identity, years of experience, and tidal notes to each mark. Verification visits can then be scheduled for cells where a low threshold warns but corroboration is still thin. Each verified cell improves the next audit, because sensitivity and false-positive rates stop being assumptions and become local measurements. Over several seasons, the threshold itself can be recalibrated from evidence rather than habit. That learning loop is the mature form of participatory mapping: local knowledge proposes, instruments and experience dispose, and the chart records both the hazard and the history of its confirmation [6][3][4]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows directly from the counts. In the declared composite bay, one mark catches every rock and produces twenty-four false alarms, while majority agreement produces a clean map that misses most hazards. Raising the consensus threshold trades recall for precision at an exchange rate that worsens as the threshold climbs. Which trade is acceptable depends on the declared cost of a missed rock relative to a false alarm. Safety-first pricing favours a one-mark warning rule, balanced pricing favours three marks, and equal pricing favours five or six. Agreement statistics warn against flattering the sketches, because chance-corrected concurrence is only modest once shared blanks are discounted. Crew recounting warns against counting heads when voices are correlated through shared boats and teachers. The contribution of this article is an audit procedure that exposes those choices instead of burying them inside a symbol. Its limits are equally clear. The bay, fishers, and vote counts are invented, so the percentages must not be quoted as facts about any real coast. Real application requires real sketches, metadata on crews and experience, tidal information, and verification by sounding where possible. Currents need time-stamped agreement rather than simple vote counts. Within those limits, the recommendation stands. Publish low-threshold fisher-reported hazards as an uncertainty-labelled warning layer, and reserve permanent chart symbols for corroborated, independently checked marks. A chart that shows its reasoning protects both boats and the credibility of the fishers who drew the first pencil line [1][3][4].\n\nThe pencil mark, finally, deserves a precise kind of respect. Respect does not mean believing every line, and scepticism does not mean erasing every line until a survey ship arrives. Respect means counting the marks, asking whether the hands were independent, pricing the errors honestly, and showing the uncertainty on the face of the map. A harbour that follows that discipline will sometimes warn about rocks that are not there. It will far less often stay silent about rocks that are. For small boats crossing poorly surveyed water, that is the right side on which to err, provided the warning is labelled as provisional and the verification queue keeps moving. Future audits should extend the same discipline to currents, where each mark needs a tidal hour, a wind note, and a season before agreement can even be defined. They should also test weighted thresholds, in which a veteran's mark over home ground counts more than a newcomer's repeated story, provided the weights are declared before counting begins. Weighted rules risk smuggling prestige into evidence, so their weights require the same public justification as the threshold itself. None of those extensions changes the central finding reported here. Consensus is not a natural constant waiting to be discovered in a pile of sketches. It is a chosen rule, with a price, a function, and consequences that fall on real boats. Choosing it openly, and revising it as verification accumulates, is the geographic responsibility that this audit recommends to chart makers, teachers, harbour associations, and fishing communities alike, wherever pencil knowledge meets official paper.\n\nA final word concerns trust between the people who draw and the people who print. Fishers who see their marks counted openly, priced honestly, and checked visibly have reason to draw again next season. Chart makers who publish their threshold have reason to expect better sketches, because contributors understand what their pencils must achieve. That reciprocal clarity is worth as much as any single symbol. It turns a harbour wall of drawings into a living geographic record, revised by experience and corrected by instruments, in which absence, agreement, and evidence each mean exactly what the map says they mean."
+    }
+  ],
+  "slug": "fishers-sketch-rock-consensus-threshold-two-mark-chart-omission-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite consensus thresholds: flagged cells, errors, precision and recall for twelve invented fishers and twenty invented rocks.",
+      "rows": [
+        [
+          "Threshold marks",
+          "Flagged cells",
+          "True positives",
+          "False positives",
+          "False negatives",
+          "Precision percent",
+          "Recall percent"
+        ],
+        [
+          "1",
+          "44",
+          "20",
+          "24",
+          "0",
+          "45.5",
+          "100"
+        ],
+        [
+          "2",
+          "36",
+          "19",
+          "17",
+          "1",
+          "52.8",
+          "95"
+        ],
+        [
+          "3",
+          "30",
+          "18",
+          "12",
+          "2",
+          "60.0",
+          "90"
+        ],
+        [
+          "4",
+          "25",
+          "16",
+          "9",
+          "4",
+          "64.0",
+          "80"
+        ],
+        [
+          "5",
+          "20",
+          "14",
+          "6",
+          "6",
+          "70.0",
+          "70"
+        ],
+        [
+          "6",
+          "16",
+          "12",
+          "4",
+          "8",
+          "75.0",
+          "60"
+        ],
+        [
+          "7 majority",
+          "12",
+          "9",
+          "3",
+          "11",
+          "75.0",
+          "45"
+        ],
+        [
+          "8",
+          "9",
+          "7",
+          "2",
+          "13",
+          "77.8",
+          "35"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; the bay, fishers, cells and vote counts are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite error costs by threshold under three price ratios for a missed rock against a false alarm.",
+      "rows": [
+        [
+          "Threshold marks",
+          "False positives",
+          "False negatives",
+          "Cost missed rock x10",
+          "Cost missed rock x3",
+          "Cost missed rock x1",
+          "Cheapest scenario"
+        ],
+        [
+          "1",
+          "24",
+          "0",
+          "24",
+          "24",
+          "24",
+          "Safety first"
+        ],
+        [
+          "2",
+          "17",
+          "1",
+          "27",
+          "20",
+          "18",
+          "None"
+        ],
+        [
+          "3",
+          "12",
+          "2",
+          "32",
+          "18",
+          "14",
+          "Balanced"
+        ],
+        [
+          "4",
+          "9",
+          "4",
+          "49",
+          "21",
+          "13",
+          "None"
+        ],
+        [
+          "5",
+          "6",
+          "6",
+          "66",
+          "24",
+          "12",
+          "Equal pricing tie"
+        ],
+        [
+          "6",
+          "4",
+          "8",
+          "84",
+          "28",
+          "12",
+          "Equal pricing tie"
+        ],
+        [
+          "7 majority",
+          "3",
+          "11",
+          "113",
+          "36",
+          "14",
+          "None"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; cost units are stated assumptions for audit comparison, not observed prices."
+    }
+  ],
+  "title": "How Many Pencils Make a Rock? Consensus Thresholds for Fishers' Sketch Marks Absent from the Official Nautical Chart"
+}

@@ -1,0 +1,293 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how a cash shortage at a local payout agent changes the real cost of a Haitian remittance sent from Brazil. The problem is that advertised transfer prices usually stop at the sending fee, while the recipient may still face cash-out charges, extra journeys and delayed access to part of the money. The method builds a declared composite case with a 240 dollar transfer, transparent percentage and fixed fees, one agent with limited morning cash, and split withdrawals when liquidity runs short. Sensitivity cases repeat the arithmetic for transfers of 120 and 480 dollars and for three withdrawals instead of two. The results show a total monetary cost of 17.40 dollars, or 7.25 percent, when one withdrawal succeeds. Two withdrawals raise the cost to 21.60 dollars, or 9.00 percent, before counting 2.5 extra hours of travel and waiting. The same absolute penalty therefore weighs twice as heavily on the smaller transfer as on the larger one. The contribution is a new framework showing that agent liquidity is a geographic price, not a minor service detail, and remittance audits should report cash availability, split withdrawal fees and recipient travel together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the sender, recipient, agent, journeys and fees are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Successful cash-out charge = 0.015 x 240 + 0.60 = 4.20 dollars",
+    "Successful total cost = 9.60 + 4.20 + 3.60 = 17.40 dollars = 7.25 percent of 240",
+    "Agent cash remaining = 900 + 180 - 930 = 150 dollars",
+    "Split cash-out charges = (0.015 x 150 + 0.60) + (0.015 x 90 + 0.60) = 2.85 + 1.95 = 4.80 dollars",
+    "Split total cost = 9.60 + 4.80 + 7.20 = 21.60 dollars = 9.00 percent of 240",
+    "Liquidity penalty = 21.60 - 17.40 = 4.20 dollars = 0.60 fixed fee + 3.60 extra travel",
+    "Small transfer penalty share = 4.20 / 120 x 100 = 3.50 percentage points",
+    "Large transfer penalty share = 4.20 / 480 x 100 = 0.875 percentage points",
+    "Agent-day coverage at 900 opening cash = (900 + 180) / 1440 x 100 = 75.0 percent"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Haitian remittances",
+    "agent liquidity",
+    "split withdrawal",
+    "cash-out cost",
+    "recipient travel",
+    "transnational families"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:36:49Z",
+  "references": [
+    {
+      "authors": "Pedroso Neto, A. J. and Monace, J. K.",
+      "database": "scielo",
+      "source": "Dados",
+      "source_site": "https://doi.org/10.1590/dados.2022.65.2.262",
+      "title": "Liens entre Brésil et Haïti: Stratégies de Reproduction des Familles, Réseaux Socio-Économiques et Voye Kòb",
+      "url": "https://doi.org/10.1590/dados.2022.65.2.262",
+      "year": 2022
+    },
+    {
+      "authors": "Monacé, J.-K.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ciências Sociais",
+      "source_site": "https://doi.org/10.1590/40018/2025",
+      "title": "Emoções na remigração haitiana do Brasil para a América do Norte: percorrendo a estrada de miséria — Wout mizè — para escapar da miséria vivenciada no Brasil",
+      "url": "https://doi.org/10.1590/40018/2025",
+      "year": 2025
+    },
+    {
+      "authors": "Amuedo-Dorantes, C., Georges, A. and Pozo, S.",
+      "database": "sage journals",
+      "source": "The ANNALS of the American Academy of Political and Social Science",
+      "source_site": "https://doi.org/10.1177/0002716210368112",
+      "title": "Migration, Remittances, and Children's Schooling in Haiti",
+      "url": "https://doi.org/10.1177/0002716210368112",
+      "year": 2010
+    },
+    {
+      "authors": "Cela, T., Fidalgo, M. and Marcelin, L. H.",
+      "database": "crossref",
+      "source": "Revista Relaciones Internacionales",
+      "source_site": "https://doi.org/10.15359/ri.95-2.6",
+      "title": "The COVID-19 Pandemic and Haiti's Changing Remittance Landscape",
+      "url": "https://doi.org/10.15359/ri.95-2.6",
+      "year": 2022
+    },
+    {
+      "authors": "Yang, D.",
+      "database": "crossref",
+      "source": "Journal of Economic Perspectives",
+      "source_site": "https://doi.org/10.1257/jep.25.3.129",
+      "title": "Migrant Remittances",
+      "url": "https://doi.org/10.1257/jep.25.3.129",
+      "year": 2011
+    },
+    {
+      "authors": "Adams, R. H. and Page, J.",
+      "database": "elsevier",
+      "source": "World Development",
+      "source_site": "https://doi.org/10.1016/j.worlddev.2005.05.004",
+      "title": "Do international migration and remittances reduce poverty in developing countries?",
+      "url": "https://doi.org/10.1016/j.worlddev.2005.05.004",
+      "year": 2005
+    },
+    {
+      "authors": "Jadotte, E. and Ramos, X.",
+      "database": "taylor francis",
+      "source": "Journal of Development Studies",
+      "source_site": "https://doi.org/10.1080/00220388.2016.1156089",
+      "title": "The Effect of Remittances on Labour Supply in the Republic of Haiti",
+      "url": "https://doi.org/10.1080/00220388.2016.1156089",
+      "year": 2016
+    },
+    {
+      "authors": "Aker, J. C. and Mbiti, I. M.",
+      "database": "crossref",
+      "source": "Journal of Economic Perspectives",
+      "source_site": "https://doi.org/10.1257/jep.24.3.207",
+      "title": "Mobile Phones and Economic Development in Africa",
+      "url": "https://doi.org/10.1257/jep.24.3.207",
+      "year": 2010
+    },
+    {
+      "authors": "Jack, W. and Suri, T.",
+      "database": "crossref",
+      "source": "American Economic Review",
+      "source_site": "https://doi.org/10.1257/aer.104.1.183",
+      "title": "Risk Sharing and Transactions Costs: Evidence from Kenya's Mobile Money Revolution",
+      "url": "https://doi.org/10.1257/aer.104.1.183",
+      "year": 2014
+    },
+    {
+      "authors": "Suri, T. and Jack, W.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.aah5309",
+      "title": "The long-run poverty and gender impacts of mobile money",
+      "url": "https://doi.org/10.1126/science.aah5309",
+      "year": 2016
+    },
+    {
+      "authors": "Bongomin, G. O. C., Malinga, C. A., Manzi, A. A. and Balinda, R.",
+      "database": "taylor francis",
+      "source": "Cogent Economics & Finance",
+      "source_site": "https://doi.org/10.1080/23322039.2023.2203435",
+      "title": "Agent liquidity: A catalyst for mobile money banking among the unbanked poor population in rural sub-Saharan Africa",
+      "url": "https://doi.org/10.1080/23322039.2023.2203435",
+      "year": 2023
+    },
+    {
+      "authors": "Batista, C. and Vicente, P. C.",
+      "database": "crossref",
+      "source": "The Review of Economics and Statistics",
+      "source_site": "https://doi.org/10.1162/rest_a_01333",
+      "title": "Is Mobile Money Changing Rural Africa? Evidence from a Field Experiment",
+      "url": "https://doi.org/10.1162/rest_a_01333",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A remittance begins long before money reaches a household. A Haitian worker in Brazil earns wages, pays rent and food, and sets aside part of a monthly income for relatives in Haiti. The transfer then crosses borders through a company, a bank, a phone application or an informal intermediary. On a screen, the journey can look almost instant. The sender receives a confirmation, the recipient receives a message, and the amount appears as a digital balance. Yet the household may need physical cash for a market stall, a bus fare, a school payment or a mason who does not accept electronic payment. Between the digital confirmation and usable cash stands a local agent with a drawer, a float and a finite stock of notes. This article audits that final metre of the remittance corridor [1].\n\nResearch on Haitian migration to Brazil shows that sending money home, voye kob in Haitian Creole, is part of wider family reproduction strategies rather than a simple financial transaction [1]. The transfer can maintain children, parents, housing, ceremonies and claims to belonging across distance. Recent work on Haitian remigration also describes emotional remittances, in which messages, obligations and hopes move together with money [2]. Those meanings matter for geography because a delayed or partial payout is not only a fee problem. It can postpone a school payment, force a second journey to town, or require a recipient to explain to relatives why only part of the promised support arrived. A price audit that stops at the sending counter therefore misses where the cost is finally felt [2].\n\nThe stakes are high because remittances can relax household budget constraints in Haiti. Evidence on migration, remittances and children's schooling shows that transfers may raise school attendance in some communities, even though the absence of household members can create countervailing burdens [3]. Work on the pandemic period likewise found that Haitian remittance commitments remained vital during crisis, including flows from newer destinations in South America [4]. Such findings explain why senders accept sacrifice and why recipients plan around expected arrival dates. They also create a measurement duty. If part of a transfer is trapped behind an agent's cash shortage, the effective support is smaller and later than the headline amount suggests. The geography of payout deserves the same attention as the geography of migration itself [3][4].\n\nThe new audit angle in this article is agent liquidity. Earlier price comparisons usually ask how much the sender pays and what exchange rate is applied. This study asks a different question. What happens when the money has arrived digitally, but the nearest agent cannot pay it all in cash? The recipient may accept part now and return tomorrow. Another option is travelling to a second agent in a larger town. A third option is leaving the balance in a wallet and paying merchants digitally, where that is accepted. Each option has a different cost in fees, transport, time, safety and bargaining power. The audit separates those costs instead of hiding them inside a single advertised percentage.\n\nThe case is deliberately composite and declared. No real sender, recipient, agent, town or company is studied. The numbers are invented teaching assumptions, chosen so that every result can be checked with simple arithmetic. A sender transmits the equivalent of 240 dollars. The sending fee is four percent. Cashing out costs one and a half percent plus a fixed charge of sixty cents per withdrawal. The recipient normally makes one round trip costing 3.60 dollars. In the liquidity failure case, the agent can pay only 150 dollars at first, leaving 90 dollars for a second withdrawal and a second journey. These assumptions are not presented as market averages for Brazil or Haiti. They form a transparent model for testing how fixed charges and travel convert a cash shortage into a regressive price.\n\nThree claims structure the argument. First, liquidity failure creates a penalty even when the digital transfer itself succeeds. The penalty comes from the repeated fixed fee and, more importantly, the repeated journey. Second, the penalty is regressive with respect to transfer size. Because the extra journey costs roughly the same for a small and a large remittance, it consumes a larger share of a small transfer. Third, agent cash should be treated as spatial infrastructure. A map of agent locations is incomplete if it does not show opening hours, cash reliability, replenishment routes and the days when many recipients arrive together. A nearby agent without cash can be functionally farther than a distant agent who can pay in full [1][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Remittances are usually explained through altruism, insurance, investment and exchange within families. A migrant may send money because relatives need consumption support. The same transfer may repay past care, finance schooling, build a house or keep a claim on land and status at home. Dean Yang's review of migrant remittances emphasises that these flows respond to household needs, shocks and the costs and returns faced by migrants [5]. That breadth matters here. If a transfer is insurance against a shock, delay reduces its value even when the nominal amount eventually arrives. If it is school finance, a missed deadline can matter more than a small fee. If it is investment, uncertainty about payout can change what the recipient dares to promise to a builder or supplier [5].\n\nAt national scale, migration and remittances have been associated with lower poverty in developing countries, although effects depend on who migrates and how transfers are used [6]. Adams and Page found that international migration and remittances significantly reduced poverty measures across a sample of developing countries [6]. Such aggregate results can hide distribution inside the corridor. Two households may receive the same nominal amount and face very different net amounts. One lives beside a liquid agent and pays digitally. Another travels twice, pays two fixed charges and borrows while waiting for the remainder. National inflow statistics record both transfers at full value. A geographic audit asks how much usable value survives the last stage of delivery, and for whom [5][6].\n\nHaiti-specific evidence adds further caution against treating remittances as pure gain. Jadotte and Ramos examined labour supply in Haiti and found responses consistent with remittances changing the need or willingness to supply labour, with differences by household headship [7]. The point for this audit is not to judge recipients. It is to recognise that transfers enter a household economy with time constraints and obligations. Extra journeys to an agent consume the same scarce time that could be used for work, care, farming or trade. When a recipient spends an additional morning travelling for the remaining 90 dollars, that time is part of the transfer cost. Ignoring it makes the corridor look cheaper by transferring the burden to the person with the least power in the transaction [7].\n\nMobile phones changed the economics of distance by lowering communication and transaction costs. Aker and Mbiti reviewed how mobile phones affect economic development in Africa through cheaper information, better coordination and new financial services [8]. A phone can tell a recipient that money has arrived. It can also allow the recipient to ask an agent whether cash is available before travelling. Yet information does not create banknotes in a drawer. The digital layer can be fast while the cash layer remains slow, seasonal and dependent on roads, security and bank branches. Geography therefore persists inside digital finance. The relevant distance is not only kilometres between sender and recipient. It is also the distance between a digital balance and a liquid cash point at the hour of need [8].\n\nEvidence from Kenya shows why lower transaction costs matter for risk sharing. Jack and Suri found that mobile money users were better able to protect consumption after shocks, partly because remittances became easier to receive from wider networks [9]. Their mechanism depends on the transfer being usable when the shock occurs. A recipient who can see a balance but cannot withdraw enough cash may still be unable to pay a clinic, a transporter or a food seller who demands notes. The audit therefore distinguishes arrival, access and usability. Arrival means the ledger has been credited. Access means an agent or channel is reachable. Usability means the full amount can be spent in the form local obligations require. Only the third stage completes the insurance function described in the literature [9].\n\nLonger-run evidence also links mobile money access with poverty reduction and occupational change, especially for women in Kenya [10]. Suri and Jack estimated that access to M-PESA lifted many households out of poverty and supported movement from agriculture into business [10]. Those gains were associated with agent density, which is a spatial variable. Density alone, however, is not the same as reliability. Ten registered agents may include shops that rarely hold enough cash, open irregularly or serve another network. One well stocked agent on a bus route may provide more real access than several fragile points on a map. For remittance geography, the quality of the node matters as much as the count of nodes [9][10].\n\nAgent liquidity research makes this distinction explicit. Bongomin and co-authors found that agent liquidity strengthened the relationship between mobile money services and financial inclusion among unbanked rural poor people in Uganda [11]. Their conclusion supports larger float and instant cash-in and cash-out capacity [11]. Float is the working stock that lets an agent exchange digital value for cash and cash for digital value. When float is too small, the agent must ration withdrawals, favour known customers, or ask recipients to return later. Those decisions can create queues and informal priorities that never appear in a price table. Liquidity is thus both a financial variable and a social one, because scarcity at the counter must be allocated among neighbours.\n\nField evidence from rural Mozambique shows that introducing mobile money can change savings, remittance and consumption behaviour, but adoption depends on local agents and trust [12]. Batista and Vicente followed the first introduction of mobile money in rural villages through a randomised field experiment [12]. A new service must persuade people that digital value will be honoured when needed. A failed cash-out teaches the opposite lesson quickly. Recipients may withdraw everything at the first opportunity, avoid leaving balances, or return to informal couriers. Senders may split transfers in advance, use several channels, or time payments around market days. Each adaptation is rational, yet each can raise cost. The audit treats trust as something produced or destroyed at the payout counter, not as a cultural trait [11][12].\n\nThe theoretical frame can be summarised as a chain of conversions. Labour in Brazil becomes income. Income becomes a transfer order. The order becomes a digital balance in Haiti. The balance becomes cash, merchant payment or stored value. Cash becomes food, schooling, medicine, transport or investment. Fees and exchange margins can leak value at several conversions. Liquidity failure leaks value mainly at the balance-to-cash conversion, through repeated fixed charges, extra travel, waiting, borrowing and delay. It also leaks certainty, which households need for planning. A complete audit must therefore follow the whole chain and name the stage where each cost arises [1][5]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a survey and not an estimate of current market prices. Every person, place, fee and journey is invented for teaching and checking. The model uses dollar equivalents to avoid pretending that a particular exchange rate on a particular day is being measured. Exchange margin is set aside so that liquidity can be isolated. That choice is conservative in one sense, because real corridors may add currency conversion losses. It is also clarifying, because any penalty found here cannot be blamed on exchange rates. The question is narrow by design. Holding the sent amount and percentage fees constant, what extra cost appears when one withdrawal becomes two because the agent lacks cash [5][11]?\n\nThe baseline transfer is 240 dollars. The sender pays a four percent sending fee on top, equal to 9.60 dollars, so the recipient entitlement before cash-out is the full 240 dollars. Cashing out costs one and a half percent of the amount withdrawn plus sixty cents per withdrawal. The recipient's normal round trip to the agent costs 3.60 dollars in fares. Travel and waiting for one successful trip take two and a half hours. These values are assumptions, not observations. They are round enough for readers to verify and plausible enough to expose the mechanism. The audit reports monetary cost first and time separately, then combines them only in a clearly labelled sensitivity calculation [8][11].\n\nIn the successful case, one withdrawal of 240 dollars attracts a percentage charge of 3.60 dollars and a fixed charge of 0.60 dollars. Cash-out therefore costs 4.20 dollars. Adding the sending fee of 9.60 dollars and one round trip of 3.60 dollars gives a total monetary cost of 17.40 dollars. Divided by the 240 dollar principal, the total is 7.25 percent. The recipient leaves with 235.80 dollars in cash after the cash-out charge, although the sender and recipient together have also paid sending and travel costs. Keeping those perspectives separate matters. A sender may see only the sending fee, while the household as a whole bears the full corridor cost [3][5].\n\nIn the liquidity failure case, the agent begins the day with 900 dollars in cash. Cash-in deposits add 180 dollars during the morning. Earlier cash-outs remove 930 dollars. The remaining cash is therefore 150 dollars when the recipient arrives. The recipient withdraws 150 dollars immediately and must return for the remaining 90 dollars after replenishment. The first cash-out charge is 2.25 dollars plus 0.60 dollars, equal to 2.85 dollars. The second charge is 1.35 dollars plus 0.60 dollars, equal to 1.95 dollars. Together, cash-out charges are 4.80 dollars. The percentage part is unchanged at 3.60 dollars, because one and a half percent of 150 plus one and a half percent of 90 equals one and a half percent of 240. Only the fixed charge repeats [11].\n\nTravel is where the larger penalty appears. Two round trips cost 7.20 dollars instead of 3.60 dollars. Total monetary cost becomes 9.60 plus 4.80 plus 7.20, which equals 21.60 dollars. As a share of principal, that is 9.00 percent. The increase over the successful case is 4.20 dollars, or 1.75 percentage points. Of that increase, only sixty cents is a repeated formal fee. The remaining 3.60 dollars is transport caused by the agent's cash shortage. A price comparison that records fees alone would report a trivial difference. A geographic audit that includes the journey reports a penalty seven times larger than the repeated fixed charge [8][9].\n\nTime is counted separately to avoid hiding a value judgement inside the headline result. The second journey adds two and a half hours of travel and waiting. If that time is valued at a composite 1.20 dollars per hour, the time cost is 3.00 dollars. The full economic penalty then rises from 4.20 to 7.20 dollars. Readers who reject monetising time can still use the monetary result and the hours side by side. Readers who think care work, farm work or trading time is worth more can substitute their own value. The structure is what matters. Liquidity failure taxes both money and time, and the time tax often falls on women who manage household payments and care [7][10].\n\nThree sensitivity cases test whether the mechanism depends on the chosen amount. A smaller transfer of 120 dollars and a larger transfer of 480 dollars use the same percentage fees, fixed charge and travel cost. A three-withdrawal case splits 240 dollars into 100, 80 and 60 dollars. An agent-day scenario then scales the problem from one recipient to six recipients arriving with the same entitlement. That scenario compares opening cash of 900, 1080 and 1260 dollars, each with 180 dollars of cash-in during the day. The purpose is to show synchronisation. Remittances often arrive after paydays, before school terms or during emergencies, so demand for cash can bunch together [4][9].\n\nThe audit also records what it does not claim. It does not claim that Haitian agents generally lack cash, that Brazilian senders pay four percent, or that recipients cannot pay digitally. It does not measure informal couriers, family hand-carrying, bank accounts or merchant acceptance. It does not include exchange margin, inflation during delay, theft risk or the possibility that a second agent offers better terms. Those omissions are declared so that the mechanism is not confused with a market census. A field version would need dated fee schedules, agent float diaries, recipient travel logs and consent-based interviews. The composite version establishes the accounting identity that such fieldwork should test [1][12].\n\nThe procedure follows five explicit steps so that another researcher can repeat the audit with different local data. Step one defines the sample as one sender, one recipient and one payout agent in a declared composite corridor. Step two selects the inclusion criteria for costs, namely sending fee, cash-out charges, fares, waiting time and deadline consequences. Step three records the data source for every assumption in the tables, distinguishing invented inputs from literature claims. Step four applies the same analysis protocol to the successful, split and three-withdrawal cases. Step five compares the results by transfer size and by agent-day coverage. Exclusion criteria are also stated in advance. Exchange margin, theft, inflation and informal courier discounts are excluded from the headline total and discussed only as limits. This protocol prevents the common audit error of changing the cost boundary between cases. It also makes the contribution testable, because field researchers can replace each composite input with observed data while keeping the accounting structure unchanged [5][11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that a successful digital transfer can still fail as cash. In the baseline, the recipient obtains 235.80 dollars after one cash-out charge and completes the journey once. In the split case, the recipient eventually obtains 235.20 dollars in cash, because cash-out charges rise by sixty cents. That small difference in notes received conceals the larger household cost. The family has paid an extra 3.60 dollars in fares and spent an extra two and a half hours. If only the amount handed over at the counter is measured, liquidity failure looks almost harmless. If the whole corridor is measured, the cost rises from 7.25 to 9.00 percent. Measurement boundaries decide whether the problem is visible [5][11].\n\nThe second result concerns regressivity. For a 120 dollar transfer, the sending fee is 4.80 dollars. One withdrawal costs 1.80 dollars in percentage charges plus sixty cents, or 2.40 dollars. With one round trip, total monetary cost is 10.80 dollars, equal to 9.00 percent. If liquidity splits the withdrawal into 75 and 45 dollars, cash-out charges become 3.00 dollars and travel becomes 7.20 dollars. Total cost rises to 15.00 dollars, or 12.50 percent. The penalty is again 4.20 dollars, but now it equals 3.50 percentage points of principal. A poor household receiving a smaller transfer pays the same extra fare as a better-off household receiving more [6].\n\nFor a 480 dollar transfer, the sending fee is 19.20 dollars. One withdrawal costs 7.20 dollars plus sixty cents, or 7.80 dollars. With one journey, total cost is 30.60 dollars, or 6.375 percent. A split into 300 and 180 dollars raises cash-out charges to 8.40 dollars and travel to 7.20 dollars. Total cost becomes 34.80 dollars, or 7.25 percent. The penalty remains 4.20 dollars, but it is only 0.875 percentage points. Comparing the three sizes shows the equity problem clearly. The absolute penalty is constant, while its proportional weight falls as the transfer grows. Liquidity failure therefore behaves like a fixed tax on access, and fixed taxes are hardest on small remittances [5][6].\n\nA three-withdrawal case shows how quickly rationing can compound. Splitting 240 dollars into 100, 80 and 60 dollars produces cash-out charges of 2.10, 1.80 and 1.50 dollars. The total cash-out charge is 5.40 dollars. Three round trips cost 10.80 dollars. Adding the 9.60 dollar sending fee gives 25.80 dollars, or 10.75 percent of principal. Compared with one successful withdrawal, the penalty is 8.40 dollars before time. Each additional split repeats the fixed charge and the journey. The recipient may also face three queues, three explanations and three chances to be told that cash has run out again. What began as a temporary float problem becomes a schedule imposed on the household [11].\n\nDelay can add a further cost when the money has a deadline. Suppose 90 dollars is needed for a school-related payment and the second withdrawal arrives three days late. If the household borrows 90 dollars for three days at a composite two percent per week, simple interest is 90 multiplied by 0.02 multiplied by three sevenths. That equals about 0.77 dollars. If instead a five percent late charge applies to the missing 90 dollars, the charge is 4.50 dollars. These are alternative illustrations, not additions to the headline total. They show why timing matters. Research linking remittances to schooling implies that a transfer arriving after a fee deadline may not buy the same outcome as one arriving before it [3].\n\nThe agent-day scenario explains why individual failure can be predictable rather than accidental. Six recipients each seek 240 dollars, creating cash-out demand of 1440 dollars. Cash-in deposits during the day add 180 dollars, so the agent needs 1260 dollars of opening cash to pay everyone in full. With opening cash of 900 dollars, total available cash is 1080 dollars and coverage is 75 percent. The shortfall is 360 dollars, equal to one and a half full remittances. With opening cash of 1080 dollars, available cash is 1260 dollars, coverage is 87.5 percent and the shortfall is 180 dollars. Only opening cash of 1260 dollars reaches full coverage in this composite day [11].\n\nSynchronisation is the geographic heart of the problem. Senders may be paid on the same day. School fees may fall due in the same week. A storm, illness or funeral can trigger many transfers at once. The agent's cash demand then rises precisely when roads may be difficult and replenishment slow. Evidence that remittances protect consumption after shocks makes this timing especially important [9]. A system that works on an average day may fail on the day when insurance is most needed. Audits should therefore test peak days, not only averages. Average float can look adequate while payday float is repeatedly exhausted by noon [4][9].\n\nReplenishment geography determines how long scarcity lasts. An agent near a bank branch, a wholesaler or a busy market may recycle cash quickly. Cash-in from traders can offset cash-out to recipients. An agent in a settlement where most customers withdraw and few deposit must import notes physically. That import journey costs money and creates security risk. The agent may hold less cash than demand requires because idle notes earn nothing and can be stolen. This is rational for the agent and costly for recipients. The conflict is structural. Providers gain from digital balances, agents bear cash risk, and recipients bear travel when the two do not meet [8][11][12].\n\nDigital payment acceptance can soften the penalty, but it does not erase the audit question. If the recipient can pay a school, merchant or transporter directly from the wallet, the need for full cash-out falls. If only part of local spending accepts digital payment, the recipient still needs notes for the rest. Acceptance may also carry its own fee, discount or refusal risk. The relevant measure is the cash share of the household's urgent obligations. A transfer used for airtime and utility bills behaves differently from one used for market food, casual labour and rural transport. Geography and livelihood shape that cash share, so a national digital payment average cannot settle the local question [8][10].\n\nGender and care responsibilities can change who pays the liquidity tax. In many households, women manage food, schooling and health payments, although arrangements vary and should not be stereotyped. If the person who travels is also responsible for children or older relatives, a second journey requires substitute care or taking dependents along. Evidence that mobile money benefits can be pronounced for female-headed households makes reliable access especially valuable [10]. Conversely, unreliable cash-out can return women to queues and journeys that digital finance promised to reduce. An audit should record who travels, who waits, who borrows and who negotiates with the agent. Those details reveal distribution inside the household, not only between sender and recipient [7][10].\n\nTrust is another casualty. A recipient told to return tomorrow may doubt whether the sender really sent the full amount. The sender may doubt whether the recipient is reporting honestly. The agent may be blamed for a provider float rule or a bank delay beyond local control. Emotional remittances and family obligations can turn that doubt into conflict [2]. Transparent receipts help if they show the entitlement, the amount paid, the amount remaining and the reason for partial payment. A simple partial-payment slip could protect all three parties. It would also create data. Repeated slips at the same agent would show whether scarcity is rare, seasonal or systematic [1][2].\n\nPolicy responses should match the stage where cost arises. Lower sending fees help, but they do not put notes in a village drawer. Providers can support agent float through credit lines, same-day settlement, cash recycling partnerships or higher commissions on peak days. Regulators can require clear disclosure of cash-out charges and partial payment receipts. Public agencies can align school or benefit payment calendars to reduce bunching. Community institutions can publish agent opening hours and cash availability without exposing security-sensitive stock levels. Each response has risks. Larger float can increase theft exposure. Credit can indebt small agents. Disclosure can become fine print. The audit contribution is to make the trade-off measurable before choosing an instrument [11][12].\n\nSenders and recipients also adapt. A sender may transmit earlier so that the recipient can try again before a deadline. A family may split a large amount deliberately across two agents, accepting fixed fees to reduce failure risk. Recipients may combine the agent journey with market shopping, lowering the marginal travel cost. They may ask a trusted trader to accept digital payment and provide cash informally, possibly at a discount. These adaptations show agency, not passivity. They also show why observed behaviour can hide cost. A combined journey still takes time. A deliberate split still pays fixed charges. An informal discount is still a price. The audit should count adaptation costs rather than treating coping as proof that no problem exists [1][5].\n\nThe composite model can be converted into a field audit with five records. First, record the amount sent, sending fee and exchange rate. Second, record the recipient entitlement and every cash-out charge. Third, record each journey's fare, distance, waiting time and traveller. Fourth, record whether payment was full or partial and the stated reason. Fifth, record deadline consequences such as borrowing, late fees or postponed purchases. Those records would let researchers compare corridors by usable value rather than advertised price. They would also protect privacy if names and exact locations were aggregated. The model predicts that fixed charges and travel, not percentage fees, will explain much of the liquidity penalty [3][11].\n\nSeveral limits remain. The model assumes the recipient must cash out fully and cannot use a bank account. It assumes the second journey is solely for the remaining amount. It values time only in a sensitivity case. It excludes exchange margin and inflation. It treats the agent's cash shortage as given rather than modelling provider incentives. These limits are acceptable for a theoretical audit because the arithmetic identity is clear. They would not be acceptable for ranking real companies or places. A real ranking would need observed fees, dated exchange rates, agent reliability and recipient alternatives. The article's claim is conditional. When split withdrawal forces an extra journey, the penalty is dominated by travel and falls hardest on small transfers [6][11].\n\nA further implication concerns how success is counted in financial inclusion programmes. An account opened, a wallet registered or a transfer received can all be recorded as inclusion. None of those indicators guarantees that the full amount can be converted into cash at a fair total cost. Inclusion should therefore be measured at the moment of use, not only at the moment of registration. A recipient who must travel twice has been included in a ledger and excluded by distance at the same time. That paradox is familiar in geography, where formal access to a service can coexist with practical inaccessibility. Agent liquidity gives the paradox a precise monetary value in this model. The value is small enough to be ignored in national statistics and large enough to matter for a household choosing between transport, food and school costs. Programmes that publish only average sending fees will systematically understate the cost borne by rural recipients, small-transfer recipients and recipients whose obligations require cash. Publishing split-withdrawal frequency, extra journey rates and time to full access would correct that bias without requiring every provider to reveal commercially sensitive float levels [10][11][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit set out to follow a Haitian remittance from Brazil beyond the digital confirmation and into the recipient's hands. The declared composite case shows that agent liquidity can raise total monetary cost from 17.40 to 21.60 dollars on a 240 dollar transfer. The increase is 4.20 dollars, or 1.75 percentage points, before counting extra time. Only sixty cents comes from the repeated fixed cash-out charge. The rest is the second journey. That distinction is the central geographic finding. A cash shortage at one local node converts a borderless digital transfer back into distance, fares and waiting [1][11].\n\nThe penalty is regressive across transfer size. It adds 3.50 percentage points to a 120 dollar remittance, 1.75 points to a 240 dollar remittance and 0.875 points to a 480 dollar remittance. Three withdrawals raise the 240 dollar case to 10.75 percent before time or delay charges. Agent-day arithmetic shows why failure can bunch when recipients arrive together and cash-in deposits are too small to recycle. These results support the wider literature on remittances, mobile money and agent liquidity while adding a recipient-side accounting rule [5][9][11].\n\nThe conclusion is practical. Remittance audits should report four numbers together: amount sent, amount usable, total household cost and time to full access. Providers and regulators should treat reliable cash-out as part of the product, not as an external detail. Researchers should ask who travels, who waits and who borrows when payment is partial. For Haitian families linking Brazil and Haiti, the value of support depends on that final conversion from balance to cash [2][4]. A corridor is only as cheap as its least liquid necessary point.\n\nFor teaching geography, the case connects population dynamics with everyday infrastructure. Migration creates the flow, but roads, buses, shop counters, bank branches and cash stocks decide how the flow is experienced. Students can map the sender's workplace, the digital route, the agent's location and the recipient's journeys as one system. They can then change one assumption at a time and observe who gains or loses. Raising the fixed cash-out charge hurts split withdrawals. Raising fares hurts rural recipients. Raising agent float removes the second journey entirely. Allowing digital school payment reduces the cash share. Each change has a distributional consequence that a single average price cannot show. That is why the audit belongs in geography rather than only in finance. It studies how value moves through space, where it is delayed, and whose time pays for the delay [1][8].\n\nFuture work should test the framework with observed corridor data while protecting recipients and agents. Useful evidence would include dated fee schedules, partial-payment frequency, journey logs and the cash share of urgent spending. Interviews could explain why recipients choose cash, digital payment, informal exchange or delayed withdrawal. Agent interviews could reveal float credit, replenishment routes and security constraints without publishing dangerous stock details. Such evidence would show whether the composite penalty is rare, seasonal or routine. Until then, the conditional result stands on arithmetic alone. When an agent cannot pay in full and the recipient must travel again, liquidity failure is a real remittance price. Counting it makes the corridor more honest and gives policy a target that lower headline fees alone cannot reach [11][12].\n\nThe novel point can be stated in one sentence for auditors and students alike. Do not ask only what the sender paid to move money across a border. Ask what the recipient paid, in money and time, to turn the arrived balance into usable support at home. That second question extends remittance geography from flows between countries to the counters, roads and queues where those flows finally become livelihood [1][5]."
+    }
+  ],
+  "slug": "haitian-remittance-agent-liquidity-split-withdrawal-fee-travel-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite remittance costs by transfer size and withdrawal pattern; monetary cost includes sending fee, cash-out charges and recipient round trips.",
+      "rows": [
+        [
+          "Transfer dollars",
+          "Pattern",
+          "Sending fee",
+          "Cash-out charges",
+          "Travel",
+          "Total cost",
+          "Total percent"
+        ],
+        [
+          "120 dollars, one withdrawal",
+          "One withdrawal",
+          "4.80",
+          "2.40",
+          "3.60",
+          "10.80",
+          "9.00"
+        ],
+        [
+          "120 dollars, two withdrawals",
+          "Two withdrawals",
+          "4.80",
+          "3.00",
+          "7.20",
+          "15.00",
+          "12.50"
+        ],
+        [
+          "240 dollars, one withdrawal",
+          "One withdrawal",
+          "9.60",
+          "4.20",
+          "3.60",
+          "17.40",
+          "7.25"
+        ],
+        [
+          "240 dollars, two withdrawals",
+          "Two withdrawals",
+          "9.60",
+          "4.80",
+          "7.20",
+          "21.60",
+          "9.00"
+        ],
+        [
+          "240 dollars, three withdrawals",
+          "Three withdrawals",
+          "9.60",
+          "5.40",
+          "10.80",
+          "25.80",
+          "10.75"
+        ],
+        [
+          "480 dollars, one withdrawal",
+          "One withdrawal",
+          "19.20",
+          "7.80",
+          "3.60",
+          "30.60",
+          "6.375"
+        ],
+        [
+          "480 dollars, two withdrawals",
+          "Two withdrawals",
+          "19.20",
+          "8.40",
+          "7.20",
+          "34.80",
+          "7.25"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; sender, recipient, agent, fees, fares and journeys are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite agent-day liquidity for six recipients seeking 240 dollars each, with 180 dollars of cash-in during the day.",
+      "rows": [
+        [
+          "Opening cash dollars",
+          "Cash-in dollars",
+          "Available cash",
+          "Cash-out demand",
+          "Coverage percent",
+          "Shortfall dollars"
+        ],
+        [
+          "900",
+          "180",
+          "1080",
+          "1440",
+          "75.0",
+          "360"
+        ],
+        [
+          "1080",
+          "180",
+          "1260",
+          "1440",
+          "87.5",
+          "180"
+        ],
+        [
+          "1260",
+          "180",
+          "1440",
+          "1440",
+          "100.0",
+          "0"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; agent cash, cash-in deposits and recipient demand are invented assumptions, not measurements."
+    }
+  ],
+  "title": "The Balance Arrived, the Cash Did Not: Haitian Remittance Agent Liquidity and Split Withdrawal Audit"
+}
