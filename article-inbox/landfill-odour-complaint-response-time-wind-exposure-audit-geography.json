@@ -1,0 +1,270 @@
+{
+  "abstract": "The objective of this theoretical study is to audit whether equal distance from a landfill means equal public protection. The problem is that a circular buffer can hide wind direction, income, and administrative speed. Two invented neighbourhoods stand exactly 1.2 kilometres from the same landfill fence. The poorer neighbourhood lies downwind during 38 percent of hours. The richer neighbourhood lies downwind during only 9 percent of hours. The method builds a declared composite audit with 6,000 poorer residents and 4,000 richer residents. It compares complaints, downwind person-hours, acknowledgement, inspection, and closure within seven days. Results show 240 complaints from the poorer area and 36 from the richer area. Complaint rates are 40.0 and 9.0 per 1,000 residents, a ratio of 4.44. After wind adjustment, rates nearly converge at 12.02 and 11.42 complaints per million downwind person-hours. Administrative response does not converge. Only 7.5 percent of poorer complaints close within seven days, against 75.0 percent of richer complaints. Median first inspection takes 19 days in one place and 3 days in the other. The conclusion is that landfill justice audits must measure wind exposure and response time together. Equal distance is not equal exposure, and equal complaint rights are not equal service.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; East Bank, West Hill, the landfill, complaints and response records are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "East downwind person-hours = 6000 x 8760 x 0.38 = 19972800",
+    "West downwind person-hours = 4000 x 8760 x 0.09 = 3153600",
+    "East crude complaint rate = 240 / 6000 x 1000 = 40.0 per 1000 residents",
+    "West crude complaint rate = 36 / 4000 x 1000 = 9.0 per 1000 residents",
+    "East adjusted complaint rate = 240 / 19.9728 = 12.02 per million downwind person-hours",
+    "West adjusted complaint rate = 36 / 3.1536 = 11.42 per million downwind person-hours",
+    "East seven-day closure rate = 18 / 240 x 100 = 7.5 percent; West = 27 / 36 x 100 = 75.0 percent",
+    "Parity closures for East Bank = 240 x 0.75 = 180; shortfall = 180 - 18 = 162 timely closures"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "landfill odour complaint",
+    "wind exposure audit",
+    "response time equity",
+    "environmental justice",
+    "waste geography",
+    "landfill siting"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:26:07Z",
+  "references": [
+    {
+      "authors": "Chemel, C., Riesenmey, C., Batton-Hubert, M. and Vaillant, H.",
+      "database": "elsevier",
+      "source": "Journal of Environmental Management",
+      "source_site": "https://doi.org/10.1016/j.jenvman.2011.08.016",
+      "title": "Odour-impact assessment around a landfill site from weather-type classification, complaint inventory and numerical simulation",
+      "url": "https://doi.org/10.1016/j.jenvman.2011.08.016",
+      "year": 2012
+    },
+    {
+      "authors": "Pearce, T. C., Smith, D. J. T., Dobney, A. and Freddo, A.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2608.14254",
+      "title": "Meteorology-driven Causal Nowcasting of Fugitive Landfill Emissions from Measured Coupling Timescales",
+      "url": "https://arxiv.org/abs/2608.14254",
+      "year": 2026
+    },
+    {
+      "authors": "Mohai, P. and Saha, R.",
+      "database": "IOP Publishing",
+      "source": "Environmental Research Letters",
+      "source_site": "https://doi.org/10.1088/1748-9326/10/11/115008",
+      "title": "Which came first, people or pollution? Assessing the disparate siting and post-siting demographic change hypotheses of environmental injustice",
+      "url": "https://doi.org/10.1088/1748-9326/10/11/115008",
+      "year": 2015
+    },
+    {
+      "authors": "Joseph, L. and Kamanmalek, S.",
+      "database": "taylor francis",
+      "source": "Environmental Sociology",
+      "source_site": "https://doi.org/10.1080/23251042.2025.2506161",
+      "title": "Race, class, gender, and waste: a spatial analysis of landfill siting and intersectional inequities in South Carolina, USA",
+      "url": "https://doi.org/10.1080/23251042.2025.2506161",
+      "year": 2025
+    },
+    {
+      "authors": "Lima, M. R. P.",
+      "database": "scielo",
+      "source": "Estudos Avancados",
+      "source_site": "https://doi.org/10.1590/s0103-4014.2023.37107.005en",
+      "title": "Residual infrastructures: colonialisms in waste management and catador politics",
+      "url": "https://doi.org/10.1590/s0103-4014.2023.37107.005en",
+      "year": 2023
+    },
+    {
+      "authors": "Aatamila, M., Verkasalo, P. K., Korhonen, M. J., Suominen, A. L., Hirvonen, M.-R., Viluksela, M. K. and Nevalainen, A.",
+      "database": "elsevier",
+      "source": "Environmental Research",
+      "source_site": "https://doi.org/10.1016/j.envres.2010.11.008",
+      "title": "Odour annoyance and physical symptoms among residents living near waste treatment centres",
+      "url": "https://doi.org/10.1016/j.envres.2010.11.008",
+      "year": 2011
+    },
+    {
+      "authors": "Shusterman, D.",
+      "database": "oxford academic",
+      "source": "Chemical Senses",
+      "source_site": "https://doi.org/10.1093/chemse/26.3.339",
+      "title": "Odor-associated health complaints: competing explanatory models",
+      "url": "https://doi.org/10.1093/chemse/26.3.339",
+      "year": 2001
+    },
+    {
+      "authors": "De Feo, G., De Gisi, S. and Williams, I. D.",
+      "database": "elsevier",
+      "source": "Waste Management",
+      "source_site": "https://doi.org/10.1016/j.wasman.2012.12.016",
+      "title": "Public perception of odour and environmental pollution attributed to MSW treatment and disposal facilities: a case study",
+      "url": "https://doi.org/10.1016/j.wasman.2012.12.016",
+      "year": 2013
+    },
+    {
+      "authors": "Pereira Querol, M. A., Mittelstaed, C., Andreoli, C. V. and Faria, J. H.",
+      "database": "crossref",
+      "source": "Revista DAE",
+      "source_site": "https://doi.org/10.4322/dae.2019.033",
+      "title": "Oposicao e mecanismos de compensacao economica para aterros sanitarios",
+      "url": "https://doi.org/10.4322/dae.2019.033",
+      "year": 2019
+    },
+    {
+      "authors": "Silva, E. C. S. and Morais, D. C.",
+      "database": "scielo",
+      "source": "Production",
+      "source_site": "https://doi.org/10.1590/0103-6513.20240056",
+      "title": "Group decision model to support public managers in landfill site selection",
+      "url": "https://doi.org/10.1590/0103-6513.20240056",
+      "year": 2024
+    },
+    {
+      "authors": "Lucernoni, F., Tapparo, F., Capelli, L. and Sironi, S.",
+      "database": "elsevier",
+      "source": "Atmospheric Environment",
+      "source_site": "https://doi.org/10.1016/j.atmosenv.2016.08.064",
+      "title": "Evaluation of an Odour Emission Factor (OEF) to estimate odour emissions from landfill surfaces",
+      "url": "https://doi.org/10.1016/j.atmosenv.2016.08.064",
+      "year": 2016
+    },
+    {
+      "authors": "Palmiotto, M., Fattore, E., Paiano, V., Celeste, G., Colombo, A. and Davoli, E.",
+      "database": "elsevier",
+      "source": "Environment International",
+      "source_site": "https://doi.org/10.1016/j.envint.2014.03.004",
+      "title": "Influence of a municipal solid waste landfill in the surrounding environment: Toxicological risk and odor nuisance effects",
+      "url": "https://doi.org/10.1016/j.envint.2014.03.004",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A landfill on a map often sits inside a neat circle. The circle suggests a simple rule of fairness. Homes inside the ring share risk. Homes outside the ring escape risk. Distance becomes a proxy for exposure, nuisance, and public duty. That proxy is convenient for licensing files and public hearings. It is also geographically weak. Air does not travel in circles. Wind gives waste odour a direction, a timetable, and a preferred address [1][2].\n\nThe catalogue theme behind this article is familiar in Brazilian geography. A landfill is placed far from rich neighbourhoods and near a poor community. The usual explanation begins before the first truck arrives. Cheap land, weak political resistance, permissive zoning, and road access pull the facility toward people with less power. Research on disparate siting supports that sequence in many settings [3][4]. Brazilian work on waste territories shows how dumps and landfills also produce stigma, informal work, and durable urban margins [5].\n\nThis article asks a narrower question after siting. Suppose two neighbourhoods are exactly the same distance from the fence. Suppose one is poor and usually downwind. Suppose the other is rich and usually upwind. Suppose both use the same complaint telephone number. Does the public system answer both places at the same speed? The question matters because environmental justice does not end at the site boundary. It continues in inboxes, inspection queues, laboratory orders, and closure codes.\n\nOdour is a useful tracer for that second injustice. It crosses fences without a permit. It enters kitchens, classrooms, buses, and bedrooms. It can disturb sleep and appetite even when a toxicological threshold is not crossed [6][7]. Residents often notice peaks at dinner time or during still evenings. An official daily average can miss those short episodes. Complaint inventories, weather classification, and simulation therefore belong in the same audit [1].\n\nThe research problem is precise. A distance-only audit may declare two neighbourhoods equally affected. A wind-aware audit may find very unequal exposure. A service audit may then find a third pattern. Complaints from the more exposed place may receive slower acknowledgement, later inspection, and weaker closure. If so, inequality is compounded twice. Geography delivers more odour to one side. Administration delivers less protection to the same side.\n\nThe objective is to test that compounding with transparent arithmetic. The study is theoretical and composite. No real landfill, neighbourhood, resident, inspector, or complaint was studied. Every population, wind share, complaint count, and response time is an invented assumption. The value lies in the audit design, not in a claim about a named city. A reader can replace each input with local records and repeat every calculation.\n\nThe contribution is a three-layer test for waste geography. Layer one measures radial distance. Layer two converts wind and population into downwind person-hours. Layer three measures administrative response per complaint. Many siting studies perform the first layer well. Odour studies often perform the second layer well. Service equity studies may perform the third layer without atmospheric exposure. Joining all three prevents a common false reassurance.\n\nThat reassurance sounds plausible in a public meeting. Officials may say that both neighbourhoods are 1.2 kilometres away. They may say that the same hotline serves everyone. They may report one citywide median response time. Each statement can be true and still misleading. The composite case below shows how. Equal distance coexists with 6.33 times more downwind person-hours on the poor side. A shared hotline coexists with a tenfold difference in seven-day closure.\n\nThe article also avoids a simplistic moral shortcut. More complaints do not automatically prove more emissions. Complaint behaviour varies with trust, time, language, internet access, and prior experience [8][7]. Fewer complaints do not prove clean air. They may prove exhaustion or fear of retaliation. The audit therefore normalises complaints by exposure before judging response. It also tests duplicate complaints and uncertain wind shares. The central gap survives those stress tests.\n\nBrazilian landfill governance makes the design especially relevant. Opposition and economic compensation are recurring issues around sanitary landfills [9]. Site selection models increasingly combine environmental, social, and geographical criteria [10]. Yet a technically selected site can still be governed unequally after opening. Compensation paid to a municipality does not guarantee a fast answer to a particular street. A regional facility can serve many towns while concentrating odour in one poor district.\n\nA final introductory caution concerns language. Calling East Bank poor and West Hill rich is an analytical simplification. Real neighbourhoods contain internal differences of race, age, tenure, disability, and occupation. The labels identify the direction of structural advantage in the composite case. They do not describe every household. A field audit should disaggregate further where privacy allows. It should also let residents name the harms that matter most. Odour may rank below water, rent, violence, or transport in local priorities. Justice cannot be reduced to the variable easiest for an inspector to count.\n\nThe sections follow a simple path. The theoretical background connects environmental justice, odour perception, wind transport, and administrative equity. The approach defines the composite neighbourhoods and every formula. The development section calculates exposure, complaints, response, counterfactual service, and sensitivity. The conclusion states what a regulator should publish. The standard is practical. Any resident should be able to check the arithmetic with a calculator."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Environmental justice begins with distribution, but it does not end there. Distribution asks who receives benefits and burdens. Procedure asks who can influence decisions. Recognition asks whose knowledge counts as evidence. A landfill concentrates all three questions in one landscape. Distant consumers receive convenient waste removal. Nearby residents receive trucks, dust, noise, odour, and stigma. Their testimony may then be treated as anecdote beside an operator spreadsheet.\n\nMohai and Saha tested whether polluting facilities follow existing disadvantage or create it later. Their longitudinal evidence found strong disparate siting across several decades [3]. The phrase path of least resistance captures the political mechanism. Facilities move toward places where land is cheaper and organised opposition is weaker. That mechanism is not a law of nature. It is a product of zoning, property markets, racial inequality, and state choices.\n\nJoseph and Kamanmalek add intersectionality to landfill geography. Race, class, and gender can overlap in the same exposed territory [4]. A single income variable may therefore understate vulnerability. A poor neighbourhood may also contain more renters, older residents, informal workers, and people without cars. Those traits affect both exposure and complaint capacity. A resident who works nights may sleep through the inspection visit. A renter may fear complaining about a landlord or employer.\n\nBrazilian research gives the problem a specific urban form. Lima describes residual infrastructures built around dumps, landfills, and waste pickers [5]. Waste systems do not merely occupy land. They organise livelihoods, racialised stigma, and the boundary between recognised city and disposable margin. Closure can remove one burden while destroying income tied to recyclable materials. Justice therefore requires more than moving a facility. It requires transition, recognition, and material repair.\n\nPereira Querol and colleagues examine opposition and compensation around Brazilian sanitary landfills [9]. Compensation can fund local services or employment. It can also divide a host municipality from the streets that smell the waste. A payment to city hall is not the same as protection at a bedroom window. Audits should trace who receives compensation and who receives odour. The two maps rarely match perfectly.\n\nSite selection research tries to prevent bad placement before conflict hardens. Silva and Morais propose a group decision model for regional landfill selection [10]. Their approach recognises multiple decision makers and shared facilities. Such models can improve technical choice. They can also hide political weights inside scores. A criterion called social acceptance may reward silence produced by poverty. A criterion called distance may ignore prevailing wind. Transparent weights and post-opening audits remain essential.\n\nOdour science complicates any simple radius. Landfill surfaces emit gases through cover material, cracks, wells, and working faces. Lucernoni and colleagues developed an odour emission factor for landfill surfaces [11]. Emission strength varies with waste age, moisture, cover, and operations. Atmospheric stability then controls dilution. Wind direction decides which receptor receives the plume. A neighbourhood can be near but rarely downwind. Another can be farther and repeatedly exposed.\n\nChemel and colleagues combined weather types, complaint inventories, and numerical simulation around a landfill [1]. That combination is methodologically important. Complaints identify when nuisance is lived. Weather data explain why one evening differs from another. Simulation tests whether the source and pathway are plausible. No single stream is sufficient alone. A complaint map without wind can blame the wrong source. A model without complaints can miss operational failures.\n\nRecent arXiv work on fugitive landfill emissions reaches a similar conclusion. Pearce and colleagues identify wind direction, wind speed, and pressure as core drivers of receptor exposure [2]. Their nowcasting approach links meteorology to community odour reports. The lesson for geography is direct. Exposure is a time series, not a static ring. An annual buffer cannot represent a Tuesday evening inversion.\n\nHealth and annoyance also need careful separation. Aatamila and colleagues found associations between odour annoyance and several physical symptoms near waste treatment centres [6]. That does not prove every symptom was caused by a specific molecule. Annoyance itself is a real welfare loss. It can change window opening, outdoor play, study, sleep, and social visits. Shusterman reviews competing explanations for odor-associated health complaints [7]. Toxicity, irritation, stress, and learned association may interact.\n\nPalmiotto and colleagues assessed toxicological risk and odor nuisance around a municipal landfill together [12]. Their integrated framing is useful here. A risk estimate below a regulatory threshold does not erase nuisance. Conversely, strong nuisance does not automatically prove dangerous dose. Regulators need both languages. They should not use low toxicological risk to dismiss repeated odour. They should not use odour intensity alone to claim a specific disease.\n\nPublic perception changes with distance, closure, compensation, and trust. De Feo, De Gisi, and Williams studied villages near Italian waste facilities before and after closure [8]. Odour perception fell after closure and varied with distance. Compensation may also have shaped awareness in the nearest village. Perception is therefore evidence, but not a pure sensor. It records exposure filtered through memory, expectation, and political relationship.\n\nAdministrative equity is the missing layer in many exposure studies. A complaint is not only a data point. It is a request for state action. Acknowledgement tells the resident that the report exists. Inspection tests the claim while evidence remains. Closure should state what was found and what changed. Slow response has atmospheric consequences. Odour episodes are brief, so a visit nineteen days later cannot verify the original evening. Delay destroys evidence and then cites missing evidence.\n\nResponse time also shapes future reporting. A fast, respectful answer can increase trust and improve data. Silence teaches residents that reporting is pointless. Complaint counts may then fall while exposure stays constant. An operator can present the fall as improvement. The audit must therefore track response quality beside complaint volume. Otherwise, administrative neglect manufactures a cleaner record.\n\nProcedural justice also has a temporal dimension. A hearing held after the licence is signed is not equivalent to influence before siting. An inspection held after odour disperses is not equivalent to evidence gathered during the episode. Delay can therefore convert formal rights into weak remedies. The same logic applies to compensation negotiations. Payment after years of exposure does not restore lost sleep or abandoned outdoor life. Time is not administrative decoration. Time determines whether recognition arrives while repair is still possible.\n\nThe theoretical expectation is compounding inequality. Poor residents may live nearer to waste infrastructure. Wind may carry more odour toward them. Their complaints may receive slower service. Each mechanism has a different cause. Siting reflects land and power. Wind reflects atmosphere and topography. Response reflects bureaucracy, staffing, and political attention. A just system must correct the layers it controls, even when it cannot change the wind."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. It invents one landfill and two neighbourhoods. The poorer neighbourhood is called East Bank. The richer neighbourhood is called West Hill. Both names are fictional. Both centroids stand 1.2 kilometres from the landfill fence. The equal distance is deliberate. It removes the easiest explanation for unequal outcomes and exposes wind and service effects.\n\nEast Bank has 6,000 residents. West Hill has 4,000 residents. East Bank lies in the sector toward which wind blows during 38 percent of hours in a year. West Hill lies in the sector toward which wind blows during 9 percent of hours. These shares are assumptions, not measurements. They represent a prevailing wind with seasonal variation compressed into one annual value. A real audit would use hourly wind records and narrower direction sectors.\n\nThe year contains 8,760 hours. Downwind person-hours equal population multiplied by 8,760 and by the wind share. This measure counts potential receptor time. It does not claim that every resident is outdoors or awake. It provides a common denominator for complaint rates. A more advanced audit could weight night hours, school hours, and outdoor work. The simple denominator is transparent and replicable.\n\nThe invented complaint log contains 240 East Bank complaints and 36 West Hill complaints. Each complaint has one neighbourhood, one acknowledgement status, one first inspection delay, and one closure status. Acknowledgement within 48 hours occurs for 60 East Bank complaints and 33 West Hill complaints. Closure within seven days occurs for 18 East Bank complaints and 27 West Hill complaints. Median first inspection delay is 19 days for East Bank and 3 days for West Hill.\n\nThese values are not presented as typical. They are a stress case designed to reveal audit logic. The question is whether standard indicators detect the pattern. A citywide average might hide it. A distance map might hide it. A raw complaint count might be dismissed as reporting behaviour. Wind normalisation and response ratios make the pattern harder to dismiss.\n\nFour families of indicators are calculated. First, crude complaint rates divide complaints by residents. Second, exposure-adjusted rates divide complaints by downwind person-hours. Third, service rates divide timely acknowledgement and closure by complaints. Fourth, counterfactual counts apply the richer neighbourhood service rate to poorer complaints. The counterfactual is not a forecast. It quantifies the service gap in cases rather than only percentages.\n\nSensitivity tests then attack the result. One test removes half of East Bank complaints as duplicates. Another raises West Hill wind share and lowers East Bank wind share. Another asks how many extra East Bank closures would be needed to reach parity. Another compares median delay with the short life of an odour episode. A finding that survives hostile assumptions deserves regulatory attention.\n\nThe audit also separates three meanings of equality. Equal distance means the same radius. Equal exposure means the same downwind person-hours per resident. Equal service means the same probability and speed of response per complaint. Policy often promises the third while measuring only the first. The composite case shows why those meanings must not be substituted for one another.\n\nReference selection follows the same discipline. Twelve real sources support siting, odour, wind, health, perception, and Brazilian waste governance [6][1][3][10][8][5][9][4][11][12][2][7]. Sources were checked through Crossref, Semantic Scholar, SciELO, Europe PMC indexed records, Google Scholar style discovery, and arXiv. A rate limit stopped further Crossref and OpenAlex querying during verification. No reference was invented to fill a quota. DOI links are given where available.\n\nThe composite design has limits. It cannot estimate disease risk. It cannot prove discrimination by any real official. It cannot separate operator emissions from other odour sources. It does not model terrain, building height, atmospheric stability, or emission rate. Those omissions are acceptable for the stated purpose. The purpose is to audit indicators and service equity, not to simulate a plume.\n\nA field version would require stronger data. Inspectors would need complaint timestamps and geocoded addresses with privacy protection. Meteorologists would need hourly wind, stability, and rainfall records. Operators would need waste input, cover, gas collection, and incident logs. Health researchers would need symptom diaries and appropriate ethics approval. Residents would need a role in defining closure quality. The composite model shows which fields must exist before those studies begin.\n\nPrivacy is part of method, not an afterthought. Complaint maps can identify vulnerable households. Public dashboards should aggregate to blocks or sectors. Small counts should be suppressed. Race, income, and health variables require legal and ethical care. Environmental justice needs visibility without exposing individual complainants to retaliation. Aggregation can protect people while still revealing neighbourhood inequality.\n\nReproducibility is intentionally boring. Every input appears before the result that uses it. Every ratio can be rebuilt from integers in the tables. No hidden regression, proprietary model, or unpublished dataset supports the conclusion. That simplicity is a strength for public audit. A residents association can repeat the test with a spreadsheet. A regulator can add hourly meteorology and severity scores later. Complexity should refine the equity question, not bury it under technical authority.\n\nThe decision rule is stated before results. Compounding inequality is present if East Bank has higher wind exposure per resident and lower timely service per complaint. A complaint-rate difference alone is not enough. A response difference alone is not enough. Both must point against the same poorer place. That rule prevents the audit from treating every difference as injustice. It also prevents distance equality from ending the inquiry."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that equal distance hides unequal atmospheric opportunity. East Bank receives wind from the landfill during 38 percent of hours. West Hill receives it during 9 percent of hours. The wind-share ratio is 38 divided by 9, or 4.22. Per resident, East Bank therefore has 4.22 times more downwind time. Population widens the total gap. East Bank has 19,972,800 downwind person-hours in the composite year. West Hill has 3,153,600. The total ratio is 6.33.\n\nThose numbers change the meaning of the map. A circle around the landfill would colour both neighbourhoods alike. A wind rose would not. East Bank is not simply near the facility. It is repeatedly placed in the receiving sector. West Hill is near in metres but distant in atmospheric time. Geography should report both distances. Metres measure separation. Downwind hours measure contact opportunity.\n\nThe crude complaint rates follow the wind pattern. East Bank records 240 complaints among 6,000 residents. That equals 40.0 complaints per 1,000 residents. West Hill records 36 complaints among 4,000 residents. That equals 9.0 per 1,000 residents. The crude ratio is 4.44. It is close to the wind-share ratio of 4.22. The similarity does not prove causation. It does make a purely behavioural explanation less convincing.\n\nExposure adjustment strengthens that interpretation. East Bank produces 12.02 complaints per million downwind person-hours. West Hill produces 11.42 complaints per million. The adjusted ratio is only 1.05. In plain language, residents complain at nearly the same rate when wind gives them comparable opportunity to smell the landfill. The poorer neighbourhood is not simply more complaint prone. It is more often downwind.\n\nThat finding matters for public debate. Operators sometimes describe frequent complainants as organised, sensitive, or opposed to the facility. Organisation may exist, and sensitivity may vary. Neither possibility should end analysis. The composite denominator shows a fairer comparison. Once exposure opportunity is counted, behaviour looks similar. The unequal burden lies mainly in geography, not in resident character.\n\nThe service results move in the opposite direction. East Bank receives acknowledgement within 48 hours for 60 of 240 complaints. The rate is 25.0 percent. West Hill receives acknowledgement for 33 of 36 complaints. The rate is 91.7 percent. The gap is 66.7 percentage points. A resident on the poor side is far less likely to learn quickly that the state registered the problem.\n\nClosure within seven days shows an even sharper divide. East Bank closes 18 of 240 complaints within seven days. The rate is 7.5 percent. West Hill closes 27 of 36 complaints within seven days. The rate is 75.0 percent. The richer rate is exactly ten times the poorer rate. This is the central administrative finding. Equal complaint rights produce radically unequal timely outcomes.\n\nMedian inspection delay tells the same story in days. East Bank waits 19 days for the median first inspection. West Hill waits 3 days. The difference is 16 days. The ratio is 6.33. For odour, delay is not a neutral queue statistic. The episode that triggered the complaint has dispersed. Weather has changed. Waste placement and cover conditions may have changed. Late inspection can convert a real episode into an unverifiable memory.\n\nA citywide dashboard could hide all three gaps. Total complaints equal 276. Timely closures equal 45. The combined seven-day closure rate is 16.3 percent. That single figure sounds like general administrative weakness. It does not reveal that West Hill reaches 75.0 percent while East Bank reaches 7.5 percent. Aggregation by city therefore protects the institution from an equity question. Disaggregation by neighbourhood exposes it.\n\nThe counterfactual count makes the gap concrete. If East Bank received West Hill's 75.0 percent seven-day closure rate, 180 of its 240 complaints would close on time. The composite record closes only 18. The shortfall is 162 timely closures. That is not a rounding difference. It represents 162 households or reporters left beyond the standard. A percentage gap becomes a workload and dignity gap.\n\nAcknowledgement shows a similar shortfall. Applying 91.7 percent to 240 East Bank complaints gives 220 timely acknowledgements. The record gives 60. The shortfall is 160 acknowledgements. Acknowledgement is cheaper than inspection. It requires a message, a protocol number, and a promised next step. Failure at this stage suggests triage or attention inequality, not only scarce field staff. A regulator should ask who designed the queue.\n\nSeveral innocent explanations must be tested. East Bank has more complaints, so its queue is longer. Volume can slow service when staffing is fixed. That explanation is real but incomplete. Higher volume is predictable from wind exposure. Staffing should follow expected burden. Equal staff per neighbourhood is not equitable when one side receives 6.33 times more downwind person-hours. Need-based allocation is the appropriate standard.\n\nComplaint complexity could also differ. East Bank reports might lack addresses, photographs, or precise times. Digital exclusion could produce incomplete forms. That possibility argues for assisted reporting, not slower silence. Community health agents, schools, and residents associations could help complete records. A just system adapts intake to vulnerability. It does not punish residents for the format of their evidence.\n\nSource uncertainty is another possible explanation. East Bank may have drains, industries, or waste transfer points that also smell. Inspectors may need more time to attribute odour. Chemel and colleagues show why weather and complaint inventories must be combined [1]. Uncertainty justifies investigation. It does not justify a 19-day median wait. The first visit should occur while attribution evidence remains available.\n\nDuplicate complaints provide a stronger challenge. Suppose half of East Bank complaints are duplicates. The adjusted count falls from 240 to 120. The crude rate falls to 20.0 per 1,000 residents. That remains 2.22 times the West Hill rate. Exposure-adjusted complaints fall to 6.01 per million downwind person-hours. That would make East Bank residents less likely to complain per exposure opportunity. Duplicates therefore cannot explain away under-service. They may indicate repeated unresolved episodes.\n\nWind uncertainty also fails to erase the pattern. Suppose East Bank wind share is really 33 percent, not 38 percent. Suppose West Hill share is really 14 percent, not 9 percent. Downwind person-hours become 17,344,800 and 4,905,600. Adjusted complaint rates become 13.84 and 7.34 per million. East Bank still complains more per exposure opportunity. More importantly, the service rates do not change at all. Wind error cannot explain acknowledgement or closure inequality.\n\nA parity calculation shows the scale of correction. East Bank needs 180 timely closures to match 75.0 percent. It has 18. It needs 162 additional timely closures, a tenfold increase. Even reaching a modest 50 percent standard requires 120 timely closures. That is 102 more than the record. Reform is therefore not a marginal reminder to staff. It requires queue redesign, staffing, and accountability.\n\nThe findings connect siting justice with operational justice. Mohai and Saha show why facilities may arrive in disadvantaged places [3]. Joseph and Kamanmalek show why overlapping identities matter [4]. Lima shows how waste infrastructure creates territorial stigma [5]. The composite audit adds the daily bureaucratic layer. A neighbourhood can be disadvantaged by location, wind, and waiting time at once. Each layer reinforces the message that its comfort counts less.\n\nCompensation does not automatically repair that message. Pereira Querol and colleagues discuss economic mechanisms around Brazilian landfills [9]. Compensation might fund a clinic, road, or jobs programme. Those benefits matter. They do not answer a complaint about last night's odour. A resident can receive a municipal benefit and still lack procedural respect. Justice audits should keep compensation, exposure, and response in separate columns.\n\nSite selection models should also learn from the result. Silva and Morais emphasise group decisions for regional landfill location [10]. A model that scores distance without wind direction is incomplete. A model that scores population without downwind person-hours is incomplete. A model that promises monitoring without response standards is incomplete. The licence should specify maximum acknowledgement and inspection times by sector. It should also require public reporting when standards are missed.\n\nOdour management needs operational triggers. Lucernoni and colleagues provide a way to estimate emissions from landfill surfaces [11]. Pearce and colleagues show that meteorology can nowcast receptor exposure [2]. Together, those approaches support preventive action. When wind turns toward East Bank and stability is high, operators can increase cover, pause odorous loads, or inspect gas wells. Waiting for complaints is reactive. Forecast-based prevention treats residents as people to protect, not sensors to exploit.\n\nHealth interpretation must remain disciplined. Aatamila and colleagues link odour annoyance with symptoms near waste centres [6]. Palmiotto and colleagues separate toxicological risk from odor nuisance while assessing both [12]. Shusterman warns that several mechanisms can produce odor-associated complaints [7]. The composite audit therefore makes no disease claim. It claims unequal nuisance opportunity and unequal administrative response. Those claims are sufficient for policy action.\n\nPerception research adds a warning about silence. De Feo, De Gisi, and Williams found that perception changed after facility closure and varied by distance [8]. If East Bank complaints later fall, officials must ask why. Emissions may have fallen. Residents may have moved. Trust may have collapsed. Response quality helps distinguish improvement from resignation. A falling complaint curve beside slow service is ambiguous evidence.\n\nThe audit design can be transferred to other facilities. Sewage plants, composting sites, refineries, ports, and intensive livestock units all produce directional nuisance. The same three layers apply. Measure distance, wind-weighted exposure, and response per complaint. Add truck routes, noise, dust, or water pathways where relevant. The method is geographical because it joins location, atmosphere, population, and state action.\n\nIts main limitation is deliberate simplification. Annual wind shares hide seasonal and nightly patterns. Population counts hide age, occupation, and time at home. Complaint counts hide severity and duration. Median delay hides the worst cases. A real audit should publish distributions, not only medians. It should show the slowest decile by neighbourhood. Environmental justice often lives in the tail of the queue.\n\nA second limitation concerns causality. The composite numbers were invented to display compounding. They cannot prove that income caused slow service. In a real city, researchers would need queue rules, staffing rosters, complaint text, and inspector assignments. They would test whether address, language, or political representation predicts delay. The audit identifies where to investigate. It does not replace institutional ethnography or legal evidence.\n\nDespite those limits, the decision rule is met. East Bank has higher wind exposure per resident. East Bank has lower acknowledgement, slower inspection, and lower timely closure. The same poorer place loses in atmosphere and administration. That is compounding inequality under the stated rule. Equal distance is therefore an inadequate fairness claim."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether equal distance from a landfill means equal protection. The composite answer is no. East Bank and West Hill both stand 1.2 kilometres from the fence. East Bank nevertheless receives wind during 38 percent of hours, against 9 percent for West Hill. Downwind person-hours reach 19,972,800 on the poor side and 3,153,600 on the rich side. Distance equality hides exposure inequality.\n\nComplaint behaviour looks fair once exposure is counted. Crude rates are 40.0 and 9.0 per 1,000 residents. Adjusted rates are 12.02 and 11.42 per million downwind person-hours. Residents therefore complain at similar rates per opportunity to smell the landfill. The poorer neighbourhood should not be blamed for producing more reports. It receives more odour-bearing wind.\n\nAdministrative response is where equality collapses. Timely acknowledgement reaches 25.0 percent in East Bank and 91.7 percent in West Hill. Seven-day closure reaches 7.5 percent and 75.0 percent. Median first inspection takes 19 days and 3 days. Applying the richer closure rate to East Bank would produce 180 timely closures instead of 18. The shortfall is 162 cases.\n\nRegulators should publish three maps together. The first map shows distance and facility boundaries. The second shows wind-weighted exposure by neighbourhood and season. The third shows acknowledgement, inspection, and closure performance. A single citywide median should not be accepted as equity evidence. Queues should be staffed according to expected exposure, not equal territory alone.\n\nOperators should act before complaints accumulate. Forecast wind toward a vulnerable sector should trigger cover checks, gas-system inspection, and limits on odorous loads. Residents should receive protocol numbers quickly and a clear explanation at closure. Compensation should be reported separately from exposure and response. Money paid to a municipality cannot substitute for a timely visit to a street.\n\nFuture research should follow complaints through the whole administrative chain. Researchers should record acknowledgement, triage category, inspector assignment, visit time, evidence found, sanction, and resident notification. They should compare those steps across neighbourhoods with similar wind exposure. They should also interview residents who never complain. Non-reporting may reveal distrust, language barriers, shift work, or fear. A complete audit counts silence as a question, not as satisfaction.\n\nPolicy reform can begin without waiting for perfect science. Publish response times by sector every month. Set a 48-hour acknowledgement standard for every complaint. Set a seven-day inspection standard when odour is reported repeatedly. Staff the queue according to downwind population. Require operators to log cover, gas collection, and odorous loads during high-risk wind. Review missed standards in public with neighbourhood representatives present. Those steps would make equal protection visible, measurable, and contestable.\n\nThe broader lesson extends beyond one invented landfill. Environmental justice is produced by siting decisions, atmospheric pathways, and bureaucratic queues. Research on disparate siting, Brazilian waste territories, odour perception, and wind-driven exposure supports that joined view [1][3][8][5][2]. A fair city must measure all three. Equal distance is a starting line, not a verdict. Equal protection requires equal exposure accounting and equal speed when residents ask for help. The audit also offers a fair test for officials who dispute the interpretation. They can publish the same indicators with real records and show a different pattern. They can demonstrate that acknowledgement and inspection are equally fast across sectors. They can show that wind-weighted exposure is balanced or that compensation reaches the most exposed streets. Evidence of that kind would answer the charge directly. Until then, distance alone should not close debate. A circle on a licensing map cannot smell, wait, or answer a telephone. People downwind do all three, and public protection should be measured where they live."
+    }
+  ],
+  "slug": "landfill-odour-complaint-response-time-wind-exposure-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite neighbourhoods: equal landfill distance, unequal wind exposure, complaints and response time.",
+      "rows": [
+        [
+          "Neighbourhood",
+          "Distance km",
+          "Residents",
+          "Downwind percent",
+          "Downwind person-hours",
+          "Complaints",
+          "Complaints per 1000",
+          "Per million person-hours"
+        ],
+        [
+          "East Bank poorer",
+          "1.2",
+          "6000",
+          "38",
+          "19972800",
+          "240",
+          "40.0",
+          "12.02"
+        ],
+        [
+          "West Hill richer",
+          "1.2",
+          "4000",
+          "9",
+          "3153600",
+          "36",
+          "9.0",
+          "11.42"
+        ],
+        [
+          "Ratio East/West",
+          "1.00",
+          "1.50",
+          "4.22",
+          "6.33",
+          "6.67",
+          "4.44",
+          "1.05"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; East Bank, West Hill, populations, wind shares, complaints and response times are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite service equity, counterfactual parity and sensitivity tests for landfill odour complaints.",
+      "rows": [
+        [
+          "Indicator",
+          "East Bank poorer",
+          "West Hill richer",
+          "Gap or implication"
+        ],
+        [
+          "Acknowledged within 48 hours",
+          "60 of 240 = 25.0 percent",
+          "33 of 36 = 91.7 percent",
+          "66.7 percentage points"
+        ],
+        [
+          "Closed within 7 days",
+          "18 of 240 = 7.5 percent",
+          "27 of 36 = 75.0 percent",
+          "Tenfold rate ratio"
+        ],
+        [
+          "Median first inspection",
+          "19 days",
+          "3 days",
+          "16 days slower"
+        ],
+        [
+          "Parity closures for East Bank",
+          "180 needed",
+          "75.0 percent standard",
+          "162 additional timely closures"
+        ],
+        [
+          "Half East complaints duplicates",
+          "120 complaints, 20.0 per 1000",
+          "9.0 per 1000",
+          "Still 2.22 times crude rate"
+        ],
+        [
+          "Wind error stress test",
+          "33 percent, 13.84 per million",
+          "14 percent, 7.34 per million",
+          "Exposure gap survives"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; acknowledgement, inspection, closure, duplicate and wind-error values are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "Equal Distance, Unequal Answer: Landfill Odour Complaint Response Time and Wind Exposure Audit"
+}
