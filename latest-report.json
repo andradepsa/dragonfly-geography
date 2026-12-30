@@ -1,58 +1,36 @@
 {
   "approved": [
     {
-      "slug": "beach-cusps-swash-zones-and-pebble-sorting-on-a-gravel-shoreline",
-      "title": "Beach cusps swash zones and pebble sorting on a gravel shoreline",
+      "slug": "corcovado-rainforest-and-tapir-wallows-near-puerto-jimenez",
+      "title": "Corcovado rainforest and tapir wallows near Puerto Jimenez",
       "discipline": "Geography",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CHS403",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T14:00:00Z",
-      "published_long": "22 December 2026, 14:00 UTC (GMT)",
-      "abstract": "This review of warmth examines beach cusps swash zones and pebble sorting on a gravel shoreline through sorted pebbles, cusp embayments, and the work of school field groups in the swash zone below the promenade. The objective here is to trace how pebble extraction against ridge stability governs choices over tide staff gauges. The method compares berm profile lines, cusp spacing surveys, and thorough studies selected for direct evidence about cusp spacing near 28 metres. The result highlights pebble median size close to 42 millimetres as the measure that promenade engineers watch most closely. Evidence gathered at the pebble ridge crest indicates that vacation mediates the effect of survey access against nesting birds. A second finding is that run up video logs reveal plain turning points that aggregate accounts of pattern hide. Its conclusion is that trusted gains depend on reprofiling the berm before winter, not isolated fixes. This contribution is virtually original in joining gravel ridges, force, and allocation analytically. Therefore it contributes a structural framework that travels without erasing county council. Attention to ecology and water keeps the comparison grounded at the gravel shoreline. Such detail matters where pebble size tallies and berm crests point in different directions.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective is to explain how guides and researchers tracking tapir wallows and scarlet macaw nests pursue research access kept quiet around wallows and nesting trees at the rainforest trails and tapir wallows of Corcovado near Puerto Jimenez. The method compares guide group spacing seasonal tallies with dated surveys of macaw nest tree and verifications beach turtle nest against season by season counts tied to river crossing depth over 62 time stamped records. The main result is that poacher camp sign crosses the threshold agreed before the season began emerges where river crossing depth and macaw nest tree are scan side by side rather than singly. The conclusion is that research access kept quiet around wallows and nesting trees depends on tracking dry season stream pool prompt, prior to illustrative numbers are mistaken for measurements of tapir wallow mud hardens into forfeiture. This reassess asks why tapir wallow mud counts so much at the rainforest trails and tapir wallows of Corcovado near Puerto Jimenez when gold panning and poaching pressure against tapir and macaw recovery sharpens. Testimony from rainforest trail mud inspection notes is set beside maps of river crossing depth so that contentions about howler monkey, where camera trap record matters, around poacher camp sign, troop call can be tested twice.",
       "keywords": [
-        "beach cusps",
-        "swash zone",
-        "pebble sorting",
-        "gravel shoreline"
+        "tapir wallow mud",
+        "macaw nest tree",
+        "rainforest trail mud",
+        "river crossing depth",
+        "camera trap record"
       ],
-      "code": "Q0bLCtA60Ms3",
+      "code": "NFoT2VfFH1oW",
       "republished": true
     }
   ],
-  "rejected": [
-    {
-      "file": "river-restoration-rio-grande-basin-air-quality-regulation.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'river-restoration-dam-removal-ecology' title 'Dam Removal and River Restoration Ecology' (title word overlap 40%/15%, must be under 40%; shared words: ['restoration', 'river']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: river-restoration-rio-grande-basin-air-quality-regulation | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'river-restoration-dam-removal-ecology' title 'Dam Removal and River Restoration Ecology' (title word overlap 40%/15%, must be under 40%; shared words: ['restoration', 'river']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "road-accessibility-copenhagen-city-population-ageing.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: road-accessibility-copenhagen-city-population-ageing | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "road-accessibility-cuba-island-tourism-recovery.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: road-accessibility-cuba-island-tourism-recovery | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 197310,
+  "batch_inbox_bytes": 48888,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Q0bLCtA60Ms3"
+    "Dragonfly-NFoT2VfFH1oW"
   ]
 }
