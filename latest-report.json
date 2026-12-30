@@ -1,20 +1,130 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "bolivian-truck-drivers-border-soy-santos-geography-review",
+      "title": "Bolivian Truck Drivers Waiting at the Border: Soy, Roads, and the Long Route to Santos",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:20:00Z",
+      "published_long": "21 December 2026, 13:20 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why Bolivian truck drivers waiting for days at the border with soy bound for the port of Santos reveal a whole geography of commodity chains, infrastructure, and unequal mobility. The method connects mobilities theory, extractivism research, and soy-frontier studies to the queue itself: documents, fuel, food, rest, road damage, and family time. The results show that waiting is not dead time but a cost transferred to drivers and border towns while value moves toward traders, crushers, exporters, and distant consumers. Evidence from South American commodity research indicates that roads built for extraction can integrate markets while fragmenting forests and communities. The conclusion is that the border queue should be governed as a workplace and a public space, with safe parking, sanitation, transparent inspection, and payment for waiting. Therefore, faster trade must not mean faster exhaustion. This review contributes an original scale-by-scale reading that follows one soy load from field to ship without losing sight of the driver who carries it.",
+      "keywords": [
+        "truck drivers",
+        "border queue",
+        "soy",
+        "Santos port",
+        "commodity chain",
+        "mobilities"
+      ],
+      "code": "NtbHnA8iI2tB",
+      "republished": true
+    },
+    {
+      "slug": "cycling-superhighways-and-commuter-catchments-in-copenhagen",
+      "title": "Cycling Superhighways and Commuter Catchments in Copenhagen",
+      "discipline": "Geography",
+      "bncc": "EM13CHS401",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:00:00Z",
+      "published_long": "24 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine cycling Superhighways and Commuter Catchments in Copenhagen and to explain how wide separated cycle tracks extending the practical cycling radius of the capital shapes life in commuter corridors into Copenhagen. The method is a structured review and analysis combining published evidence, field-oriented indicators such as vacancy rate and queue length, and comparison across seasons and social groups. The result is a finding that burdens and benefits are distributed unevenly, that counts at corridor bridges, travel time comparisons and winter maintenance standards provides an early readable signal of stress, and that maintenance and local institutions decide outcomes more than design alone. Evidence reviewed here shows that regional road investment competing with proven cycle corridor returns, while corridor standards for lighting, sweeping and junction priority offers the most credible response when it is sequenced, funded and monitored. The conclusion is therefore that place-specific management, equity tests and accountable monitoring should replace generic prescriptions. This novel contribution extends geographical debate on browsing, sliding and dissolution by linking process, evidence, scale and governance in a transferable framework for similar places.",
+      "keywords": [
+        "urban geography",
+        "city governance",
+        "social equity",
+        "cycling",
+        "superhighways"
+      ],
+      "code": "zAShLF8YRzRS",
+      "republished": true
+    },
+    {
+      "slug": "delivery-rider-waiting-zones-restaurant-clusters-and-the-kerbs-they-crowd",
+      "title": "Delivery rider waiting zones restaurant clusters and the kerbs they crowd",
+      "discipline": "Geography",
+      "bncc": "EM13CHS204",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this regular review is to explain waiting space for app based delivery riders in a kerb outside a cluster of takeaway restaurants, following delivery rider waiting zones restaurant clusters kerbs and the rough decisions of the delivery rider. The approach pairs the mopeds lined along the loading bay markings with the riders gathered under the restaurant awning, tests traffic counts against daily testimony, and keeps every denominator visible. Results show access, casual cost and dignity gradually turning on the phone screens glowing with order countdowns; illustrative marshy counts reveal averages separately concealing uneven commercial burden among households, rocky streets and seasons. What the findings indicate is plain: timing, waged trust, maintenance and fragrant boundary respectable conditions governed gated survival under narrow pressure. The conclusion shamefacedly keeps mechanism, distribution and fertile exception together, because waiting space for app based delivery riders begins in the scene. This contribution offers a dusk novel proud ordering of scene, dawn source and open concept for teachers and official practitioners using local wooded measurement and honest unskilled denominators, never mistaking illustrative Victorian numbers for routine universal thresholds.",
+      "keywords": [
+        "delivery riders",
+        "waiting zones",
+        "kerb space",
+        "gig work"
+      ],
+      "code": "mwaq1idfhvwo",
+      "republished": true
+    },
+    {
+      "slug": "desert-locust-swarm-tracking-across-the-sahel-breeding-grounds",
+      "title": "Desert locust swarm tracking across the Sahel breeding grounds",
+      "discipline": "Geography",
+      "bncc": "EM13CHS201",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This review examines desert locust swarm tracking across the Sahel breeding grounds through survey scout reports and rainfall station records. The objective is to explain how locust survey scouts and plant protection officers connected hopper band survey transects with spray aircraft landing strips in the Sahel locust breeding grounds of West Africa. The method compares spray operation logs, crop damage assessments and published scholarship, checking scale, failure modes and exposure. Evidence shows that control succeeds against hopper bands and mostly fails against airborne swarms, so timing is everything. Results also indicate that greenness maps narrow the search while scout and pastoralist reports confirm where bands actually march. A further finding is that cross border wind movement makes locust tracking a regional duty rather than a national one. The conclusion is that Sahel locust tracking is a race between survey information and insect development after rain. This contribution extends debate by joining vegetation greenness maps, early control against swarm migration speed and the routines of pastoralist informant networks. Attention to pastoralist reports in the Sahel locust breeding grounds of West Africa connects pheromone traps with pesticide use against pastoral water points and routines of pastoralist informant networks.",
+      "keywords": [
+        "desert locusts",
+        "Sahel",
+        "swarm tracking",
+        "early control"
+      ],
+      "code": "wqPW2lybEdzv",
+      "republished": true
+    }
+  ],
   "rejected": [
     {
-      "file": "quarrying-dhaka-metropolis-reef-restoration.json",
+      "file": "choropleth-classification-jenks-quantile-breaks.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode bytes in position 23059-23060: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quarrying-dhaka-metropolis-reef-restoration | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: choropleth-classification-jenks-quantile-breaks | discipline: Geography | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode bytes in position 23059-23060: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "quarrying-hispaniola-island-housing-booms.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quarrying-hispaniola-island-housing-booms | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "quarrying-hong-kong-territory-food-reserves.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quarrying-hong-kong-territory-food-reserves | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "quarrying-luzon-island-base-closures.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quarrying-luzon-island-base-closures | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50828,
+  "batch_inbox_bytes": 384992,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-NtbHnA8iI2tB",
+    "Dragonfly-zAShLF8YRzRS",
+    "Dragonfly-mwaq1idfhvwo",
+    "Dragonfly-wqPW2lybEdzv"
+  ]
 }
