@@ -1,24 +1,43 @@
 {
   "approved": [
     {
-      "slug": "corcovado-rainforest-and-tapir-wallows-near-puerto-jimenez",
-      "title": "Corcovado rainforest and tapir wallows near Puerto Jimenez",
+      "slug": "bus-lane-camera-enforcement-and-the-delivery-vans-that-block-mornings",
+      "title": "Bus lane camera enforcement and the delivery vans that block mornings",
       "discipline": "Geography",
-      "bncc": "EM13CHS403",
+      "bncc": "EM13CHS302",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective is to explain how guides and researchers tracking tapir wallows and scarlet macaw nests pursue research access kept quiet around wallows and nesting trees at the rainforest trails and tapir wallows of Corcovado near Puerto Jimenez. The method compares guide group spacing seasonal tallies with dated surveys of macaw nest tree and verifications beach turtle nest against season by season counts tied to river crossing depth over 62 time stamped records. The main result is that poacher camp sign crosses the threshold agreed before the season began emerges where river crossing depth and macaw nest tree are scan side by side rather than singly. The conclusion is that research access kept quiet around wallows and nesting trees depends on tracking dry season stream pool prompt, prior to illustrative numbers are mistaken for measurements of tapir wallow mud hardens into forfeiture. This reassess asks why tapir wallow mud counts so much at the rainforest trails and tapir wallows of Corcovado near Puerto Jimenez when gold panning and poaching pressure against tapir and macaw recovery sharpens. Testimony from rainforest trail mud inspection notes is set beside maps of river crossing depth so that contentions about howler monkey, where camera trap record matters, around poacher camp sign, troop call can be tested twice.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The aim of this analysis is to account for bus lane enforcement in a city bus lane corridor through bus lanes, camera enforcement and the ordinary decisions of the traffic officer. The review examines lane camera enforcement delivery vans that block mornings as a connected problem rather than isolated facts. The objective is to separate mechanism from slogan by demonstrating how bus reliability depends on enforcement as delivery vans claim kerb space. The strategy paired a structured survey of guidance with worked checks, denominators, thresholds and sensitivity tests for bus lane enforcement. The procedure favoured sources that defined bus lanes explicitly, reported samples honestly and stated limitations for a city bus lane corridor. Findings demonstrate that recording bus lanes before action stabilised bus lane enforcement, while painting lanes without enforcement caused the most needless loss. Findings reveal thresholds, lags and diminishing returns that casual observation of bus lane enforcement in a city bus lane corridor usually overlooks. Evidence shows that distribution matters, because averages for bus lane enforcement hid unequal burden across people in a city bus lane corridor. The judgement is that a modest auditable checklist for bus lane enforcement, reviewed weekly by the traffic officer, beats complex unsustained schemes. Therefore this study provides a novel ordering of bus lanes and camera enforcement that teachers, practitioners and families can adjust.",
       "keywords": [
-        "tapir wallow mud",
-        "macaw nest tree",
-        "rainforest trail mud",
-        "river crossing depth",
-        "camera trap record"
+        "bus lanes",
+        "enforcement",
+        "delivery vans",
+        "reliability"
       ],
-      "code": "NFoT2VfFH1oW",
+      "code": "akNKmANtsQQ4",
+      "republished": true
+    },
+    {
+      "slug": "cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies",
+      "title": "Cappadocia cave dwellings cut into volcanic rock erosion gullies",
+      "discipline": "Geography",
+      "bncc": "EM13CHS404",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T15:00:00Z",
+      "published_long": "22 December 2026, 15:00 UTC (GMT)",
+      "abstract": "This review examines cappadocia cave dwellings cut into volcanic rock erosion gullies by way of the labour of hotel keepers restoring caves at the cave dwelling terrace. Its objective is to clarify how tourism lodging versus resident housing is negotiated near cave dwelling chambers and tuff erosion gullies. The method compares room restoration permits, gully retreat ,across the district, measurements, and published studies selected for immediate evidence regarding tuff hardness beside 2 on the Mohs scale. Analysis follows carving new rooms into tuff over seasons, asking who acts, who pays, and who benefits at the moment that erosion direct in tension with carved heritage deepens. Results show fairy chimney pinnacles absorbing disruptions ,in lean years, best wherever volcanic tuff weathering is collective and upkeep is recognised rapidly. Evidence from guano harvest ,under pressure, tallies signals that gully retreat close to 15 centimetres yearly marks a limit outside which disputes grow into visible. The conclusion is therefore that cave dwelling chambers ,on the ground, should be interpret as substantial collections of troglodyte settlement and responsibility. In household terms, this contribution is original in joining heritage tourism ,in busy weeks, demand, moisture, and chamber temperature beside 14 degrees amid one contrastive frame. Therefore it contributes a model for evaluating water deliver in tension with hotel growth at the erosion gully head free of romanticising continuity or fall.",
+      "keywords": [
+        "cave dwellings",
+        "tuff erosion",
+        "fairy chimneys",
+        "heritage tourism"
+      ],
+      "code": "0gGNcdEgSVez",
       "republished": true
     }
   ],
@@ -26,11 +45,12 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48888,
+  "batch_inbox_bytes": 95597,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-NFoT2VfFH1oW"
+    "Dragonfly-akNKmANtsQQ4",
+    "Dragonfly-0gGNcdEgSVez"
   ]
 }
