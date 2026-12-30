@@ -1,56 +1,71 @@
 {
   "approved": [
     {
-      "slug": "bus-lane-camera-enforcement-and-the-delivery-vans-that-block-mornings",
-      "title": "Bus lane camera enforcement and the delivery vans that block mornings",
+      "slug": "coastal-upwelling-zones-and-anchovy-shoals-near-callao-harbour-waters",
+      "title": "Coastal upwelling zones and anchovy shoals near Callao harbour waters",
       "discipline": "Geography",
-      "bncc": "EM13CHS302",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The aim of this analysis is to account for bus lane enforcement in a city bus lane corridor through bus lanes, camera enforcement and the ordinary decisions of the traffic officer. The review examines lane camera enforcement delivery vans that block mornings as a connected problem rather than isolated facts. The objective is to separate mechanism from slogan by demonstrating how bus reliability depends on enforcement as delivery vans claim kerb space. The strategy paired a structured survey of guidance with worked checks, denominators, thresholds and sensitivity tests for bus lane enforcement. The procedure favoured sources that defined bus lanes explicitly, reported samples honestly and stated limitations for a city bus lane corridor. Findings demonstrate that recording bus lanes before action stabilised bus lane enforcement, while painting lanes without enforcement caused the most needless loss. Findings reveal thresholds, lags and diminishing returns that casual observation of bus lane enforcement in a city bus lane corridor usually overlooks. Evidence shows that distribution matters, because averages for bus lane enforcement hid unequal burden across people in a city bus lane corridor. The judgement is that a modest auditable checklist for bus lane enforcement, reviewed weekly by the traffic officer, beats complex unsustained schemes. Therefore this study provides a novel ordering of bus lanes and camera enforcement that teachers, practitioners and families can adjust.",
-      "keywords": [
-        "bus lanes",
-        "enforcement",
-        "delivery vans",
-        "reliability"
-      ],
-      "code": "akNKmANtsQQ4",
-      "republished": true
-    },
-    {
-      "slug": "cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies",
-      "title": "Cappadocia cave dwellings cut into volcanic rock erosion gullies",
-      "discipline": "Geography",
-      "bncc": "EM13CHS404",
+      "bncc": "EM13CHS102",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-22T15:00:00Z",
       "published_long": "22 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This review examines cappadocia cave dwellings cut into volcanic rock erosion gullies by way of the labour of hotel keepers restoring caves at the cave dwelling terrace. Its objective is to clarify how tourism lodging versus resident housing is negotiated near cave dwelling chambers and tuff erosion gullies. The method compares room restoration permits, gully retreat ,across the district, measurements, and published studies selected for immediate evidence regarding tuff hardness beside 2 on the Mohs scale. Analysis follows carving new rooms into tuff over seasons, asking who acts, who pays, and who benefits at the moment that erosion direct in tension with carved heritage deepens. Results show fairy chimney pinnacles absorbing disruptions ,in lean years, best wherever volcanic tuff weathering is collective and upkeep is recognised rapidly. Evidence from guano harvest ,under pressure, tallies signals that gully retreat close to 15 centimetres yearly marks a limit outside which disputes grow into visible. The conclusion is therefore that cave dwelling chambers ,on the ground, should be interpret as substantial collections of troglodyte settlement and responsibility. In household terms, this contribution is original in joining heritage tourism ,in busy weeks, demand, moisture, and chamber temperature beside 14 degrees amid one contrastive frame. Therefore it contributes a model for evaluating water deliver in tension with hotel growth at the erosion gully head free of romanticising continuity or fall.",
+      "abstract": "At Callao harbour waters, upwelling zones and anchovy shoals concentrate a argument that anchovy crews and harbour pilots conduct via catch limits against shoal recovery. Its objective is to explain how harbour approaches and cold surface water mediate that argument spanning seasons, dwellings, and lists. Methodologically, the review sets shoal echo surveys next to surface temperature logs and issued surveys, testing rights against traces near anchovy shoals. Key terms from the title, coastal upwelling zones anchovy shoals near, anchor the analysis in place rather than in abstract models alone. Evidence shows that mending of upwelling zones, not origin or design alone, decided who gained advantage over harbour traffic against net setting. This contribution is novel in treating cold surface water as a ledger in material form, read everyday by dwellers and magistrates. The result is a repair centred description that joins lists, objects, and argued over charges in one frame. A calculated illustrative scenario built on surface cooling near 4 degrees during upwelling tests how small changes cascade via work, use, and earnings. Findings also reveal marine surveyors converting regular restoration, meticulous counting, and periodic timing into durable rights. The conclusion is that mending and ledger holding, more than design, explain how Callao harbour waters endured.",
       "keywords": [
-        "cave dwellings",
-        "tuff erosion",
-        "fairy chimneys",
-        "heritage tourism"
+        "upwelling zones",
+        "anchovy shoals",
+        "harbour approaches",
+        "cold surface water"
       ],
-      "code": "0gGNcdEgSVez",
+      "code": "E9HWFaeX7w87",
       "republished": true
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "road-accessibility-danube-delta-irrigation-rehabilitation.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: road-accessibility-danube-delta-irrigation-rehabilitation | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "road-accessibility-deccan-plateau-border-enforcement.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: road-accessibility-deccan-plateau-border-enforcement | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "road-accessibility-faroe-islands-protected-gazettement.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: road-accessibility-faroe-islands-protected-gazettement | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "road-accessibility-hispaniola-island-metro-extensions.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: road-accessibility-hispaniola-island-metro-extensions | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "road-accessibility-kinshasa-city-port-expansion.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: road-accessibility-kinshasa-city-port-expansion | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95597,
+  "batch_inbox_bytes": 300909,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-akNKmANtsQQ4",
-    "Dragonfly-0gGNcdEgSVez"
+    "Dragonfly-E9HWFaeX7w87"
   ]
 }
