@@ -1,50 +1,74 @@
 {
   "approved": [
     {
-      "slug": "harbour-seal-haul-out-rocks-and-the-tour-boats-that-keep-distance",
-      "title": "Harbour seal haul out rocks and the tour boats that keep distance",
+      "slug": "brahmaputra-char-islands-and-seasonal-erosion-of-farm-plots",
+      "title": "Brahmaputra char islands and seasonal erosion of farm plots",
       "discipline": "Geography",
       "bncc": "EM13CHS201",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine seal haul out protection in a harbour seal colony rocks through haul out rocks, boat distance and the ordinary decisions of the boat tour guide. The review examines harbour seal haul rocks tour boats that keep as a connected problem rather than isolated facts. The objective is to separate mechanism from slogan by showing how seal rest depends on distance as tour boats balance viewing and disturbance. The strategy paired a structured reading of guidance with worked checks, denominators, thresholds and sensitivity tests for seal haul out protection. The approach favoured sources that defined haul out rocks precisely, reported samples transparently and stated limitations for a harbour seal colony rocks. Evidence demonstrate that recording haul out rocks before action steadied seal haul out protection, while approaching too close caused the most preventable loss. Results reveal thresholds, lags and diminishing returns that casual observation of seal haul out protection in a harbour seal colony rocks usually hides. Evidence demonstrates that distribution matters, because averages for seal haul out protection hid unequal burden across people in a harbour seal colony rocks. The verdict is that a small auditable checklist for seal haul out protection, reviewed each week by the boat tour guide, beats ambitious unsustained schemes. Therefore this review contributes a novel ordering of haul out rocks and boat distance that teachers, practitioners and families can apply.",
+      "published_at": "2026-12-22T17:00:00Z",
+      "published_long": "22 December 2026, 17:00 UTC (GMT)",
+      "abstract": "Few cases join work, rules and landscape as tightly as char sand islands that emerge, erode and reform with monsoon flows at the braided Brahmaputra channel in Assam. The objective centres on Brahmaputra chars, read through river erosion and the people who sustain both. Evidence from revenue maps of char plots and flood damage lists is read critically, with attention to who produced each record. The analysis shows char farming households mediating between land records against shifting channels and the demands of revenue survey officials. To conclude, protecting Brahmaputra chars requires protecting the people and rules gathered under Assam floodplain. The human centre lies with revenue survey officials, checked against the claims of char farming households. Practical tests recur: timing, access, and whether fresh silt deposits still work. Comparative glances prevent local detail at the braided Brahmaputra channel in Assam from standing for everything. Such grounding matters for flood adaptation, where imported models often fail against local season, distance and custom.",
       "keywords": [
-        "seal colony",
-        "tour boats",
-        "disturbance",
-        "harbour"
+        "Brahmaputra chars",
+        "river erosion",
+        "seasonal islands",
+        "Assam floodplain"
       ],
-      "code": "cUxae02oIK9D",
+      "code": "qJOiEo699LqA",
+      "republished": true
+    },
+    {
+      "slug": "heatwave-mortality-elderly-housing-europe",
+      "title": "Heatwave Mortality, Elderly Housing and Indoor Overheating in Europe",
+      "discipline": "Geography",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:14:00Z",
+      "published_long": "21 December 2026, 10:14 UTC (GMT)",
+      "abstract": "The purpose here is to evaluate responses to heatwave in ageing European cities where many older residents live alone against outcomes for the most exposed residents. A structured review design is used, weighting measured outcomes above modelled benefits and project self-evaluation. The causal account centres on urban heat islands raising night temperatures in dense districts, compounded by well-insulated, poorly ventilated flats that overheat indoors. Results indicate that excess deaths concentrated among the oldest and those living alone falls hardest on households with the fewest buffers and the least political voice. Cases where heat-health action plans with named responsibility and rehearsed triggers is maintained alongside cool rooms, shading and night ventilation retrofits in care homes and social housing record lower losses and faster recovery. Yet constraints persist: air conditioning protects occupants while dumping heat and emissions outside. In conclusion, protection that cannot be maintained, financed or explained to residents will not endure. Hence the study contributes comparative guidance on elderly housing, indoor overheating and the governance of residual risk.",
+      "keywords": [
+        "heatwave",
+        "excess mortality",
+        "elderly housing",
+        "indoor overheating",
+        "thermal comfort"
+      ],
+      "code": "kBF3YExprp3t",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "geography-resources-remote-extension-programmes-technology-and-mediation-8904678.json",
+      "file": "geography-biomes-remote-extension-programmes-technology-and-mediation-8904677.json",
+      "reasons": [
+        "theme already published or too similar to published 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880' title 'Biomes and Globalisation in Rural Communities: Technology And Mediation' (title word overlap 50%/33%, must be under 40%; shared words: ['biomes', 'mediation', 'technology']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'biomes and' like 2 already published in this discipline ['geography-biomes-borders-open-courses-motivation-and-engagement-53', 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-biomes-remote-extension-programmes-technology-and-mediation-8904677 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880' title 'Biomes and Globalisation in Rural Communities: Technology And Mediation' (title word overlap 50%/33%, must be under 40%; shared words: ['biomes', 'mediation', 'technology']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'biomes and' like 2 already published in this discipline ['geography-biomes-borders-open-courses-motivation-and-engagement-53', 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "geography-plateaus-remote-extension-programmes-technology-and-mediation-8904676.json",
       "reasons": [
         "abstract too similar to published 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-resources-remote-extension-programmes-technology-and-mediation-8904678 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tourism-dependency-mekong-delta-commodity-booms.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tourism-dependency-mekong-delta-commodity-booms | discipline: Geography | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: geography-plateaus-remote-extension-programmes-technology-and-mediation-8904676 | discipline: Geography | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'geography-biomes-globalisation-rural-communities-technology-and-mediation-30880' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 144113,
+  "batch_inbox_bytes": 188912,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-cUxae02oIK9D"
+    "Dragonfly-qJOiEo699LqA",
+    "Dragonfly-kBF3YExprp3t"
   ]
 }
