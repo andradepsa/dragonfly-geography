@@ -1,0 +1,297 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how a duplicate-pin merge radius changes the count, location and priority of flooded corners in a collaborative flood map. The method is a declared composite model, invented for this article: forty-four truly flooded corners, three resident pins per corner, pin offsets of ten metres, pair spacing of eighty metres, triple spacing of sixty metres, and merge radii of five, twenty-five, fifty and seventy-five metres. The result is that five metres displays one hundred and thirty-two sites, twenty-five metres preserves all forty-four corners, fifty metres hides eight corners, and seventy-five metres hides sixteen corners while moving pair symbols to dry midpoints. The conclusion is that the merge radius is a geographic identity rule, and distance alone works only when three times the pin offset is smaller than the spacing between distinct corners. The contribution is a new framework that separates reports, sites and clusters, and that requires intersection identity, preserved child pins and a published merging rule before a collaborative map is trusted during a storm.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the neighbourhood, storm, corners, pins, depths and crews are declared composite teaching constructions, and no real place, group, agency or person was studied or accused.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "True corners: 16 isolated + 8 pairs x 2 + 4 triples x 3 = 16 + 16 + 12 = 44 corners",
+    "Resident pins: 44 corners x 3 reports per corner = 132 pins",
+    "Pin offsets per corner: -10 metres, 0 metres and +10 metres; adjacent duplicate distance = 10 metres",
+    "Nearest pins between triple corners: 60 - 10 - 10 = 40 metres; between pair corners: 80 - 10 - 10 = 60 metres",
+    "Clusters at 5 metres: 132; overcount = 132 - 44 = 88 sites = 200 percent above the true count",
+    "Clusters at 25 metres: 16 + 16 + 12 = 44; hidden corners = 0",
+    "Clusters at 50 metres: 16 + 16 + 4 = 36; hidden corners = 8; undercount = 8 / 44 = 18.2 percent",
+    "Clusters at 75 metres: 16 + 8 + 4 = 28; hidden corners = 16; undercount = 16 / 44 = 36.4 percent",
+    "Merged pair centroid distance to each true corner: 80 / 2 = 40 metres, outside a 30-metre crew search",
+    "Corners found at 75 metres: 16 isolated + 4 triple middles = 20 of 44 = 45.5 percent",
+    "Feasibility condition: pin offset a < corner spacing d - 2a, therefore 3a < d",
+    "Sensitivity case: a = 25 metres and d = 60 metres gives 3a = 75 > 60, so no distance-only radius separates duplicates from distinct corners"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "collaborative flood map",
+    "volunteered geographic information",
+    "duplicate pins",
+    "merge radius",
+    "urban flooding",
+    "cartographic identity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:27:39Z",
+  "references": [
+    {
+      "authors": "Goodchild, M. F.",
+      "database": "crossref",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/",
+      "title": "Citizens as sensors: the world of volunteered geography",
+      "url": "https://doi.org/10.1007/s10708-007-9111-y",
+      "year": 2007
+    },
+    {
+      "authors": "Klonner, C.; Marx, S.; Usón, T.; Porto de Albuquerque, J.; Höfle, B.",
+      "database": "crossref",
+      "source": "ISPRS International Journal of Geo-Information",
+      "source_site": "https://doi.org/",
+      "title": "Volunteered geographic information in natural hazard analysis: a systematic literature review of current approaches with a focus on preparedness and mitigation",
+      "url": "https://doi.org/10.3390/ijgi5070103",
+      "year": 2016
+    },
+    {
+      "authors": "Petersson, L.; ten Veldhuis, M.-C.; Verhoeven, G.; Kapelan, Z.; Maholi, I.; Winsemius, H. C.",
+      "database": "crossref",
+      "source": "Frontiers in Earth Science",
+      "source_site": "https://doi.org/",
+      "title": "Community mapping supports comprehensive urban flood modeling for flood risk management in a data-scarce environment",
+      "url": "https://doi.org/10.3389/feart.2020.00304",
+      "year": 2020
+    },
+    {
+      "authors": "Haklay, M.",
+      "database": "crossref",
+      "source": "Environment and Planning B: Planning and Design",
+      "source_site": "https://doi.org/",
+      "title": "How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets",
+      "url": "https://doi.org/10.1068/b35097",
+      "year": 2010
+    },
+    {
+      "authors": "Goodchild, M. F.; Li, L.",
+      "database": "crossref",
+      "source": "Spatial Statistics",
+      "source_site": "https://doi.org/",
+      "title": "Assuring the quality of volunteered geographic information",
+      "url": "https://doi.org/10.1016/j.spasta.2012.03.002",
+      "year": 2012
+    },
+    {
+      "authors": "Hung, K.-C.; Kalantari, M.; Rajabifard, A.",
+      "database": "crossref",
+      "source": "Applied Geography",
+      "source_site": "https://doi.org/",
+      "title": "Methods for assessing the credibility of volunteered geographic information in flood response: a case study in Brisbane, Australia",
+      "url": "https://doi.org/10.1016/j.apgeog.2016.01.005",
+      "year": 2016
+    },
+    {
+      "authors": "Schnebele, E.; Cervone, G.",
+      "database": "crossref",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Improving remote sensing flood assessment using volunteered geographical data",
+      "url": "https://doi.org/10.5194/nhess-13-669-2013",
+      "year": 2013
+    },
+    {
+      "authors": "Eilander, D.; Trambauer, P.; Wagemaker, J.; van Loenen, A.",
+      "database": "crossref",
+      "source": "Procedia Engineering",
+      "source_site": "https://doi.org/",
+      "title": "Harvesting social media for generation of near real-time flood maps",
+      "url": "https://doi.org/10.1016/j.proeng.2016.07.441",
+      "year": 2016
+    },
+    {
+      "authors": "Li, Z.; Wang, C.; Emrich, C. T.; Guo, D.",
+      "database": "crossref",
+      "source": "Cartography and Geographic Information Science",
+      "source_site": "https://doi.org/",
+      "title": "A novel approach to leveraging social media for rapid flood mapping: a case study of the 2015 South Carolina floods",
+      "url": "https://doi.org/10.1080/15230406.2016.1271356",
+      "year": 2018
+    },
+    {
+      "authors": "Songchon, C.; Wright, G.; Beevers, L. C.",
+      "database": "crossref",
+      "source": "Computers, Environment and Urban Systems",
+      "source_site": "https://doi.org/",
+      "title": "Quality assessment of crowdsourced social media data for urban flood management",
+      "url": "https://doi.org/10.1016/j.compenvurbsys.2021.101690",
+      "year": 2021
+    },
+    {
+      "authors": "Opach, T.; Navarra, C.; Rød, J. K.; Neset, T.-S.; Wilk, J.; Cruz, S. S.; Joling, A.",
+      "database": "crossref",
+      "source": "Environment and Planning B: Urban Analytics and City Science",
+      "source_site": "https://doi.org/",
+      "title": "Identifying relevant volunteered geographic information about adverse weather events in Trondheim using the CitizenSensing participatory system",
+      "url": "https://doi.org/10.1177/23998083221136557",
+      "year": 2023
+    },
+    {
+      "authors": "Guo, K.; Guan, M.; Yan, H.",
+      "database": "crossref",
+      "source": "International Journal of Disaster Risk Reduction",
+      "source_site": "https://doi.org/",
+      "title": "Utilising social media data to evaluate urban flood impact in data scarce cities",
+      "url": "https://doi.org/10.1016/j.ijdrr.2023.103780",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A collaborative flood map begins with a generous act. During a storm, a resident drops a pin where water blocks a corner, adds a photograph or a short note, and warns neighbours who may arrive minutes later. Volunteered geographic information made this kind of citizen sensing a recognised source of geographic knowledge [1]. Reviews of natural-hazard applications show that floods are among its most common subjects [2]. Community mapping can also supply drainage and flood detail where official records are thin [3]. Yet the same generosity creates a counting problem. Three neighbours may report one flooded corner, while two nearby corners may both be flooded for different reasons.\n\nThe map therefore has to decide what counts as one place. If every pin is displayed as a separate site, one puddle can look like three emergencies. If nearby pins are merged too aggressively, separate flooded corners can collapse into one reassuring symbol. This decision is often hidden inside a duplicate-removal radius. A radius sounds like a neutral technical setting, measured in metres and chosen by software. In a dense street grid, however, it is a geographic claim about identity. It claims that reports inside the radius describe the same flooded place and that reports outside it describe different places.\n\nThis article audits that claim through a declared composite storm. The neighbourhood, streets, corners, pins, depths and crews are invented for this article. No real resident, report, platform or municipality is described. The invention is deliberate, because it makes the true number of flooded corners known before any merging rule is applied. In a real storm that truth is exactly what the map is trying to discover. A transparent model can therefore separate two errors that real dashboards often mix together. The first error is duplicate inflation, where repeated reports multiply one place. The second error is merge erasure, where one symbol hides several places.\n\nThe central question is narrow. How does the duplicate-pin merge radius change the number, location and apparent priority of flooded corners in a collaborative map? The question matters because a map used during a storm is not only a picture. It can guide a resident choosing a route, a volunteer checking a drain, or a crew deciding which corner to visit first. A merged symbol placed between two flooded corners may send help to a dry midpoint. A cluster with many reports may look severe merely because several distinct corners were folded into it. Counting rules thus become response rules.\n\nThe contribution of this study is a new framework for reading duplicate removal as a spatial identity test. The framework compares the merge radius with three quantities that are usually reported separately. They are the scatter of pins around the place reported, the spacing between distinct flooded corners, and the search distance used by whoever responds to a symbol. A radius can work only inside a feasibility window set by the first two quantities. Even inside that window, the displayed centroid must remain close enough to the real corners. This novel framing turns a software default into an auditable geographic decision.\n\nThe audit reaches a simple result before any sophisticated statistics are needed. In the declared model, a radius of twenty-five or fifty metres preserves some distinctions but not all of them. A larger radius saves visits on paper while hiding corners in the street. The best rule is therefore not the largest radius that cleans the map visually. It is the smallest radius that joins duplicate reports without crossing the identity boundary between corners. Where no such radius exists, distance alone cannot decide identity. Street segment, intersection name, photograph direction and report text must then carry part of the decision.\n\nThe problem is easy to miss because both errors look like tidiness. Duplicate pins make a map look noisy, so removing them feels like quality control. Merged symbols make a map look calm, so enlarging the radius can feel like better design. Neither feeling tests whether the remaining symbols still correspond to flooded places. A map can become visually cleaner as it becomes geographically poorer. That tension is the subject of this audit. The relevant standard is not the number of symbols a screen can comfortably show. It is whether each symbol preserves the identity and location of the water that residents reported.\n\nStreet corners are a demanding test because they are close, named and consequential. A few tens of metres can separate a passable crossing from an impassable one. A bus stop, school gate, clinic entrance or low doorway may sit at one corner rather than the next. Residents usually know these distinctions even when their phone coordinates are imprecise. The reporting system should not discard that local knowledge by reducing every contribution to a point. Collaborative cartography is strongest when digital language carries local distinctions instead of flattening them. The merge radius decides how much of that distinction survives."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Volunteered geographic information rests on local presence. Residents are at the flooded corner when the water rises, whereas a satellite pass or an official inspection may come later [1]. That presence is especially valuable for pluvial flooding, where water can accumulate at one low corner and drain from the next. The relevant geography is therefore fine-grained. A city-scale flood extent can be broadly correct while still missing the corner that blocks a school route. Collaborative mapping promises detail at exactly that scale. Its weakness is that each report arrives with its own position error, wording, timing and reason for reporting.\n\nHazard reviews show that volunteered reports are used for preparedness, response and mitigation, but their quality varies with task design and contributor guidance [2]. Community mapping studies likewise stress survey design and quality assurance rather than treating every contribution as equal [3]. These warnings apply directly to duplicate handling. A platform that asks only for a pin gives the merging algorithm little more than coordinates and time. A platform that also asks for the nearest intersection, street segment, direction of view and water depth gives the algorithm evidence about identity. Better questions can reduce the burden placed on distance.\n\nPositional accuracy research gives a useful scale for that burden. In a classic comparison, volunteered OpenStreetMap features in England were on average within about six metres of the official position [4]. That finding is encouraging, but an average is not a guarantee for a hurried storm report. A resident may drop a pin from indoors, accept a phone location with a wide error circle, or tap the map while standing safely away from the water. The pin may mark the reporter, the photograph position, or the remembered corner. Each choice shifts the point in a different direction.\n\nQuality assurance for volunteered information therefore needs more than a single accuracy number. Goodchild and Li discuss assurance through contributor reputation, social processes and geographic context, among other routes [5]. For flood reports, credibility assessment can use consistency with other reports, location plausibility and supporting evidence [6]. Duplicate merging belongs in that wider assurance system. Two pins near each other may corroborate one flooded corner. They may also be two truthful reports about neighbouring corners. Proximity alone cannot distinguish corroboration from adjacency. The algorithm needs a model of how far apart distinct flood sites can be.\n\nRemote sensing and social media studies show why corroboration still matters. Volunteered observations can fill gaps in satellite flood assessment and sharpen hazard maps [7]. Harvested social media reports can support near-real-time flood maps when unreliable single observations are combined carefully [8]. Rapid flood mapping from social media likewise depends on turning scattered posts into a coherent spatial estimate [9]. In each case, repetition is evidence. The error begins when the interface converts evidence strength into site count, or converts site count into severity. Three reports about one corner should raise confidence, not create three corners.\n\nThree concepts must therefore be kept apart. A report is an act of communication by one person at one time. A site is a flooded place in the street network, such as a corner, underpass entrance or drain. A cluster is a computational grouping of reports that the system believes refer to one site. Much confusion comes from using one symbol for all three ideas. A cluster badge can honestly show nine reports. It becomes misleading when readers, rankings or dispatch rules treat those nine reports as nine sites, or as proof that one site is three times as severe as a site with three reports.\n\nStreet geometry adds a further distinction between Euclidean distance and network identity. Two corners on opposite sides of a block may be close through buildings but far along the street. Two points on the same flooded street segment may be farther apart yet belong to one continuous sheet of water. A circular merge radius ignores that difference. It treats the city as an empty plane rather than a network of kerbs, drains, slopes and crossings. For corner flooding, the intersection is often the natural unit. Reports naming the same intersection should merge even if their pins scatter. Reports naming different intersections should not merge merely because a circle can cover both.\n\nCartographic generalisation offers a useful analogy. When a map scale becomes smaller, nearby features are selected, simplified or combined so that the map remains legible. That combination is legitimate when the reader understands the scale and purpose. A storm map has a different contract. Its reader may act at street level within minutes, and its symbols may be counted by software. Generalising three corners into one symbol without declaring the change breaks that contract. The issue is not combination itself. The issue is silent combination presented as observation.\n\nUncertainty representation is therefore part of honest collaborative mapping. A pin with a wide location error should not carry the same visual certainty as a pin confirmed at a named intersection. A cluster covering several corners should show its spread rather than a single confident dot. Studies of volunteered information quality repeatedly separate positional, thematic and temporal accuracy for this reason [4][5]. A flooded corner can be thematically certain and positionally uncertain at the same time. The resident may know that the crossing is impassable while the phone places the pin halfway down the block.\n\nEquity also enters through report density. Neighbourhoods with more connected residents, better phones or stronger community groups may generate more pins for the same water. If report count drives priority, those places can outrank quieter places with deeper flooding. If merging is aggressive, dense reporting can also pull a centroid toward the most reported corner. Neither effect measures need. A fair map should separate confidence, severity and social vulnerability instead of letting reporting intensity stand for all three. Duplicate handling is thus a distributive decision, not only a technical one."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, invented for this article. The sample contains forty-four truly flooded corners in one fictional neighbourhood during one fictional storm. Sixteen corners are isolated, meaning that no other flooded corner lies within two hundred metres. Eight pairs of corners are spaced eighty metres apart, giving sixteen further corners. Four triples of corners are spaced sixty metres between consecutive corners, giving twelve further corners. The total is sixteen plus sixteen plus twelve, which equals forty-four distinct flooded sites. This layout is a teaching model, not a measurement of any real neighbourhood.\n\nEach flooded corner receives exactly three resident reports. The data therefore contain one hundred and thirty-two pins. For every corner, the three pins are placed ten metres before the corner, at the corner, and ten metres after it along the street. This selection represents modest pin scatter from phone position, tapping error and standing back from the water. It also makes the arithmetic exact. Adjacent pins for the same corner are ten metres apart, and the two outer pins are twenty metres apart. No report is false, late, duplicated by the same person, or missing a location.\n\nThe protocol applies four merge radii to the same one hundred and thirty-two pins. The radii are five, twenty-five, fifty and seventy-five metres. A single-link rule is used, so pins join one cluster when a chain of pairwise distances links them within the radius. This is a common and simple deduplication logic. The analysis then compares the number of clusters with the known forty-four sites. It also records how many true corners are hidden inside merged clusters. The criteria are site-count error, hidden corners, centroid displacement, crew visits and corners found within a thirty-metre search.\n\nThe crew rule is also declared rather than observed. One crew visit is assigned to each displayed cluster. The crew travels to the cluster centroid and searches within thirty metres of that point. A true corner counts as found when it lies inside that search circle. This procedure is intentionally plain. It does not model traffic, water depth, crew skill, radio updates or local knowledge. Its purpose is to reveal what the map symbol alone communicates. If a centroid falls between two corners, the symbol has already moved the response away from both places.\n\nDepth is assigned only to test priority distortion. Each isolated corner and each corner in a pair has a declared depth between twenty and fifty centimetres. In each triple, the three depths are twenty, forty-five and twenty-five centimetres. The middle corner is therefore the deepest in every triple. When a triple merges, the cluster contains nine reports. When an isolated corner remains separate, its cluster contains three reports. A ranking by report count would place every merged triple above every isolated corner. That ranking would reflect the merging rule as much as the water.\n\nThe review of sources follows the same separation between evidence and identity. Studies of social media flood mapping show that repeated observations can raise confidence in a flood estimate [8][9]. Quality assessment research shows that crowdsourced flood data need explicit treatment of uncertainty before they supplement conventional observations [10]. Participatory systems for adverse weather show that report relevance depends on design and user engagement, not only on volume [11]. These sources justify counting reports as evidence. They do not justify treating a merged cluster as one physical site without checking spacing.\n\nThree comparisons structure the analysis. First, each radius is compared with the known site count. Second, the centroid of each merged cluster is compared with the true corners it represents. Third, the report-count ranking is compared with the declared depth pattern. A sensitivity step then varies pin scatter to derive when any radius can separate duplicates from distinct corners. The source of every number is the declared model stated here. No hidden dataset, fieldwork, platform export or resident interview is claimed. That transparency is part of the method, because the audit tests a rule rather than estimating a real flood.\n\nThe model deliberately gives every corner the same number of reports. That equality removes reporting popularity from the test. Any difference in cluster size then comes from the merging rule and the spacing layout, not from one corner being more visible than another. Real storms will not be so even. A corner beside a market may receive twenty reports while a residential corner receives one. The audit therefore understates the priority distortion that unequal reporting can create. Its clean design is a strength for isolating the radius effect and a limit for predicting any real dashboard.\n\nSingle-link clustering is specified because its chaining behaviour matters. A chain of pins can connect places that are far apart even when no single pair of end pins lies within the radius. In a flooded street with reports every twenty metres, a twenty-five-metre radius could join a long segment into one cluster. That may be correct if the water is continuous. It may be wrong if the reports mark separate corners along the same street. The declared layout avoids a long chain so that pair and triple effects remain visible. The chaining warning still applies when the rule is transferred to denser reports.\n\nNo statistical significance test is used, because the model is deterministic and fully declared. The counts are exact consequences of the stated layout, offsets and radii. Adding a p-value would pretend that a fictional sample had been drawn from a real population. The appropriate check is arithmetic transparency. Every total can be recomputed from sixteen isolated corners, eight pairs, four triples and three pins per corner. That reproducibility matters more here than inferential machinery. A reader who prefers different spacing or scatter can change those inputs and rerun the same audit logic."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns duplicate inflation when the radius is too small. At five metres, adjacent pins for the same corner are ten metres apart, so no pins merge. The map displays one hundred and thirty-two clusters for forty-four true corners. The site count is exactly three times too large, an overcount of eighty-eight sites or two hundred percent. This finding shows why some deduplication is necessary. Without it, the busiest-looking parts of the map may simply be the places where three neighbours reported promptly. A resident could also read the three pins as three separate blocked points on one street.\n\nAt twenty-five metres, the result is exact in this declared model. Pins for the same corner link through ten-metre steps, while the closest pins belonging to different corners remain farther apart. In a triple, consecutive corners are sixty metres apart and their nearest pins are forty metres apart. In a pair, corners are eighty metres apart and their nearest pins are sixty metres apart. A twenty-five-metre radius therefore produces forty-four clusters. No corner is hidden, every centroid lies at its true corner, and forty-four crew visits find all forty-four corners. The evidence demonstrates that a modest radius can work when scatter and spacing cooperate.\n\nAt fifty metres, the map begins to erase distinctions. The nearest pins in each triple are forty metres apart, so each triple collapses into one cluster. Pairs remain separate because their nearest pins are sixty metres apart. The displayed count becomes sixteen isolated corners plus sixteen pair corners plus four triple clusters, which equals thirty-six. Eight true corners are hidden as separate sites, and the undercount is eight divided by forty-four, or about eighteen percent. The map looks cleaner. That visual cleanliness is purchased by deleting the separateness of eight flooded corners.\n\nAt seventy-five metres, both triples and pairs collapse. Each pair becomes one cluster because its nearest pins are sixty metres apart. The count becomes sixteen isolated corners plus eight pair clusters plus four triple clusters, which equals twenty-eight. Sixteen of the forty-four true corners no longer appear as distinct sites. The undercount is about thirty-six percent. A dashboard reporting twenty-eight flooded sites would sound precise while missing more than one third of the site identities. The result shows that a radius chosen to reduce clutter can become a strong claim that nearby flooding is one event.\n\nCentroid displacement makes the cost physical. When a triple merges, its nine pins are centred on the middle corner, so the centroid coincides with that corner. The two end corners lie sixty metres away. A crew searching thirty metres around the centroid finds the middle corner and misses both ends. When a pair merges, the centroid lies midway between the corners, forty metres from each. The same thirty-metre search finds neither corner. This is the sharpest finding in the audit. A merged pair symbol can be worse than an imprecise symbol, because it points confidently to a place where the declared model has no flooded corner.\n\nCrew arithmetic follows from those positions. At twenty-five metres, forty-four visits find forty-four corners. At fifty metres, thirty-six visits find the sixteen isolated corners, the sixteen pair corners and the four middle corners of triples. That total is thirty-six corners found, with eight end corners missed. At seventy-five metres, twenty-eight visits find sixteen isolated corners and four triple middles, only twenty corners in total. The remaining twenty-four corners lie outside the thirty-metre search around their cluster centroid. Fewer visits therefore do not mean greater efficiency. They can mean that the map has stopped asking crews to look at real places.\n\nReport-count priority is distorted in the opposite direction. A merged triple contains nine reports, while an isolated corner contains three. If the interface ranks clusters by report count, every triple outranks every isolated corner. Yet the triple contains three sites, and only its middle corner has the declared depth of forty-five centimetres. Its end corners are twenty and twenty-five centimetres deep. An isolated corner could be fifty centimetres deep and still rank below the triple. The cluster badge has mixed corroboration, site multiplicity and severity into one number. Readers cannot tell which of those three meanings produced the rank.\n\nKeeping the maximum depth inside a cluster helps only partly. A merged triple would display forty-five centimetres, which correctly warns that deep water exists somewhere in the cluster. It would not say that the deep water is at the middle corner rather than at either end. A merged pair would likewise preserve the deeper value while moving the symbol between the corners. Depth without location can still misdirect a route choice. A driver needs to know which crossing is impassable, not merely that deep water exists within a circle. The map should therefore preserve child pins or named corners inside any merged display.\n\nThe feasibility window explains when distance alone can succeed. Let a be the pin offset from the true corner, with pins at minus a, zero and plus a. Adjacent duplicate pins are a metres apart, so the radius must exceed a to join them by single linkage. Let d be the spacing between distinct corners. Their nearest pins are d minus two a metres apart, so the radius must stay below that distance to avoid merging distinct corners. A feasible radius exists only when a is smaller than d minus two a. That condition simplifies to three a being smaller than d.\n\nIn the declared model, a equals ten metres. For triples, d equals sixty metres, and three a equals thirty, so a feasible window exists between ten and forty metres. The twenty-five-metre radius sits inside it. For pairs, d equals eighty metres, and the window runs from ten to sixty metres. The fifty-metre radius preserves pairs but breaks triples. This shows why one citywide radius is fragile. Different street spacings create different windows. A radius that is safe on a wide avenue can erase corners in a tighter grid, even when residents report with the same accuracy.\n\nSensitivity analysis shows the harder case. If pin offset rises to twenty-five metres while triple spacing remains sixty metres, duplicate pins are twenty-five metres apart. The nearest pins from neighbouring corners are only ten metres apart. Any radius large enough to join duplicates will also join distinct corners. Any radius small enough to separate corners will split duplicates. No distance-only rule can solve that case. The map then needs intersection names, street-segment matching, photograph direction, depth similarity or human moderation. This limit is geographic, not a failure of resident effort.\n\nTime adds a second identity boundary that this audit holds constant. All reports describe the same storm moment, so merging across time is not tested. In a live map, a corner may flood, drain and flood again after a second burst of rain. A wide time window could merge those episodes into one apparently continuous site. A narrow window could split reports about the same water into separate incidents. Studies of social media flood data already warn that quality and timing affect usefulness for urban flood management [10]. The merge rule should therefore state its time window beside its radius, rather than hiding both in a default.\n\nParticipatory design can reduce the need for heroic algorithms. A report form that asks for the nearest intersection gives each pin a network identity. A short depth category, a photograph and a direction of view help separate neighbouring corners. Research on participatory adverse-weather systems shows that relevant volunteered information depends on how the system engages users [11]. Social media flood studies likewise gain strength when reports are filtered and combined with other data rather than accepted raw [12]. The lesson for collaborative maps is to collect identity evidence at the moment of reporting, while the resident still knows which corner is flooded.\n\nA safer display rule follows from the audit. Merge pins only when they fall within a small radius and share the same intersection or street segment. Keep every child report accessible from the cluster, with its time, depth and photograph. Show the spatial spread of the cluster when its pins cover more than one corner. Rank response priority by maximum depth, passability and vulnerable destinations, not by raw report count alone. Use report count as a confidence badge, labelled as reports rather than sites. These steps preserve corroboration without converting it into false geography.\n\nThe twenty-five-metre success should not be read as a universal recommendation. It succeeds because the declared pin offset is ten metres and the tightest corner spacing is sixty metres. A neighbourhood with forty-metre spacing would have a narrower feasibility window. A reporting flow with twenty-metre offsets could remove the window entirely. The transferable result is the inequality, not the number twenty-five. Platform designers should estimate pin scatter and corner spacing for the places where their map will be used. Copying a radius from another city copies that city geometry without saying so.\n\nZoom level can quietly change the effective rule. Some interfaces cluster symbols for display at small scales and separate them when the reader zooms in. That display clustering is reasonable if the underlying sites remain distinct and counts are labelled honestly. It becomes harmful when the display cluster feeds rankings, alerts or dispatch. The audit therefore distinguishes visual grouping from identity merging. A screen may group symbols to avoid overlap. The database should not forget that the group contains several corners. Confusing those two operations is a common path from legibility to erasure.\n\nAlert thresholds amplify the same effect. Suppose a neighbourhood alert fires when twenty flooded sites are displayed. At seventy-five metres, the declared map shows twenty-eight sites and crosses the threshold. Suppose instead that a severe alert requires forty sites. The true forty-four corners cross it, while the fifty-metre map shows thirty-six and stays silent. The storm has not changed. Only the identity rule has changed. Any threshold based on site count should therefore be tested against plausible merge radii before it is trusted during an emergency.\n\nRoute advice is even more sensitive than counts. A resident told to avoid one merged symbol may choose the next corner, believing it to be clear. In the triple layout, that next corner may be one of the hidden end corners. The map has not merely omitted a warning. It has implicitly marked the alternative as safe by leaving it blank. Collaborative maps should be careful with blank space during a storm. Blank can mean dry, unreported, merged into a neighbour, or outside the reporting area. Those meanings lead to very different decisions.\n\nPhotographs can break ties that coordinates cannot. Two pins forty metres apart may show the same shopfront from opposite sides, supporting one site. Two pins at the same distance may show different street signs, supporting two sites. Direction of view, visible kerb, drain position and water line all carry identity evidence. Asking residents for a photograph is already common. The audit suggests using that photograph for deduplication, not only for display. Human moderators or image matching can compare landmarks when the distance test is ambiguous.\n\nNamed intersections are stronger still. If two reports name the same crossing, their pins can scatter without creating two sites. If they name different crossings, proximity should not override the names. This rule respects how residents describe place. It also aligns the database with the street network that crews and drivers actually use. Where intersection names are unavailable, street segment and side of street provide a weaker version of the same evidence. Coordinates should support network identity, not replace it.\n\nDepth categories need similar care. A merged cluster that averages depths can dilute a dangerous corner with shallow neighbours. A cluster that keeps only the maximum can warn without locating. A better display keeps each corner depth beside its name or child pin. Passability should be attached to the crossing where a person or vehicle must decide. That design is slightly less tidy than one symbol with one number. It is more useful at the moment of decision. Collaborative mapping should optimise for that moment, not for the screenshot after the storm.\n\nModeration workload changes with the radius as well. A small radius leaves duplicates for humans to review, which can overwhelm volunteers during a fast storm. A large radius reduces the queue by hiding distinctions that moderators never see. The honest middle path is triage. Automatic merging can handle pins that share an intersection and fall within a small radius. Ambiguous clusters, where spacing and scatter overlap, should be flagged for review with child pins visible. That workflow spends human attention where identity is genuinely uncertain.\n\nThe same logic applies beyond flooding. Fallen trees, blocked drains, power outages, icy pavements and damaged bus stops all arrive as resident pins. Each phenomenon has a natural site unit and a typical spacing. A fallen tree may block one junction, while a power outage may cover a whole street. The correct merge radius depends on that unit. Copying a flood radius to every hazard repeats the original error in a new domain. Collaborative maps should state the site unit for each layer before they state the clustering distance.\n\nA final check is to replay the same storm under neighbouring radii before publishing the map. If the site count changes sharply between twenty-five and fifty metres, the map is standing on an identity cliff. That instability should be shown to editors and moderators, not hidden by choosing one default. A stable count across a reasonable radius range gives some confidence that duplicates and distinct corners are well separated. An unstable count warns that spacing and scatter overlap. In that case, the responsible output is an ambiguous cluster with visible child pins, named intersections and a request for confirmation. Uncertainty displayed early is cheaper than a crew sent to a dry midpoint or a resident routed into a hidden corner. The replay test also gives platform teams a concrete regression check whenever the reporting form, phone location settings or clustering library changes. Small software changes can move the effective radius, alter chaining, or change centroid calculation. Replaying a declared storm with known corners catches those changes before residents depend on the result. The same replay can compare Euclidean merging with network-aware merging on identical reports. If the network rule preserves more named corners with the same report count, the improvement is visible in counts rather than asserted in design language. That evidence helps a small community team argue for better forms, moderation time and map labels. It also prevents a purely visual redesign from silently becoming a new identity rule.\n\nThe audit has clear limits. Real pin scatter is irregular, real corners have unequal report counts, and some reports are wrong. Water can form a continuous flooded segment rather than discrete corners. Crews also learn from radio calls, local knowledge and what they see on arrival. None of those realities rescues a careless radius. They make the identity problem harder, because the truth is less tidy than the declared model. The model should therefore be read as a best-case test. If a radius erases corners under exact, honest and evenly reported conditions, it deserves suspicion under storm conditions."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A duplicate-pin merge radius is a geographic identity rule disguised as a software setting. In the declared audit, twenty-five metres preserved all forty-four flooded corners, fifty metres hid eight, and seventy-five metres hid sixteen. Larger radii reduced the number of displayed sites and crew visits, but they also moved symbols away from real corners and inflated report-count priority. The evidence supports the smallest radius that joins duplicate reports without crossing into neighbouring sites. Where pin scatter is too wide for corner spacing, distance alone cannot decide identity [5][6].\n\nCollaborative flood maps should therefore publish their merging rule and preserve the reports inside each cluster. Intersection identity, street segment, depth, time and photograph direction should stand beside coordinates. Report count should signal confidence, while site count should signal distinct flooded places. That separation honours the resident who reports during a storm [1]. It also protects the neighbour, volunteer or crew member who trusts the symbol. A clean map is valuable only when its cleanliness has not erased the corners where the water actually is.\n\nThe practical test for any collaborative flood map is therefore short. State the site unit, the merge radius, the time window and the evidence that can override distance. Show how many reports and how many distinct corners each cluster contains. Test the rule against the tightest corner spacing and the widest plausible pin scatter. If the rule fails that test, change the rule before the storm rather than explaining the missing corners afterwards."
+    }
+  ],
+  "slug": "collaborative-flood-map-duplicate-pin-merge-radius-corner-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite layout of truly flooded corners and resident pins.",
+      "rows": [
+        [
+          "Group",
+          "Groups",
+          "Corners per group",
+          "True corners",
+          "Pins"
+        ],
+        [
+          "Isolated corners",
+          "16",
+          "1",
+          "16",
+          "48"
+        ],
+        [
+          "Pairs spaced 80 metres",
+          "8",
+          "2",
+          "16",
+          "48"
+        ],
+        [
+          "Triples spaced 60 metres",
+          "4",
+          "3",
+          "12",
+          "36"
+        ],
+        [
+          "Total",
+          "28 groups",
+          "-",
+          "44",
+          "132"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; neighbourhood, corners, pins and depths are not measurements."
+    },
+    {
+      "caption": "Displayed clusters, hidden corners and crew outcome by duplicate-pin merge radius.",
+      "rows": [
+        [
+          "Merge radius",
+          "Displayed clusters",
+          "Hidden corners",
+          "Crew visits",
+          "Corners found"
+        ],
+        [
+          "5 metres",
+          "132",
+          "0",
+          "132",
+          "44"
+        ],
+        [
+          "25 metres",
+          "44",
+          "0",
+          "44",
+          "44"
+        ],
+        [
+          "50 metres",
+          "36",
+          "8",
+          "36",
+          "36"
+        ],
+        [
+          "75 metres",
+          "28",
+          "16",
+          "28",
+          "20"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; one crew visit per cluster and a thirty-metre search around the centroid."
+    },
+    {
+      "caption": "Feasibility window for distance-only deduplication by corner spacing.",
+      "rows": [
+        [
+          "Case",
+          "Pin offset a",
+          "Corner spacing d",
+          "Feasible radius",
+          "Result"
+        ],
+        [
+          "Triples in model",
+          "10 metres",
+          "60 metres",
+          "Above 10 and below 40 metres",
+          "25 metres works"
+        ],
+        [
+          "Pairs in model",
+          "10 metres",
+          "80 metres",
+          "Above 10 and below 60 metres",
+          "25 and 50 metres work"
+        ],
+        [
+          "Wide scatter sensitivity",
+          "25 metres",
+          "60 metres",
+          "None, because 3a exceeds d",
+          "Identity evidence required"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article from pin offset a and corner spacing d."
+    }
+  ],
+  "title": "One Puddle or Three Corners? Duplicate-Pin Merge Radius in a Collaborative Flood Map"
+}
