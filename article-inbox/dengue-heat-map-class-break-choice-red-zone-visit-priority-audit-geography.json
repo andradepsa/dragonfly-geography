@@ -1,0 +1,319 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how the choice of class breaks on a dengue heat map changes the match between the red zone and the visiting capacity of a community health team. The method is a declared composite model of sixty invented urban blocks with four-week dengue incidence from 2 to 185 cases per 10,000 residents, classified into five classes by equal intervals, quantiles and natural breaks, against a team capacity of five intensive block visits per week. The result is that equal intervals paint 2 blocks red capturing 15.6 percent of cases, natural breaks paint 3 blocks red capturing 22.0 percent, and quantiles paint 12 blocks red capturing 58.8 percent while creating a queue of 2.4 weeks, with seven blocks at four times the median incidence left outside the equal-interval red zone. The conclusion is that class breaks are an allocation decision disguised as a drawing decision, and operational dengue maps should publish their breaks, a ranked block list and a dated capacity line together. The contribution is a reproducible audit joining distribution shape, break arithmetic, household visiting capacity, queue delay and cost in one geographical account.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the blocks, incidence values, health team, prices and rates are declared composite teaching constructions, and no real place, group or person was studied or accused.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Incidence list: 60 blocks, minimum 2, maximum 185, sum 2,217 rate points per 10,000 residents",
+    "Mean incidence: 2,217 / 60 = 36.95, about 37.0 per 10,000; median 19.5 per 10,000",
+    "Cases represented: 2,217 rate points x 2,500 residents / 10,000 = about 554 cases in four weeks",
+    "Equal-interval width: (185 - 2) / 5 = 36.6; boundaries 2.0, 38.6, 75.2, 111.8, 148.4, 185.0",
+    "Quantile red zone: 60 / 5 = 12 blocks, values 63 to 185 per 10,000",
+    "Natural-breaks classes: 2-21 (32 blocks), 22-46 (13), 50-80 (7), 88-128 (5), 142-185 (3)",
+    "Red-zone case capture: equal intervals 345 / 2,217 = 15.6 percent; natural breaks 487 / 2,217 = 22.0 percent; quantiles 1,304 / 2,217 = 58.8 percent",
+    "Visiting capacity: 6 agents x 20 households per day x 5 days = 600 inspections per week; 600 / 120 per block = 5 blocks per week",
+    "Red-zone workload: equal intervals 240 inspections = 0.4 weeks; natural breaks 360 = 0.6 weeks; quantiles 1,440 = 2.4 weeks",
+    "Red-zone cost at 18 units per inspection: 4,320 units; 6,480 units; 25,920 units respectively",
+    "Capacity-line plan: top 5 blocks (115 to 185) hold 730 / 2,217 = 32.9 percent of cases for 600 inspections and 10,800 units",
+    "Outlier sensitivity: removing 185 changes equal-interval width to (142 - 2) / 5 = 28.0 and red threshold to 114.0"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "dengue heat map",
+    "choropleth class breaks",
+    "quantile classification",
+    "natural breaks",
+    "community health agents",
+    "visit prioritisation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:55:52Z",
+  "references": [
+    {
+      "authors": "Andrioli, D.; Busato, M.; Lutinski, J.",
+      "database": "plos",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0228346",
+      "title": "Spatial and temporal distribution of dengue in Brazil, 1990-2017",
+      "url": "https://doi.org/10.1371/journal.pone.0228346",
+      "year": 2020
+    },
+    {
+      "authors": "Bhatt, S.; Gething, P. W.; Brady, O. J.; Messina, J. P.; Farlow, A. W.; Moyes, C. L.; Drake, J. M.; Brownstein, J. S.; Hoen, A. G.; Sankoh, O.; Myers, M. F.; George, D. B.; Jaenisch, T.; Wint, G. R. W.; Simmons, C. P.; Scott, T. W.; Farrar, J. J.; Hay, S. I.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/nature12060",
+      "title": "The global distribution and burden of dengue",
+      "url": "https://doi.org/10.1038/nature12060",
+      "year": 2013
+    },
+    {
+      "authors": "Brewer, C. A.; Pickle, L. W.",
+      "database": "tandfonline",
+      "source": "Annals of the Association of American Geographers",
+      "source_site": "https://doi.org/10.1111/1467-8306.00310",
+      "title": "Evaluation of Methods for Classifying Epidemiological Data on Choropleth Maps in Series",
+      "url": "https://doi.org/10.1111/1467-8306.00310",
+      "year": 2002
+    },
+    {
+      "authors": "Olson, J. M.",
+      "database": "utpjournals",
+      "source": "Cartographica",
+      "source_site": "https://doi.org/10.3138/k775-4923-8185-0341",
+      "title": "The Effects of Class Interval Systems on Choropleth Map Correlation",
+      "url": "https://doi.org/10.3138/k775-4923-8185-0341",
+      "year": 1972
+    },
+    {
+      "authors": "Laura, J.; Rey, S.",
+      "database": "springer",
+      "source": "Modern Accelerator Technologies for Geographic Information Science",
+      "source_site": "https://doi.org/10.1007/978-1-4614-8745-6_15",
+      "title": "Improved Parallel Optimal Choropleth Map Classification",
+      "url": "https://doi.org/10.1007/978-1-4614-8745-6_15",
+      "year": 2013
+    },
+    {
+      "authors": "Openshaw, S.",
+      "database": "sage",
+      "source": "Environment and Planning A",
+      "source_site": "https://doi.org/10.1068/a160017",
+      "title": "Ecological Fallacies and the Analysis of Areal Census Data",
+      "url": "https://doi.org/10.1068/a160017",
+      "year": 1984
+    },
+    {
+      "authors": "Jahan, F.; Haque, S.; Hogg, J.; Price, A.; Hassan, C.; Areed, W.; Cameron, J.; Cramb, S. M.",
+      "database": "plos",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0313079",
+      "title": "Assessing the influence of the modifiable areal unit problem on Bayesian disease mapping in Queensland, Australia",
+      "url": "https://doi.org/10.1371/journal.pone.0313079",
+      "year": 2025
+    },
+    {
+      "authors": "Souza, M.; Andrade, L.; Spyrides, M.; Justino, J.",
+      "database": "elsevier",
+      "source": "Urban Climate",
+      "source_site": "https://doi.org/10.1016/j.uclim.2018.09.003",
+      "title": "Bayesian estimates for the mapping of dengue hotspots and estimation of the risk of disease epidemic in Northeast Brazil",
+      "url": "https://doi.org/10.1016/j.uclim.2018.09.003",
+      "year": 2018
+    },
+    {
+      "authors": "Oviedo Pastrana, M. E.; Brito, R. L.; Nicolino, R. R.; Oliveira, C. S. F. de; Haddad, J. P. A.",
+      "database": "elsevier",
+      "source": "Spatial and Spatio-temporal Epidemiology",
+      "source_site": "https://doi.org/10.1016/j.sste.2014.04.001",
+      "title": "Spatial and statistical methodologies to determine the distribution of dengue in Brazilian municipalities and relate incidence with the Health Vulnerability Index",
+      "url": "https://doi.org/10.1016/j.sste.2014.04.001",
+      "year": 2014
+    },
+    {
+      "authors": "Kulldorff, M.",
+      "database": "tandfonline",
+      "source": "Communications in Statistics - Theory and Methods",
+      "source_site": "https://doi.org/10.1080/03610929708831995",
+      "title": "A spatial scan statistic",
+      "url": "https://doi.org/10.1080/03610929708831995",
+      "year": 1997
+    },
+    {
+      "authors": "Brady, O. J.; Gething, P. W.; Bhatt, S.; Messina, J. P.; Brownstein, J. S.; Hoen, A. G.; Moyes, C. L.; Farlow, A. W.; Scott, T. W.; Hay, S. I.",
+      "database": "plos",
+      "source": "PLOS Neglected Tropical Diseases",
+      "source_site": "https://doi.org/10.1371/journal.pntd.0001760",
+      "title": "Refining the global spatial limits of dengue virus transmission by evidence-based consensus",
+      "url": "https://doi.org/10.1371/journal.pntd.0001760",
+      "year": 2012
+    },
+    {
+      "authors": "Pingel, E.",
+      "database": "sage",
+      "source": "Community Health Equity Research & Policy",
+      "source_site": "https://doi.org/10.1177/2752535x221137384",
+      "title": "Seeing Inside: How Stigma and Recognition Shape Community Health Worker Home Visits in São Paulo, Brazil",
+      "url": "https://doi.org/10.1177/2752535x221137384",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A dengue heat map on the wall of a health post looks like a picture of the disease. Red blocks seem dangerous, pale blocks seem safe, and the community health agent who must decide where to walk first reads the colours as an instruction. Yet between the notified cases and the red paint there is a quiet mathematical step that rarely appears in the meeting where visits are planned: the choice of class breaks, the numerical boundaries that cut a continuous incidence scale into five coloured classes. The same sixty blocks, with the same cases in the same streets, can produce a map with two red blocks, a map with three red blocks, or a map with twelve red blocks, depending only on which classification rule the software applied by default. Nothing in the territory changed. Only the legend changed, and with it the working week of the agents, the order in which households are inspected for standing water, and the list of neighbourhoods that will wait. This is not a small cartographic detail in a country where dengue is a recurrent, spatially uneven burden.\n\nBrazilian studies of the spatial and temporal distribution of dengue show incidence concentrated in particular regions and periods rather than spread evenly across the territory [1]. Global mapping work likewise treats dengue as a disease whose risk is sharply patterned in space, so that where a case occurs carries information about where the next cases are more likely [2]. Precisely because the distribution is skewed, with many blocks recording modest incidence and a few recording very high incidence, the classification rule matters more, not less. Cartographic research on epidemiological choropleth maps has shown for decades that classification method changes how accurately readers compare areas and how much pattern they see, and that no method is neutral for skewed rate data [3]. The objective of this theoretical study is to audit that hidden step. It asks a practical geographical question: when a health team can intensively visit only a fixed number of blocks per week, what does each common class-break rule do to the match between the red zone on the map and the visiting capacity in the street? Three rules are compared on identical data: equal intervals, which divide the range from minimum to maximum into five slices of equal width.\n\nQuantiles, which place the same number of blocks in each class And natural breaks in the Jenks tradition, which choose boundaries that minimise variation inside classes and maximise variation between them. A fourth, operational alternative is then built from the audit itself: a capacity line drawn on a ranked list, published together with the map, so that colour stops pretending to be a work plan. The setting is a declared composite, invented for this audit and not a measurement of any real municipality. Sixty urban blocks each hold about 2,500 residents, and each block has a four-week dengue incidence expressed as cases per 10,000 residents. The values run from 2 to 185 per 10,000, with a mean of 37.0 and a median of only 19.5, the classic right-skewed shape of an outbreak that is intense in a few streets and mild in most. A team of six agents can inspect 20 households per agent per day over five days, that is 600 household inspections per week. And an intensive block visit is defined as 120 priority households inspected for water containers, larvae and uncovered storage.\n\nThe team can therefore finish five blocks per week. That single number, five, is the geographical fact against which every legend is judged, because a red zone of two blocks wastes capacity while a red zone of twelve blocks silently creates a queue of more than two weeks during which transmission continues in the blocks at the end of the line. The argument developed below is that class breaks are a resource-allocation decision disguised as a drawing decision. Equal intervals, in this skewed distribution, paint only the two most extreme blocks red and leave seven blocks with incidence between 80 and 142 per 10,000, more than four times the median, in paler colours that invite delay. Quantiles paint twelve blocks red by construction, always one fifth of the map, even in a week when incidence has fallen everywhere. And they give the same red to a block at 63 and a block at 185 per 10,000. Natural breaks paint three blocks red and respect the real gaps in the data, but still do not know that the team can visit five.\n\nNone of the three rules contains the word capacity. The contribution of the article is a small, reproducible audit that joins distribution shape, class-break arithmetic, household visiting capacity, queue delay and cost in one account, together with a reporting standard, breaks plus ranked list plus capacity line, that a health team can test with its own counts in a single meeting. This novel audit offers a new framework for reading class breaks as allocation choices [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Choropleth classification is one of the oldest problems in thematic cartography, and its central lesson is that a classed map is an argument, not a photograph. Olson's early experimental work on class interval systems showed that the choice of intervals changes the correlation a reader perceives between two mapped variables, so two honest maps of the same data can support different conclusions [4]. Later computational work on optimal choropleth classification formalised the natural-breaks idea as an optimisation problem, searching for the set of boundaries that best preserves the structure of the data distribution [5]. Brewer and Pickle, testing classification methods on epidemiological rate maps in series, found that quantiles and minimum-boundary-error methods supported the most accurate reading tasks, that natural breaks and hybrid equal intervals formed a weaker second group. And that matched legends across a series improved comparison accuracy substantially [3]. Read together, these results say that classification should be chosen for the reading task. The reading task in a dengue control meeting, however, is not only comparison. It is triage under a capacity constraint, and none of the classic criteria, neither equal width, nor equal counts, nor minimum within-class variance, contains a term for how many blocks a team can actually visit before the next epidemiological week begins.\n\nA second geographical warning concerns the units themselves. Openshaw's analysis of areal census data established that the zones into which data are aggregated are arbitrary and modifiable, and that results can change when boundaries change, the problem known as the modifiable areal unit problem [6]. Recent simulation work on disease mapping confirms that this problem still distorts ecological inference at the scales used in public health, even with modern Bayesian models [7]. A city block is a convenient visiting unit because an agent walks streets, but it is not a biological unit. Mosquitoes cross the avenue that separates a red block from a pale one, residents work and study in other blocks. And a large block with one intense street can show the same average incidence as a small block that is uniformly affected. The audit below therefore treats block incidence as an operational signal for ordering visits, never as a claim that risk stops at the block boundary. And it recommends publishing the ranked values beside the colours so that neighbouring pale blocks next to intense red ones remain visible to professional judgement.\n\nDengue mapping research supplies the epidemiological side of the frame. Bayesian mapping of dengue hotspots in Northeast Brazil showed that smoothed risk surfaces and hotspot identification can support targeted control where raw counts are noisy [8]. Work in Brazilian municipalities using census tracts, kernel density maps and spatial autocorrelation likewise found significant high-incidence clusters that did not simply follow a vulnerability index, warning against assuming that the poorest area is automatically the highest-incidence area in a given season [9]. Spatial scan statistics, introduced by Kulldorff, test whether cases inside a moving window exceed what population alone would predict, giving cluster detection a statistical discipline that a colour scale lacks [10]. At larger scales, evidence-based consensus mapping of dengue transmission limits and global burden estimation both rest on the same premise: dengue risk is heterogeneous in space and the heterogeneity is the information [11][2]. A block-level heat map is the local end of that same tradition, and it inherits the same obligation, to show heterogeneity honestly rather than let a default legend flatten or exaggerate it. The final element is the visit itself.\n\nHousehold inspection for Aedes aegypti breeding sites is slow, relational work: the agent must be admitted, must look at water tanks, plant saucers, tyres, bottles and roof gutters, and must persuade residents to cover, empty or discard containers. Research on community health worker home visits in the Brazilian metropolis shows that these visits are shaped by stigma, recognition and trust, not only by logistics, so a badly targeted list wastes more than hours. It spends the credibility of the service in streets that did not need intensive attention while streets that did wait unseen [12]. Capacity is therefore not an administrative footnote to the map. It is the scarce resource that the map exists to allocate, and a legend that promises twelve red blocks to a team that can finish five has already made an allocation decision, the decision to queue, without naming it. The theoretical claim of this article follows: for operational dengue maps, classification quality should be judged by three tests together, fidelity to the distribution, stability of meaning across weeks, and fit to visiting capacity. A rule that passes only the first test is a good picture and a bad plan."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. Every number in this section is an invented assumption, stated so that any reader can recompute the whole article with a pencil, and no real municipality, block, patient or health team was studied. The composite territory has 60 blocks of about 2,500 residents each, about 150,000 residents in total, and about 625 households per block. Four-week dengue incidence per 10,000 residents in the 60 blocks is fixed as the following sorted list. The first values are: 2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 12, 12, 13, 13, 14, 15, 15, 16, 17, 18, 19, 20, 21, 22. The remaining values are: 24, 25, 26, 28, 30, 32, 34, 36, 38, 40, 43, 46, 50, 54, 58, 63, 68, 74, 80, 88, 96, 105, 115, 128, 142, 160 and 185. The sum of the rates is 2,217 rate points, the mean is 37.0 per 10,000, the median is 19.5. And the standard deviation is about 41.6, larger than the mean, which is the arithmetic signature of the skew that makes classification consequential.\n\nBecause every block is assumed to hold the same population, each rate point corresponds to a quarter of a case, so the list represents about 554 notified cases in four weeks. And the share of summed rates captured by any group of blocks equals its share of cases. Equal population is a deliberate simplification: it isolates the effect of class breaks from the separate effect of denominators, which earlier audits of this series have treated on its own. And the discussion returns to what changes when block populations differ. Three classification rules are applied to the identical list, each producing five classes whose darkest class is called the red zone. Equal intervals divide the range, 185 minus 2 equals 183, into five slices of width 36.6, giving boundaries at 2.0, 38.6, 75.2, 111.8, 148.4 and 185.0. Quantiles place 12 blocks in each class, so the red zone is simply the twelve highest values, from 63 to 185. Natural breaks are computed exactly, by choosing the four boundaries among the sorted values that minimise the total within-class sum of squared deviations, the Jenks criterion.\n\nThe optimal classes are 2 to 21 with 32 blocks, 22 to 46 with 13 blocks, 50 to 80 with 7 blocks, 88 to 128 with 5 blocks, and 142 to 185 with 3 blocks. For each rule the audit records the number of red blocks, the incidence threshold at which red begins, the share of all cases inside the red zone, the ratio between the highest and lowest red values, which measures how much difference one colour is asked to hide. And the number of blocks with incidence at least four times the median, 78 per 10,000 or more, that the rule leaves outside the red zone. Visiting capacity is defined with equal explicitness. Six agents each inspect 20 households per day for five days, giving 600 household inspections per week. An intensive block visit inspects 120 priority households, roughly the fifth of the block nearest to notified cases, vacant lots and known container sites, so the team finishes exactly five blocks per week. Each household inspection is costed at 18 monetary units, covering agent time, transport and materials, so one intensive block costs 2,160 units and a full week costs 10,800 units.\n\nFor each classification rule the audit computes the household inspections implied by its red zone, the weeks needed to finish it at 600 inspections per week, the cost of finishing it. And the capacity left idle or the queue created relative to the five-block week. A sensitivity check removes the single most extreme block, 185, to show how one outlier moves each rule. And a second check halves every incidence value to simulate the following month, when transmission has fallen, to test whether red still means the same thing. The operational alternative is then constructed: blocks are ranked by incidence, the capacity line is drawn after the fifth block, the next seven are named a watch list for the following week. And the map is published with its breaks, its ranked list and its capacity line together. All calculations are deterministic arithmetic on the declared list; there is no sampling, no model fitting and no claim about any real place. The procedure follows a clear protocol. Each step uses explicit criteria for selection of the sample data. The source values are fixed before analysis.\n\nInclusion and exclusion rules are declared in advance. The review then compares each classification method against the same capacity rule [3][5]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the three rules disagree about the size of the emergency by a factor of six. Equal intervals paint 2 blocks red, those at 160 and 185 per 10,000, because the top slice begins only at 148.4. Natural breaks paint 3 blocks red, from 142 to 185, because the largest gap structure in the upper tail separates those three from the block at 128. Quantiles paint 12 blocks red, from 63 to 185, because one fifth of sixty is twelve regardless of the values. A manager who received these three maps in three different weeks, without being told that the data were identical, would reasonably conclude that the outbreak had shrunk to a corner of the territory, or grown to cover a fifth of it. The territory did not change; the legend did. This is Olson's warning in operational form [4]: the interval system is part of the message, and in a control meeting the message is an order to walk. The second result concerns what each red zone captures and what it abandons. The equal-interval red zone holds 345 of the 2,217 rate points, 15.6 percent of cases, in 3.3 percent of blocks.\n\nThe natural-breaks red zone holds 487 points, 22.0 percent of cases. The quantile red zone holds 1,304 points, 58.8 percent of cases. Judged only by capture, quantiles look generous and equal intervals look negligent, but capture without capacity is a promise, not a plan. The visiting team finishes five blocks per week. The equal-interval red zone needs 240 household inspections, 0.4 weeks and 4,320 units, leaving 60 percent of the week's capacity formally unassigned by the map, capacity that will in practice be spent by habit, by whoever complains loudest, or by revisiting familiar streets. The natural-breaks red zone needs 360 inspections, 0.6 weeks and 6,480 units, still leaving two blocks of capacity unnamed. The quantile red zone needs 1,440 inspections, 2.4 weeks and 25,920 units, so the last red blocks are reached in the third week, roughly one mosquito generation later. And if the map is redrawn weekly the queue may never be formally cleared because a new twelve will replace the old twelve. A red zone that cannot be finished inside the epidemiological week it describes is not a priority; it is a waiting list wearing the colour of urgency.\n\nThe third result is about the blocks each rule leaves pale. Nine blocks have incidence of 80 per 10,000 or more, at least four times the median of 19.5: the values 80, 88, 96, 105, 115, 128, 142, 160 and 185. Equal intervals leave seven of these nine outside the red zone, in the second and third darkest classes. So a block at 142 per 10,000, with about 36 cases in four weeks among its 2,500 residents, receives the same colour family as blocks a third as intense and can be read at a glance as moderate. Natural breaks leave six of the nine outside red, but place five of them, 88 to 128, together in the second-darkest class, which at least signals a coherent next tier. Quantiles leave none of the nine outside red, which is their real virtue, but they buy that virtue by also painting 63, 68 and 74 red, values below four times the median. And by forcing one colour to span from 63 to 185, a ratio of 2.9 between the mildest and the most intense red block.\n\nEqual intervals hide the least inside red, a ratio of 1.16 between 160 and 185, and natural breaks hide a ratio of 1.30, but both hide far more outside red, where the difference between 40 and 142 is compressed into intermediate shades that busy readers routinely merge. Every rule hides something; the audit question is where the hiding does operational damage. Hiding difference inside the visited zone costs little, because all red blocks will be visited. Hiding a 142 block among the unvisited costs a week of transmission. The fourth result is the sensitivity of each rule to the single most extreme block, and it separates the rules by temperament. Remove the block at 185, as would happen if its cases were reclassified, duplicated in notification, or simply resolved. And the equal-interval width falls from 36.6 to 28.0, the red threshold falls from 148.4 to 114.0, and the red zone grows from two blocks to three, now including 115, 128 and 142, blocks whose own incidence never changed. One block's paperwork repainted its neighbours. Quantiles barely notice: the red zone is still twelve blocks, now reaching down to 58 instead of 63, because the rule counts blocks, not values.\n\nNatural breaks also shift modestly, keeping a small top class. The lesson is that equal intervals on skewed epidemiological data give the maximum value, the least stable number in the whole dataset, the power to set every boundary on the map. In a real notification system, where the maximum can be inflated by a data-entry error, a late batch of confirmations or a single institutional outbreak in a school or barracks, that is a fragile design. Brewer and Pickle's finding that equal-interval variants read poorly on skewed rate data has, in this audit, a concrete mechanism [3]: the outlier stretches the scale until most of the territory is compressed into the palest class, here 42 of 60 blocks below 38.6. And the map looks calm precisely where the team should be working. The fifth result appears when transmission falls. Halve every incidence value, simulating a successful month: the maximum becomes 92.5, the median 9.75, and the whole territory is objectively safer. Quantiles still paint twelve blocks red, because a fifth of the blocks must always be darkest, so the map announces the same size emergency in a month with half the cases.\n\nAnd a team that trusts colour will keep spending intensive visits at the old tempo or, worse, learn to distrust red altogether. Equal intervals and natural breaks shrink their thresholds proportionally and also keep small red zones. Which preserves relative contrast but not absolute meaning: red at 74 per 10,000 in the halved month is not the same operational fact as red at 148 in the peak month, yet the colour is identical. No purely relative rule can carry absolute meaning across weeks. That is why the literature on map series insists on matched legends when comparison across time is the task [3]. And why an operational dengue map needs at least one absolute reference, a fixed incidence threshold agreed with the surveillance service, drawn on the legend even when the class breaks move. Without it, the weekly map series tells a story about rank inside each week and silently deletes the story about whether the outbreak is growing or dying. These results point to a reporting standard rather than to a winning rule, because each rule fails a different test.\n\nEqual intervals fail fidelity under skew and stability under outliers. Quantiles pass capture and fail capacity and absolute meaning. Natural breaks pass fidelity best, respecting the gaps at 21 to 22, 46 to 50, 80 to 88 and 128 to 142, and fail only capacity, which they were never designed to know. The standard proposed here therefore keeps natural breaks, or another distribution-aware rule, for the colours, and adds two published companions that colour cannot supply. The first companion is the ranked list of blocks with their incidence values, so that the difference between 63 and 185, and the nearness of a pale 80 to a red 88, is visible in numbers. The second companion is the capacity line: in the composite, a line after the fifth ranked block, 115 per 10,000, marking the five blocks the team will finish this week. Which together hold 730 rate points, 32.9 percent of cases, for exactly 600 inspections and 10,800 units, with the next seven blocks, 54 to 105, named as next week's watch list in rank order. The capacity line converts the map from a picture of relative darkness into a dated commitment, and it makes the queue explicit and arguable: if a councillor, a school director or a neighbouring team believes a watch-list block should jump the line, the argument is about named blocks and named values, not about shades of red.\n\nTwo objections deserve direct answers. The first is that ranking by incidence alone ignores vulnerability, container density, water-supply intermittency and the social geography of who can cover a tank or discard a tyre. The objection is correct, and the standard accommodates it by treating the ranked list as the starting order that professional judgement may reorder with stated reasons, exactly as cluster and hotspot methods in the literature are inputs to targeting rather than substitutes for local knowledge [8][9][10]. What the standard forbids is the silent reorder performed by a default legend, where a 142 block waits because an outlier stretched the scale. The second objection is that equal block populations are unrealistic, so rate shares are not case shares in a real territory. That is also correct, and it strengthens rather than weakens the audit: with unequal denominators, a small block can reach a high rate from few cases and a large block can hide many cases under a moderate rate, which is why the published companion list should carry cases, population and rate together. And why smoothing or scan statistics belong in the surveillance office even if the wall map stays simple [7][10].\n\nThe class-break problem does not disappear when denominators vary; it acquires a second hiding place. The geographical reading of the audit is that a heat map is a small theory of the territory. Equal intervals theorise that absolute distance on the incidence scale is what matters, and under skew that theory abandons the middle of the outbreak. Quantiles theorise that relative position is what matters, and that theory manufactures a permanent emergency of fixed size. Natural breaks theorise that the data's own groupings matter, and that theory is the most faithful to the distribution while remaining silent about the working week. A mature operational cartography for dengue states its theory, publishes its breaks, ranks its blocks, draws its capacity line, and keeps one absolute threshold on the legend so that next week's map can be compared with this week's. The agent who walks first to the block at 185, then to 160, 142, 128 and 115, is not following a colour. She is following an argument that the map has finally been made to show. A fixed absolute threshold deserves its own line in the audit, because it is the rule many surveillance services actually carry in their heads even when the software draws something else.\n\nSuppose the service agrees that incidence at or above 50 per 10,000 in four weeks triggers intensive visiting. In the composite list that threshold selects 15 blocks, from 50 to 185, holding 1,466 rate points or 66.1 percent of cases, and it needs 1,800 household inspections, three full weeks and 32,400 units. The threshold is honest about meaning, since 50 means the same in every week and can be compared across months and municipalities, but it is just as blind to capacity as the quantile rule, only more so in a peak month and less so in a quiet month, when it may select nobody at all. That last behaviour is a virtue disguised as emptiness: a map with no red in a quiet month tells the truth and releases the team for larval surveys, school education and the maintenance visits that prevent the next peak. The quantile map can never release anybody. Combining the two logics is therefore the mature design: an absolute threshold decides whether intensive visiting is warranted at all, the ranked list decides the order. And the capacity line decides how far down the list this week reaches.\n\nColour then illustrates a decision whose three components are each stated in numbers, instead of replacing all three with a shade. The weekly redraw, which is where operational maps actually live, sharpens every one of these points. Imagine the team follows the capacity line in week one, visiting the blocks at 185, 160, 142, 128 and 115. And imagine the visits work, so that four weeks later those blocks fall to half their incidence while the watch list, unvisited, rises by a fifth. A quantile map redrawn at that moment still shows twelve red blocks, some of them the very blocks just treated, because rank inside the new distribution is all it knows. And the team is sent back to streets it has just finished while rising blocks at 63 to 105 wait their turn in a queue that the legend refuses to name. An equal-interval map redrawn at that moment may show no red at all if the old maximum has fallen, announcing victory while the watch list quietly crosses the absolute threshold. The ranked list with a capacity line behaves differently from both: last week's line is a dated record, this week's line is drawn on this week's ranking.\n\nAnd the movement of each named block across the line is itself surveillance information. Cartographers call this the series problem, and Brewer and Pickle showed that matched legends improve comparison across a series [3]. The audit adds that matched commitments, a capacity line drawn the same way every week, improve something more consequential than comparison, namely the fairness of who waits and for how long. Equity is the dimension that a purely numerical ranking most easily forgets, and the composite makes the forgetting visible. Two blocks can share an incidence of 88 per 10,000 while differing in everything that determines whether a visit succeeds: one has piped water all day and covered tanks, the other receives water twice a week and stores it in open drums because it must. One is a street of owner-occupiers who admit the agent by name, the other a street of rented rooms where the agent is read as an inspector and doors stay closed, the dynamic that research on home visits in the Brazilian metropolis places at the centre of the encounter [12]. Ranking by incidence sends the team to both in the same week, which is correct, but the visit plan inside each block, the hour chosen, the community leader asked to accompany, the container types expected, must differ.\n\nAnd none of that knowledge is in the colour. The standard proposed here protects that knowledge in a specific way: because the ranked list and the capacity line make the default order explicit, a supervisor who reorders two blocks for reasons of water supply, access or a school outbreak does so visibly, with the reason recorded beside the list. Explicit defaults with recorded exceptions are how a service stays both systematic and humane; silent defaults inside a legend are how exceptions become favouritism and how the loudest street jumps a queue nobody admitted existed. There is also a teaching dividend, and it is not incidental, because the catalogue skill behind this article is the use of cartographic, graphic and digital languages to understand and communicate geographical phenomena. A classroom can reproduce the entire audit in one lesson with sixty invented values, three classification buttons in any free mapping software, and one question: how many red blocks can your team visit this week? Students discover that the software default is a decision, that the same data support three different emergencies, and that a legend is an argument with numbers attached.\n\nThat discovery is worth more than the mechanical skill of producing a heat map, because the students will meet classed maps for the rest of their lives, in dengue bulletins, rainfall forecasts, election results and property advertisements. And the citizen who asks where the breaks are and who drew the capacity line is harder to mislead than the citizen who only reads the darkest colour. Geography teaching that stops at making the map produces technicians of the default; geography teaching that audits the breaks produces readers of territory. The limitations of the audit should be stated as plainly as its assumptions. Equal block populations remove denominator noise that real surveillance must handle with smoothing, empirical Bayes shrinkage or scan statistics before any ranking is trusted [7][8][10]. Incidence is treated as known, while notification delay, under-reporting and duplicate records move real values between weeks in ways that can reorder neighbouring blocks. The visit is treated as uniformly effective, while in reality container removal in one block protects its neighbours and a single missed tyre yard can reseed a street. Costs are linear, while real teams face rain, absenteeism, transport breakdowns and competing campaigns.\n\nNone of these limitations rescues the default legend, because every one of them adds uncertainty that a transparent ranked list can absorb and a silent colour scale cannot. If anything, the composite understates the case: it grants the map perfect data and still finds a sixfold disagreement about the size of the emergency. Real data, with all their noise, deserve more explicit breaks, not fewer. Implementation, finally, is deliberately unglamorous, because a standard that needs new software will not survive contact with a busy health post. The surveillance worker exports block incidence to a spreadsheet, sorts it descending, and draws the capacity line after the number of blocks the team can finish, a number the supervisor states from the roster rather than from hope. The map is coloured with natural breaks or with the fixed absolute threshold, whichever the service has agreed, and the legend prints the break values instead of the words low, medium and high. The ranked list, with cases, population, rate and the line, is pinned beside the map, and the date of the line is written on both.\n\nNext week the old list stays on the wall under the new one. That is the whole technology: a sort, a line, a date and a legend with numbers. Its power is not computational but institutional, since it converts an invisible default into a visible commitment that residents, agents and managers can inspect, contest and improve. In a territory where the mosquito respects no boundary and the team cannot be everywhere, that visibility is the difference between a heat map that decorates a wall and a heat map that governs a week of work fairly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to audit how the choice of class breaks on a dengue heat map changes the match between the red zone and the visiting capacity of a health team. On identical declared composite data, the three rules diverged sharply. Equal intervals painted 2 blocks red and captured 15.6 percent of cases. Natural breaks painted 3 blocks red and captured 22.0 percent. Quantiles painted 12 blocks red, captured 58.8 percent, and created a queue of 2.4 weeks [3]. Equal intervals left seven blocks at four times the median incidence or more outside the red zone and let a single outlier set every boundary. Quantiles kept the same red area when incidence halved Natural breaks respected the distribution but knew nothing about capacity. The conclusion is that class breaks are an allocation decision disguised as a drawing decision, and they should be audited as allocation. The practical recommendation is a three-part standard for operational dengue maps: distribution-aware breaks published on the legend, a ranked list of blocks with cases, population and rate. And a dated capacity line separating this week's visits from next week's watch list, with one fixed absolute threshold retained across weeks so that change over time remains readable.\n\nA map that shows its argument can be argued with, corrected and trusted; a map that hides its breaks behind a default colour scale asks the agent in the street to pay for a decision nobody remembers making. This contribution extends map reading into operational planning."
+    }
+  ],
+  "slug": "dengue-heat-map-class-break-choice-red-zone-visit-priority-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite territory, incidence distribution and visiting capacity used in the audit.",
+      "rows": [
+        [
+          "Quantity",
+          "Value",
+          "Unit",
+          "Reading"
+        ],
+        [
+          "Blocks",
+          "60",
+          "urban blocks",
+          "About 2,500 residents and 625 households each"
+        ],
+        [
+          "Incidence range",
+          "2 to 185",
+          "cases per 10,000 in 4 weeks",
+          "Mean 37.0, median 19.5, standard deviation about 41.6"
+        ],
+        [
+          "Cases represented",
+          "about 554",
+          "notified cases",
+          "2,217 rate points at equal block population"
+        ],
+        [
+          "Team capacity",
+          "600",
+          "household inspections per week",
+          "6 agents x 20 per day x 5 days"
+        ],
+        [
+          "Intensive block visit",
+          "120",
+          "priority households",
+          "Team finishes 5 blocks per week"
+        ],
+        [
+          "Inspection cost",
+          "18",
+          "monetary units",
+          "One block 2,160 units; one week 10,800 units"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; the blocks, incidence values, team and costs are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Red zone produced by each class-break rule on identical incidence data.",
+      "rows": [
+        [
+          "Account",
+          "Equal intervals",
+          "Natural breaks",
+          "Quantiles"
+        ],
+        [
+          "Red threshold",
+          "above 148.4",
+          "142",
+          "63"
+        ],
+        [
+          "Red blocks",
+          "2",
+          "3",
+          "12"
+        ],
+        [
+          "Cases captured",
+          "15.6 percent",
+          "22.0 percent",
+          "58.8 percent"
+        ],
+        [
+          "Highest / lowest red ratio",
+          "1.16",
+          "1.30",
+          "2.94"
+        ],
+        [
+          "Blocks at 80 or more left unred",
+          "7 of 9",
+          "6 of 9",
+          "0 of 9"
+        ],
+        [
+          "Blocks in palest class",
+          "42",
+          "32",
+          "12"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article from the stated incidence list and classification rules."
+    },
+    {
+      "caption": "Workload, queue, cost and capacity fit of each red zone, with the capacity-line alternative.",
+      "rows": [
+        [
+          "Plan",
+          "Household inspections",
+          "Weeks to finish",
+          "Cost in units"
+        ],
+        [
+          "Equal-interval red zone",
+          "240",
+          "0.4",
+          "4,320"
+        ],
+        [
+          "Natural-breaks red zone",
+          "360",
+          "0.6",
+          "6,480"
+        ],
+        [
+          "Quantile red zone",
+          "1,440",
+          "2.4",
+          "25,920"
+        ],
+        [
+          "Capacity line, top 5 blocks",
+          "600",
+          "1.0",
+          "10,800"
+        ],
+        [
+          "Watch list, next 7 blocks",
+          "840",
+          "1.4",
+          "15,120"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article from the stated capacity, workload and cost assumptions."
+    }
+  ],
+  "title": "Two Red Blocks or Twelve: Class-Break Choice, Visiting Capacity and the Dengue Heat Map"
+}
