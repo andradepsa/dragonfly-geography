@@ -1,0 +1,341 @@
+{
+  "abstract": "The objective of this theoretical study is to audit whether a collaborative flood map allocates inspection crews fairly when duplicate pins, dry-street confirmations and silence are merged into one colour. The method is a declared composite comparison of 120 invented street segments, 64 flooded segments and 720 resident pins across central, peripheral and hillside zones, testing raw pin ranking against deduplicated and silence-aware rules. The result shows that the zone with most flooded segments produced fewest pins, that 92.1 percent of pins repeated already reported segments, and that the audited rule reached more truly flooded segments while raising peripheral recall. The conclusion is that collaborative flood maps should display unique segments, capped corroboration, timed dry evidence and unobserved areas separately, so that visibility is never mistaken for water depth. The study also separates reporting density from flood depth, treats dry reports as timed negative evidence, and reserves inspection capacity for silent segments where detection is weakest.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the zones, segments, residents, pins and crews are declared composite teaching constructions, and no real place was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Total segments = 40 central + 40 peripheral + 40 hillside = 120",
+    "Total flooded segments = 18 + 26 + 20 = 64",
+    "Total dry segments = 120 - 64 = 56",
+    "Total flood pins = 360 + 120 + 240 = 720",
+    "Reported segments = 20 + 15 + 22 = 57",
+    "Truly flooded reported segments = 16 + 13 + 17 = 46",
+    "Dry reported segments = 4 + 2 + 5 = 11",
+    "Missed flooded segments = 64 - 46 = 18",
+    "Central detection = 16 / 18 = 0.889, or 88.9 percent",
+    "Peripheral detection = 13 / 26 = 0.500, or 50.0 percent",
+    "Hillside detection = 17 / 20 = 0.850, or 85.0 percent",
+    "Pins per flooded segment, central = 360 / 18 = 20.0",
+    "Pins per flooded segment, peripheral = 120 / 26 = 4.6",
+    "Pins per flooded segment, hillside = 240 / 20 = 12.0",
+    "Repeat pins beyond the first per reported segment = 720 - 57 = 663",
+    "Repeat pin share = 663 / 720 = 0.921, or 92.1 percent",
+    "Silent segments = 8 + 21 + 6 = 35",
+    "Flooded silent segments = 1 + 11 + 3 = 15",
+    "Silent flood prevalence = 15 / 35 = 0.429, or 42.9 percent",
+    "Dry-only flood prevalence = 3 / 28 = 0.107, or 10.7 percent",
+    "Naive precision = 25 / 30 = 0.833, or 83.3 percent",
+    "Naive recall = 25 / 64 = 0.391, or 39.1 percent",
+    "Audited precision = 27 / 30 = 0.900, or 90.0 percent",
+    "Audited recall = 27 / 64 = 0.422, or 42.2 percent",
+    "Naive total time = 30 x 25 + 180 = 930 minutes",
+    "Audited total time = 30 x 25 + 300 = 1050 minutes",
+    "Expected flooded finds in ten silent peripheral checks = 10 x 11 / 21 = 5.2"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "collaborative flood map",
+    "duplicate pins",
+    "dry-street confirmation",
+    "silent segments",
+    "reporting bias",
+    "crew dispatch"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:10:33Z",
+  "references": [
+    {
+      "authors": "Trento Oliveira, L.; Campomanes, F. V.; Dijkstra, A. M.; Belgiu, M.; Adiku, P.; Wanjiru, N.; Onyango, L.; Flor, R.; Ibraimo, D.; van den Bout, B.; Zevenbergen, J. A.; Kuffer, M.",
+      "database": "europe pmc",
+      "source": "npj Urban Sustainability",
+      "source_site": "https://doi.org/",
+      "title": "Exposed yet unmapped: evidence of differential flood exposure in deprived urban areas using citizen science",
+      "url": "https://doi.org/10.1038/s42949-026-00428-8",
+      "year": 2026
+    },
+    {
+      "authors": "Sy, B.; Frischknecht, C.; Dao, H.; Consuegra, D.; Giuliani, G.",
+      "database": "crossref",
+      "source": "Journal of Flood Risk Management",
+      "source_site": "https://doi.org/",
+      "title": "Flood hazard assessment and the role of citizen science",
+      "url": "https://doi.org/10.1111/jfr3.12519",
+      "year": 2019
+    },
+    {
+      "authors": "Drews, M.; Steinhausen, M.; Larsen, M. A. D.; Domgaard, M. L.; Huszti, L.; Racz, T.; Wortmann, M.; Hattermann, F. F.; Schroter, K.",
+      "database": "europe pmc",
+      "source": "Science of the Total Environment",
+      "source_site": "https://doi.org/",
+      "title": "The utility of using Volunteered Geographic Information (VGI) for evaluating pluvial flood models",
+      "url": "https://doi.org/10.1016/j.scitotenv.2023.164962",
+      "year": 2023
+    },
+    {
+      "authors": "Sun, D.; Mi, X.; Zhang, Z.; Guo, C.; Chenyan, T.; Zhao, S.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "A social media driven model for evaluating coupled flood damage and resilience at a fine scale",
+      "url": "https://doi.org/10.1038/s41598-026-44294-x",
+      "year": 2026
+    },
+    {
+      "authors": "Seebauer, S.; Ortner, S.; Babcicky, P.; Thaler, T.",
+      "database": "europe pmc",
+      "source": "Journal of Flood Risk Management",
+      "source_site": "https://doi.org/",
+      "title": "Bottom-up citizen initiatives as emergent actors in flood risk management: Mapping roles, relations and limitations",
+      "url": "https://doi.org/10.1111/jfr3.12468",
+      "year": 2019
+    },
+    {
+      "authors": "Victorino, J.; Estuar, M.",
+      "database": "crossref",
+      "source": "2014 International Conference on IT Convergence and Security (ICITCS)",
+      "source_site": "https://doi.org/",
+      "title": "Profiling Flood Risk through Crowdsourced Flood Level Reports",
+      "url": "https://doi.org/10.1109/icitcs.2014.7021800",
+      "year": 2014
+    },
+    {
+      "authors": "Lacey, M. M.; Andreasen, C.; Lowe, J.; McGlinchey, J.; Sheard, P.; Bithell, C.; Lilleker, S.; Reed, M.; Nowell, R.; Schwartz-Narbonne, R.; Sharpe, R.",
+      "database": "europe pmc",
+      "source": "Environmental Management",
+      "source_site": "https://doi.org/",
+      "title": "Harnessing Citizen Science to Support Nature-Based Flood Management: A Case Study of Photo Post Engagement in the Limb Brook Catchment, Sheffield, UK",
+      "url": "https://doi.org/10.1007/s00267-026-02464-7",
+      "year": 2026
+    },
+    {
+      "authors": "Veronez, D.; de Lima, A. S.; Carlozo, N.; Van Dolah, E.; Galarraga, J.; Walls, M.; DeAngeli, E.; Ruess, P. J.; Khalid, Z.; Ferreira, C. M.",
+      "database": "europe pmc",
+      "source": "Environmental Management",
+      "source_site": "https://doi.org/",
+      "title": "Integrated Flood Risk Management: Combining Numerical Modeling and Community Perception to Support Local Decision Making",
+      "url": "https://doi.org/10.1007/s00267-026-02662-3",
+      "year": 2026
+    },
+    {
+      "authors": "Sa'adi, Z.; Zainon Noor, Z.; Zaidi, N. S.; Yong, E. L.; Abdul Razak, F.; Mohamed, N. H.; Mat Lazim, Z.; Rosli, A. S.; Foze, M. F.; Elias, S. H.; Abdul Halim, K.; Bahrodin, M. B.; A'adil Bohara, N. A.; Sukaini, M. K.; Jairen, A. D.; Moszakir, M.; Talib, J.",
+      "database": "europe pmc",
+      "source": "Environmental Management",
+      "source_site": "https://doi.org/",
+      "title": "Mapping Flood Co-Adaptation Strategies in a Vulnerable River Basin: Engaging Youth in Collaborative Decision-Making",
+      "url": "https://doi.org/10.1007/s00267-026-02583-1",
+      "year": 2026
+    },
+    {
+      "authors": "Herreros-Cantis, P.; McPhearson, T.; Rosenzweig, B. R.; Madajewicz, M.; Cook, E. M.; Olivotto, V.; Dennis, E.; Montalto, F. A.; Cherrier, J.",
+      "database": "europe pmc",
+      "source": "Proceedings of the National Academy of Sciences of the United States of America",
+      "source_site": "https://doi.org/",
+      "title": "Expanding frameworks: Integrating vulnerability, exposure, and critical infrastructure to assess pluvial flood risks in New York City",
+      "url": "https://doi.org/10.1073/pnas.2520315122",
+      "year": 2026
+    },
+    {
+      "authors": "Deepthi, K. P.; Vignesh, K. S.; Pradeepa, C.; Senthil, R.",
+      "database": "europe pmc",
+      "source": "MethodsX",
+      "source_site": "https://doi.org/",
+      "title": "A replicable tri-scale method for urban flood vulnerability assessment in Chennai, India",
+      "url": "https://doi.org/10.1016/j.mex.2026.104235",
+      "year": 2026
+    },
+    {
+      "authors": "Abdul Razak, S. F.; Yogarayan, S.; Ali Bukar, U.; Sayeed, M. S.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/",
+      "title": "Managing flash flood crises with cultural perspectives: A user-centric feature identification study",
+      "url": "https://doi.org/10.1371/journal.pone.0318996",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A collaborative flood map fills with pins while rain is still falling. Residents mark water at a corner, photograph a submerged kerb, or report that a familiar underpass has become impassable. Each pin looks like a small act of observation. Together, the pins promise something larger: a living picture of where a storm is biting, street by street, before official gauges or inspection teams can cover the same ground. That promise is real, but it hides a cartographic trap. A map of reports is not automatically a map of water. It is also a map of who could report, who chose to report, whose phone stayed charged, and which places attracted repeated attention.\n\nThe distinction matters most when the map stops being a display and becomes a dispatch rule. A duty officer with thirty crews, or thirty inspection slots, must decide which street segments receive help first. If the busiest cluster of pins wins, the decision quietly rewards connectivity, confidence and population density near famous landmarks. A peripheral street with deep water and three exhausted residents may generate fewer pins than a central avenue with shallow water and three hundred passers-by. Citizen science can reveal flood exposure that formal mapping misses, especially in deprived urban areas [1]. Yet the same evidence warns that exposure and visibility are different variables, and confusing them can reproduce the very inequality the map was meant to expose [1].\n\nThis article audits that confusion through a declared composite storm. The contribution is a novel reading of three signals that collaborative flood maps usually merge into one colour: duplicate pins, explicit dry-street confirmations, and silence. The new framework proposed here treats a pin count as evidence about reporting intensity, a unique reported segment as evidence about possible flooding, a dry confirmation as time-stamped negative evidence, and silence as an ambiguous state that must be priced rather than read as safety. Flood hazard assessment can gain from citizen observations when their limits are made explicit [2]. The audit therefore asks what changes when those limits enter the ranking rule itself, instead of appearing as a footnote after crews have already been sent.\n\nThe setting is invented and declared as such. It contains one hundred and twenty street segments divided equally among a connected central zone, a peripheral zone with weaker connectivity, and a mixed hillside zone. Each zone has twenty thousand residents, so population size cannot explain the reporting differences that follow. In the hidden truth of the composite, sixty-four segments flood and fifty-six remain dry. Residents send seven hundred and twenty flood pins during the storm window. The map, however, shows pins only on fifty-seven segments. Eighteen flooded segments receive no flood pin at all, while eleven dry segments receive at least one. Those two errors, omission and false alarm, are the geographical heart of the problem.\n\nThree readings of the same storm are compared. The naive reading ranks segments by raw pin count and sends crews to the thirty segments with most pins. The deduplicated reading collapses repeated pins into unique segments and caps the value of corroboration, so the eighteenth pin on one corner cannot outweigh the first pin on another street. The audited reading adds depth cues, report timing, dry confirmations and reserved checks for silent segments in places where silence is least trustworthy. Volunteered geographic information can help evaluate pluvial flood models, but only when its uneven production is part of the evaluation [3]. The comparison follows that principle inside a single operational decision.\n\nThe central claim is modest and practical. Duplicate pins are not worthless, because independent repetition can corroborate depth, timing and persistence. Silence is not worthless either, because a quiet segment in a well-connected district means something different from a quiet segment where reporting is rare. The error lies in giving duplicates unlimited weight and silence a weight of zero. Social media and other rapid reports can support fine-scale flood damage assessment [4], yet speed does not abolish selection bias. A fair collaborative map should therefore show water, reporting effort and uncertainty as separate layers. Only then can a resident pin guide help without letting the loudest street monopolise the response.\n\nThe stakes extend beyond one storm night. Dispatch decisions become records, and records become the evidence base for drainage investment, insurance conversations and neighbourhood reputation. A street repeatedly dispatched to will accumulate photographs, work orders and official confirmation. A street repeatedly missed may enter the archive as if nothing happened there. Collaborative mapping can interrupt that cycle by letting residents create evidence directly. It can also accelerate the cycle if only already visible streets can create evidence that institutions recognise. Auditing the ranking rule is therefore also an audit of future memory: whose flood will count as having happened, and whose will remain a private story told after the water recedes."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Collaborative flood mapping belongs to a wider family of citizen and community knowledge practices. Bottom-up citizen initiatives can become real actors in flood risk management, with roles that formal agencies do not always recognise [5]. Their strength is proximity. Residents know which drain blocks first, which alley channels water toward ground-floor rooms, and which crossing becomes dangerous before the river gauge moves. Their weakness is uneven coverage. Participation follows time, trust, language, digital access, prior organisation and the simple physical ability to stop and report during a storm. A theory of collaborative mapping must hold both facts together, without romanticising participation or dismissing it as anecdote.\n\nEarly crowdsourced flood-level reporting already treated resident observations as a way to profile risk through repeated local reports [6]. That lineage matters because it shows that the pin was never meant to be a perfect sensor. It was a situated observation, valuable partly because it came from someone present. Photo-based citizen science extends the same logic, inviting structured engagement at known points so that images can be compared across events [7]. Structure improves comparability, but it also changes who participates. A fixed photo post favours people who can reach it safely, know it exists and return repeatedly. The resulting archive may be excellent for the monitored brook and silent about the unmonitored lane two streets away.\n\nCartographic theory adds a second caution: aggregation creates the phenomenon it claims merely to display. A heat surface built from pins will glow where pins cluster, even if the cluster reflects a bus stop, a school gate or a viral message rather than deeper water. Kernel density, hexagonal bins and street-segment counts each impose a different geography on the same reports. The choice is not cosmetic. It decides whether repetition counts as intensity, whether nearby dry reports dilute a flood signal, and whether an empty area appears calm or simply unobserved. Good cartographic language separates the observed event from the observation process, much as a rainfall map should not be confused with a map of rain gauges.\n\nFlood science adds a third caution about time. Pluvial flooding can rise and fall within the reporting window, so a dry confirmation at the start of a storm may be honest and still become false by the peak. A flood pin sent late may describe water that has already entered homes, while an early pin may warn before damage. Integrated flood risk management increasingly combines numerical modelling with community perception for local decisions [8]. That combination is powerful because models supply spatial continuity and residents supply lived detail. It is also delicate, because a model can smooth away a blocked culvert that residents know well, while resident reports can mistake a dramatic puddle for a catchment-wide event.\n\nParticipatory mapping with young people and other local groups shows that the map-making process itself can build adaptation capacity, not only data [9]. This social value complicates any purely technical audit. If residents learn that only validated, photograph-backed reports count, some may stop reporting altogether. If every duplicate pin counts equally, organised or highly connected groups may dominate. The design problem is therefore institutional as well as statistical. Rules must be explainable to the people whose observations feed them, and the explanation must preserve dignity: a capped duplicate is not a rejected resident, and a checked silent street is not an accusation that nobody there cared.\n\nVulnerability research supplies the ethical frame. Pluvial flood risk depends on exposure, sensitivity, critical infrastructure and the capacity to recover, not on water depth alone [10]. Two segments with equal depth may need different priority if one contains a clinic entrance, many ground-floor homes or residents with limited mobility. Multi-scale vulnerability assessment tries to keep those layers visible instead of collapsing them into one score too early [11]. The same discipline applies to report counts. A segment with many pins may be highly vulnerable, highly visible, or both. The map should not force the duty officer to guess which explanation produced the colour.\n\nUser-centred studies of flash flood systems likewise show that features must fit cultural practices and the moment of crisis [12]. A reporting form that asks for depth in centimetres may fail where residents describe water by kerb, ankle, knee or doorstep. A dry-street button may be ignored if residents fear that reporting dryness will remove their street from future investment. Interface choices therefore shape the dataset before any analyst touches it. The theoretical point is that bias is not dirt on an otherwise clean instrument. Bias is produced by the whole chain of device, language, trust, geography and institutional response.\n\nFrom these strands, four concepts organise the audit. First, duplication is corroboration with diminishing returns. Second, false pins are often displaced truth, sent from a safe corner near water rather than from the flooded segment itself. Third, dry confirmations are negative evidence with an expiry time. Fourth, silence is a mixture of safety, incapacity, distrust, power loss and simple absence. The framework does not claim to separate those causes from pins alone. It claims only that a ranking rule should behave differently when silence occurs where reporting is normally dense and when it occurs where reporting is normally sparse. That difference is geographical knowledge, and the map should carry it openly.\n\nA further distinction separates hazard, exposure and reporting capacity in the production of a pin. Hazard concerns water arriving at a segment with a given depth and speed. Exposure concerns people, homes, vehicles and services present in that water. Reporting capacity concerns whether someone present can safely observe, interpret and transmit the event. A pin requires all three to coincide, plus a platform that receives and displays the report. The absence of a pin can result from failure at any stage. This chain explains why missingness is rarely random in citizen-generated geographical data. It also explains why statistical correction alone is insufficient: a model can reweight observed pins, but it cannot invent the local knowledge that a silent street never had the chance to contribute.\n\nTrust completes the chain. Residents report more readily when previous reports produced a visible response, when the platform protects privacy, and when officials do not use reports against the reporter. A tenant may fear that a flood photograph will reach a landlord. A street vendor may fear that a mapped obstruction will invite enforcement rather than drainage repair. These fears are geographical because they cluster by tenure, income and prior experience of the state. The map therefore reflects institutional history as well as rainfall. Any audit that treats low reporting as low need mistakes a relationship problem for a hydrological fact.\n\nScale links these concepts to the street segment chosen as the unit of analysis. A segment is small enough to guide a crew and large enough to protect individual households from identification. It also matches how residents describe place, by the stretch between two corners rather than by an abstract grid cell. Yet every unit hides internal variation: one end of a segment may flood while the other stays dry, and a pin placed at the dry end may still describe real water nearby. The audit accepts that imperfection because dispatch itself operates at segment scale. Better units would refine the map, but they would not abolish the reporting gradient that the audit is designed to expose."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a measurement of a real storm, following the principle that citizen observations need explicit limits before operational use [2]. The sample contains one hundred and twenty street segments, with forty segments in each of three zones. The central zone represents dense housing, strong mobile coverage and many passers-by. The peripheral zone represents weaker connectivity, longer travel times and fewer safe places from which to report. The hillside zone mixes steep lanes, rapid runoff and moderate connectivity. Each zone has twenty thousand residents. Holding population equal is a deliberate selection criterion, because it prevents the audit from explaining every reporting gap by population size alone.\n\nThe hidden truth of the composite is fixed before any reporting rule is applied. Eighteen central segments flood, twenty-six peripheral segments flood and twenty hillside segments flood. The total is sixty-four flooded segments and fifty-six dry segments. This truth is not available to the duty officer inside the scenario. It exists only so that the audit can score each rule after the fact, in the same way that a teaching model can reveal the cost of a decision rule. Every count that follows is derived from these stated inputs, and the tables and equations preserve the arithmetic for checking.\n\nThe reporting process is specified by zone. Residents send three hundred and sixty flood pins in the central zone, one hundred and twenty in the peripheral zone and two hundred and forty in the hillside zone. The total is seven hundred and twenty pins. Those pins fall on twenty central segments, fifteen peripheral segments and twenty-two hillside segments. Among reported segments, sixteen central, thirteen peripheral and seventeen hillside segments are truly flooded. The remaining reported segments are dry, which captures mislocation, outdated reports and water photographed from a neighbouring corner. This protocol separates pin volume from segment coverage at the first step of the analysis.\n\nTwo additional data layers complete the source material. Explicit dry confirmations number ninety in the central zone, fifteen in the peripheral zone and forty-five in the hillside zone. After overlaps are removed, twenty-eight segments are dry-only, meaning that they received dry confirmations and no flood pin. Thirty-five segments are silent, meaning that they received neither signal. The audit truth assigns fifteen flooded segments to the silent group and three flooded segments to the dry-only group. Median report lag is twelve minutes in the central zone, seventy-four minutes in the peripheral zone and thirty-eight minutes in the hillside zone. Usable depth cues appear in seventy, forty and fifty-five percent of pins respectively.\n\nThree decision rules are compared under the same crew constraint. Each rule may dispatch crews to thirty segments. The naive rule ranks raw pin counts and takes the thirty highest segments. The deduplicated rule first collapses pins to unique segments, then caps corroboration at three independent reports and prefers segments with usable depth cues. The audited rule keeps that cap, discounts dry-only segments unless later flood evidence arrives, and reserves part of the dispatch list for silent segments in the peripheral and hillside zones. The procedure, consistent with combining modelled continuity and community perception [8], is intentionally simple enough to explain on a public map legend, because an opaque correction would undermine trust in the collaborative system.\n\nThe analysis criteria are precision, recall, zonal recall, travel time and explainability. Precision asks how many dispatched segments were truly flooded. Recall asks how many of the sixty-four flooded segments were reached. Zonal recall asks whether the worst-served zone improves, even if the citywide total changes only slightly. Travel time prevents the audit from pretending that equity is free. Explainability asks whether a resident can understand why a segment rose or fell in the ranking. A review of each rule against all five criteria matters, because a rule can win on precision while abandoning the very places that collaborative mapping was supposed to reveal.\n\nSensitivity checks test whether the conclusion depends on one fragile assumption. The first check doubles peripheral pin volume without adding newly reported segments, which imitates a successful publicity campaign that reaches the same reporters more often. The second check adds structured dry and flood checks to ten silent peripheral segments. The third check asks how much extra travel time the audited rule can justify for each additional truly flooded segment reached. These comparisons keep the method honest. They distinguish more data from better-distributed data, which is the distinction on which the whole article turns.\n\nThe audited rule is specified in operational steps so that another analyst could reproduce the ranking from the stated inputs. Step one collapses all pins to the street segment and records the first report time. Step two counts independent corroboration up to a cap of three, treating forwarded copies of one photograph as one source. Step three adds weight for a usable depth cue and for a report that remains uncontradicted near the storm peak. Step four lowers dry-only segments, with the discount shrinking as the dry report ages. Step five reserves dispatch places for silent segments in zones where detection is known to be weak. The exact weights are less important than the order of operations: deduplicate before ranking, interpret silence by zone, and state the reserve in advance.\n\nTwo safeguards protect residents inside the procedure. First, no individual reporter is scored, ranked or exposed; the unit of analysis is always the street segment. Second, a segment cannot lose all priority because its residents sent duplicate pins or an early dry report that later became outdated. The rule corrects aggregate visibility, not personal behaviour. This distinction matters for consent and for continued participation. A collaborative system that quietly penalises enthusiastic reporters will teach residents to game the cap, while a system that explains corroboration can teach why a first report from a new street is especially valuable."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that pin volume and flood burden point in opposite directions. The peripheral zone contains twenty-six of the sixty-four flooded segments, the largest share of any zone. It produces only one hundred and twenty of the seven hundred and twenty pins, the smallest share of any zone. The central zone contains eighteen flooded segments and produces three hundred and sixty pins. In other words, the zone with the most flooded segments generates one third of the pins generated by the zone with the fewest flooded segments. The evidence shows a visibility gradient, consistent with differential exposure being hidden by uneven citizen reporting [1], strong enough to reverse the apparent geography of the storm if pins are read as water.\n\nReports per truly flooded segment make the gradient explicit. The central zone produces twenty pins for every truly flooded segment. The hillside zone produces twelve pins per flooded segment. The peripheral zone produces about four point six pins per flooded segment. A naive heat map therefore does not merely understate peripheral flooding by a small margin. It presents the centre as more than four times as intense as the periphery on the very measure that a busy duty officer is most likely to see first. The finding demonstrates why colour intensity must never be labelled as flood intensity when the input is resident reporting.\n\nSegment coverage tells a different and more useful story. Flood pins reach fifty-seven of one hundred and twenty segments. Forty-six of those reported segments are truly flooded, and eleven are dry. Detection reaches sixteen of eighteen flooded central segments, or eighty-eight point nine percent. Detection reaches seventeen of twenty flooded hillside segments, or eighty-five percent. Detection reaches only thirteen of twenty-six flooded peripheral segments, or fifty percent. The collaborative map is therefore quite good at finding flooded segments where reporting is dense. Its failure is concentrated, geographical and predictable, which means that a targeted correction is possible.\n\nDuplication explains much of the distortion. Seven hundred and twenty pins fall on fifty-seven reported segments, so six hundred and sixty-three pins are repeats beyond the first pin on a segment. That is ninety-two point one percent of all pins. The central zone averages eighteen pins per reported segment. The hillside zone averages about ten point nine pins per reported segment. The peripheral zone averages eight pins per reported segment. Repetition is not evenly spread, and unlimited repetition lets already visible segments keep outbidding newly reported ones. Capping corroboration is therefore not a statistical nicety, and volunteered information needs this treatment before it can evaluate flood patterns fairly [3]. It is the mechanism that stops applause from masquerading as need.\n\nDuplicates still carry information, and the audit does not discard them. Independent repetition can confirm that water persisted, that depth increased, or that several households were affected rather than one driveway. The problem is the shape of the reward. The move from one report to three independent reports should matter greatly. The move from fifteen reports to eighteen should matter very little for dispatch priority, although it may matter for public communication. A capped or logarithmic corroboration score expresses that judgement openly. It also protects the map from coordinated duplication, forwarded photographs and the natural tendency of a dramatic corner to attract every passer-by.\n\nFalse reported segments require the same nuanced reading. Eleven dry segments receive flood pins, which is nineteen point three percent of reported segments. Some of those pins may be simple errors. Others may be displaced truth, where a resident reports from the dry corner nearest to water, or where a phone location snaps to a parallel street. Treating every false segment as resident unreliability would be unjust and analytically lazy. The better response is to ask for a depth cue, a photograph direction or a cross-street confirmation when a segment first appears. Validation should repair location, not punish participation.\n\nSilence is the most misread layer. Thirty-five segments receive neither a flood pin nor a dry confirmation. Fifteen of those silent segments are truly flooded, a prevalence of forty-two point nine percent. Dry-only segments perform better as negative evidence: only three of twenty-eight dry-only segments are flooded, or ten point seven percent. The contrast shows that an explicit dry report and the absence of any report are not the same signal. A map that colours both as calm green commits a category error. Silence should be shown as unobserved, with a texture or hatch that invites checking rather than reassurance.\n\nThe geography of silence sharpens the point. Twenty-one of the forty peripheral segments are silent, and eleven of those twenty-one are flooded. The silent peripheral prevalence is therefore fifty-two point four percent, higher than the flooded share of the whole composite city. Eight central segments are silent, and only one is flooded. Six hillside segments are silent, and three are flooded. The same blank colour thus carries very different risk by zone. A uniform rule for blank areas would either waste checks in the centre or neglect the periphery. Place-sensitive interpretation of missing data is not bias in favour of one zone. It is calibration to the reporting process that produced the blank.\n\nDry confirmations also have a geography and a clock. The central zone produces ninety dry confirmations, the hillside zone forty-five and the peripheral zone fifteen. A dry report from a well-observed central segment, repeated near the storm peak, is strong negative evidence. A single early dry report from a peripheral segment is weaker, because water may arrive later and few neighbours may update it. The audited rule therefore discounts dry-only segments without deleting them. If a later flood pin arrives, the segment can rise again. Negative evidence should lower priority, not grant permanent immunity from inspection.\n\nTiming and depth cues reinforce the zonal pattern. Median lag is twelve minutes in the central zone, thirty-eight minutes in the hillside zone and seventy-four minutes in the peripheral zone. Usable depth cues appear in seventy percent of central pins, fifty-five percent of hillside pins and forty percent of peripheral pins. A real-time map snapshot taken thirty minutes into the storm would therefore be doubly unfair. Peripheral reports would be fewer, later and less detailed, even where water was deeper. Any live ranking should display report age and should avoid finalising dispatch before the known lag of low-connectivity zones has had a chance to close, unless life safety requires immediate action.\n\nThe dispatch comparison shows what these layers cost and buy. The naive rule sends crews to eighteen central, four peripheral and eight hillside segments. Twenty-five of the thirty dispatched segments are truly flooded, giving precision of eighty-three point three percent. Recall is twenty-five of sixty-four flooded segments, or thirty-nine point one percent. Zonal recall is deeply uneven: seventy-seven point eight percent in the centre, thirty-five percent on the hillside and fifteen point four percent in the periphery. The naive rule looks efficient in aggregate while leaving the worst-hit zone almost untouched. That is the central policy finding of the audit, because vulnerability and exposure cannot be read from visibility alone [10].\n\nThe audited rule sends crews to ten central, eleven peripheral and nine hillside segments. Twenty-seven dispatched segments are truly flooded, so precision rises to ninety percent and recall rises to forty-two point two percent. Peripheral recall rises from fifteen point four to thirty-eight point five percent. Hillside recall rises from thirty-five to forty percent. Central recall falls from seventy-seven point eight to fifty percent, which must be stated plainly rather than hidden. The audited rule does not create crews from nothing. It transfers attention from a zone where the map already sees well to zones where the map is partially blind, and it gains two additional truly flooded segments overall.\n\nTravel time makes the trade-off honest. At twenty-five minutes of work per dispatched segment, both rules spend seven hundred and fifty minutes on site. The naive rule adds one hundred and eighty travel minutes because its segments cluster near the centre. The audited rule adds three hundred travel minutes because peripheral and hillside checks are more dispersed. Total time rises from nine hundred and thirty to one thousand and fifty minutes. Cost per truly flooded segment reached rises from thirty-seven point two to thirty-eight point nine minutes. The evidence therefore does not show a free lunch. It shows a small time premium for a large equity gain and a modest precision gain.\n\nSensitivity analysis separates volume from coverage. If peripheral pin volume doubles from one hundred and twenty to two hundred and forty without any newly reported segment, detection remains thirteen of twenty-six flooded peripheral segments. The naive map becomes brighter, but no additional flooded street becomes visible. By contrast, structured checks of ten silent peripheral segments would be expected to find about five flooded segments at the silent prevalence of fifty-two point four percent. The result demonstrates a practical priority for outreach: recruit reporters and dry-street confirmers in silent areas before urging existing reporters to send more pins from places already glowing on the map.\n\nThe design implications follow directly. A collaborative flood map should publish at least four layers: unique reported segments, capped corroboration, dry confirmations with timestamps, and unobserved segments. It should label pin density as reporting density, never as flood depth. It should reserve a stated share of inspection capacity for silent high-risk segments, and it should explain that reserve before the storm season begins. It should also feed results back to residents, showing which reports changed a dispatch decision. Feedback sustains participation better than silent extraction, and it teaches the difference between a first report from a new street and the twentieth report from a famous corner.\n\nLimits remain substantial. The composite truth is invented, the zones are stylised, and no hydraulic model, sensor network or real resident behaviour has been measured. The audit cannot prove that any real city has the same reporting gradient, the same silent prevalence or the same travel penalty. What it demonstrates is a mechanism: when reporting propensity varies by place, raw pin ranking transfers resources toward visibility. That mechanism is robust even if every number changes. The correct empirical follow-up is to estimate reporting propensity, lag and silent prevalence in a real system, with privacy protection and community consent, before adopting the reserve share used here.\n\nThe comparison also clarifies what deduplication alone can and cannot achieve. Collapsing pins to unique segments removes the loudest distortion, because the eighteenth pin on a central corner no longer outranks the first pin from a peripheral lane. Yet deduplication cannot reveal the eighteen flooded segments that received no pin. A purely deduplicated map would still treat silence as absence, and its dispatch list would still be drawn only from the fifty-seven reported segments. The silence reserve is therefore the decisive addition. It converts missing data from a passive blank into an active inspection question, targeted where the reporting system is known to be weakest.\n\nEquity in this audit does not mean equal crews for every zone regardless of need. The peripheral zone receives eleven audited dispatch places because it contains the most flooded segments and the weakest detection, not because equality demands a fixed share. If a future storm flooded the centre most heavily, the same principles would direct more crews there, provided that reporting capacity was also taken into account. The rule is need-sensitive and visibility-sensitive at once. That combination distinguishes fairness from mechanical sameness, and it gives officials a defensible explanation when a bright central cluster waits behind a quiet peripheral street.\n\nCommunication design can reduce the problem before the next storm. The public legend should say reporting density where it means reporting density, and should use a separate symbol for confirmed depth. Dry-street confirmation should be presented as a contribution equal in dignity to a flood pin, because it narrows the search area for crews. Silent areas should be hatched and labelled as awaiting reports, not coloured as safe. After the event, the platform should publish how many dispatched segments were confirmed, how many silent checks found water, and what will change next time. That feedback loop turns an audit from an external criticism into a shared learning instrument.\n\nA final check concerns the meaning of the two additional truly flooded segments reached by the audited rule. Two segments may sound small beside sixty-four flooded segments, and the audit should not inflate the gain. The larger change is distributional: six additional flooded peripheral segments are reached, while central reach falls from a very high level to a level still above the peripheral rate. In a longer storm, or across repeated events, that distributional change compounds into records, repairs and trust. A single-night precision figure cannot capture those cumulative effects. Judging the rule only by tonight's total, without the multi-scale view of vulnerability [11], would repeat the same short-sightedness that made raw pin density attractive in the first place."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A collaborative flood map is a powerful civic instrument, but its pins record the meeting of water and visibility. In the declared composite, the zone with the most flooded segments produced the fewest pins, while ninety-two point one percent of pins were repeats on already reported segments. Reading raw pin density as flood intensity therefore sent crews disproportionately to the connected centre and reached only fifteen point four percent of flooded peripheral segments [1]. The map did not fail because residents reported. It failed when the ranking rule asked resident reports to carry a meaning they never contained.\n\nThe audited alternative separates unique segments, capped corroboration, timed dry confirmations and silence. It reached twenty-seven rather than twenty-five truly flooded segments, raised peripheral recall to thirty-eight point five percent, and cost one hundred and twenty additional travel minutes. Those numbers are composite illustrations, not promises for any real storm [3]. Their value lies in making the trade-off visible before a crisis, when a city can debate the reserve for silent streets calmly and explain it to the residents whose reports make the system work.\n\nThree practices should travel beyond this scenario. First, label reporting density honestly and show unobserved areas as unobserved. Second, reward the first independent reports from a new segment far more than later duplicates from a famous corner. Third, recruit and support reporters where silence is common, including dry-street confirmation, rather than merely amplifying places already bright on the map. Citizen observation is strongest when institutions respect both its local knowledge and its uneven geography [5].\n\nThe final conclusion is geographical. Blank space on a collaborative map is not empty of meaning, and bright space is not automatically deep water. A fair flood map must cartograph its own blindness alongside the flood. When it does, duplicate pins become corroboration, dry reports become timed evidence, and silence becomes a question that sends help toward the streets least able to ask for it.\n\nFor teachers and students of geography, the scenario offers a compact lesson in cartographic language. The same seven hundred and twenty pins can support a map of water, a map of reporting effort or a map of uncertainty, depending on the symbols and rules chosen. Learning to ask which map is being shown is a core geographical skill, as important as reading scale or orientation. A resident pin is evidence, but evidence always arrives through a process. Naming that process on the map is what allows collaborative knowledge to guide public action without quietly privileging the already visible."
+    }
+  ],
+  "slug": "collaborative-flood-map-duplicate-pin-dry-street-silence-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite inputs by zone for the collaborative flood map audit.",
+      "rows": [
+        [
+          "Input",
+          "Central",
+          "Peripheral",
+          "Hillside"
+        ],
+        [
+          "Street segments",
+          "40",
+          "40",
+          "40"
+        ],
+        [
+          "Residents",
+          "20000",
+          "20000",
+          "20000"
+        ],
+        [
+          "Truly flooded segments",
+          "18",
+          "26",
+          "20"
+        ],
+        [
+          "Flood pins",
+          "360",
+          "120",
+          "240"
+        ],
+        [
+          "Reported segments",
+          "20",
+          "15",
+          "22"
+        ],
+        [
+          "Truly flooded reported segments",
+          "16",
+          "13",
+          "17"
+        ],
+        [
+          "Dry confirmations",
+          "90",
+          "15",
+          "45"
+        ],
+        [
+          "Median report lag in minutes",
+          "12",
+          "74",
+          "38"
+        ],
+        [
+          "Pins with usable depth cue",
+          "70 percent",
+          "40 percent",
+          "55 percent"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; segments, pins, lags and rates are not measurements."
+    },
+    {
+      "caption": "Detection, dry-only evidence and silence by zone in the composite storm.",
+      "rows": [
+        [
+          "Zone",
+          "Detection of flooded segments",
+          "Dry-only segments",
+          "Silent segments",
+          "Flooded silent segments",
+          "Silent flood prevalence"
+        ],
+        [
+          "Central",
+          "16 of 18, 88.9 percent",
+          "12",
+          "8",
+          "1",
+          "12.5 percent"
+        ],
+        [
+          "Peripheral",
+          "13 of 26, 50.0 percent",
+          "4",
+          "21",
+          "11",
+          "52.4 percent"
+        ],
+        [
+          "Hillside",
+          "17 of 20, 85.0 percent",
+          "12",
+          "6",
+          "3",
+          "50.0 percent"
+        ],
+        [
+          "All zones",
+          "46 of 64, 71.9 percent",
+          "28",
+          "35",
+          "15",
+          "42.9 percent"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; counts follow the stated inputs and equations."
+    },
+    {
+      "caption": "Crew dispatch rules compared on precision, recall, zonal reach and time.",
+      "rows": [
+        [
+          "Rule",
+          "Dispatched segments",
+          "Truly flooded reached",
+          "Precision",
+          "Recall",
+          "Peripheral recall",
+          "Total minutes"
+        ],
+        [
+          "Naive raw pin ranking",
+          "30",
+          "25",
+          "83.3 percent",
+          "39.1 percent",
+          "15.4 percent",
+          "930"
+        ],
+        [
+          "Audited deduplication and silence reserve",
+          "30",
+          "27",
+          "90.0 percent",
+          "42.2 percent",
+          "38.5 percent",
+          "1050"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; rule outcomes follow the stated distributions."
+    }
+  ],
+  "title": "Bright Pins and Blank Streets: Duplicate Reports, Dry Confirmations and Silence in a Collaborative Flood Map"
+}
