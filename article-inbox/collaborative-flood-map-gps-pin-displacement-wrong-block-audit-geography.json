@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this theoretical study is to audit GPS pin displacement in a collaborative flood map. The problem is that a resident may report the right flooded corner. The phone may still place the pin on the wrong block. The method builds a declared composite storm with 240 invented reports. Four street settings receive sixty reports each. Every report has a known true segment in the model. Raw pins, road snapping, accuracy flags, landmark checks, and discarding are compared. Results show 148 correct segments, 38 wrong segments, and 54 wrong blocks. The wrong-block rate is therefore 22.5 percent. High-rise streets contribute 24 of the 54 wrong blocks. Landmark confirmation of flagged pins lifts correct-segment outcomes to 196 reports. They also cut wrong blocks from 54 to 18. The added checking time is 64 minutes for 96 flagged reports. Discarding imprecise pins lowers error but deletes one fifth of coverage. The conclusion is that collaborative flood maps should display uncertainty, not only points. A pin without an accuracy radius hides a cartographic decision.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the storm, reports, street settings and counts are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Wrong-block rate raw = 54 / 240 = 0.225 = 22.5 percent",
+    "Correct-segment rate raw = 148 / 240 = 0.617 = 61.7 percent",
+    "High-rise wrong-block rate = 24 / 60 = 0.40 = 40 percent",
+    "Uncertainty circle area at 30 m = 3.1416 x 30 x 30 = 2827 square metres",
+    "Block area = 80 x 80 = 6400 square metres; circle share = 2827 / 6400 = 44.2 percent",
+    "Perpendicular displacement = 30 x sin(20 degrees) = 10.3 metres, above the 8 metre boundary distance",
+    "Checking time = 96 x 40 seconds = 3840 seconds = 64 minutes",
+    "Time per improved pin = 3840 / 48 = 80 seconds",
+    "Wrong-block rate after flagging = 18 / 240 = 0.075 = 7.5 percent"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "collaborative flood map",
+    "GPS pin displacement",
+    "volunteered geographic information",
+    "positional accuracy",
+    "urban flooding",
+    "cartographic audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:10:00Z",
+  "references": [
+    {
+      "authors": "Hirata, E., Giannotti, M. A., Larocca, A. P. C. and Quintanilha, J. A.",
+      "database": "scielo",
+      "source": "Boletim de Ciências Geodésicas",
+      "source_site": "https://www.scielo.br/j/bcg/a/PBtH5XBWMkzwn5fzLZpdryM/?lang=pt",
+      "title": "Mapeamento dinâmico e colaborativo de alagamentos na cidade de São Paulo",
+      "url": "https://www.scielo.br/j/bcg/a/PBtH5XBWMkzwn5fzLZpdryM/?lang=pt",
+      "year": 2013
+    },
+    {
+      "authors": "Goodchild, M. F.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-007-9111-y",
+      "title": "Citizens as sensors: the world of volunteered geography",
+      "url": "https://doi.org/10.1007/s10708-007-9111-y",
+      "year": 2007
+    },
+    {
+      "authors": "Porto de Albuquerque, J. et al.",
+      "database": "elsevier",
+      "source": "Global Environmental Change",
+      "source_site": "https://doi.org/10.1016/j.gloenvcha.2023.102730",
+      "title": "Dialogic data innovations for sustainability transformations and flood resilience: the case for waterproofing data",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2023.102730",
+      "year": 2023
+    },
+    {
+      "authors": "Haklay, M.",
+      "database": "sage",
+      "source": "Environment and Planning B: Planning and Design",
+      "source_site": "https://doi.org/10.1068/b35097",
+      "title": "How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets",
+      "url": "https://doi.org/10.1068/b35097",
+      "year": 2010
+    },
+    {
+      "authors": "Schnebele, E. and Cervone, G.",
+      "database": "copernicus publications",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/nhess-13-669-2013",
+      "title": "Improving remote sensing flood assessment using volunteered geographical data",
+      "url": "https://doi.org/10.5194/nhess-13-669-2013",
+      "year": 2013
+    },
+    {
+      "authors": "Fohringer, J., Dransch, D., Kreibich, H. and Schröter, K.",
+      "database": "copernicus publications",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/nhess-15-2725-2015",
+      "title": "Social media as an information source for rapid flood inundation mapping",
+      "url": "https://doi.org/10.5194/nhess-15-2725-2015",
+      "year": 2015
+    },
+    {
+      "authors": "Chow, T. E., Chien, J. and Meitzen, K.",
+      "database": "mdpi",
+      "source": "Hydrology",
+      "source_site": "https://doi.org/10.3390/hydrology10050113",
+      "title": "Validating the Quality of Volunteered Geographic Information (VGI) for Flood Modeling of Hurricane Harvey in Houston, Texas",
+      "url": "https://doi.org/10.3390/hydrology10050113",
+      "year": 2023
+    },
+    {
+      "authors": "Silva, L. S. L. and Camboim, S. P.",
+      "database": "scielo",
+      "source": "Bulletin of Geodetic Sciences",
+      "source_site": "https://doi.org/10.1590/s1982-21702021000100003",
+      "title": "Authoritative cartography in Brazil and collaborative mapping platforms: challenges and proposals for data integration",
+      "url": "https://doi.org/10.1590/s1982-21702021000100003",
+      "year": 2021
+    },
+    {
+      "authors": "Ng, H. F., Zhang, G., Luo, Y. and Hsu, L. T.",
+      "database": "wiley",
+      "source": "NAVIGATION: Journal of the Institute of Navigation",
+      "source_site": "https://doi.org/10.1002/navi.448",
+      "title": "Urban positioning: 3D mapping-aided GNSS using dual-frequency pseudorange measurements from smartphones",
+      "url": "https://doi.org/10.1002/navi.448",
+      "year": 2021
+    },
+    {
+      "authors": "Weng, D., Chen, W., Ding, M., Liu, S. and Wang, J.",
+      "database": "springer",
+      "source": "Satellite Navigation",
+      "source_site": "https://doi.org/10.1186/s43020-025-00159-8",
+      "title": "Sidewalk matching: a smartphone-based GNSS positioning technique for pedestrians in urban canyons",
+      "url": "https://doi.org/10.1186/s43020-025-00159-8",
+      "year": 2025
+    },
+    {
+      "authors": "Xu, F., Ma, J., Qiu, W., Guo, C. and Cheng, J. C. P.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2512.11811v1",
+      "title": "Enhancing Urban Visual Place Recognition for Crowdsourced Flood Imagery via LLM-Guided Attention",
+      "url": "https://arxiv.org/abs/2512.11811v1",
+      "year": 2025
+    },
+    {
+      "authors": "Gantus-Oliveira, T. and Oliveira, H. C.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://www.scielo.br/j/cm/a/qsNR7DLQcCw3yvhtsSNhVRJ/?lang=en",
+      "title": "Participatory mapping as a form of collective mobilization for hydrological disaster emergencies",
+      "url": "https://www.scielo.br/j/cm/a/qsNR7DLQcCw3yvhtsSNhVRJ/?lang=en",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A resident stands beside brown water during a storm. The water covers a corner and blocks a bus stop. She opens a collaborative flood map on her phone. She taps report, adds a photograph, and sends the pin. Neighbours later see a marker one block away. The flooded corner itself looks dry on the screen. Nobody lied, and nobody mistyped an address. The phone simply estimated its position badly. This article asks how often that quiet displacement matters. It also asks which checking rule repairs it cheapest. The research problem is positional, not merely technological. A wrong block can send help toward dry pavement. It can also leave the real crossing unmarked. Geography must therefore audit the pin, not only praise participation.\n\nCollaborative flood mapping has a concrete Brazilian precedent. Hirata and colleagues proposed dynamic mapping of flooded points in the Paulista capital [1]. Their scheme used mobile phones able to transmit location. A Crowdmap and Ushahidi prototype carried the reports. Users then judged viability and suggested adjustments. That early design already joined citizens, phones, and cartography. It also made location quality a public question. A report could arrive quickly yet sit incorrectly. Speed and accuracy are different virtues in emergencies. A fast wrong pin may misdirect the first response. A slower checked pin may protect scarce crews. The audit below separates those two values explicitly.\n\nVolunteered geographic information changed who produces geographic data. Goodchild called citizens sensors in a world of volunteered geography [2]. Residents notice water before distant agencies sometimes do. They know which alley fills first during intense rain. They also know safe crossings, raised thresholds, and blocked drains. Such knowledge rarely enters official flood layers promptly. Yet a sensor metaphor can hide measurement error. Human observers choose viewpoints under stress and rain. Phones infer coordinates from weak satellite signals. Platforms then draw one exact-looking symbol. The symbol performs certainty that the measurement lacks. Cartographic honesty requires showing that gap.\n\nParticipation also has a social and pedagogical dimension. Porto de Albuquerque and colleagues studied dialogic data innovations in Brazil [3]. Their Waterproofing Data work engaged communities with flood data. It made data practices visible rather than merely extractive. Residents could discuss risk, evidence, and local priorities. That lesson matters for pin correction design. A resident should not be treated as faulty equipment. The interface should invite confirmation without blaming her. It can ask which corner appears in the photograph. It can offer nearby street names as choices. Correction then becomes dialogue, not silent algorithmic override. Trust grows when people can repair their own reports.\n\nThe contribution of this study is a displacement audit. It is novel in separating three kinds of error. A pin may hit the correct street segment. It may choose another segment on the same block. It may cross into an entirely wrong block. Those outcomes carry different operational consequences. A same-block error may still warn nearby pedestrians. A wrong-block error can invert the local picture. The new framework also prices correction in minutes. Accuracy gains mean little without their labour cost. Volunteer attention is scarce during a storm. Every extra question competes with safety and connectivity. The audit therefore compares error, coverage, and time together.\n\nOne question guides the whole analysis. When does an accuracy radius become larger than the geography? A five-metre error rarely changes a block assignment. A thirty-metre error can cross a narrow street. It can pass houses, a corner shop, and another crossing. The relevant comparison is error against block geometry. Street width, distance to boundary, and building height matter. So does the direction of displacement, not only magnitude. A long error along the flooded street may remain useful. A shorter error across the boundary may mislead completely. This distinction is the article's central geographic insight. Magnitude alone is an incomplete quality measure.\n\nThe article proceeds through theory, method, and discussion. Theoretical Background reviews volunteered information and flood validation. Approach states every invented input before calculating outcomes. Development and Discussion tests snapping, flagging, and discarding rules. Conclusion returns to uncertainty display and resident confirmation. All numerical scenes are declared composite constructions. No real resident, street, or storm was observed. The arithmetic is nevertheless fully checkable from stated counts. Readers can replace the assumptions with local measurements. That replicability is deliberate and central.\n\nA map interface teaches users how much doubt to feel. A sharp pin invites immediate, confident action. A soft circle invites caution and local checking. That visual grammar is a geographic argument. It tells residents whether knowledge is settled or provisional. During flooding, provisional knowledge can still save time. It can steer people away from a suspicious crossing. It can also prompt a photograph from a safer viewpoint. The danger begins when provisional evidence looks final. Then a displaced marker acquires undeserved authority. Auditing displacement therefore audits interface honesty too. Designers share responsibility with satellites and residents. They choose symbols, colours, labels, and default zoom. Each choice can amplify or soften positional doubt. A responsible collaborative map makes doubt legible. It never hides uncertainty behind a polished marker."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Volunteered geographic information quality has several distinct dimensions. Positional accuracy asks where the feature truly lies. Attribute accuracy asks whether water depth is right. Completeness asks which flooded places never appear. Timeliness asks whether the report remains current. Credibility asks whether users should trust the source. These dimensions can move in opposite directions. A fresh report may carry a displaced coordinate. An old report may sit exactly on the crossing. A complete map may include many approximate pins. Quality assessment must therefore name its dimension precisely. This article isolates position while holding content constant. Every invented report describes real water somewhere nearby. Only the mapped location varies across scenarios.\n\nHaklay compared OpenStreetMap with Ordnance Survey datasets in England [4]. He found volunteered data often fairly accurate positionally. Average differences were around six metres in that comparison. Such evidence warns against dismissing citizen mapping wholesale. It also warns against treating every pin as surveyed. Six metres can cross a narrow carriageway. It can move a marker from corner to opposite pavement. Context decides whether that shift matters operationally. For a park boundary, six metres may be trivial. For a flooded underpass entrance, it may be decisive. Scale and decision threshold must accompany accuracy claims.\n\nRemote sensing studies show why ground reports remain valuable. Schnebele and Cervone fused satellite assessment with volunteered geographical data [5]. Even a small amount of volunteered ground data helped. Their flood hazard contours improved with news, videos, and photographs. Satellites see extent but may miss street-level timing. Residents see timing but may misplace the observation. Fusion works when each source corrects another weakness. It fails when coordinates are accepted without uncertainty. A displaced pin can pull a contour across a ridge. It can suggest water where drainage makes flooding unlikely. Validation should therefore test location before celebrating coverage.\n\nSocial media photographs add evidence beyond a coordinate. Fohringer and colleagues filtered geolocated posts for rapid inundation mapping [6]. Photographs could support estimates of extent and water depth. Visible kerbs, doors, signs, and vehicles provide scale. They also provide landmarks for checking the pin. A shop sign may reveal the true corner immediately. A bus shelter may identify the correct side. Image evidence can thus repair weak satellite positioning. Privacy and consent still require careful handling. Faces and plates should not become public by default. Landmark checking can occur without publishing sensitive details. The audit assumes moderators see only necessary image content.\n\nValidation against models exposes another layer of uncertainty. Chow, Chien, and Meitzen examined U-Flood reports during Hurricane Harvey [7]. They compared volunteered data with hydraulic modelling and reference floodplains. Water depth and inundated road measures differed significantly. Sampling bias also shaped where reports existed. Their findings caution against simple accuracy percentages. A model is not perfect ground truth either. Reference floodplains describe scenarios, not every street puddle. Disagreement may reveal model limits or reporting error. Careful audits state which reference defines correctness. Here, correctness is defined inside the composite model. That choice makes arithmetic transparent but limits external claims.\n\nUrban form shapes satellite visibility in systematic ways. Tall buildings block direct signals from parts of sky. Reflected signals travel longer paths before reaching phones. The receiver may interpret delay as greater distance. This multipath problem is worse in deep street canyons. Covered underpasses and dense tree canopy also interfere. Open squares usually offer broader sky visibility. Low-rise streets sit between those extremes. A collaborative map should expect uneven positional quality. Error will cluster where buildings are tallest. Those districts may also contain many residents. Unequal accuracy can therefore become unequal visibility. Cartography must not confuse signal poverty with safety.\n\nBlock geometry converts metres into geographic consequences. Consider a square block measuring eighty metres per side. Its area is 6,400 square metres. A thirty-metre uncertainty circle covers about 2,827 square metres. That circle equals roughly forty-four percent of block area. A fifty-metre circle covers about 7,854 square metres. It exceeds the whole block area. Such comparisons are intuitive but still incomplete. Direction determines whether the boundary is crossed. A point near the centre tolerates larger displacement. A point near a corner tolerates very little. Distance to the nearest boundary is crucial. The audit therefore records boundary crossing, not radius alone.\n\nStreet segment identity adds a second geographic threshold. Emergency guidance usually follows named streets and crossings. A pin on the same block may preserve the warning. Drivers can still avoid the surrounding streets. Pedestrians can still choose another route. A pin across the block may clear the dangerous corner. It may also falsely close a dry alternative route. Both errors impose costs, but not equal costs. False reassurance can expose people to deep water. False closure mainly costs time and convenience. Safety logic should weight wrong-block errors heavily. The composite scoring reflects that asymmetry qualitatively. It never treats all displaced pins as identical.\n\nAuthoritative and collaborative cartography need integration, not rivalry. Silva and Camboim examined Brazilian authoritative cartography and collaborative platforms [8]. Their work addressed challenges and proposals for data integration. Official street geometry can anchor resident observations. Resident observations can update official layers during events. Integration requires identifiers, geometry, and quality metadata. A pin should carry accuracy radius and timestamp. It should also carry correction status and source type. Without metadata, later users cannot judge fitness. With metadata, they can filter by decision need. A pedestrian warning may accept approximate pins. A rescue dispatch should demand stronger confirmation. Fitness for use is therefore decision-specific.\n\nCartographic scale further complicates the meaning of error. At city scale, one block may vanish beneath symbols. At street scale, that block contains homes and crossings. Users zoom in precisely when decisions become local. A pin that looked acceptable from afar suddenly misleads. Scale-dependent quality must therefore travel with the data. Metadata should state the decision scale supported. Neighbourhood awareness tolerates larger displacement than doorway guidance. Evacuation routing tolerates less than retrospective research. The same coordinate can pass one test and fail another. Fitness for use is never a universal stamp. It is a relation among data, scale, and action. Theoretical geography should insist on that relation. Otherwise, accuracy percentages become empty reassurance. They conceal the very thresholds where harm begins.\n\nTemporal change interacts with positional error during storms. Water rises, spreads, and recedes across connected streets. A pin displaced downstream may describe tomorrow's flooding. It may also describe a place that never floods. Timing alone cannot rescue a wrong location. Conversely, a correct pin can become stale quickly. Expiry rules and displacement rules must operate together. Old accurate reports belong in historical layers. Fresh approximate reports belong in warning layers. Mixing them without labels confuses every user. The present audit freezes time to isolate position. Real systems cannot freeze a storm, however. They need timestamps, expiry, and correction status together. Quality is a bundle, never a single score."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork. It invents 240 flood reports during one storm. Four settings receive sixty reports each. The settings are open square, low-rise street, high-rise canyon, and covered underpass. Every true location is known by construction. Every raw pin is assigned one outcome category. Categories are correct segment, wrong segment same block, and wrong block. Counts are stated before any percentage is calculated. No hidden dataset supports the numbers. Readers can recompute each rate from the tables. This transparency follows the theoretical article type. The model tests logic rather than estimating a city.\n\nSmartphone positioning research motivates the setting contrast. Ng and colleagues studied mapping-aided GNSS using smartphone measurements [9]. Dual-frequency signals improved urban positioning in their experiments. Average accuracy reached within ten metres after assistance. Ordinary resident phones may lack such processing. They may also report under rain, stress, and motion. The composite therefore assumes worse raw outcomes in canyons. It does not claim those counts measure Hong Kong. It borrows only the qualitative lesson about obstruction. Buildings degrade signals, and assistance can help. Local calibration would be required before operational use.\n\nSidewalk-level correction offers a second methodological clue. Weng and colleagues proposed sidewalk matching for urban canyons [10]. Their technique used pedestrian maps and smartphone sensors. Reported accuracy was less than five metres in evaluation. Determining street side was central to the method. That idea translates into landmark confirmation here. A resident can confirm which side contains the water. A moderator can compare photograph and street geometry. The audit does not simulate satellite signal processing. It simulates the decision value of side confirmation. Correction counts are assumptions, openly declared below.\n\nImagery can help when coordinates are missing or weak. Xu and colleagues studied geo-localization for crowdsourced flood imagery [11]. They noted that social images often lack reliable geographic metadata. Visual place recognition can infer location from scene cues. Their framework improved retrieval for difficult flood imagery. The present audit uses a simpler human version. A checker reads signs, shelters, and building fronts. Automation could assist, but accountability remains human. False automated placement would create another audit problem. The model therefore prices human checking time explicitly. It asks whether that labour buys enough accuracy.\n\nThe raw composite counts are fixed as follows. Open square reports yield 52 correct, 5 same-block, and 3 wrong-block pins. Low-rise streets yield 42 correct, 9 same-block, and 9 wrong-block pins. High-rise canyons yield 24 correct, 12 same-block, and 24 wrong-block pins. Covered underpasses yield 30 correct, 12 same-block, and 18 wrong-block pins. Each row sums to sixty reports. Column totals are 148, 38, and 54. Those totals sum to 240 reports. Percentages use 240 as denominator unless stated otherwise. Setting rates use sixty as denominator. No rounding occurs before final presentation.\n\nThree correction rules are then compared against raw pins. Road snapping moves each pin to the nearest street centreline. Its assumed outcome is 172 correct, 30 same-block, and 38 wrong-block. Accuracy flagging selects reports with radius above twenty metres. Ninety-six reports meet that invented flagging criterion. A checker confirms landmarks for those flagged reports. Its assumed outcome is 196 correct, 26 same-block, and 18 wrong-block. Discarding removes reports with radius above thirty metres. Forty-eight reports disappear under that stricter rule. Remaining outcomes are 140 correct, 28 same-block, and 24 wrong-block. The discard denominator becomes 192 retained reports.\n\nTime accounting uses one explicit labour assumption. Each flagged report takes forty seconds to check. Ninety-six checks therefore require 3,840 seconds. That equals sixty-four minutes of checker time. Road snapping is treated as automatic and instant. Discarding is also treated as automatic. Resident confirmation time is not counted separately. That omission favours the flagging rule somewhat. Connectivity delays could raise real checking time. Moderator training could lower it after practice. Sensitivity discussion therefore varies the forty-second assumption. The main comparison remains error against coverage and labour.\n\nGeometry examples use a simple boundary-distance model. A true point sits eight metres from a block boundary. Displacement magnitude and direction determine crossing. The perpendicular component must exceed eight metres. At thirty metres and twenty degrees, that component is about 10.3 metres. The pin crosses into the neighbouring block. At thirty metres and fifteen degrees, it is about 7.8 metres. The pin remains inside the original block. Identical magnitude therefore produces different geographic outcomes. This example explains why direction belongs in audits. It also explains corner vulnerability during storms.\n\nSelection criteria for references favoured direct relevance. Sources address volunteered information, flood mapping, positioning, or integration. Brazilian collaborative mapping receives particular attention. Recent positioning and imagery studies update older foundations. Classic volunteered geography anchors the theoretical frame. No reference is used as decorative authority. Each cited source supports a specific design choice. The composite numbers remain the author's stated assumptions. They are never attributed to cited field studies. That separation protects readers from false empirical impressions. It also makes disagreement productive and precise.\n\nThree audit questions operationalise the comparison. First, how many pins cross a block boundary? Second, what does each correction rule buy? Third, what coverage or labour does it cost? Those questions prevent accuracy from dominating every judgement. A rule could perfect the map by deleting reports. It would still fail residents who need warnings. A rule could preserve every report without checking. It would still misdirect people across blocks. The audit therefore reports error, coverage, and minutes together. No single composite score hides those trade-offs. Readers can weight safety, speed, and inclusion themselves. Municipal teams can adapt weights to local capacity. Volunteer groups can adapt them to available moderators. Transparency makes such adaptation legitimate and reviewable.\n\nBoundary distance is treated as a design variable. Reports near corners receive special interpretive attention. Their true points sit close to two boundaries. Small perpendicular errors can change block identity twice. Reports mid-block tolerate larger sideways displacement. They may still miss the correct street segment. Segment error and block error are recorded separately. That separation avoids overstating every displacement. It also avoids understating corner fragility. Future field audits should measure boundary distance directly. They should record whether water occupied a crossing. They should note whether the reporter stood indoors. Device model and reported radius should accompany outcomes. Such fields would turn this composite into a protocol."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scale of wrong-block displacement. Raw pins place 54 of 240 reports incorrectly by block. The calculation is 54 divided by 240, or 22.5 percent. Correct segments account for 148 reports, or 61.7 percent. Wrong segments on the same block account for 38 reports. That share is 15.8 percent of all reports. More than one third of pins miss the true segment. Yet only wrong-block pins fully relocate the warning. The distinction prevents both complacency and exaggeration. Collaborative mapping remains useful despite displacement. It simply needs uncertainty-aware presentation and checking.\n\nSetting explains much of the composite error pattern. Open squares produce only 3 wrong blocks in 60 reports. Their wrong-block rate is five percent. Low-rise streets produce 9 wrong blocks, or fifteen percent. Covered underpasses produce 18, or thirty percent. High-rise canyons produce 24, or forty percent. The canyon rate is eight times the square rate. That ratio is forty divided by five. Building obstruction thus becomes a cartographic inequality. Districts with tall buildings receive less reliable warnings. A citywide average hides that concentrated disadvantage. Audits should always stratify by street setting.\n\nCorrect-segment rates sharpen the same lesson. Open squares reach 52 correct segments from 60 reports. That is about 86.7 percent accuracy by segment. Low-rise streets reach 42 correct, or seventy percent. Covered underpasses reach 30 correct, or fifty percent. High-rise canyons reach only 24 correct, or forty percent. A resident in a canyon faces a coin-flip map. Her report is valuable, but its pin needs help. Interface design should respond to that context. It might request a corner choice automatically there. It should not demand equal effort everywhere. Targeted checking respects both accuracy and attention.\n\nParticipatory mapping research supports that targeted dialogue. Gantus-Oliveira and de Oliveira studied participatory mapping for hydrological emergencies [12]. Their Vila Sonia work identified safe and accessible routes. Residents, public authorities, and researchers mapped together. Local knowledge revealed critical routes and infrastructure demands. A flood pin interface can borrow that spirit. It can ask residents to confirm the safe corner. It can show two candidate crossings for selection. Such choices use knowledge phones cannot infer. They also avoid treating correction as distrust. Participation becomes quality assurance, not only data supply.\n\nRoad snapping helps, but only within strict limits. Assumed correct segments rise from 148 to 172. Wrong blocks fall from 54 to 38. The wrong-block rate becomes 15.8 percent. Twenty-four pins improve category under snapping. Sixteen of those leave the wrong-block category. Eight same-block errors become correct segments. Snapping cannot know which parallel street flooded. It chooses geometric nearness, not hydrological truth. A displaced pin near a dry street snaps confidently there. The map then looks cleaner while remaining wrong. Visual tidiness is not evidence of accuracy. Snapping should therefore retain the original coordinate. It should also display that adjustment occurred.\n\nAccuracy flagging with landmark checks performs better. Correct segments rise from 148 to 196 reports. That is 81.7 percent of all 240 reports. Wrong blocks fall from 54 to 18 reports. The wrong-block rate drops to 7.5 percent. The absolute reduction is fifteen percentage points. The relative reduction is two thirds of wrong blocks. Thirty-six wrong-block pins are corrected in the model. Twelve same-block errors also become correct segments. Total category improvements equal forty-eight pins. Those gains come from checking ninety-six flagged reports. Half of flagged checks therefore improve category. The other half confirm or leave residual error.\n\nLabour cost determines whether that gain is practical. Ninety-six checks at forty seconds require sixty-four minutes. Forty-eight improved pins imply eighty seconds per improvement. That figure is 3,840 divided by forty-eight. During a fast storm, sixty-four minutes may be scarce. Several trained checkers could divide the queue. Priority should follow danger, not arrival order alone. Underpass and canyon reports deserve earlier attention. Reports near schools or hospitals may outrank others. A triage rule can protect the highest stakes. It should be published before the rainy season. Hidden prioritisation can look like neighbourhood favouritism. Transparent criteria support legitimacy under pressure.\n\nSensitivity analysis tests the forty-second assumption. At twenty seconds per check, total time halves to thirty-two minutes. Cost per improved pin falls to forty seconds. At eighty seconds per check, total time doubles to 128 minutes. Cost per improved pin rises to 160 seconds. The accuracy outcome stays unchanged in this simple test. Real outcomes might improve with slower, careful checking. They might also decay while water moves elsewhere. Timeliness therefore limits how thorough checking can be. A perfect pin after recession has historical value only. Operational maps need good-enough location quickly. Audit design must balance those competing goods.\n\nDiscarding imprecise pins creates a coverage illusion. Removing forty-eight reports leaves 192 retained pins. Wrong blocks among retained pins equal twenty-four. Their rate is 12.5 percent of retained reports. That looks better than the raw 22.5 percent. Yet eight correct reports are deleted with the rest. Total correct segments fall from 148 to 140. Coverage drops by twenty percent overall. Canyon and underpass voices likely disappear disproportionately. The map becomes cleaner by silencing difficult places. That is a geographic and ethical failure. Suppression should be reserved for dangerous falsehoods. Imprecision alone deserves flagging, not erasure.\n\nUncertainty display offers a middle path between trust and deletion. Each pin can carry a translucent accuracy circle. Large circles warn users before they act. Colour can distinguish raw, snapped, and confirmed pins. A label can state the reported radius in metres. Users can then judge fitness for their decision. A pedestrian may avoid the whole uncertain area. A dispatcher may request confirmation before sending crews. Researchers can filter later by radius and status. The map becomes an evidence surface, not a dot collection. That shift is cartographically mature and honest.\n\nBoundary distance explains why some moderate errors matter greatly. A point eight metres from a boundary is fragile. Thirty metres at twenty degrees crosses that boundary. Thirty metres at fifteen degrees does not. Platform quality scores often ignore direction entirely. They may rank both pins as equally poor. Geographic consequence ranks them differently. Data models should store displacement-relevant metadata. Reported accuracy radius is a start, not enough. Street side, nearest intersection, and photograph landmarks help. Resident-selected corner names may help most. Those fields convert a coordinate into situated evidence. They also preserve local toponymy inside digital systems.\n\nEquity implications extend beyond building height. Older phones may produce weaker position estimates. Prepaid data limits may delay photograph uploads. Residents may report from indoors for safety. Indoor positioning can shift pins across streets. Language and literacy shape interface confirmation success. A correction flow with tiny text excludes some users. Voice prompts and large corner buttons could help. Offline queues could preserve reports during network failure. Quality assurance must not become a privilege filter. The residents most exposed to flooding need visibility. Their approximate pins still carry urgent knowledge. Systems should support them rather than grade them harshly.\n\nGovernance rules should be settled before emergencies. Platforms need consent language for photographs and location. Retention periods should limit sensitive movement traces. Moderators need training on landmarks and privacy. Correction logs should show who changed a pin. Original coordinates should remain in restricted audit storage. Public maps can show corrected location and status. Appeals should let residents contest moderator changes. These procedures build trust in collaborative cartography. They also prevent quiet manipulation during crises. A wrong pin is a data problem. An unaccountable correction is a legitimacy problem. Both deserve explicit institutional design.\n\nThe model has clear limits that readers must respect. Counts are invented to expose decision logic. They do not estimate the Paulista capital or any city. Real displacement depends on devices, networks, and behaviour. Rain intensity and user motion also matter. Photograph quality varies with light and safety. Checker skill varies with training and fatigue. Reference truth in real events is contested. Water extent changes while reports are checked. Future empirical work should measure these factors directly. It should stratify by setting, device, and boundary distance. It should also record correction time and resident burden. Only then can thresholds become operational policy.\n\nDespite those limits, the audit yields transferable rules. Stratify error by street setting, never only citywide. Separate same-block error from wrong-block error. Display accuracy radius beside every public pin. Flag large radii for landmark confirmation. Preserve original coordinates and correction history. Avoid discarding imprecise reports from difficult places. Price checking labour before promising real-time quality. Invite residents to choose among candidate corners. Treat participation as dialogue, not sensor extraction. These rules follow from geometry and stated counts. They remain useful when local numbers replace composite ones. That is the proper ambition of theoretical geography.\n\nComparison with earlier quality studies clarifies the stakes. Haklay found volunteered positions often within about six metres [4]. Six metres sounds small beside an eighty-metre block. It can still cross a kerb, lane, or narrow street. Fohringer and colleagues used photographs to support inundation mapping [6]. Images supply the landmarks that coordinates alone lack. Chow and colleagues found significant differences against reference data [7]. Their caution matches the composite warning about validation. None of those studies supplies the counts used here. Together, they justify checking position, image, and reference separately. A mature platform should never collapse them into trust. It should show which evidence supports each pin. Users can then decide how far to rely on it.\n\nA worked corner example makes the mechanism concrete. Imagine water covering the south-east corner of a block. The resident stands eight metres inside that boundary. Her phone reports thirty metres toward the north-west. The perpendicular component carries the pin across the street. Neighbours see flooding on the opposite block instead. Drivers avoid a dry crossing and approach the wet one. The photograph, however, shows a distinctive corner bakery. A checker recognises that bakery from street imagery. She moves the pin back to the south-east corner. The correction takes less than a minute. Without the photograph, snapping might choose the wrong street. With it, local visual knowledge repairs satellite weakness. That is why image evidence deserves structured use.\n\nThreshold choice also deserves public scrutiny. A twenty-metre flag captured ninety-six composite reports. A ten-metre flag would capture many more reports. Checking time would rise, perhaps beyond storm capacity. A forty-metre flag would capture far fewer reports. More wrong blocks would survive into the public map. Thresholds should reflect block size and street width. Dense historic centres need stricter flags than suburbs. Wide arterial districts tolerate larger radii more safely. One national threshold would ignore urban morphology. Local calibration is therefore a geographic requirement. Pilot audits can estimate flag volume before rainy seasons. Teams can rehearse queues with synthetic storms. Preparedness turns quality control into routine practice."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit GPS pin displacement in a collaborative flood map. The method used 240 declared composite reports across four street settings. Results show 148 correct segments and 54 wrong blocks. The raw wrong-block rate is 22.5 percent. High-rise canyons contribute the largest share of displacement. Accuracy flags with landmark confirmation raise correct segments to 196. They reduce wrong blocks to 18 reports. The checking cost is sixty-four minutes for ninety-six flagged pins. Discarding imprecise reports improves rates by deleting coverage. That apparent gain hides difficult places and resident knowledge. The conclusion is therefore clear and practical. Collaborative flood maps should display uncertainty beside every pin.\n\nA pin is a claim about geography, not a decoration. Its radius, street side, and correction status matter. Residents deserve interfaces that help them confirm corners. Moderators deserve triage rules settled before storms. Dispatchers deserve metadata that supports safe decisions. Researchers deserve preserved originals for later audit. Brazilian collaborative mapping already shows the participatory promise [1]. Positioning research shows why canyons need extra care [10]. Participatory emergency mapping shows the value of local routes [12]. Together, those lessons support uncertainty-aware cartography. The wrong block is preventable more often than it appears. Honest circles and confirmed corners can keep warnings where water truly stands.\n\nSeveral practical recommendations follow for platform designers. Show the accuracy circle by default, not behind menus. Label raw, snapped, and confirmed pins differently. Ask for a corner choice when radius exceeds street width. Preserve the original coordinate in restricted audit storage. Publish correction counts after each major storm. Report error by setting, device, and boundary distance. Train checkers with local landmarks before the rainy season. Protect faces, plates, and movement traces in photographs. Let residents contest corrections through a simple appeal. These steps cost less than rebuilding trust after failure. They also respect the knowledge residents contribute. A collaborative map should learn publicly from its mistakes. Each storm can improve thresholds, training, and interface wording.\n\nFuture research should replace composite counts with field measurements. Teams can place known markers at flooded crossings safely. Volunteers can report them with ordinary phones. Researchers can compare pins against surveyed marker positions. Settings should include canyons, underpasses, squares, and low-rise streets. Boundary distance and indoor reporting should be recorded. Correction time and resident burden deserve equal attention. Such evidence would calibrate flags for real cities. It would also reveal which residents face systematic displacement. Equity analysis must accompany technical accuracy analysis. Until then, this theoretical audit offers a transparent starting point. Its arithmetic can be challenged, replaced, and improved. That openness is preferable to false precision. Geography advances when assumptions remain visible to everyone."
+    }
+  ],
+  "slug": "collaborative-flood-map-gps-pin-displacement-wrong-block-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite raw pin outcomes by street setting, sixty invented reports each.",
+      "rows": [
+        [
+          "Setting",
+          "Correct segment",
+          "Wrong segment same block",
+          "Wrong block",
+          "Wrong-block percent"
+        ],
+        [
+          "Open square",
+          "52",
+          "5",
+          "3",
+          "5.0"
+        ],
+        [
+          "Low-rise street",
+          "42",
+          "9",
+          "9",
+          "15.0"
+        ],
+        [
+          "High-rise canyon",
+          "24",
+          "12",
+          "24",
+          "40.0"
+        ],
+        [
+          "Covered underpass",
+          "30",
+          "12",
+          "18",
+          "30.0"
+        ],
+        [
+          "All settings",
+          "148",
+          "38",
+          "54",
+          "22.5"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all reports, settings and counts are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite correction rules compared on the same invented reports.",
+      "rows": [
+        [
+          "Rule",
+          "Retained reports",
+          "Correct segment",
+          "Wrong segment same block",
+          "Wrong block",
+          "Checking minutes"
+        ],
+        [
+          "Raw pin",
+          "240",
+          "148",
+          "38",
+          "54",
+          "0"
+        ],
+        [
+          "Road snapping",
+          "240",
+          "172",
+          "30",
+          "38",
+          "0"
+        ],
+        [
+          "Accuracy flag and landmark check",
+          "240",
+          "196",
+          "26",
+          "18",
+          "64"
+        ],
+        [
+          "Discard radius above 30 m",
+          "192",
+          "140",
+          "28",
+          "24",
+          "0"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; outcomes, flag counts and checking time are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "The Pin on the Wrong Block: GPS Displacement in a Collaborative Flood Map"
+}
