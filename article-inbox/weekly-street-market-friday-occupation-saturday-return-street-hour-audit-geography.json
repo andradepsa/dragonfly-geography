@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this article is to audit a weekly street market that occupies a residential street on Friday and returns it on Saturday. The method is a declared invented composite ledger for one 240-metre street, comparing a two-row full closure, a one-row layout with a clear lane, and a two-row layout with cross gaps. Occupation hours, stall frontage, shopper visits, driveway blockage, aisle width, waste and a Saturday return checklist are stated explicitly, so every figure can be recalculated. The results show that the full closure serves the most visits and stall livelihoods, yet it blocks 312 driveway-hours and leaves no clear lane for emergency access. The one-row layout returns the street sooner and yields more visits per occupied area-hour, but it removes 26 stalls. Cross gaps keep most trading capacity while shortening the longest access detour. Stall creep and late teardown quietly consume aisle width and occupation hours without adding a single visit. The conclusion is therefore that a weekly market should be judged by visits and livelihoods per occupation hour, by clear-lane continuity, and by verified Saturday return. This contribution offers a novel return audit and a new framework for temporary territoriality.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS205",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real street, market or vendor.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Carriageway area (m2) = street length (m) x carriageway width (m) = 240 x 12 = 2880",
+    "Occupation area-hours = occupied area (m2) x closure hours; Layout A: 2880 x 12 = 34560",
+    "Visits per 1000 area-hours = visits / occupation area-hours x 1000; Layout B: 2500 / 20160 x 1000 = 124.0",
+    "Driveway-hours blocked = blocked driveways x closure hours; Layout A: 26 x 12 = 312",
+    "Peak shoppers present = peak arrivals x dwell minutes / 60 = 900 x 38 / 60 = 570",
+    "Aisle density = shoppers present / aisle area; creep case: 570 / (240 x 3.7) = 0.64 persons per m2"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "weekly street market",
+    "feira livre",
+    "territoriality",
+    "street occupation",
+    "clear lane",
+    "return audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:28:37Z",
+  "references": [
+    {
+      "authors": "Mascarenhas, Gilmar; Dolzani, Miriam C. S.",
+      "database": "crossref",
+      "source": "Ateliê Geográfico",
+      "source_site": "revistas.ufg.br",
+      "title": "Feira livre: territorialidade popular e cultura na metrópole contemporânea",
+      "url": "https://doi.org/10.5216/ag.v2i2.4710",
+      "year": 2008
+    },
+    {
+      "authors": "Sato, Leny",
+      "database": "scielo",
+      "source": "Psicologia & Sociedade",
+      "source_site": "scielo.br",
+      "title": "Processos cotidianos de organização do trabalho na feira livre",
+      "url": "https://doi.org/10.1590/S0102-71822007000400013",
+      "year": 2007
+    },
+    {
+      "authors": "Roever, Sally; Skinner, Caroline",
+      "database": "sage journals",
+      "source": "Environment and Urbanization",
+      "source_site": "journals.sagepub.com",
+      "title": "Street vendors and cities",
+      "url": "https://doi.org/10.1177/0956247816653898",
+      "year": 2016
+    },
+    {
+      "authors": "Mascarenhas de Jesus, Gilmar",
+      "database": "universitat de barcelona",
+      "source": "Scripta Nova",
+      "source_site": "ub.edu",
+      "title": "Ordenando o espaço público: a criação das feiras livres na cidade do Rio de Janeiro",
+      "url": "https://www.ub.edu/geocrit/sn/sn-194-62.htm",
+      "year": 2005
+    },
+    {
+      "authors": "Santos, José Erimar dos",
+      "database": "crossref",
+      "source": "Geografia Ensino & Pesquisa",
+      "source_site": "periodicos.ufsm.br",
+      "title": "Feiras livres: (re)apropriação do território na/da cidade, neste período técnico-científico-informacional",
+      "url": "https://doi.org/10.5902/22364994/10771",
+      "year": 2013
+    },
+    {
+      "authors": "Grimm, Isabel Jurema; Sampaio, Carlos Cioce; Procopiuck, Mario",
+      "database": "doaj",
+      "source": "Novos Cadernos NAEA",
+      "source_site": "periodicos.ufpa.br",
+      "title": "Encadeamento ecossocioeconômico e gestão urbana: um estudo das feiras livres na cidade de Curitiba (PR)",
+      "url": "https://doi.org/10.5801/ncn.v21i1.4884",
+      "year": 2018
+    },
+    {
+      "authors": "Bhowmik, Sharit K.",
+      "database": "jstor",
+      "source": "Economic and Political Weekly",
+      "source_site": "jstor.org",
+      "title": "Street vendors in Asia: A review",
+      "url": "https://www.wiego.org/sites/default/files/migrated/publications/files/Bhowmik-Street-Vendors-Asia.pdf",
+      "year": 2005
+    },
+    {
+      "authors": "Peimani, Nastaran; Kamalipour, Hesam",
+      "database": "taylor francis",
+      "source": "Journal of Urbanism",
+      "source_site": "tandfonline.com",
+      "title": "Mapping the spatiality of informal street vending",
+      "url": "https://doi.org/10.1080/17549175.2022.2150267",
+      "year": 2025
+    },
+    {
+      "authors": "Devlin, Ryan Thomas",
+      "database": "sage journals",
+      "source": "Planning Theory",
+      "source_site": "journals.sagepub.com",
+      "title": "An area that governs itself: Informality, uncertainty and the management of street vending in New York City",
+      "url": "https://doi.org/10.1177/1473095210386070",
+      "year": 2011
+    },
+    {
+      "authors": "Tan, Yueyi; Song, J.; Yu, L.; Bai, Y.; Zhang, J.; Chan, M. H.; van Ameijde, J.",
+      "database": "doaj",
+      "source": "Land",
+      "source_site": "mdpi.com",
+      "title": "The mechanism of street markets fostering supportive communities in old urban districts: A case study of Sham Shui Po, Hong Kong",
+      "url": "https://doi.org/10.3390/land13030289",
+      "year": 2024
+    },
+    {
+      "authors": "Patil, Ankita; Pojani, Dorina; Mateo-Babiano, Iderlina; Amani, Thirafi",
+      "database": "doaj",
+      "source": "Urban Planning",
+      "source_site": "cogitatiopress.com",
+      "title": "Interactions between pedestrians and street vendors: Experiences from the Global North and South",
+      "url": "https://doi.org/10.17645/up.8910",
+      "year": 2025
+    },
+    {
+      "authors": "Montelongo Arana, Marina",
+      "database": "crossref",
+      "source": "WIT Transactions on Ecology and the Environment",
+      "source_site": "repos.hcu-hamburg.de",
+      "title": "Public space and environmental behaviour: Weekly markets in Hamburg, Germany",
+      "url": "https://doi.org/10.2495/SC220151",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On Thursday evening, Palm Street is an ordinary residential street. Cars stand along both kerbs, children cross between driveways, and a bus stops near the corner bakery. Before dawn on Friday, barriers close both ends of the same 240 metres. Sixty stalls rise in two facing rows, awnings open over fruit, fish, flowers, cheese, bread and household goods, and the carriageway becomes a market hall without walls. By Friday afternoon the stalls are gone and traffic rolls again. On Saturday morning, only a darker patch of asphalt, a few leaves in a drain and the memory of crowds say that anything happened. This weekly transformation is the catalogue scene examined here. A street market turns a residential street into a place of trade every Friday, then gives the street back on Saturday.\n\nThat simple rhythm hides a hard geographical problem. The market is temporary, but its occupation is not brief. Setup begins at half past four in the morning, trading runs for seven hours, and dismantling, sweeping and reopening stretch into the late afternoon. Residents lose driveway access for most of a day. Shoppers gain fresh food, low prices, work and sociability within walking distance. Emergency vehicles lose a through route, while elderly pedestrians gain a flat, car-free surface for shopping. The question is not whether the market is good or bad in the abstract. The question is how its benefits and burdens compare when both are counted over the same hours and the same metres of street.\n\nBrazilian scholarship treats the open street market as a popular territoriality, produced by vendors, shoppers and rules that are partly written and partly tacit [1]. Ethnographic work in a Brazilian metropolis shows how stallholders organise work through family ties, neighbourhood relations, cooperation and rivalry at the same time [2]. International reviews likewise warn that street vending is at once a livelihood system, a food system and a contested claim on public space [3]. Those three readings meet on Palm Street every Friday. A permit can authorise the market, yet authorisation alone cannot prove that the occupation is fair, safe or fully reversed. Evidence must follow the street through the whole cycle, from the first barrier to the last drain inspection.\n\nThis article therefore audits the market as a time-bound territory. Its objective is to compare three layouts for the same street under identical accounting rules. The first layout keeps two stall rows and closes the full carriageway. The second keeps one stall row and preserves a continuous clear lane. The third keeps two rows but cuts three cross gaps through the market and shortens the closure. Each layout is scored for visits, stalls, workers, occupation area-hours, driveway-hours blocked, aisle width, waste and verified return. No layout is allowed to win by hiding a cost outside the ledger. A gain in visits must appear beside the hours taken from residents, and a gain in access must appear beside the stalls removed.\n\nThe contribution is a novel return audit for temporary market territoriality. Existing debate often counts stalls, shoppers or complaints at the busiest hour. This article instead follows occupation from setup to Saturday verification, because the street is promised back, not merely vacated. That distinction matters. Traffic can return on Friday while waste, oil, blocked drains and displaced signs remain until Saturday or beyond. A market that leaves on time but returns a dirty street has kept only part of its bargain. Conversely, a market that trades for seven hours and hands back a clean, accessible street has earned its occupation in a stronger sense. The new framework developed here makes that bargain measurable without pretending that every value can be priced.\n\nPalm Street is a declared invented composite, not a real address. Its dimensions, stall counts, visits, waste weights and checklist scores are stated inputs for teaching arithmetic. They are chosen to be plausible for a medium neighbourhood market, not copied from a municipal register. Readers who know a real market can replace each input with a counted value and rerun the same ledger. The method travels even when the numbers change. What cannot travel is a verdict based on atmosphere alone, because colour, noise and abundance are real qualities that still leave access and return unmeasured. Geography needs both the lived scene and the account book, held together without reducing one to the other.\n\nThree findings organise the argument that follows. First, the full closure maximises absolute benefit, with 3,600 visits, 60 stalls and 132 workers, but it also maximises blockage. Second, the clear-lane layout is more efficient per occupied area-hour, yet its efficiency is bought by deleting livelihoods. Third, cross gaps plus a Saturday return checklist recover much of the access and cleanliness at a smaller cost in stalls. Stall creep, rain and late teardown then test whether those rankings survive ordinary disorder. The conclusion recommends a permit written in measurable promises: a named layout, a painted creep line, protected crossings, a waste bond and a signed Saturday return. A weekly market should be welcomed as a territory that knows how to leave."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The open street market has a long history as an instrument of urban order as well as a place of trade. In Rio de Janeiro, municipal markets were created in 1904 under a European-inspired model of beauty, discipline and hygiene [4]. That origin matters because the market was never simply tolerated disorder. Authorities used rows, schedules and inspections to make popular commerce legible, while vendors used the same rows to claim a recognised place in the city. The Friday market on Palm Street inherits both sides of that history. Its straight stall lines reassure officials, and its regular pitch gives each trader a small territory that customers can find again. Order and appropriation are not opposites here; they are the two faces of one weekly institution.\n\nTerritoriality explains why a temporary market can feel permanent to its participants. Research on Brazilian street markets describes them as popular territorialities inside the contemporary metropolis, sustained by repeated presence and shared codes [1]. A stallholder who returns to the same pitch for years holds knowledge that no map records. She knows which corner floods first, which resident needs a gap for a wheelchair, and which neighbour will complain about generator noise. Shoppers also hold territory in a softer sense, through habitual routes, trusted stalls and meeting points. When the barriers come down on Friday evening, those relations do not vanish. They wait in memory until the next week, which is why a one-day market can anchor a neighbourhood calendar.\n\nWork organisation inside the market is equally relational. Sato found that metropolitan market work mixes family, friendship and neighbourhood ties with tacit rules, cooperation and competition [2]. That finding warns against treating stalls as identical retail units. One pitch may support a couple and two adult children, while another employs hired helpers from a poorer district. Removing 26 stalls in a clear-lane layout therefore removes more than 26 selling points. It removes apprenticeships, credit relations, childcare arrangements and routes into work for people with few formal credentials. Any audit that counts only traffic delay will understate that loss. Equally, any defence that counts only jobs will understate the resident who cannot leave home by car for twelve hours.\n\nOther Brazilian studies widen the lens from the stall to the city territory. Santos reads the street market as a collective reappropriation of urban territory within a competitive and fragmented city [5]. Grimm and colleagues, studying Curitiba, describe markets as socioproductive arrangements that link small producers, municipal management and social inclusion [6]. Together, those accounts suggest that the market is infrastructure, not decoration. It moves food from regional farms to urban tables, keeps money circulating among small firms, and gives public space a programmed social use. Infrastructure, however, is normally judged by reliability and maintenance as well as by benefit. A bridge that served thousands but blocked ambulances every Friday would face hard questions. The market deserves the same seriousness, precisely because it is valuable.\n\nInternational street-vending research adds a warning about exclusion. Roever and Skinner show that vendors contribute to food security, employment and city revenue, yet they often face eviction, harassment and insecure workplaces [3]. Bhowmik, reviewing Asia, found that vendors commonly lack legal status and remain exposed to official pressure despite their numbers [7]. Those findings caution against solving Palm Street conflicts by simply shrinking the market until complaints stop. A smaller market may look tidier while pushing traders into less safe, less visible places. The relevant comparison is not market against empty street. It is one governed layout against another, with livelihood losses counted openly whenever access gains require them.\n\nSpatial mapping research helps to see how vending actually uses public space. Peimani and Kamalipour map informal street vending in Tehran in relation to pedestrian flows, functional mix and the public-private interface [8]. Their work shows that vendors cluster where movement and visibility reward them, rather than spreading evenly across available pavement. Palm Street follows the same logic inside a formal permit. Corner pitches near the bus stop attract queues, while the far end near the school gate empties earlier. A layout drawn as uniform rows therefore misleads unless queues, browsing aprons and pinch points are measured. Stall creep is not a moral failure by traders; it is the predictable expansion of display into the space where customers stand. Painted lines and measured aisles answer it better than exhortation.\n\nGovernance research adds that rules on paper and rules in practice often diverge. Devlin shows how ambiguous vending law in New York produced decentralised, informal management by property owners, districts and vendors themselves [9]. A Friday market permit can suffer the same drift in miniature. If the permit says only that the street must be left clean, each actor will define clean differently at four in the afternoon. If it names a checklist, a responsible crew and a Saturday inspection time, disagreement becomes testable. Precision protects vendors as much as residents, because a signed return record answers later complaints with evidence. Good rules reduce the space in which suspicion grows.\n\nEvidence from other market settings supports measuring social as well as commercial performance. Tan and colleagues find that Hong Kong street markets support community life in old, dense districts through commerce, employment and everyday encounter [10]. Patil and colleagues compare Brisbane and Nagpur and show that vendors shape pedestrian behaviour through sensory cues, sometimes enriching and sometimes congesting the walk [11]. Montelongo Arana studies weekly markets in Hamburg as public spaces whose accessibility and layout influence environmental behaviour [12]. None of those settings is Palm Street, and none supplies its numbers. Together they justify a ledger with several columns: livelihood, food access, sociability, pedestrian comfort, vehicle access and environmental return. A single column would flatter whichever interest chose it.\n\nThe theoretical claim of this article follows from that literature. Temporary territoriality should be audited across its full occupation cycle, not only at peak trading. Setup, trading, teardown and return are four different territories occupying the same asphalt in sequence. During setup, the street belongs to trucks, frames and shouted instructions. During trading, it belongs to shoppers and stallholders in a dense social choreography. During teardown, it belongs to waste, water and tired workers. On Saturday, it must belong again to residents, buses, children and drains that carry rain away. Each phase creates distinct benefits and harms, and each can be measured with simple counts. The return phase is the one most often assumed rather than verified, which is why this audit gives it a checklist and a score."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger built on a declared invented composite street. Palm Street measures 240 metres between cross streets and 12 metres between kerbs, giving a carriageway area of 2,880 square metres. Footways of 2.5 metres run along both sides and remain outside the market footprint in every layout. Eighty-four households face the street, and 26 driveways open onto the carriageway. A bus route normally uses the street, with one stop near the bakery corner. These inputs are fixed across layouts so that differences come from design and management, not from moving the street. Every value is printed in the text, tables or equations, allowing a reader to rebuild the arithmetic with a pencil.\n\nThree layouts are compared under the same accounting rules. Layout A, the baseline, places 30 stalls along each side, for 60 stalls in two facing rows. Each stall has 3 metres of frontage and 2.5 metres of depth, so total frontage reaches 180 metres. Browsing aprons take 1.25 metres on each side, leaving a central pedestrian aisle of 4.5 metres. Barriers close the street from 04:30 to 16:30 on Friday, a closure of 12 hours. Trading runs from 06:30 to 13:30, setup takes two hours, teardown takes two hours, and sweeping takes the final hour. Layout A therefore offers the fullest market and the longest complete blockage.\n\nLayout B keeps a single stall row and a continuous clear lane. Thirty stalls line the northern side, and four more stand at the wider eastern end, giving 34 stalls and 102 metres of frontage. The cross-section allocates 2.5 metres to stalls, 1.5 metres to browsing, 4.4 metres to the walking aisle and 3.6 metres to a clear vehicle lane. Setup begins at 05:00 and the street fully reopens at 15:00, so partial occupation lasts 10 hours. The occupied carriageway width falls to 8.4 metres, because the clear lane remains available throughout. Layout B tests whether access can be protected continuously, and at what cost in stalls, workers and visits. It is the strongest access design and the weakest livelihood design.\n\nLayout C keeps two rows but cuts three cross gaps through the market. Gaps of 6 metres at 60, 120 and 180 metres remove eight stalls, leaving 52 stalls and 156 metres of frontage. The aisle remains 4.5 metres wide, and the gaps allow residents, wheelchairs, prams and emergency crews to cross or enter at known points. Better teardown discipline shortens closure to 11 hours, from 04:30 to 15:30, with sweeping folded into the final ninety minutes. Layout C tests a compromise: most trading capacity survives, while the longest detour inside the market falls sharply. Its clear route is intermittent rather than continuous, which the ledger records honestly instead of disguising.\n\nSelection of indicators follows the literature and the permit problem. Benefit indicators are shopper visits, stalls, workers, fresh-food share and an assumed basket saving against supermarket prices. Burden indicators are occupation area-hours, driveway-hours blocked, clear-lane continuity, peak aisle density and residual waste. Return indicators come from a twenty-item Saturday checklist covering surface, drains, driveways, footways, signs, barriers, bus stop, oil stains and litter. Inclusion criteria require every indicator to be countable by a small municipal team without specialist software. Exclusion criteria remove indicators that need income disclosure from traders or continuous surveillance of shoppers. The protocol therefore protects privacy while still exposing the main trade-offs, following the pedestrian and vendor interaction evidence reviewed earlier [11].\n\nData sources for the composite are stated assumptions, not field measurements. Baseline visits are set at 3,600, with 900 arrivals in the busiest hour and an average dwell time of 38 minutes. Layout B visits fall to 2,500 because fewer stalls weaken the market draw, while Layout C visits reach 3,250. Workers average 2.2 per stall in the baseline, giving 132 workers, and scale with stall numbers in the other layouts. Waste generation is set near 117 kilograms per thousand visits in every layout, so cleanliness differences come from collection effort rather than from assumed shopper virtue. These assumptions are deliberately plain. A real audit would replace them with counts at barriers, stall registers, weighbridge tickets and timed driveway observations.\n\nAnalysis proceeds in four steps, each with a named criterion. First, occupation is converted into area-hours, because a wide closure for a short time and a narrow closure for a long time can impose similar burdens. Second, benefits are divided by occupation, giving visits per thousand square-metre-hours and visits per stall-hour. Third, access is measured in driveway-hours blocked and in the longest internal detour, because averages hide the household trapped at the far end. Fourth, return quality is scored on Saturday, after traffic has already resumed, to separate vacating from restoring. Sensitivity checks then vary stall creep, rain narrowing, late teardown and a missed Saturday remedy crew. A layout must survive those ordinary failures, not only the tidy timetable.\n\nComparison rules are stated before results are read. No layout wins on a single indicator, and no monetary total is allowed to swallow non-monetary harms. A design is preferred only if it keeps at least 85 percent of baseline visits, preserves a credible emergency route, and reaches at least 18 of 20 return items after remedy. Those thresholds are policy choices, not natural constants, and a council could set them differently. Making them explicit is the point of the method. Hidden thresholds let each side claim victory from the same table. Printed thresholds force the argument into the open, where residents, vendors and officials can contest the values rather than the arithmetic."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline market is generous in absolute terms. Layout A draws 3,600 visits in seven trading hours, supports 60 stalls and employs 132 workers counting stallholders and helpers. Fifty-eight percent of visits include fresh food, so about 2,088 visits leave with fruit, vegetables, fish, meat or bread bought near home. The assumed basket saving of 8 percent against supermarket prices matters most to pensioners and large families who shop on foot. Sociability is harder to count, yet the dwell time of 38 minutes signals more than hurried purchasing. People meet neighbours, compare prices, taste samples and let children choose fruit. Those encounters are part of the market product, even though no till records them.\n\nThe same baseline is expensive in occupation. Twelve hours of full closure over 2,880 square metres produce 34,560 square-metre-hours of occupied carriageway. Dividing 3,600 visits by that occupation gives 104.2 visits per thousand square-metre-hours. Stall productivity looks healthier, at 8.57 visits per stall-hour across 420 stall-hours. Driveway blockage is the sharpest burden: 26 driveways blocked for 12 hours equal 312 driveway-hours. A resident who leaves for work before dawn can plan around the closure, but a midday medical trip becomes a negotiation with barriers and crowds. The bus detour adds four minutes to each affected trip in the composite timetable. None of these costs cancels the market benefit, yet together they explain why applause from shoppers and anger from residents can both be sincere.\n\nEmergency access exposes the baseline weakness most clearly. Layout A leaves no clear lane, so a fire appliance or ambulance must enter from an end and thread a crowded aisle. The composite assumes a four-minute penalty against normal access, before any allowance for panic or a blocked gap. That penalty is not a prediction about a real service; it is a design warning. A market that fills the whole carriageway has converted a public route into a room with only two doors. Cross streets remain open, and hydrants on footways stay reachable, so the risk is delay rather than absolute exclusion. Still, delay is exactly what emergency planning tries to buy down. A permit that never mentions vehicle access has left the hardest case to improvisation.\n\nLayout B reverses the ranking when efficiency replaces absolute benefit. Its occupied area falls to 2,016 square metres over 10 hours, giving 20,160 square-metre-hours. With 2,500 visits, efficiency rises to 124.0 visits per thousand square-metre-hours, about 19 percent above the baseline. Driveway blockage falls to 130 driveway-hours, because only 13 driveways on the stall side are blocked and for fewer hours. The 3.6-metre clear lane stays continuous, so the emergency penalty disappears in the composite. Residents on the clear side keep car access all day, and the bus can pass slowly rather than detour. By access and efficiency criteria, Layout B is the cleanest design on the table.\n\nThe cost of that cleanliness is livelihood. Layout B removes 26 stalls, a cut of 43 percent, and workers fall from 132 to about 75. Visits drop by 1,100, and fresh-food visits drop by roughly 638. Frontage shrinks from 180 to 102 metres, so queues lengthen at popular stalls even though total crowds are smaller. Some displaced traders would move to other markets, some to pavements without permits, and some out of trade altogether. Research on vendor exclusion warns that such displacement rarely ends the activity; it often makes it more precarious [3][7]. A council choosing Layout B should therefore name where the 26 stalls go. Efficiency without a relocation plan is a tidy street bought with hidden unemployment.\n\nLayout C keeps most of the market while repairing its worst access faults. Fifty-two stalls support about 114 workers and draw 3,250 visits, which is 90 percent of baseline visits. Occupation falls to 31,680 square-metre-hours because closure shortens to 11 hours, giving 102.6 visits per thousand square-metre-hours. That efficiency is slightly below the baseline, since eight stalls and 350 visits are surrendered for gaps and time. Driveway-hours blocked remain high at 286, because both rows still face driveways. The lived burden nevertheless changes, because three cross gaps let residents reach a car, a taxi or an ambulance without walking the full market length. The longest internal detour falls from about 240 metres to about 60 metres. Averages miss that improvement; the gap map captures it.\n\nEmergency performance in Layout C sits between the other designs. Gaps at 60-metre intervals give crews entry points along the street, and the composite penalty falls to ninety seconds. A continuous lane would be better, and the ledger does not pretend otherwise. The question is whether ninety seconds of modelled delay is an acceptable price for keeping 18 more stalls than Layout B. Different councils will answer differently, especially where the street is the only route to a clinic or school. Geography contributes the map of consequences, not a universal threshold. Where Palm Street is one of several parallel routes, gaps may suffice. Where it is a sole access spine, the clear lane should win despite its livelihood cost.\n\nAisle comfort shows why small encroachments matter. In the busiest hour, 900 arrivals with 38-minute dwell imply about 570 shoppers present at once. Spread over an aisle area of 1,080 square metres, density reaches 0.53 persons per square metre, busy but workable. Stall creep of 0.4 metres from each side narrows the aisle from 4.5 to 3.7 metres. Aisle area falls to 888 square metres and density rises to 0.64 persons per square metre. Rain adds a drip line under awnings and narrows effective width to about 3.1 metres, pushing density near 0.77. Wheelchair users and parents with prams feel that change first, long before the average shopper calls the market impassable. A painted creep line, checked at peak hour, protects the aisle more reliably than a general plea for consideration. Pedestrian research likewise shows that vendors and walkers continually renegotiate space through movement and sensory cues [11].\n\nWaste results separate generation from return. Layout A generates 420 kilograms, Layout B about 292 kilograms and Layout C about 380 kilograms, each near 117 kilograms per thousand visits. Generation scales with trade, so a bigger market is not dirtier per shopper. Residual waste depends on crew size and inspection. With six sweepers for one hour, the baseline leaves 45 kilograms in drains, gutters and stall corners on Saturday morning. Layout C, with eight sweepers and gap access for carts, leaves 18 kilograms. Layout B leaves 22 kilograms, helped by the clear lane for a collection vehicle. The Saturday checklist converts those residues into a score: baseline 14 of 20 at reopening, rising to 19 after a two-person remedy crew works ninety minutes. Without that crew, Monday rain can wash much of the residue into drains. Return is therefore a labour decision, not a natural consequence of departure.\n\nSensitivity checks test whether the ranking survives ordinary disorder. Late teardown by ninety minutes extends baseline occupation to 38,880 square-metre-hours and cuts efficiency to 92.6 visits per thousand. No extra visits compensate, because trading has already ended. A missed Saturday remedy leaves the baseline return score at 14 of 20, below the stated threshold of 18. Stall creep plus rain pushes aisle density toward discomfort and blocks the very gaps that justify Layout C if crates migrate into them. Each failure has a cheap countermeasure: a teardown deadline with a bond, a named remedy crew, painted lines and gap wardens at peak hour. The audit value lies in attaching those countermeasures to numbers before conflict hardens into folklore. Weekly market research in Hamburg similarly links layout and accessibility to behaviour in public space [12].\n\nEquity runs through every column of the ledger. Shoppers gain most when stalls are many and prices compete. Residents pay most when closure is long and driveways are trapped. Workers gain when pitches are secure and lose first when layouts shrink. Elderly pedestrians gain from a car-free aisle and lose when queues spill across footways. Children gain a festive street and lose a safe crossing if gaps fill with crates. A fair permit cannot maximise all gains at once, but it can stop one group from quietly subsidising another. Driveway-hours, stall counts and return scores make the subsidy visible. Visibility does not settle the argument, yet it changes the argument from suspicion to negotiation. That change is a practical contribution to urban governance.\n\nFood access deserves a separate word, because markets are sometimes defended as heritage when their strongest claim is dinner. In the composite, fresh-food visits exceed two thousand in the baseline and remain near nineteen hundred in Layout C. Those visits shorten food journeys for households without cars and keep regional produce in neighbourhood circulation. Curitiba evidence links such markets to small-business survival and social inclusion [6]. Hong Kong evidence links street markets to supportive community life in dense old districts [10]. Palm Street cannot borrow those outcomes as facts, but it can measure its own fresh-food share, basket price and walking catchment each season. A market that drifts toward only snacks and imported trinkets would weaken its claim on a residential street. A market that feeds the district earns a stronger claim, provided it still returns the street.\n\nThe results therefore favour Layout C for a street like Palm Street, with conditions. It keeps 90 percent of visits, 52 stalls and about 114 workers, while cutting the longest detour and improving Saturday return. It fails the continuous clear-lane ideal, so gap discipline must be strict and emergency services must accept the entry plan. Layout B remains preferable where the street is a sole emergency route or where displaced stalls can move to a nearby square. Layout A remains defensible only where residents consent to full closure and a remedy crew guarantees return. The audit does not abolish judgement; it disciplines judgement with comparable accounts. That discipline is the difference between a beloved market and a merely habitual one."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The weekly street market on Palm Street occupies a residential street on Friday and returns it on Saturday, and this audit has counted both halves of that promise. The objective was to compare occupation hours, clear lane continuity, stall livelihoods, shopper visits, driveway blockage, aisle width, waste and verified Saturday return across three layouts. The method used a declared invented composite ledger, so every figure can be recalculated and replaced with counted values from a real market. The results show that the two-row full closure serves 3,600 visits and 60 stalls, yet blocks 312 driveway-hours and leaves no clear lane. The one-row clear-lane layout yields more visits per occupied area-hour and returns access sooner, but removes 26 stalls and about 57 workers. The cross-gap layout keeps 3,250 visits and 52 stalls, shortens closure to 11 hours, and improves the Saturday return score. Therefore the conclusion is that temporary territoriality should be judged by benefit per occupation hour and by verified return, not by peak crowds alone.\n\nThis contribution is a novel return audit and a new framework for markets that borrow a street. It extends territoriality research by treating setup, trading, teardown and Saturday verification as four measurable phases [1][2]. It also answers vendor-exclusion research by counting removed stalls as a cost whenever access improves [3]. A permit built on this framework would name the layout, paint the creep line, protect cross gaps, set a teardown deadline, fund sweeping and remedy crews, and sign a twenty-item Saturday checklist. Residents would know which driveways are blocked and for how long. Vendors would know which lines protect their pitch and which gaps must stay empty. Officials would hold evidence instead of competing memories when complaints arrive. The market would remain a festival of food and encounter, but its festival would carry a receipt.\n\nA street market earns its Friday by the quality of its Saturday. When barriers lift, traffic returns, drains run clear, driveways open and only good memory remains, occupation has been repaid. When waste, oil and blocked crossings linger, part of the market cost has been dumped on neighbours. Counting occupation hours, clear lane access and return quality lets a city welcome the market without romanticising it. The street can be a market hall for seven hours and a residential street again the next morning. Geography shows how that double life works, where it strains, and how a fairer layout can keep both lives intact.\n\nFuture audits can strengthen this framework without losing its simplicity. A real market team could count arrivals at both barriers every hour, weigh waste bags before collection, photograph each drain on Saturday, and record driveway complaints against the closure clock. Stallholders could report workers per pitch without disclosing income, while shoppers could answer three questions about fresh food, walking distance and basket saving. Repeating those counts across dry, rainy and festival Fridays would show whether the ledger rankings remain stable. Seasonal repetition would also reveal whether stall creep grows as traders learn where inspectors rarely walk. Such evidence would turn a teaching composite into a municipal routine. The routine matters more than any single score, because a weekly territory needs weekly proof. Residents, vendors and officials would then negotiate from shared numbers rather than from the loudest memory of the busiest hour. That shared evidence is how a borrowed street becomes a trusted institution, Friday after Friday, with the Saturday return signed and seen."
+    }
+  ],
+  "slug": "weekly-street-market-friday-occupation-saturday-return-street-hour-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared invented composite layout ledger for a 240-metre residential street market. Layout A is two stall rows with full closure, Layout B is one row with a continuous clear lane, and Layout C is two rows with three cross gaps. Values are teaching calculations, not measurements of a real market.",
+      "rows": [
+        [
+          "Layout",
+          "Stalls",
+          "Visits",
+          "Occupation area-hours",
+          "Visits per 1000 area-hours",
+          "Driveway-hours blocked"
+        ],
+        [
+          "A two rows full closure",
+          "60",
+          "3600",
+          "34560",
+          "104.2",
+          "312"
+        ],
+        [
+          "B one row clear lane",
+          "34",
+          "2500",
+          "20160",
+          "124.0",
+          "130"
+        ],
+        [
+          "C two rows cross gaps",
+          "52",
+          "3250",
+          "31680",
+          "102.6",
+          "286"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity and Saturday return ledger. Stall creep and rain narrow the pedestrian aisle, late teardown adds occupation without visits, and the remedy crew raises the twenty-item return score.",
+      "rows": [
+        [
+          "Scenario",
+          "Aisle width (m)",
+          "Peak density (persons per m2)",
+          "Return score of 20",
+          "Residual waste (kg)",
+          "Main remedy"
+        ],
+        [
+          "Baseline Friday reopening",
+          "4.5",
+          "0.53",
+          "14",
+          "45",
+          "Saturday remedy crew"
+        ],
+        [
+          "Stall creep both sides",
+          "3.7",
+          "0.64",
+          "14",
+          "45",
+          "Painted creep line"
+        ],
+        [
+          "Creep plus rain drip line",
+          "3.1",
+          "0.77",
+          "13",
+          "52",
+          "Gap wardens"
+        ],
+        [
+          "Cross gaps with remedy crew",
+          "4.5",
+          "0.49",
+          "19",
+          "18",
+          "Signed checklist"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Street Returns on Saturday: Weekly Street Market Occupation Hours, Clear Lane and Return Audit"
+}
