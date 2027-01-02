@@ -1,0 +1,261 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Geography (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-WAppj4qWFKnz
+% Published: 30 December 2026, 09:24 UTC (GMT) (2026-12-30T09:24:58Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GEOGRAPHY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Geography \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Average Hides the Fence Line: Ring Population, Mean Distance and Nearest Households in Landfill Siting},pdfauthor={Dragonfly Journal of Geography},
+  pdfsubject={Dragonfly Journal of Geography},pdfkeywords={landfill siting, ring population, mean distance, nearest household, environmental justice, distance-based method}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GEOGRAPHY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Average Hides the Fence Line: Ring Population, Mean Distance and Nearest Households in Landfill Siting\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 30 December 2026, 09:24 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS206 · Geography\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical study is to audit how distance metrics change the fairness ranking of landfill sites. The method counts invented residents in four rings around three composite candidate sites. It compares cumulative ring populations, population-weighted mean distance, nearest household distance and low-income share. The result shows a near-tie in mean distance, 3.60 kilometres against 3.66 kilometres, between two sites. One site has no resident inside one kilometre, while the other has 150 residents there. An inverse-square burden index separates them by more than two to one. The conclusion is that mean distance alone cannot represent nearest-household burden. Ring counts and income composition must be reported beside every average. Sensitivity checks on ring edges and weighting rules preserve the ranking pattern. The framework is offered for teaching, consultation design and first-pass siting assessment. All sites, populations and income counts are declared composite teaching constructions. No real place was measured, and every calculation can be repeated from the tables.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} landfill siting, ring population, mean distance, nearest household, environmental justice, distance-based method}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-WAppj4qWFKnz} (\url{https://andradepsa.github.io/dragonfly-geography/articles/landfill-ring-population-mean-distance-nearest-household-tradeoff-audit-geography/})\\[3pt]
+\textbf{Published:} 30 December 2026, 09:24 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Average Hides the Fence Line: Ring Population, Mean Distance and Nearest Households in Landfill Siting. Dragonfly Journal of Geography. Published 30 December 2026, 09:24 UTC (GMT). \texttt{Dragonfly-WAppj4qWFKnz}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A landfill proposal is often defended with one reassuring distance. The site, the public is told, lies several kilometres from most residents. That statement can be arithmetically correct and geographically misleading at the same time. A mean distance averages a small settlement beside the fence with a large town far away. The average then describes nobody in particular. It certainly does not describe the household that hears the trucks first. Distance-based methods were developed partly because crude host-area counts hid proximity in exactly this way \cite{ref1}. Counting who lives at each distance is therefore a geographic question before it is a political one.
+
+The problem studied here is the trade-off between mean distance and nearest-household burden. Two candidate sites can show almost the same population-weighted mean distance. Yet one site may have no resident inside the first kilometre. The other may place a small, poor settlement a few hundred metres from the boundary. A single average treats those two landscapes as nearly equal. A ring-by-ring population count treats them as different places. Mapping environmental injustice requires that kind of disaggregation, because exposure is unevenly shared \cite{ref2}. The nearest ring is small in area, but it carries the most intense daily contact.
+
+Residence near landfill sites has been studied for decades, with mixed and site-specific findings. Reviews report increased risks near some individual sites, alongside bias and confounding that cannot be excluded \cite{ref3}. Systematic reviews also find limited evidence for some outcomes within two kilometres of landfills \cite{ref4}. Those findings do not prove that every landfill harms every neighbour. They do show why the population inside the first rings cannot be averaged away. If a burden exists, it will usually be strongest where distance is shortest. The audit therefore asks who is counted, at what distance, and with what weight.
+
+The social composition of the nearest ring matters as much as its size. Research on toxic facilities has long asked whether hazards were sited in minority and low-income areas. It has also asked whether poorer residents moved in after siting, attracted by cheaper housing \cite{ref5}. Later national work using distance-based methods found strong evidence of disparate siting \cite{ref6}. A ring count that ignores income can therefore hide the central equity question. One hundred nearby residents with many housing choices are not in the same position as one hundred nearby residents without them. Geography records both the distance and the capacity to escape it.
+
+The contribution of this study is a new framework for auditing landfill distance claims. The framework reports four quantities together, never as substitutes for one another. First, it counts population in concentric rings around each candidate site. Second, it computes the population-weighted mean distance across those rings. Third, it records the nearest household and the population inside one kilometre. Fourth, it states the low-income share of the population inside two kilometres. This contribution is novel in its insistence on a joint reading. A site must look acceptable on every quantity, not only on the average.
+
+Three invented candidate sites are compared under identical rules. North Ridge has nobody inside one kilometre and a distant large population. River Bend has many residents in every ring, including the nearest one. Old Quarry has a large distant population and one small settlement very close by. All three sites receive the same waste stream in this composite scenario. All three are judged with the same rings, midpoints and income definitions. Only the spatial distribution of residents changes between sites. If the ranking changes with the chosen metric, then the metric itself is part of the decision.
+
+The study is theoretical and uses a declared composite scenario. No real landfill, settlement, town or household was measured. Every population figure is invented and stated openly for checking. The value of the exercise lies in the comparison of counting rules. Real siting adds geology, groundwater, wind, roads, land price and law. Those additions matter greatly, and none of them is modelled here. The audit isolates one narrow question that real debates often blur. How much can the choice of distance metric change which site looks fairest?
+
+A useful picture is a set of rings drawn on a map. The first ring is a small disc around the proposed boundary. The outer rings are much larger in area, even when their width looks similar. A town in the outer ring can therefore dominate any average. Its many residents pull the mean distance outward. The small settlement in the first ring barely moves that mean. Yet the settlement experiences the site as a neighbour, not as a statistic. Ring counting keeps both facts visible on the same page \cite{ref1} \cite{ref2}.
+
+This distinction matters when a poor community sits beside a proposed site. Officials may report that the average resident lives more than three kilometres away. The statement may be true for the whole five-kilometre population. It says nothing about the families inside the first kilometre. Those families may also have the least power to contest the decision \cite{ref5} \cite{ref6}. An audit that separates the nearest ring gives them a visible place in the evidence. It also gives decision makers a clearer statement of what they are choosing. They are not choosing an average; they are choosing a distribution of burdens.
+
+A map makes the same point faster than any table. Draw the four rings around North Ridge and the inner disc is empty land. Draw them around Old Quarry and the inner disc contains a small settlement. The two maps look different at a glance, as they should. A spreadsheet of mean distances makes them look almost identical. Geographic evidence should preserve what the map shows, not erase it \cite{ref2}. Ring counting is simply the map translated into auditable numbers. That translation lets residents, officials and students argue from the same visible distribution.
+
+\section{Theoretical Background}
+Distance is the oldest and simplest proxy for exposure to a local hazard. Odour, noise, dust, litter, traffic and anxiety usually weaken as distance grows. Groundwater and surface water pathways follow geology and drainage instead of circles. Wind carries airborne material in preferred directions, not equally in all directions. A circle is therefore a simplification, not a physical law. Proximity analysis remains useful when its limits are stated plainly \cite{ref7}. Reviews of residential proximity show associations with several adverse outcomes, but also wide variation between hazards \cite{ref7}. The ring is a counting device, and it should be read as one.
+
+Environmental justice research learned early that the counting unit can decide the answer. The unit-hazard coincidence method compares the census unit containing a facility with other units. Residents just across a boundary may live closer than residents inside the host unit. That mismatch can dilute or invent disparities, depending on how boundaries fall \cite{ref1}. Distance-based methods instead draw buffers around the facility itself. They then estimate who lives inside each buffer, often by areal apportionment \cite{ref1} \cite{ref6}. The present audit follows that logic in a simplified teaching form. Rings replace census units as the organising geography.
+
+Buffer choice is not a neutral technical detail. A one-kilometre buffer asks who lives with the site as a daily neighbour. A two-kilometre buffer matches the distance used in some health reviews \cite{ref4}. A five-kilometre buffer includes towns that may notice little beyond truck traffic. Each radius answers a different question about burden. Reporting only one radius lets the analyst choose the answer in advance. Reporting several radii shows where the ranking is stable and where it flips. Proximity methods for exposure assessment make exactly this sensitivity a central concern \cite{ref8}.
+
+The population-weighted mean distance answers yet another question. It asks how far the typical counted resident lives from the site. Large distant populations dominate that typical value. Small nearby settlements contribute little, however intense their contact may be. The mean is therefore a measure of overall separation, not of worst-case burden. Used alone, it rewards sites beside large distant towns. It can even reward a site that adds a small settlement at the fence. The added residents are few, so the mean barely changes. Equity analysis needs a worst-ring measure beside the mean \cite{ref2}.
+
+Health evidence gives the nearest rings a special status, without settling every case. A classic review found reported increases in some adverse outcomes near individual landfill sites \cite{ref3}. It also warned that biases and confounding could not be excluded \cite{ref3}. A later systematic review found limited evidence within two kilometres for congenital anomalies and low birth weight \cite{ref4}. Another review found the most consistent signals near special waste landfills, not well-run urban depots \cite{ref9}. The honest reading is caution, not certainty in either direction. Caution argues for counting the nearest population explicitly, not for ignoring it.
+
+Odour and daily nuisance follow a shorter geography than many health outcomes. In one community bordering a landfill, odour reports rose with measured hydrogen sulfide when wind blew from the site \cite{ref10}. Odour was strongly associated with altered daily activities and negative mood in that study \cite{ref10}. Such effects are real burdens even when they leave no clinical diagnosis. They fall almost entirely on the nearest households. A mean distance of three kilometres cannot represent a smell at three hundred metres. Nuisance geography is therefore another reason to report the first ring separately.
+
+Siting models in engineering practice usually combine many spatial criteria. Geology, slope, land use, surface water, roads and settlement distance are weighted and overlaid \cite{ref11}. Recent fuzzy spatial multi-criteria studies likewise score settlement distance among many graded criteria \cite{ref11}. Recent air quality assessments near municipal landfills also treat distance from residences as a relevant factor \cite{ref12}. That breadth is a strength for technical suitability. It is also a risk for equity, because a good total score can offset a bad nearest ring. A site can win on geology and roads while losing on fairness. The audit proposed here is a check that sits beside suitability scoring. It asks whether the winning site concentrates its burden on a few nearby households.
+
+The income composition of nearby rings connects distance to political capacity. Facilities may follow the path of least resistance toward communities with fewer resources \cite{ref6}. Post-siting demographic change can then deepen the original disparity over time \cite{ref5} \cite{ref6}. A snapshot ring count cannot prove which process produced a pattern. It can still show who would bear the burden if the site were built now. That present-tense question is the one a siting decision actually answers. Historical explanation and present burden are different tasks. Both matter, and neither should be used to erase the other.
+
+Inverse-distance weighting offers a middle path between rings and means. Each resident contributes a weight that falls as distance rises. With an inverse-square weight, a resident at half a kilometre counts far more than one at four kilometres. The resulting index is sensitive to the nearest ring, as a burden measure should be. It is also sensitive to the exact midpoint chosen for that ring. That sensitivity must be tested, not hidden. Continuous distance methods share this trade-off between realism and assumption \cite{ref8}. The audit therefore reports the index beside the raw ring counts, never instead of them.
+
+Geography also warns against treating rings as homogeneous. One side of a ring may be upwind, uphill or across a river. Another side may hold the only road used by waste trucks. Two settlements at the same radius can face different burdens. A full assessment would map those differences explicitly. The composite audit deliberately holds them equal across sites. That equality isolates the effect of population distribution alone. In a real case, directional and pathway analysis would come next \cite{ref8} \cite{ref11}. The ring count is the first screen, not the final verdict.
+
+Time changes every quantity in the audit. A new housing estate in the outer ring raises the mean distance. It does nothing for the settlement beside the fence. A growing settlement in the first ring raises the nearest burden quickly. It barely moves the mean, because its numbers stay small beside the town. Decisions based on a single snapshot can therefore age badly. Repeating the ring count at each planning stage is cheap and informative. The same applies after opening, when post-siting change may begin \cite{ref5}. Monitoring the rings turns a one-off claim into a checkable record.
+
+Cumulative distribution thinking is familiar in other branches of geography. Flood studies count people below successive water levels, not only average elevation. Noise studies count residents inside successive sound contours, not only mean exposure. In each case the tail of the distribution carries the harm. Landfill siting deserves the same discipline \cite{ref7} \cite{ref8}. The nearest ring is the tail that matters most. Averages describe the centre of a distribution that may have no centre at all. Bimodal settlement patterns, with a village near and a town far, break the average completely.
+
+Land price links the rings together over time. Announcing a site can depress prices in the nearest ring first. Cheaper housing may then attract poorer households into the burden zone \cite{ref5}. Meanwhile the outer town, barely affected, keeps growing and raising the mean. The two movements together make the average improve while equity worsens. Longitudinal distance-based studies were designed to catch exactly such dynamics \cite{ref6}. A repeated ring audit catches them in a simpler, public form. Each repetition asks whether the first ring is becoming poorer, larger, or both.
+
+\section{Approach}
+The method is a declared composite audit with fixed inputs and three compared sites. Each site is surrounded by four rings: zero to one, one to two, two to three, and three to five kilometres. Ring midpoints of 0.5, 1.5, 2.5 and 4.0 kilometres represent each ring in calculations. Populations are invented residents, not households, and they are held fixed during the audit. The nearest household distance is stated separately for each site. Low-income residents are counted inside two kilometres, and inside one kilometre where relevant. Every number can be checked from the tables with a hand calculator.
+
+The sample of sites was chosen by clear criteria rather than by convenience. One site must have an empty first ring and a large outer population. One site must have substantial population in every ring. One site must combine a large outer population with a small nearest settlement. North Ridge, River Bend and Old Quarry meet those three criteria respectively. The selection spans the range from dispersed to concentrated burden. It also creates a deliberate near-tie in mean distance between two sites. That near-tie is the test case for the whole framework.
+
+The analysis computes five quantities for each site, in a fixed order. The first quantity is cumulative population within one, two, three and five kilometres. The second is the population-weighted mean distance, using ring midpoints. The third is an inverse-square burden index, summing population divided by squared midpoint distance. The fourth is the low-income count and share within two kilometres. The fifth is the nearest household distance, reported without averaging. The compare step then ranks the sites under each quantity separately. A ranking that flips between quantities is treated as a finding, not as an error.
+
+The data source for every figure is the declared composite model. No census, survey, map or field visit stands behind the populations. Literature sources motivate the method, while the arithmetic stays independent of them. Distance-based counting follows the logic defended in the environmental justice literature \cite{ref1} \cite{ref8}. The two-kilometre ring reflects distances used in health reviews \cite{ref4} \cite{ref9}. Settlement distance as a siting criterion follows spatial multi-criteria practice \cite{ref11}. The protocol keeps those debts explicit and separate from the invented numbers.
+
+Sensitivity checks test whether conclusions depend on fragile assumptions. Ring midpoints are replaced first by inner edges, then by outer edges. The burden index is recomputed with inverse distance instead of inverse-square weights. The nearest settlement at Old Quarry is removed, to test its effect on the mean. A matching settlement is added at North Ridge, for the same reason. Each check changes one assumption while holding the others fixed. The review asks whether site rankings survive each change. Rankings that survive are reported as robust, and rankings that flip are reported as metric-dependent.
+
+Two bookkeeping rules deserve explicit statement. First, residents are counted where they sleep, not where they work or study. Daytime populations near a site could differ, especially beside schools or markets. Second, distance is measured from the site boundary in this composite model. Measuring from a site centroid would add the site radius to every distance. That addition would flatter every site equally in metres, but not in ring membership. Real audits must state the measurement origin before counting begins \cite{ref8}. The present rules apply identically to all three sites.
+
+The criteria for judging the result were fixed before the arithmetic was run. The main criterion is whether mean distance and nearest-ring burden rank sites differently. The secondary criterion is whether low-income composition changes the equity reading. A framework that always agreed with the mean would add nothing. A framework that reversed every ranking would look contrived. The expected pattern is partial agreement with one instructive disagreement. That pattern would show exactly where a single average misleads. It would also show where the average remains a fair summary.
+
+The protocol proceeds in five steps, in the same order for every site. Step one draws the four rings from the site boundary. Step two enters the invented resident count for each ring. Step three computes cumulative counts, mean distance and burden index. Step four adds nearest household distance and low-income composition. Step five ranks the sites separately under each quantity and records any flips. The selection of steps is deliberate: counts come before averages. That order prevents the average from framing the evidence before the distribution is seen \cite{ref1}.
+
+A worked example shows the arithmetic for one site. Old Quarry contributes 150 residents at 0.5 kilometres, giving 75 person-kilometres. It contributes 450 at 1.5 kilometres, giving 675 person-kilometres. It contributes 1,400 at 2.5 kilometres, giving 3,500 person-kilometres. It contributes 9,000 at 4.0 kilometres, giving 36,000 person-kilometres. The total is 40,250 person-kilometres divided by 11,000 residents. The result is the 3.66 kilometre mean reported in the tables. Notice how the outer ring supplies almost ninety percent of the numerator. That dominance is the mechanism behind every finding that follows.
+
+The audit also records what each metric cannot see. Cumulative counts cannot see income, and income shares cannot see distance beyond two kilometres. The burden index cannot see wind, drainage or truck routes. Nearest household distance cannot see how many households share that proximity. Naming these blind spots is part of the method, not an apology after it. A metric with stated limits can be combined safely with others. A metric presented as complete will eventually mislead someone \cite{ref8}.
+
+\section{Development and Discussion}
+The result is a near-tie that hides opposite geographies. North Ridge has a population-weighted mean distance of 3.60 kilometres. Old Quarry has a mean distance of 3.66 kilometres. By that single quantity, Old Quarry looks marginally better separated. Yet North Ridge has no resident inside one kilometre. Old Quarry has 150 residents inside one kilometre, with the nearest household 0.35 kilometres away. The evidence shows that the mean cannot distinguish an empty first ring from an occupied one. Two sites with the same average impose very different nearest burdens.
+
+River Bend is worse on every quantity, which is itself informative. Its mean distance is only 2.37 kilometres. It has 900 residents inside one kilometre and 3,000 inside two kilometres. Its nearest household stands 0.30 kilometres from the boundary. No metric rescues River Bend, and no sensitivity check changes that verdict. The finding demonstrates that the framework does not manufacture disagreement everywhere. Where burden is broadly spread and close, all measures agree. Disagreement appears only where distribution shape, not total proximity, is the issue.
+
+Cumulative counts tell the story ring by ring. Within two kilometres, North Ridge counts 200 residents and Old Quarry counts 600. Within three kilometres, both sites count exactly 2,000 residents. Within five kilometres, North Ridge counts 8,000 and Old Quarry counts 11,000. The ranking therefore depends on the radius chosen for the headline. At two kilometres, North Ridge is clearly less burdened. At three kilometres, the sites tie. At five kilometres, Old Quarry looks worse, because its outer town is larger. A single-radius claim can support any of those three headlines.
+
+Shares sharpen the contrast further. Residents within three kilometres are 25.0 percent of the North Ridge five-kilometre population. They are 18.2 percent at Old Quarry and 71.4 percent at River Bend. Read as a share, Old Quarry again looks well separated. Its large outer population dilutes the nearby minority in percentage terms. Read as a count, its 2,000 nearby residents equal the North Ridge figure. Read by ring, its first ring is occupied and the North Ridge first ring is empty. Each reading is correct arithmetic with a different moral. The audit insists on showing all three readings together.
+
+The inverse-square burden index separates the near-tied sites decisively. North Ridge scores about 752 burden units. Old Quarry scores about 1,587 units, more than double. River Bend scores about 4,978 units, far above both. The index rewards the empty first ring at North Ridge. It penalises the 150 nearest residents at Old Quarry, each weighted by one divided by 0.25. That weighting is a value choice, stated openly in the method. It says that proximity intensity matters, not only headcount. Readers who reject the weighting can still use the raw ring counts.
+
+Inverse-distance weighting softens the contrast without removing it. North Ridge scores about 2,353 units and Old Quarry about 3,410 units. River Bend scores 4,500 units under the same rule. The ranking of the three sites is unchanged. Only the size of the gap between the near-tied sites shrinks. This stability matters for the credibility of the framework. The conclusion does not depend on squaring the distance. It depends on giving nearer residents more weight than farther ones. Any weighting with that property separates the two geographies.
+
+Low-income composition changes the equity reading again. Within two kilometres, North Ridge has 40 low-income residents among 200, a share of 20 percent. River Bend has 2,100 among 3,000, a share of 70 percent. Old Quarry has 480 among 600, a share of 80 percent. Inside one kilometre at Old Quarry, 135 of 150 residents are low-income, a share of 90 percent. The smallest nearest settlement is also the poorest one in the audit. That pattern matches the path-of-least-resistance concern in the literature \cite{ref6}. It is exactly the pattern a mean distance cannot display.
+
+The nearest household distance states the worst case without decoration. North Ridge begins at 1.2 kilometres, beyond the first ring entirely. River Bend begins at 0.30 kilometres and Old Quarry at 0.35 kilometres. A decision maker choosing Old Quarry over North Ridge accepts a household at 350 metres. In exchange, the mean distance improves by only 0.06 kilometres. Framed that way, the trade-off looks poor. Framed as an average alone, it looked like a small improvement. The framework's contribution is to force the first framing into the record. Averages should not be allowed to outvote the nearest doorstep silently.
+
+Sensitivity to ring representation does not rescue the mean. Using outer ring edges, mean distances become 4.48 kilometres at North Ridge and 4.57 at Old Quarry. Using inner edges, they become 2.73 and 2.75 kilometres. The near-tie survives every representation. River Bend stays far closer under all three rules, between 1.73 and 3.01 kilometres. The evidence demonstrates that the near-tie is a property of the distributions. It is not an artefact of the midpoint convention. Meanwhile the first-ring counts never change at all, because they are counts, not estimates.
+
+Removing the nearest settlement exposes the mean's blindness most clearly. If the 150 Old Quarry residents inside one kilometre are removed, the mean rises only to 3.70 kilometres. The site would then have no resident inside one kilometre, like North Ridge. Its nearest burden would vanish, yet its headline average would barely move. Adding the same settlement to North Ridge lowers its mean only to 3.54 kilometres. A whole settlement at the fence changes the average by about six hundredths of a kilometre. That insensitivity is the quantitative heart of the argument. The mean is the wrong instrument for nearest-burden questions.
+
+Population growth in the outer ring creates a perverse improvement. If the Old Quarry outer ring grew by 3,000 residents, its mean distance would rise. The site would look better separated on paper every year. The 150 nearest residents would experience no improvement whatsoever. Their odour, noise and traffic burden would stay exactly the same \cite{ref10}. A reporting system based on the mean would reward distant growth. A ring system would show the first ring unchanged and say so. That difference is not cosmetic; it decides what officials can claim. Honest reporting must make perverse improvements impossible to present as relief.
+
+The health literature supports attention to the first two kilometres, with proper caution. Limited evidence of some outcomes within two kilometres has been reported in systematic review \cite{ref4}. Other reviews urge caution about confounding and exposure assessment \cite{ref3} \cite{ref9}. The audit takes no position on whether these invented sites would harm health. It shows only where people would be if a burden existed. That is the correct division of labour for a geographic screen. Epidemiology estimates risk; geography counts who stands inside the risk zone. Confusing the two tasks weakens both of them \cite{ref7} \cite{ref8}.
+
+Suitability scoring needs the same guardrail. Multi-criteria models rightly weigh geology, water, slope, roads and settlement distance \cite{ref11}. A weighted total can still let strong geology compensate for a poor nearest ring. The compensation is invisible unless the ring counts are printed beside the score. The audit therefore proposes a simple reporting rule for siting studies. Every suitability score must be accompanied by first-ring and second-ring populations. It must also state nearest household distance and low-income share within two kilometres. A site that wins on score but fails on rings must say so openly.
+
+For teaching, the audit turns an abstract equity claim into countable geography. Students can draw the four rings and place the three populations. They can compute each mean and watch the near-tie appear. They can then remove the small settlement and watch the mean barely move. That single exercise teaches more than a definition of environmental justice. It shows how a correct average can support an unfair conclusion. It also shows the remedy: count by ring, weight by proximity, and name the nearest household. The same exercise works for incinerators, quarries, depots and highways.
+
+Limits of the composite model must be stated plainly. Rings ignore wind direction, drainage, geology and truck routes. Real burdens follow those pathways, not circles \cite{ref8} \cite{ref11} \cite{ref12}. Residents are counted at home, ignoring schools, workplaces and markets. Income is a single invented category, without race, age or health status. The burden index weights are chosen, not measured from exposure data. Each limit points to a refinement that a real audit should add. None of them restores the mean as a sufficient statistic. Refinement should build on ring counts, not replace them with an average.
+
+There is also a lesson about compensation hidden in the numbers. If Old Quarry were chosen, 150 nearest residents would carry the intense burden. Compensation aimed at the whole five-kilometre population would spread resources over 11,000 people. The nearest settlement would receive a tiny fraction of the total. Ring counts show where compensation, monitoring and health follow-up should concentrate. They also show who should be heard first in consultation. A hearing dominated by the outer town would misrepresent the burden. Geography can correct that imbalance by naming the first ring explicitly \cite{ref2} \cite{ref6}.
+
+None of this makes mean distance useless. It summarises overall separation in one comparable number. It behaves well when distributions have similar shapes, as River Bend shows. It fails only when a small nearest population hides inside a large distant one. That failure mode is common precisely where equity is at stake. Poor settlements near proposed sites are often small beside the wider town \cite{ref5} \cite{ref6}. The audit framework therefore keeps the mean, but demotes it. It becomes one of four reported quantities, never the headline alone.
+
+A final check concerns the empty first ring at North Ridge. Empty rings can reflect protection, or simply uninhabitable land. A steep slope or protected habitat may keep residents away. In that case the empty ring is a genuine advantage of the site. It may also reflect past displacement that the audit cannot see. The ring count records the present distribution, not its history. Historical inquiry must accompany the count in any real case \cite{ref5}. Even with that caveat, an empty first ring is information. A mean distance throws that information away.
+
+The person-kilometre view explains the near-tie in one line. North Ridge accumulates 28,800 person-kilometres from 8,000 residents. Old Quarry accumulates 40,250 person-kilometres from 11,000 residents. The ratios are nearly equal, so the means are nearly equal. Nothing in either ratio records where the nearest resident sleeps. Ratios compress distributions, and compression always discards shape. The discarded shape is precisely where environmental injustice lives \cite{ref2} \cite{ref6}. Keeping the ring table beside the ratio restores that shape to the record.
+
+Consultation design follows from the same arithmetic. If invitations go to the whole five-kilometre population, outer residents dominate every meeting. At Old Quarry they outnumber the nearest settlement by more than seventy to one. Their concerns are legitimate, but their burden is far smaller. A fair process would hear the first ring separately and first. It would also weight testimony by proximity, openly and by rule. Ring counts give that rule a defensible numeric basis \cite{ref2}. Without them, consultation reproduces the averaging error in political form.
+
+Monitoring after opening should use the same rings. Odour diaries, complaint logs and health follow-up can be reported by ring. The community study of landfill odour shows how diary evidence can be tied to measured exposure \cite{ref10}. Ring reporting would show whether complaints concentrate where the audit predicts. It would also show whether the first ring grows poorer after opening \cite{ref5} \cite{ref6}. A rising mean distance during monitoring should trigger suspicion, not celebration. It may only mean that the outer town grew again. The first ring count is the number that must not worsen unnoticed.
+
+Alternative sites beyond the three composites would face the same test. A remote site with a long truck route trades nearest burden for transport burden. That trade-off is real, and ring counting does not settle it alone. It does prevent the transport argument from hiding a nearest settlement. Suitability models can then weigh transport, geology and rings together \cite{ref11}. The weights become explicit choices instead of buried assumptions. Explicit weights can be debated, challenged and revised in public. Buried weights inside a single average cannot.
+
+The same blind-spot logic applies to the winning site. North Ridge wins the ring audit, but it might lose on geology or groundwater. It might require a longer truck route through other settlements. Those costs belong in the final decision, stated in their own units. What the audit forbids is only the silent conversion of those costs into an average. Each burden should keep its own geography and its own count \cite{ref11} \cite{ref12}. Decisions that respect separate counts can still choose any site. They simply cannot claim that the chosen burden does not exist.
+
+\section{Conclusion}
+Two invented sites shared almost the same mean distance and opposite nearest burdens. North Ridge averaged 3.60 kilometres with nobody inside one kilometre. Old Quarry averaged 3.66 kilometres with 150 residents inside one kilometre. River Bend was closer and more burdened on every measure. The choice of metric, not the landscape, decided which of the first two sites looked better. Ring counting, nearest household distance and low-income share must therefore be reported together.
+
+The nearest ring is where burden, nuisance and political weakness concentrate. Health reviews justify attention to the first two kilometres, with caution \cite{ref3} \cite{ref4} \cite{ref9}. Odour evidence shows daily-life effects falling on the closest neighbours \cite{ref10}. Siting research shows why poor communities so often occupy that position \cite{ref5} \cite{ref6}. An average that hides the first ring hides all three facts at once. The contribution of this audit is a reporting rule that prevents that hiding.
+
+Every landfill distance claim should state four quantities side by side. It should count population within one, two, three and five kilometres. It should give the population-weighted mean distance and its ring assumptions. It should name the nearest household distance without averaging it away. It should state the low-income share within two kilometres. With those quantities separated, a reassuring average can no longer outvote a settlement at the fence. The site is then judged by the distribution it creates, which is the judgement that matters.
+
+The practical test for the next siting debate is simple to state. Ask for the ring table before accepting any distance claim. Ask who lives inside one kilometre, and how many of them are poor. Ask for the nearest household distance in metres, not kilometres. If those answers are missing, the average that replaces them should not be trusted. Geography earns its place in the debate by counting people where they actually live \cite{ref1} \cite{ref2}.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Invented ring populations around three composite landfill candidate sites. Source: Declared composite teaching model invented for this article; no real site, settlement or town was measured.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Site & 0-1 km & 1-2 km & 2-3 km & 3-5 km & Total within 5 km \\ North Ridge & 0 & 200 & 1800 & 6000 & 8000 \\ River Bend & 900 & 2100 & 2000 & 2000 & 7000 \\ Old Quarry & 150 & 450 & 1400 & 9000 & 11000 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Distance metrics and nearest burden by candidate site. Source: Declared composite teaching model computed in this article; ring midpoints 0.5, 1.5, 2.5 and 4.0 km.}\begin{tabularx}{\linewidth}{>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=1.072\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X>{\hsize=0.986\hsize\raggedright\arraybackslash}X}\toprule Site & Mean distance (km) & Nearest household (km) & Within 1 km & Within 2 km & Burden index \\ North Ridge & 3.60 & 1.20 & 0 & 200 & 752 \\ River Bend & 2.37 & 0.30 & 900 & 3000 & 4978 \\ Old Quarry & 3.66 & 0.35 & 150 & 600 & 1587 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Low-income composition of the nearest rings by candidate site. Source: Declared composite teaching model invented for this article; income category is a teaching assumption.}\begin{tabularx}{\linewidth}{>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=1.048\hsize\raggedright\arraybackslash}X>{\hsize=1.014\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=1.048\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X}\toprule Site & Low-income within 2 km & Residents within 2 km & Share within 2 km & Low-income within 1 km & Share within 1 km \\ North Ridge & 40 & 200 & 20 percent & 0 & not applicable \\ River Bend & 2100 & 3000 & 70 percent & 720 & 80 percent \\ Old Quarry & 480 & 600 & 80 percent & 135 & 90 percent \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of mean distance to ring representation and nearest settlement. Source: Declared composite teaching model computed in this article; each row changes one assumption only.}\begin{tabularx}{\linewidth}{>{\hsize=1.367\hsize\raggedright\arraybackslash}X>{\hsize=0.908\hsize\raggedright\arraybackslash}X>{\hsize=0.908\hsize\raggedright\arraybackslash}X>{\hsize=0.908\hsize\raggedright\arraybackslash}X>{\hsize=0.908\hsize\raggedright\arraybackslash}X}\toprule Check & North Ridge (km) & River Bend (km) & Old Quarry (km) & Near-tie preserved \\ Midpoints & 3.60 & 2.37 & 3.66 & Yes \\ Outer edges & 4.48 & 3.01 & 4.57 & Yes \\ Inner edges & 2.73 & 1.73 & 2.75 & Yes \\ Nearest settlement removed or added & 3.54 & 2.37 & 3.70 & Yes \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Ring midpoints = 0.5, 1.5, 2.5 and 4.0 kilometres\end{equation}
+\begin{equation}Mean distance = sum of ring population x midpoint / total population within 5 km\end{equation}
+\begin{equation}North Ridge mean = (0x0.5 + 200x1.5 + 1800x2.5 + 6000x4.0) / 8000 = 3.60 km\end{equation}
+\begin{equation}River Bend mean = (900x0.5 + 2100x1.5 + 2000x2.5 + 2000x4.0) / 7000 = 2.37 km\end{equation}
+\begin{equation}Old Quarry mean = (150x0.5 + 450x1.5 + 1400x2.5 + 9000x4.0) / 11000 = 3.66 km\end{equation}
+\begin{equation}Burden index = sum of ring population / squared midpoint distance\end{equation}
+\begin{equation}North Ridge burden index = 0 + 200/2.25 + 1800/6.25 + 6000/16 = 752\end{equation}
+\begin{equation}River Bend burden index = 900/0.25 + 2100/2.25 + 2000/6.25 + 2000/16 = 4978\end{equation}
+\begin{equation}Old Quarry burden index = 150/0.25 + 450/2.25 + 1400/6.25 + 9000/16 = 1587\end{equation}
+\begin{equation}Low-income share within 2 km = low-income residents within 2 km / residents within 2 km\end{equation}
+\begin{equation}Old Quarry low-income share within 2 km = 480 / 600 = 80 percent\end{equation}
+\begin{equation}Old Quarry mean without nearest settlement = (40250 - 75) / 10850 = 3.70 km\end{equation}
+\begin{equation}North Ridge mean with added settlement = (28800 + 75) / 8150 = 3.54 km\end{equation}
+\begin{equation}Cumulative share within 3 km, Old Quarry = 2000 / 11000 = 18.2 percent\end{equation}
+\begin{equation}Cumulative share within 3 km, North Ridge = 2000 / 8000 = 25.0 percent\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or personal data were involved; the candidate sites, ring populations and income counts are declared composite teaching constructions, and no real place was measured.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.
+\paragraph{Author Contributions} The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Mohai, P.; Saha, R. (2006). Reassessing racial and socioeconomic disparities in environmental justice research. \textit{Demography}. \url{https://doi.org/10.1353/dem.2006.0017}
+\bibitem{ref2} Maantay, J. (2002). Mapping environmental injustices: pitfalls and potential of geographic information systems in assessing environmental health and equity. \textit{Environmental Health Perspectives}. \url{https://doi.org/10.1289/ehp.02110s2161}
+\bibitem{ref3} Vrijheid, M. (2000). Health effects of residence near hazardous waste landfill sites: a review of epidemiologic literature. \textit{Environmental Health Perspectives}. \url{https://doi.org/10.1289/ehp.00108s1101}
+\bibitem{ref4} Porta, D.; Milani, S.; Lazzarino, A. I.; Perucci, C. A.; Forastiere, F. (2009). Systematic review of epidemiological studies on health effects associated with management of solid waste. \textit{Environmental Health}. \url{https://doi.org/10.1186/1476-069X-8-60}
+\bibitem{ref5} Pastor, M.; Sadd, J.; Hipp, J. (2001). Which came first? Toxic facilities, minority move-in, and environmental justice. \textit{Journal of Urban Affairs}. \url{https://doi.org/10.1111/0735-2166.00072}
+\bibitem{ref6} Mohai, P.; Saha, R. (2015). Which came first, people or pollution? Assessing the disparate siting and post-siting demographic change hypotheses of environmental injustice. \textit{Environmental Research Letters}. \url{https://doi.org/10.1088/1748-9326/10/11/115008}
+\bibitem{ref7} Brender, J. D.; Maantay, J. A.; Chakraborty, J. (2011). Residential proximity to environmental hazards and adverse health outcomes. \textit{American Journal of Public Health}. \url{https://doi.org/10.2105/AJPH.2011.300183}
+\bibitem{ref8} Chakraborty, J.; Maantay, J. A. (2011). Proximity analysis for exposure assessment in environmental health justice research. \textit{Geospatial Analysis of Environmental Health}. \url{https://doi.org/10.1007/978-94-007-0329-2_5}
+\bibitem{ref9} Mattiello, A.; Chiodini, P.; Bianco, E.; Forgione, N.; Flammia, I.; Gallo, C.; Pizzuti, R.; Panico, S. (2013). Health effects associated with the disposal of solid waste in landfills and incinerators in populations living in surrounding areas: a systematic review. \textit{International Journal of Public Health}. \url{https://doi.org/10.1007/s00038-013-0496-8}
+\bibitem{ref10} Heaney, C. D.; Wing, S.; Campbell, R. L.; Caldwell, D.; Hopkins, B.; Richardson, D.; Yeatts, K. (2011). Relation between malodor, ambient hydrogen sulfide, and health in a community bordering a landfill. \textit{Environmental Research}. \url{https://doi.org/10.1016/j.envres.2011.05.021}
+\bibitem{ref11} Kontos, T. D.; Zevgolis, Y. G. (2024). A fuzzy spatial multiple criteria analysis methodology for solid waste landfill siting. \textit{J}. \url{https://doi.org/10.3390/j7040031}
+\bibitem{ref12} Muianga, C.; Wilhelmi, J.; Przybyla, J.; Smith, M.; Zarus, G. M. (2025). Lessons learned from air quality assessments in communities living near municipal solid waste landfills. \textit{International Journal of Environmental Research and Public Health}. \url{https://doi.org/10.3390/ijerph22111732}
+\end{thebibliography}
+\end{document}
