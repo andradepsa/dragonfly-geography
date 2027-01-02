@@ -1,0 +1,345 @@
+{
+  "abstract": "The objective of this theoretical study is to audit whether pin counts on a collaborative flood map rank drainage interventions correctly when the same runoff passes three downhill street segments. The method is a declared composite comparison between a three-segment cascade corridor and one isolated ponding basin, holding the reporting rate per affected household equal. The audit separates water identity, household exposure and intervention leverage, instead of treating every pin as an independent flood. The result is a ranking reversal. The corridor shows 66 pins against 40 in the basin, yet its household exposure is 4,860 household-minutes against 8,250, and its unique water volume is about 300 cubic metres against 450. Clearing the basin outlet also saves more remaining exposure than clearing the corridor hotspot. The conclusion is that collaborative flood maps should link pins along a flow path, report exposure beside pin totals, and mark the upstream control point. Without that cascade adjustment, the map can send the only crew to the place where the same water was merely counted again.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the corridor, basin, segments, pins, households and storm are declared composite teaching constructions, and no real place or person is studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Corridor pins = 18 + 22 + 26 = 66 pins",
+    "Basin pins = 40 pins",
+    "Corridor reporting rate = 66 / 90 = 0.73 pins per affected household",
+    "Basin reporting rate = 40 / 55 = 0.73 pins per affected household",
+    "Corridor pin density = 66 / 600 x 100 = 11.0 pins per 100 metres",
+    "Basin pin density = 40 / 200 x 100 = 20.0 pins per 100 metres",
+    "Upper exposure = 24 x 35 = 840 household-minutes",
+    "Middle exposure = 30 x 50 = 1500 household-minutes",
+    "Lower exposure = 36 x 70 = 2520 household-minutes",
+    "Corridor exposure = 840 + 1500 + 2520 = 4860 household-minutes",
+    "Basin exposure = 55 x 150 = 8250 household-minutes",
+    "Exposure ratio = 8250 / 4860 = 1.70",
+    "Naive corridor volume = 180 + 240 + 300 = 720 cubic metres",
+    "Double-counting factor = 720 / 300 = 2.40",
+    "Unique volume ratio = 450 / 300 = 1.50",
+    "Upper clearing saving = 0.60 x 4860 = 2916 household-minutes",
+    "Lower clearing saving = 0.25 x 2520 = 630 household-minutes",
+    "Basin clearing saving = 0.80 x 8250 = 6600 household-minutes",
+    "Basin duration threshold = 4860 / 55 = 88.4 minutes",
+    "Basin effectiveness threshold = 2916 / 8250 = 35.3 percent"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "collaborative flood map",
+    "cascade double counting",
+    "volunteered geographic information",
+    "urban flooding",
+    "household exposure",
+    "upstream intervention"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:28:12Z",
+  "references": [
+    {
+      "authors": "Goodchild, M. F.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/",
+      "title": "Citizens as sensors: the world of volunteered geography",
+      "url": "https://doi.org/10.1007/s10708-007-9111-y",
+      "year": 2007
+    },
+    {
+      "authors": "Poser, K.; Dransch, D.",
+      "database": "crossref",
+      "source": "Geomatica",
+      "source_site": "https://doi.org/",
+      "title": "Volunteered geographic information for disaster management with application to rapid flood damage estimation",
+      "url": "https://doi.org/10.5623/geomat-2010-0008",
+      "year": 2010
+    },
+    {
+      "authors": "Schnebele, E.; Cervone, G.",
+      "database": "crossref",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Improving remote sensing flood assessment using volunteered geographical data",
+      "url": "https://doi.org/10.5194/nhess-13-669-2013",
+      "year": 2013
+    },
+    {
+      "authors": "Fohringer, J.; Dransch, D.; Kreibich, H.; Schröter, K.",
+      "database": "crossref",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Social media as an information source for rapid flood inundation mapping",
+      "url": "https://doi.org/10.5194/nhess-15-2725-2015",
+      "year": 2015
+    },
+    {
+      "authors": "Schnebele, E.; Cervone, G.; Waters, N.",
+      "database": "crossref",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Road assessment after flood events using non-authoritative data",
+      "url": "https://doi.org/10.5194/nhess-14-1007-2014",
+      "year": 2014
+    },
+    {
+      "authors": "Rosser, J. F.; Leibovici, D. G.; Jackson, M. J.",
+      "database": "springer",
+      "source": "Natural Hazards",
+      "source_site": "https://doi.org/",
+      "title": "Rapid flood inundation mapping using social media, remote sensing and topographic data",
+      "url": "https://doi.org/10.1007/s11069-017-2755-0",
+      "year": 2017
+    },
+    {
+      "authors": "Le Coz, J.; et al.",
+      "database": "elsevier",
+      "source": "Journal of Hydrology",
+      "source_site": "https://doi.org/",
+      "title": "Crowdsourced data for flood hydrology: feedback from recent citizen science projects in Argentina, France and New Zealand",
+      "url": "https://doi.org/10.1016/j.jhydrol.2016.07.036",
+      "year": 2016
+    },
+    {
+      "authors": "Goodchild, M. F.; Li, L.",
+      "database": "elsevier",
+      "source": "Spatial Statistics",
+      "source_site": "https://doi.org/",
+      "title": "Assuring the quality of volunteered geographic information",
+      "url": "https://doi.org/10.1016/j.spasta.2012.03.002",
+      "year": 2012
+    },
+    {
+      "authors": "Goodchild, M. F.; Glennon, J. A.",
+      "database": "taylor francis",
+      "source": "International Journal of Digital Earth",
+      "source_site": "https://doi.org/",
+      "title": "Crowdsourcing geographic information for disaster response: a research frontier",
+      "url": "https://doi.org/10.1080/17538941003759255",
+      "year": 2010
+    },
+    {
+      "authors": "Cinderby, S.; Forrester, J.",
+      "database": "crossref",
+      "source": "GI Forum",
+      "source_site": "https://doi.org/",
+      "title": "Co-designing possible flooding solutions: participatory mapping methods to identify flood management options from a UK Borders case study",
+      "url": "https://doi.org/10.1553/giscience2016_01_s149",
+      "year": 2016
+    },
+    {
+      "authors": "Brouwer, T.; Eilander, D.; van Loenen, A.; Booij, M. J.; Wijnberg, K. M.; Verkade, J. S.; Wagemaker, J.",
+      "database": "crossref",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Probabilistic flood extent estimates from social media flood observations",
+      "url": "https://doi.org/10.5194/nhess-17-735-2017",
+      "year": 2017
+    },
+    {
+      "authors": "Cao, X.; Lyu, H.; Ni, G.; Tian, F.; Ma, Y.; Grimmond, C. S. B.",
+      "database": "wiley",
+      "source": "Water Resources Research",
+      "source_site": "https://doi.org/",
+      "title": "Spatial scale effect of surface routing and its parameter upscaling for urban flood simulation using a grid-based model",
+      "url": "https://doi.org/10.1029/2019WR025468",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A collaborative flood map promises a simple democratic picture of a storm. Residents who see water in the street place a pin, add a short note, and warn their neighbours. The resulting map appears to show where flooding is worst, because the densest cluster of pins attracts the eye first. That visual logic is powerful during an emergency, when decisions must be made in minutes. It is also incomplete, because a pin records an observation at a place and a moment. It does not, by itself, record whether the water observed there is new water, old water arriving from uphill, or the same water already reported on the previous street [1].\n\nThis distinction matters most on sloping streets. Rain that cannot enter a blocked inlet at the top of a hill does not disappear. It runs along the gutter, crosses the next junction, and ponds again where the slope eases or another inlet is blocked. Residents on each segment honestly report what they see. Their three clusters of pins are all truthful observations. Yet the water that produced them may be substantially the same moving body of runoff. A map that simply adds the clusters therefore counts one hydrological event several times, while a flat basin that traps its own water is counted only once [2].\n\nThe problem is not dishonesty, exaggeration or poor local knowledge. Volunteered observations can be accurate at the point where they are made and still mislead when they are aggregated without a flow path. Research on volunteered geographical data has repeatedly shown its value for filling gaps in official flood assessment [3]. The question examined here is narrower and more operational. When a single crew can clear only one blocked inlet before the next burst of rain, does the largest pin total identify the intervention that protects the most households for the longest time?\n\nThis article answers that question with a declared composite audit. The scenario is invented for teaching and analysis, and no real street, resident or storm is studied. Two drainage settings compete for one crew visit during the same storm. The first is a cascade corridor of three connected downhill segments. The second is an isolated basin with one segment, one blocked outlet and no inflow from a reported street above it. The reporting rate per affected household is deliberately held equal, so the result cannot be explained by one neighbourhood simply reporting more eagerly than the other.\n\nThe contribution of this study is a new framework for reading collaborative flood maps. It separates three quantities that pin totals habitually merge. The first is water identity, meaning how much distinct water is present. The second is household exposure, meaning how many households face water and for how long. The third is intervention leverage, meaning how much remaining exposure one clearing action can remove. A novel cascade-adjusted ledger keeps those quantities in separate columns. It therefore allows a truthful map to remain truthful when its pins are used to rank action.\n\nThe central finding can be stated before the arithmetic. The cascade corridor wins the pin count by 66 to 40. The isolated basin nevertheless carries more household exposure, more unique water and a far more effective single intervention. The most pinned segment inside the corridor is also the least effective place to send the crew. The map is not wrong about where water was seen. It is wrong, if read by totals alone, about where help should go first. That difference between observation and priority is the subject of the sections that follow.\n\nThe scenario also reflects a familiar cartographic temptation. A map interface rewards what can be counted quickly, and pins can be counted instantly. Duration requires a second report or a careful estimate. Flow connection requires local knowledge or a terrain layer. Intervention leverage requires someone to ask what a crew can actually change. None of those questions is technically difficult. They are simply absent from a display that was designed to collect warnings rather than to allocate scarce help. The audit therefore examines a design gap, not a failure of residents who used the tool exactly as it was offered to them [2].\n\nThat design gap has an equity dimension as well. A sloping neighbourhood with several connected streets can generate a large total from one moving body of water. A flat neighbourhood with one trapped basin can generate a smaller total from a longer and deeper flood. If help follows totals, the second neighbourhood waits because its geography produced fewer clusters. The unfairness is quiet, because every pin on the winning map is genuine. Naming the mechanism is the first step toward correcting it, and the correction can be built into the form, the display and the ranking rule."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Volunteered geographic information rests on the idea of citizens as sensors. People who live in a place observe conditions that instruments may miss, and digital tools let them publish those observations with a location [1]. In a flood, that local presence is especially valuable. A resident can see that a particular corner is impassable, that water has reached a doorstep, or that a drain is covered by leaves. Such detail may never appear in a coarse official flood outline. The strength of the collaborative map is therefore its nearness to lived experience, not merely its speed.\n\nThat strength has a known counterpart. Observations volunteered by affected people need quality assessment before they are used for rapid damage estimation or operational decisions [2]. Quality here does not mean doubting residents. It means asking what each observation represents, how it was located, when it was made, and how it relates to neighbouring observations. A pin can be locally correct and still be duplicated, displaced, delayed or unrepresentative of the surrounding street. The audit in this article adds a further relation that quality checks often leave implicit, namely hydrological connection between observations along a slope.\n\nStudies fusing volunteered data with remote sensing show why connection matters. A photograph or report can correct the edge of a flood extent that a satellite image has drawn too narrowly [3]. Social media reports can likewise support rapid inundation mapping when their locations and times are treated carefully [4]. In both cases, the report is evidence about water at a place. It is not automatically evidence of an additional volume of water. Treating every new report as new water confuses the growth of information with the growth of the flood itself.\n\nRoad-focused work makes the same point from the perspective of movement. Non-authoritative reports can help assess whether roads remain passable after a flood event [5]. For a driver, water on three successive segments is three obstacles, even if it is the same runoff moving downhill. For a drainage crew, however, those three obstacles may share one upstream cause. The correct aggregation therefore depends on the decision being made. A route warning should preserve every segment. An intervention ranking should ask where one action changes the whole chain. One map can serve both purposes, but only if it does not force both decisions to use the same total.\n\nProbabilistic approaches to social media flood observations already resist naive counting. They weigh reports, combine them with terrain and remote sensing, and express inundation as a probability rather than a pile of points [6]. Citizen science for flood hydrology likewise gains value when observations are placed inside a measurement design, with known locations and comparable methods [7]. These traditions suggest that a pin is the beginning of an inference, not its conclusion. The inference must state what is being estimated: extent, depth, passability, damage, exposure or the benefit of an intervention.\n\nQuality assurance for volunteered geographic information has developed methods for detecting error, redundancy and bias [8]. Redundancy is usually treated as a spatial problem, such as two pins for the same flooded corner. Cascade double counting is a different kind of redundancy. The pins are not duplicates in space, and they may not be duplicates in time. They are linked by flow. Removing them as duplicates would erase real exposure on the lower streets. Keeping them as independent floods would inflate the water and misdirect the crew. The ledger proposed here avoids both errors by linking pins without deleting them.\n\nDisaster response adds a further reason to make that link visible. Crowdsourced geographic information is most useful when responders can distinguish a new need from a repeated signal about a need already known [9]. Participatory mapping can also reveal local understandings of risk and possible solutions that a purely technical map would miss [10]. Residents on a sloping street often know exactly which inlet blocks first and where the water goes next. A collaborative map that only asks for pins wastes that causal knowledge. A map that asks whether water is arriving from uphill, and from which street, captures it in a form a crew can use.\n\nProbabilistic flood extent estimates from social observations show that uncertainty can be represented rather than hidden [11]. The cascade ledger follows that spirit with simpler arithmetic. It does not claim to measure a real flood. It shows, with declared numbers, how a ranking can reverse when flow connection, exposure duration and intervention leverage are made explicit. Urban flood simulation research also shows that surface routing is sensitive to how flow paths are represented [12]. If a numerical model must respect routing, a pin map used for intervention should not ignore it. The theory is therefore plain: observations are points, but runoff is a path, and priority belongs to the path.\n\nCartographic language theory adds another layer to the problem. A point symbol suggests a discrete object located at that point. Floodwater on a slope is not discrete in that way. It is a moving, splitting and recombining flow whose visible ponds are temporary states along a path. When the interface offers only points, residents must translate a path into points. The analyst must then translate those points back into a path before ranking interventions. Skipping the second translation is where the error enters. The symbol is not false, but its grammar is incomplete for the decision at hand.\n\nThe same incompleteness appears in many participatory systems. A form decides in advance what kind of knowledge counts. If the form asks only where water is, the resulting database contains locations without causes. If it also asks where water came from, which drain is blocked and whether water is rising or falling, the database contains the beginnings of a causal model. Participatory mapping research shows that communities can co-design such categories when they are invited to define the problem [10]. The cascade ledger is therefore also a proposal about who gets to define the fields on the form.\n\nThere is a further distinction between extent and priority. Flood extent asks how much land is covered by water at a given moment. Priority asks where action reduces harm most, given scarce crews and continuing rain. Extent can be large where water is shallow, brief and already draining. Priority can be highest where extent is smaller but depth, duration and household vulnerability are greater. Social media observations have been used to estimate extent with explicit uncertainty [11]. Using the same observations to rank interventions requires an additional model of benefit. That model is the ledger developed and tested in this article.\n\nA further theoretical point concerns scale. At the scale of a whole city, a corridor and a basin are both small features inside a storm. At the scale of a street, their internal structure decides who waits and where a crew should go. Collaborative maps are often praised for working at the finer scale, because residents report the corner rather than the district. That praise is deserved only if the analysis also works at the finer scale. Aggregating fine observations into a crude total throws away the very resolution that residents supplied. The ledger preserves resolution by keeping segments, links and control points visible in the final ranking [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with two competing drainage settings. Every number in the scenario is invented for this article and stated openly. No resident was observed, no street was measured, and no real collaborative map was scraped. This design follows the quality principle that volunteered observations must be interpreted through an explicit procedure rather than accepted as self-explanatory totals [8]. The procedure here compares three readings of the same pins: the naive pin total, a cascade-adjusted ledger, and an intervention-benefit ranking.\n\nThe first step is to define the cascade corridor. It contains three connected street segments, called Upper, Middle and Lower. Each segment is 200 metres long and contains 60 households. Runoff enters at Upper, flows to Middle, and then flows to Lower. The segments receive 18, 22 and 26 pins respectively, giving a corridor total of 66 pins. Affected households number 24 on Upper, 30 on Middle and 36 on Lower. Water remains for 35, 50 and 70 minutes respectively, with declared depths of 12, 18 and 24 centimetres.\n\nThe second step is to define the isolated basin. It contains one segment of 200 metres and 90 households. It receives no inflow from another reported segment, because its water is trapped by a single blocked outlet. Residents place 40 pins, and 55 households are affected. Water remains for 150 minutes at a declared depth of 30 centimetres. The basin therefore looks smaller on a pin map, with 40 pins against 66. Its single segment is nevertheless more densely reported than any corridor segment, and its water lasts far longer than water on any one corridor segment.\n\nThe third step is to control the reporting rate. In the corridor, 66 pins divided by 90 affected household-segments gives 0.73 pins per affected household. In the basin, 40 pins divided by 55 affected households also gives 0.73. This equality is a deliberate selection criterion in the sample design. It removes the familiar explanation that one place merely has more enthusiastic reporters. Any reversal that follows must come from flow connection, duration, denominators or intervention leverage. The data source for every input is the declared model itself, so each calculation can be checked from the tables and equations.\n\nThe fourth step is to compute household exposure. Exposure is defined as affected households multiplied by minutes of water presence. This measure counts people and time, not water identity. A household on Lower is genuinely exposed even if the water first ponded on Upper. Exposure is therefore summed across corridor segments without apology. The same logic is applied to the basin. This separation is essential, because cascade adjustment must never be used to pretend that downhill residents were not flooded. Their exposure is real, and the ledger preserves it in full.\n\nThe fifth step is to compute unique water volume. Declared ponded volumes are 180 cubic metres on Upper, 240 on Middle and 300 on Lower. Their peaks are staggered as the runoff moves downhill, so the naive sum of 720 cubic metres counts much of the same water repeatedly. The unique volume is approximated by the largest simultaneous body, 300 cubic metres at Lower. The basin holds 450 cubic metres in one place. This is a deliberately simple protocol, not a hydraulic simulation. Its purpose is to expose the counting error, in line with the routing sensitivity recognised in urban flood modelling [12].\n\nThe sixth step is to compare intervention leverage. One crew can clear one inlet or outlet before the next rain burst. Clearing the Upper inlet is declared to remove 60 percent of remaining corridor exposure, because it cuts inflow to all three segments. Clearing the Lower inlet, the most pinned segment, removes only 25 percent of Lower exposure, because water keeps arriving from above. Clearing the basin outlet removes 80 percent of basin exposure, because that outlet is the sole control. The analysis then compares saved household-minutes, not pins removed from the map.\n\nThe final step is a sensitivity review. The audit varies basin duration, clearing effectiveness, reporting intensity and the assumption that corridor water is shared. Each variation changes one input at a time, so the reader can see which assumption carries the conclusion. This compare-and-review procedure follows the probabilistic spirit of treating flood observations as evidence under uncertainty [11]. A result that survives only at one exact number would be weak. A result with a stated threshold is useful, because a real map team can ask whether local conditions cross that threshold.\n\nTwo safeguards protect the audit from circular reasoning. First, the naive pin ranking is computed before any adjustment, using exactly the totals a coordinator would see. Second, every adjusted quantity is derived from inputs declared before the comparison, not chosen after the result is known. The reporting rate is equal, the segment lengths are stated, and the clearing percentages are fixed in advance. A reader who dislikes a percentage can substitute another value in the equations. The thresholds in the sensitivity review show how far that substitution must go before the ranking changes.\n\nThe audit also distinguishes three kinds of uncertainty. Observation uncertainty concerns whether a pin is accurate, current and correctly located. Aggregation uncertainty concerns how pins should be combined across connected segments. Decision uncertainty concerns whether an intervention will achieve its declared effect. Quality assurance methods address the first kind most directly [8]. The cascade ledger addresses the second kind, while the sensitivity thresholds address the third. Keeping those uncertainties separate prevents a common mistake. That mistake is to demand perfect pins while leaving a flawed aggregation rule untouched.\n\nThe comparison also records what would count as failure for the proposed ledger. If exposure, unique volume and intervention benefit all ranked the corridor first, the pin total would be vindicated in this scenario. If the rankings disagreed only within a narrow margin, the honest conclusion would be that either destination could be defended. The audit is therefore not built to guarantee a reversal. It is built to reveal whether a reversal exists under stated conditions, and to identify the thresholds at which it disappears. That falsifiable structure is what makes a composite scenario useful rather than decorative."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The naive reading is immediate and visually convincing. The corridor displays 66 pins, while the basin displays 40. A coordinator sorting places by pin total therefore sends the crew to the corridor first. Inside the corridor, Lower has the largest cluster, with 26 pins against 22 on Middle and 18 on Upper. The same logic sends the crew to Lower. This is the decision that the audit tests. The result shows that both choices, corridor before basin and Lower before Upper, are the reverse of the exposure and leverage rankings.\n\nThe first correction is a denominator. The corridor total is spread over 600 metres of street and 180 households. Its pin density is 11 pins per 100 metres and 36.7 pins per 100 households. The basin total is concentrated on 200 metres and 90 households. Its density is 20 pins per 100 metres and 44.4 pins per 100 households. By either denominator, the basin is the more intensely reported place. The corridor wins only because it contains three segments. Adding connected segments rewards length, not severity, and the evidence demonstrates how easily a total can hide that simple fact.\n\nThe second correction is duration. Water stays on Upper for 35 minutes, on Middle for 50 minutes and on Lower for 70 minutes. Basin water stays for 150 minutes, more than twice the longest corridor duration. A pin placed in the first ten minutes looks identical on the map to a pin whose street remains flooded for two and a half hours. The symbol has no memory of duration unless the map asks for it or revisits the report. Duration is not a refinement added after the real decision. For households deciding whether to move furniture, leave home or wait for help, duration is part of the flood itself.\n\nHousehold exposure combines those facts. Upper contributes 24 households multiplied by 35 minutes, or 840 household-minutes. Middle contributes 30 multiplied by 50, or 1,500. Lower contributes 36 multiplied by 70, or 2,520. The corridor total is therefore 4,860 household-minutes. The basin contributes 55 households multiplied by 150 minutes, or 8,250 household-minutes. The basin carries about 1.70 times the corridor exposure, despite showing only about three fifths as many pins. This finding is the first full reversal, and it uses no disputed assumption about water identity.\n\nDepth strengthens the same conclusion. A simple depth-duration index multiplies centimetres by minutes. Upper gives 420 centimetre-minutes, Middle gives 900 and Lower gives 1,680. The basin gives 4,500 centimetre-minutes. Even the deepest and longest corridor segment reaches only a little more than one third of the basin index. This does not mean that 24 centimetres on Lower is safe or trivial. It means that a ranking built for help should not treat a shallower, shorter, repeated signal as more urgent than deeper water that remains around more households for much longer.\n\nThe third correction concerns water identity. The declared ponded volumes on Upper, Middle and Lower are 180, 240 and 300 cubic metres. Added naively, they suggest 720 cubic metres of floodwater in the corridor. That sum exceeds the basin volume of 450 cubic metres and appears to confirm the pin ranking. The peaks are staggered, however, because the same runoff moves downhill. The largest simultaneous body is about 300 cubic metres. The double-counting factor is therefore 720 divided by 300, or 2.40. Once identity is respected, the basin holds 1.50 times the unique corridor volume.\n\nThis distinction must be handled with care. Saying that the water is the same does not say that the suffering is the same, or that lower households matter less. Each segment contains different households, and their exposure was summed in full. The ledger separates the columns precisely to prevent a cruel misreading. Water identity answers how much distinct water must be drained. Household exposure answers who waits in it and for how long. Intervention leverage answers where one action helps most. A map that merges those questions into one pin total cannot answer any of them reliably.\n\nIntervention leverage produces the sharpest reversal. Clearing the Upper inlet removes a declared 60 percent of remaining corridor exposure. That saving is 2,916 household-minutes, spread across all three segments. Clearing Lower, the pin hotspot, removes 25 percent of Lower exposure only. That saving is 630 household-minutes, because inflow from Upper and Middle continues. The upstream action is therefore about 4.63 times as effective as the hotspot action. The most visible place is the least powerful place to intervene, precisely because its water is being supplied from somewhere else.\n\nClearing the basin outlet is more effective still. It removes a declared 80 percent of 8,250 household-minutes, saving 6,600 household-minutes. That single action saves about 2.26 times as much exposure as clearing Upper, and about 10.48 times as much as clearing Lower. If only one crew visit is possible before the next burst, the basin is the correct first destination. The pin ranking would have sent that crew to Lower and obtained less than one tenth of the available benefit. Few cartographic errors carry a clearer operational cost.\n\nA two-visit comparison shows the same pattern. Basin first and Upper second save 9,516 of 13,110 total household-minutes, or about 72.6 percent. Lower first and basin second save 7,230 household-minutes, or about 55.1 percent. The difference is not a rounding effect. It is the value of choosing control points rather than clusters. A collaborative map intended to guide crews should therefore mark likely control points, such as the first blocked inlet on a slope and the sole outlet of a basin. Pins show symptoms, while control points show where the system can be changed.\n\nSensitivity analysis identifies where the conclusion would change. Basin exposure equals corridor exposure when basin duration falls to 4,860 divided by 55, or about 88.4 minutes. At 80 minutes, basin exposure is 4,400 household-minutes and the corridor ranks first on exposure. At 90 minutes, basin exposure is 4,950 and the basin ranks first narrowly. The declared duration of 150 minutes is far above that threshold. A real team does not need perfect duration data to use the rule. It needs to know whether trapped water is likely to remain well beyond roughly an hour and a half.\n\nClearing effectiveness has a similarly clear threshold. Basin clearing beats Upper clearing whenever its effectiveness exceeds 2,916 divided by 8,250, or about 35.3 percent. Even if basin clearing removed only 40 percent of exposure, it would save 3,300 household-minutes and still rank first. Upper clearing would need to remove more than the whole corridor exposure to match the declared basin saving, which is impossible. The ranking is therefore not balanced on a knife edge. It follows from the basin having both more exposure and a single controlling outlet.\n\nReporting intensity cannot rescue the pin total either. If corridor residents reported twice as eagerly, the corridor would show 132 pins and look even more dominant. Its exposure, unique volume and intervention benefit would remain unchanged. Conversely, if basin residents reported half as often, the basin would show 20 pins and might disappear from a hotspot list. Its households would still wait 150 minutes in 30 centimetres of water. This is why the audit held reporting rates equal at the start. The reversal already occurs without reporting bias, and reporting bias would only make the naive map less trustworthy.\n\nThe boundary condition is equally instructive. If the three corridor segments held genuinely separate water, with simultaneous peaks and no shared runoff, their unique volume would be 720 cubic metres. The corridor would then exceed the basin on volume, although the basin would still lead on exposure and intervention benefit in this scenario. Cascade adjustment is therefore not a device for always demoting sloping streets. It is a request to establish whether segments are connected. Where they are independent, they should be added. Where they form a path, they should be linked and read as a path.\n\nA practical map design follows from these results. Each pin form should ask three short questions beside location and depth. Is water arriving from an uphill street, and which one? Is water still present, or has it drained? Which inlet or outlet appears blocked? The display should then draw a flow link between connected clusters, show household-minutes beside pin counts, and flag the upstream control point. Such a design respects local knowledge instead of flattening it into dots. It also gives residents a visible reason to report the cause they already understand, not only the water at their door.\n\nThere are limits to this theoretical audit. The volumes, durations and clearing percentages are declared, not measured. Real runoff splits, infiltrates, enters drains and mixes with new rain along the way. Real households differ in vulnerability, floor height, mobility and access to help. A minute of exposure for an elderly resident living alone is not equal to a minute for a healthy adult on an upper floor. The ledger should therefore be extended with vulnerability weights where a community can supply them fairly. Its present form proves a narrower point: even before vulnerability enters, pin totals can rank the wrong place first.\n\nThe timing of the cascade deserves closer attention. Upper ponds first, Middle ponds next and Lower ponds last, as runoff travels downhill. A live map accumulating pins over the whole storm therefore contains a hidden time sequence inside a spatial pattern. The three clusters look simultaneous on the screen, although their peaks were staggered. This is another reason why the naive volume sum overstates the corridor. It adds maxima that did not coexist. A map that time-stamps pins and animates their arrival would make the downhill movement visible. Even a simple arrow from the earliest cluster to the latest would warn the coordinator against treating the corridor as three separate floods.\n\nHousehold exposure, by contrast, does accumulate over time in a meaningful way. A household that waits 70 minutes on Lower has genuinely waited, regardless of when Upper ponded. Summing household-minutes across segments is therefore not double counting in the harmful sense. It is counting distinct people during distinct periods of risk. The ledger's discipline lies in knowing which sums are legitimate. People-minutes may be added across places. Peak water volumes along one flow path may not be added without checking simultaneity and identity. Pin totals may be added for workload, but not treated as a measure of severity.\n\nCrew logistics reinforce the leverage argument. A crew sent to Lower must work in the deepest corridor water while inflow continues from above. Its clearing may be undone within minutes by debris carried downhill. A crew sent to Upper works where the flow is shallower and can stop the supply to two further segments. A crew sent to the basin outlet works at the single point that controls the whole trapped volume. Safety, durability and benefit therefore point in the same direction. The pin hotspot is not only the least effective destination in this scenario. It is plausibly the most unpleasant and least durable place to work.\n\nCommunication with residents also changes under the ledger. Telling Lower residents that their street has the most pins but will not receive the first crew sounds like neglect. Showing them the flow link, the upstream blockage and the expected benefit of clearing Upper tells a different story. Their pins identified the symptom, and the response addresses its cause. Basin residents, meanwhile, can see why their smaller cluster ranks first: deeper water, longer duration and one controlling outlet. Transparency about the ranking rule protects trust in the collaborative map. People keep reporting when they can see how their reports are used [10].\n\nFinally, the ledger can be automated without becoming opaque. Software can group pins by street segment, attach segment length and household counts, and flag segments connected by slope or by resident-reported inflow. It can display pins, exposure and estimated benefit side by side, with the ranking rule written in plain language. What software must not do is hide the rule inside a single score whose ingredients nobody can inspect. The arithmetic in this article is deliberately elementary. Its transparency is a feature, because a coordinator in a storm needs a rule that can be explained to a crew, a resident and a mayor in one minute.\n\nConsider how the same storm would appear in a press release or a situation report. A headline number of 106 pins across both settings sounds precise, yet it mixes connected and isolated observations into one undifferentiated count. A better report would state that 66 pins formed one downhill cascade affecting 90 household-segments for 4,860 household-minutes. It would state separately that 40 pins marked an isolated basin affecting 55 households for 8,250 household-minutes. Those two sentences take seconds longer to read. They also tell a decision maker where the water is trapped, where it is moving, and where one crew can change the outcome. Precision without structure is not the same as useful information [4].\n\nThe role of depth categories deserves a brief note as well. Many collaborative maps ask residents to choose shallow, medium or deep water, sometimes with a reference such as ankle, knee or doorstep. Those categories help compare segments, but they do not solve the cascade problem. Lower can honestly report deeper water than Upper, because runoff accumulates as it descends. A depth-weighted pin total would then reward the corridor even more strongly for the same moving water. Depth must therefore enter through exposure and risk, not through a larger weight on each repeated observation. The ledger uses depth in that disciplined way, beside duration and households, rather than as a multiplier on pins.\n\nThere is also a lesson for map maintenance after the storm. Post-event review often asks whether the map predicted the flooded places correctly. The cascade audit suggests a second review question. Did the map send help to the places where help changed the outcome most? A map can score well on location accuracy and poorly on decision accuracy. Recording crew destinations, clearing times and subsequent water duration would let a city learn both lessons. Over several storms, those records would show which inlets repeatedly control cascades and which basins repeatedly trap water. The collaborative map would then become an institutional memory, not only a live warning surface [7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The collaborative flood map remains a valuable instrument, because residents see water where official systems may not [1]. This audit does not argue for fewer pins, slower reporting or less trust in local knowledge. It argues for a better reading of the pins that residents provide. A cluster is evidence of observation. It becomes evidence for priority only after denominators, duration, flow connection and intervention leverage have been considered. Without those steps, the same runoff can be counted three times and can outrank a basin where more households wait longer.\n\nThe cascade-adjusted ledger offers that better reading in a form simple enough for a storm. Link connected segments, sum household exposure honestly, count unique water once, and rank actions by saved household-minutes. In the declared scenario, those rules reverse the pin ranking at every level. The basin precedes the corridor, and Upper precedes Lower inside the corridor. Participatory mapping is strongest when local causal knowledge shapes the response, not only the picture [10]. Asking where the water came from, and what controls it, turns a map of symptoms into a map for help.\n\nA collaborative map should honour the resident who reports water at the door and the neighbour downhill who reports the same water an hour later. Both observations are true, and both households deserve help. Honouring them does not require pretending that two observations are two floods. It requires a ledger that links the observations, counts exposure where people actually wait, and sends the crew to the point of greatest leverage. That is the practical meaning of cascade adjustment, and it can be adopted with three extra questions on a form and three extra columns beside the pin total [3]."
+    }
+  ],
+  "slug": "collaborative-flood-map-downhill-cascade-same-water-count-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite cascade corridor and isolated basin competing for one crew visit during the same storm.",
+      "rows": [
+        [
+          "Setting",
+          "Segments",
+          "Pins",
+          "Affected households",
+          "Duration minutes",
+          "Depth cm",
+          "Volume cubic metres"
+        ],
+        [
+          "Upper corridor",
+          "1 of 3 connected",
+          "18",
+          "24",
+          "35",
+          "12",
+          "180"
+        ],
+        [
+          "Middle corridor",
+          "1 of 3 connected",
+          "22",
+          "30",
+          "50",
+          "18",
+          "240"
+        ],
+        [
+          "Lower corridor",
+          "1 of 3 connected",
+          "26",
+          "36",
+          "70",
+          "24",
+          "300"
+        ],
+        [
+          "Corridor total",
+          "3 connected, 600 m",
+          "66",
+          "90 household-segments",
+          "35 to 70",
+          "12 to 24",
+          "720 naive, 300 unique"
+        ],
+        [
+          "Isolated basin",
+          "1, 200 m",
+          "40",
+          "55",
+          "150",
+          "30",
+          "450"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; segments, pins, households, depths, durations and volumes are not measurements."
+    },
+    {
+      "caption": "Three readings of the same composite pins: naive total, cascade-adjusted ledger and intervention benefit.",
+      "rows": [
+        [
+          "Reading",
+          "Cascade corridor",
+          "Isolated basin",
+          "Ranked first"
+        ],
+        [
+          "Pin total",
+          "66 pins",
+          "40 pins",
+          "Corridor"
+        ],
+        [
+          "Pins per 100 metres",
+          "11.0",
+          "20.0",
+          "Basin"
+        ],
+        [
+          "Household exposure",
+          "4860 household-minutes",
+          "8250 household-minutes",
+          "Basin"
+        ],
+        [
+          "Unique water volume",
+          "300 cubic metres",
+          "450 cubic metres",
+          "Basin"
+        ],
+        [
+          "Best single clearing",
+          "Upper inlet saves 2916",
+          "Basin outlet saves 6600",
+          "Basin"
+        ],
+        [
+          "Pin hotspot clearing",
+          "Lower inlet saves 630",
+          "Basin outlet saves 6600",
+          "Basin"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article from the stated inputs."
+    },
+    {
+      "caption": "Sensitivity of the ranking to basin duration, clearing effectiveness, reporting intensity and water sharing.",
+      "rows": [
+        [
+          "Scenario",
+          "Corridor value",
+          "Basin value",
+          "Verdict"
+        ],
+        [
+          "Basin duration 80 minutes",
+          "4860 household-minutes",
+          "4400 household-minutes",
+          "Corridor on exposure"
+        ],
+        [
+          "Basin duration 90 minutes",
+          "4860 household-minutes",
+          "4950 household-minutes",
+          "Basin narrowly"
+        ],
+        [
+          "Basin clearing effectiveness 40 percent",
+          "Upper saves 2916",
+          "Basin saves 3300",
+          "Basin still first"
+        ],
+        [
+          "Corridor reporting doubled",
+          "132 pins, exposure unchanged",
+          "40 pins",
+          "Pin gap grows, benefit unchanged"
+        ],
+        [
+          "Corridor water fully separate",
+          "720 cubic metres unique",
+          "450 cubic metres",
+          "Corridor on volume only"
+        ],
+        [
+          "Base case",
+          "66 pins, 4860 household-minutes",
+          "40 pins, 8250 household-minutes",
+          "Basin on exposure and benefit"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; each row changes one input from the base case unless stated."
+    }
+  ],
+  "title": "The Same Water, Counted Three Times: Cascade-Adjusted Priority for Collaborative Flood Maps"
+}
