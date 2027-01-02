@@ -1,0 +1,295 @@
+{
+  "abstract": "The objective of this theoretical study is to audit when two expanding urban centres actually merge. The problem is that average gap closure can declare coalescence long before the last open gap closes. The method builds a declared composite corridor between two invented centres. Six intermediate built patches divide a 6,000 metre open transect into seven gaps. The gaps measure 1,400, 1,100, 900, 800, 700, 600 and 500 metres. Each gap narrows by an assumed 50 metres per year. Results show that the mean gap reaches 500 metres after about 7.1 years. Yet the largest gap still measures about 1,043 metres then. Settlement percolation at a 500 metre neighbourhood distance therefore occurs only after 18 years. Physical touching requires 28 years. One leapfrog patch inside the largest gap advances both dates by six years. Protecting that gap as a green wedge prevents connection along the transect. Functional commuting integration, by contrast, crosses a 15 percent threshold after ten years. The conclusion is that the last gap, not the average gap, decides morphological coalescence. Critical distance audits should report the largest gap, its closure date and the scenario that changes it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS206",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the two centres, patches, gaps and rates are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Open transect = 1400 + 1100 + 900 + 800 + 700 + 600 + 500 = 6000 metres",
+    "Mean gap at year 0 = 6000 / 7 = 857 metres",
+    "Largest gap share = 1400 / 6000 x 100 = 23.3 percent",
+    "Connection year at 500 m = (1400 - 500) / 50 = 18 years",
+    "Touching year = 1400 / 50 = 28 years",
+    "Leapfrog connection year = (1100 - 500) / 50 = 12 years",
+    "Commuting threshold year = (15 - 8) / 0.7 = 10 years",
+    "Low-density land need = 60000 / 25 = 2400 hectares",
+    "Compact land need = 60000 / 60 = 1000 hectares"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "urban coalescence",
+    "settlement percolation",
+    "critical distance",
+    "conurbation",
+    "urban sprawl",
+    "gap closure"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:53:56Z",
+  "references": [
+    {
+      "authors": "Seto, K. C., Fragkias, M., Guneralp, B. and Reilly, M. K.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0023777",
+      "title": "A meta-analysis of global urban land expansion",
+      "url": "https://doi.org/10.1371/journal.pone.0023777",
+      "year": 2011
+    },
+    {
+      "authors": "Chen, G. et al.",
+      "database": "nature",
+      "source": "Nature Communications",
+      "source_site": "https://doi.org/10.1038/s41467-020-14386-x",
+      "title": "Global projections of future urban land expansion under shared socioeconomic pathways",
+      "url": "https://doi.org/10.1038/s41467-020-14386-x",
+      "year": 2020
+    },
+    {
+      "authors": "Sarkar, S. et al.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2610.37073",
+      "title": "Settlement percolation reveals shrinking critical distances across the urban hierarchy",
+      "url": "https://arxiv.org/abs/2610.37073",
+      "year": 2026
+    },
+    {
+      "authors": "Dietzel, C., Herold, M., Hemphill, J. J. and Clarke, K. C.",
+      "database": "taylor francis",
+      "source": "International Journal of Geographical Information Science",
+      "source_site": "https://doi.org/10.1080/13658810410001713407",
+      "title": "Spatio-temporal dynamics in California's Central Valley: empirical links to urban theory",
+      "url": "https://doi.org/10.1080/13658810410001713407",
+      "year": 2005
+    },
+    {
+      "authors": "Dietzel, C., Oguz, H., Hemphill, J. J., Clarke, K. C. and Gazulis, N.",
+      "database": "sage journals",
+      "source": "Environment and Planning B",
+      "source_site": "https://doi.org/10.1068/b31148",
+      "title": "Diffusion and coalescence of the Houston Metropolitan Area: evidence supporting a new urban theory",
+      "url": "https://doi.org/10.1068/b31148",
+      "year": 2005
+    },
+    {
+      "authors": "Meijers, E., Hoogerbrugge, M. and Hollander, K.",
+      "database": "taylor francis",
+      "source": "Urban Research and Practice",
+      "source_site": "https://doi.org/10.1080/17535069.2013.827906",
+      "title": "Twin cities in the process of metropolisation",
+      "url": "https://doi.org/10.1080/17535069.2013.827906",
+      "year": 2014
+    },
+    {
+      "authors": "Dijkstra, L., Poelman, H. and Veneri, P.",
+      "database": "oecd",
+      "source": "OECD Regional Development Working Papers",
+      "source_site": "https://doi.org/10.1787/d58cb34d-en",
+      "title": "The EU-OECD definition of a functional urban area",
+      "url": "https://doi.org/10.1787/d58cb34d-en",
+      "year": 2019
+    },
+    {
+      "authors": "Angel, S., Mackres, E. and Guzder-Williams, B.",
+      "database": "mdpi",
+      "source": "Land",
+      "source_site": "https://doi.org/10.3390/land13091491",
+      "title": "Measuring change in urban land consumption: a global analysis",
+      "url": "https://doi.org/10.3390/land13091491",
+      "year": 2024
+    },
+    {
+      "authors": "Carneiro, E., Lopes, W. and Espindola, G.",
+      "database": "mdpi",
+      "source": "Land",
+      "source_site": "https://doi.org/10.3390/land10050516",
+      "title": "Linking urban sprawl and surface urban heat island in the Teresina-Timon conurbation area in Brazil",
+      "url": "https://doi.org/10.3390/land10050516",
+      "year": 2021
+    },
+    {
+      "authors": "Vieira, E. T., Sigrist, C. R. B., Costa, S. L. and Carniello, M. F.",
+      "database": "scielo",
+      "source": "Interacoes",
+      "source_site": "https://doi.org/10.20435/inter.v24i3.3802",
+      "title": "The impact of industrialization on the urbanization process in Jacarei, SP",
+      "url": "https://doi.org/10.20435/inter.v24i3.3802",
+      "year": 2023
+    },
+    {
+      "authors": "Harjunen, O., Kauria, E. and Tukiainen, J.",
+      "database": "oxford academic",
+      "source": "Journal of Economic Geography",
+      "source_site": "https://doi.org/10.1093/jeg/lbag037",
+      "title": "Does jurisdictional fragmentation cause sprawl?",
+      "url": "https://doi.org/10.1093/jeg/lbag037",
+      "year": 2026
+    },
+    {
+      "authors": "Kowe, P., Mutanga, O. and Dube, T.",
+      "database": "taylor francis",
+      "source": "International Journal of Remote Sensing",
+      "source_site": "https://doi.org/10.1080/01431161.2021.1881185",
+      "title": "Advancements in the remote sensing of landscape pattern of urban green spaces and vegetation fragmentation",
+      "url": "https://doi.org/10.1080/01431161.2021.1881185",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Two centres can look merged long before they touch. Rooftops advance along the road between them. New subdivisions appear in former fields. Logistics sheds claim the flat land near junctions. A map reader then sees one urban stain. Yet open gaps may still separate every patch. The question is when separate growth becomes coalescence. That question has practical consequences. Transport agencies plan corridors across the seam. Water utilities extend pipes through it. Municipalities argue over services inside it. Farmers and habitats lose the remaining open land.\n\nGlobal evidence shows why the seam deserves attention. Urban land expansion has repeatedly outpaced urban population growth [1]. Meta-analysis found expansion rates at or above population rates. The pattern appeared across regions and decades [1]. Projections also place much future urban land on cropland [2]. Scenario modelling therefore treats expansion as a land-system pressure. The pressure is not only a total area. Its spatial arrangement matters just as much. Scattered patches consume land differently from compact edges. They also merge through different sequences.\n\nSettlement percolation offers a precise language for that sequence. Recent work measures the critical distance at which clusters connect [3]. In Indian agglomerations, that distance shrank over five decades [3]. The median fell from 650 to 350 metres. Such a measure asks a sharper question. It does not ask how much land became urban. It asks how far apart patches may remain. At some neighbourhood distance, separate patches form one cluster. Below that distance, the cluster breaks apart. The critical distance is therefore a threshold, not an average.\n\nThis article applies that threshold idea to a familiar catalogue theme. An expanding urban stain engulfs a neighbouring town. Two centres that were separate become one continuous area. The audit problem is the date of that change. Planners often summarise closure with an average gap. Averages are easy to compute and easy to communicate. They can also hide the one gap that blocks connection. A chain with six narrow gaps and one wide gap is not connected. Its mean may look reassuring while its bottleneck persists.\n\nThe contribution here is a transparent bottleneck audit. It is novel in applying critical distance to a two-centre seam. It separates three clocks that are often confused. The first clock is functional integration through commuting. The second clock is percolation at a declared neighbourhood distance. The third clock is physical touching of built fabric. Each clock can strike in a different year. Policy that uses only one clock will misread the seam. A shared labour market does not prove continuous building. Continuous building does not prove shared governance either.\n\nThe study is theoretical and fully composite. Both centres are invented for teaching. Every patch, gap and rate is declared in advance. No satellite image was classified for this article. No resident, firm or municipality was measured. The value lies in checkable arithmetic. Readers can replace any assumption and recompute the dates. That reproducibility is the point of the audit. It turns a vague claim about merging into testable quantities.\n\nThree findings organise the argument. First, the mean gap reaches 500 metres after about seven years. The chain nevertheless connects at that distance only after eighteen years. Second, one leapfrog patch changes the bottleneck itself. It advances connection and touching by six years. Third, protecting the largest gap reverses that effect. A green wedge can keep the transect disconnected indefinitely. Growth elsewhere does not remove that single barrier.\n\nThe article proceeds in four steps. Theoretical Background reviews coalescence, percolation and functional areas. Approach defines the composite corridor and its rules. Development and Discussion computes dates, scenarios and land budgets. Conclusion restates the audit rule for planners and students. The central claim stays narrow. The last gap decides morphological coalescence. Averages describe the seam, but thresholds date it.\n\nA classroom map often hides this distinction. It colours both centres and the patches between them. The eye connects nearby coloured shapes automatically. Students then describe one continuous urban area. That description may be functionally reasonable. It may still be morphologically premature. Teaching coalescence should separate those judgements. Students can measure each gap with a ruler. They can rank the gaps and find the bottleneck. They can then state a connection distance explicitly. The exercise turns map reading into an audit. It also shows why definitions precede dates.\n\nThe same exercise serves municipal practice. A council may approve housing near the seam. Another council may protect farmland across the boundary. Their decisions interact through the gap chain. Neither decision is visible in total built area alone. Both become visible in the ranked gap list. The largest gap identifies where negotiation matters most. It also identifies where monitoring should concentrate. Annual measurement of one gap is cheap. It can warn both councils before thresholds flip. Early warning preserves real choices. Late recognition leaves only retrospective labels."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Urban growth rarely advances as a smooth circle. It diffuses outward through scattered new patches. Those patches later thicken, expand and join older fabric. Dietzel and colleagues formalised this oscillation for California [4]. Their metrics tracked patch density and nearest-neighbour distance [4]. Diffusion raised patch counts while distances stayed large. Coalescence then reduced patch counts as patches merged. The same oscillation appeared in metropolitan Houston [5]. Spatial metrics revealed distinct diffusion and coalescence phases [5]. The lesson is temporal as well as spatial. A landscape can look fragmented during rapid growth. It can later look continuous without growing faster.\n\nCoalescence is therefore a change in configuration. Total built area may rise steadily throughout. Connectivity, however, can jump at a threshold. One narrow bridge between patches changes the cluster structure. Before that bridge, two clusters remain separate. After it, the largest cluster suddenly contains both. Percolation analysis captures exactly that jump. Sarkar and colleagues applied it to Indian agglomerations [3]. They varied neighbourhood distance across built-up cells. The largest merger event defined a critical distance [3]. Shrinking critical distances signalled tighter settlement packing. The method separates land consumption from settlement connection.\n\nThat distinction matters for two-centre growth. Each centre may expand toward the other. Intermediate patches may also appear along the road. The seam then contains a chain, not a single frontier. Connection depends on every link in that chain. The widest remaining gap is the bottleneck link. Narrow gaps elsewhere cannot compensate for it. This is a weakest-link structure. It differs from additive measures such as total area. It also differs from mean nearest-neighbour distance. Means reward many small gaps. Thresholds punish one large gap.\n\nTwin-city research adds an institutional warning. Neighbouring cities can integrate functionally before they merge physically [6]. Metropolisation involves cultural and institutional links as well [6]. Policy actors may accelerate or resist that integration. Physical adjacency alone does not create one city. Conversely, shared commuting can precede continuous building. The seam is thus governed by several processes at once. Morphology is only one of them. A date for touching is not a date for unity.\n\nFunctional urban area definitions make that point operational. The EU-OECD method combines a city with its commuting zone [7]. A surrounding unit joins when at least 15 percent commute [7]. The threshold uses daily movement, not built contiguity. Two centres can therefore form one functional area early. Their built patches may still be kilometres apart. The reverse is also possible. Housing estates may touch across a boundary. Residents may still work, study and shop separately. Functional and morphological clocks need not agree.\n\nLand-consumption measurement adds a third perspective. Angel and colleagues compare land consumption with population change [8]. They warn that ratio indicators can mislead readers [8]. Density change and land per person tell clearer stories. The same caution applies to gap averages. A ratio can improve while a bottleneck remains. A mean can fall while connection stays impossible. Indicator choice is therefore a geographical decision. It determines which process becomes visible. It also determines which process stays hidden.\n\nBrazilian conurbation studies show the seam on the ground. Teresina and Timon form a cross-state conurbation area [9]. Housing programmes raised land consumption per capita there [9]. Green replacement accompanied higher surface temperatures. The case links sprawl metrics to lived exposure. Jacarei shows another Brazilian pathway. Industrialisation and a highway reorganised its urban stain [10]. Proximity to a larger neighbour intensified expansion [10]. Roads and industry thus guide where patches appear. They do not distribute growth evenly around a centre.\n\nGovernance fragmentation can shape that distribution. Finnish municipal mergers provide quasi-experimental evidence [11]. After mergers, new buildings located closer to the centre [11]. The effect emerged over two council terms. Jurisdictional borders therefore influence building location. In a two-centre seam, two planning regimes meet. Each may approve leapfrog patches near its boundary. Neither may protect the shared gap. The bottleneck can then be created by approvals. It can also be removed by one approval.\n\nEcological connectivity runs in the opposite direction. Urban vegetation patches become isolated within impervious matrices [12]. Remote sensing reviews document declining green connectivity [12]. A gap that blocks urban coalescence may serve wildlife. It may also store floodwater and cool nearby streets. Protecting the largest gap is not empty delay. It preserves a corridor through the seam. The audit must therefore avoid a single value judgement. Connection is good for some networks. Separation is good for others. Geography has to name which network is meant.\n\nThese literatures converge on one audit requirement. Report the threshold, the bottleneck and the clock. A statement that centres merged needs a definition. It might mean commuting integration passed 15 percent. It might mean patches connect within 500 metres. It might mean built fabric physically touches. Those events can be separated by decades. The composite model below dates each event separately. It also tests how single decisions move the dates.\n\nScale choice can change every one of those dates. A regional map may merge patches that local maps separate. Raster cell size has a similar effect. Large cells bridge narrow gaps automatically. Small cells preserve lanes, fields and streams. Percolation studies therefore declare their spatial resolution [3]. Diffusion-coalescence studies declare their patch definition [4]. Functional area studies declare their commuting units [7]. Without those declarations, merger claims cannot be compared. Two analysts can study the same seam honestly. They can still report different coalescence years. Their thresholds, not their integrity, explain the difference.\n\nDirection also matters along the seam. Growth follows roads, slopes and land ownership. It rarely closes every gap at one speed. A highway interchange can attract warehouses quickly. A floodplain can repel housing for decades. Industrial corridors can jump across farmland. Brazilian cases show highways reorganising expansion vectors [10]. Housing programmes can scatter estates beyond services [9]. The chain model accommodates that unevenness. Each gap can receive its own closure rate. The bottleneck is then the slowest finishing gap. It need not be the widest gap initially. Audits should therefore rank finishing dates too. Width alone is a starting approximation.\n\nThreshold choice carries values as well as technique. A 1,000 metre rule suits regional transport planning. A 250 metre rule suits pedestrian continuity. Habitat movement may need vegetated width, not proximity. Emergency access may need road links, not rooftops. Each network defines connection differently. Declaring the network prevents false disagreement. It also prevents one threshold from governing everything. The seam can be connected for buses. It can remain separated for wildlife. Both statements can be true simultaneously. Geography should keep those networks distinct."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. All places and values are invented assumptions. The design isolates one mechanism: bottleneck closure. Other real-world complications are discussed, not simulated. This section states every input before any result. Readers can therefore check each calculation by hand. The procedure has six explicit steps. Step one fixes the corridor geometry. Step two defines connection thresholds. Step three applies a closure rate. Step four computes three merger clocks. Step five tests four scenarios. Step six converts closure into a land budget.\n\nThe corridor runs between two invented centres. Centre A is the larger employment centre. Centre B is the smaller neighbouring town. Their built edges begin 7,800 metres apart. Six intermediate patches sit along the connecting road. Together those patches occupy 1,800 metres of transect. The remaining open transect measures 6,000 metres. Seven gaps separate the eight built elements. From A toward B, the gaps are declared next. They measure 1,400, 1,100, 900 and 800 metres. The final three measure 700, 600 and 500 metres. The sum is exactly 6,000 metres. The mean gap is about 857 metres. The median gap is 800 metres. The largest gap holds 23.3 percent of open length.\n\nThe seam strip is 1,000 metres wide. Its total area is therefore 780 hectares. Open gaps initially cover 600 hectares of that strip. Intermediate patches cover the other 180 hectares. This rectangle is a teaching proxy, not a map. Real patches have irregular edges and side streets. The proxy converts linear closure into land area. It also keeps every conversion visible. No hidden geographic information system is involved.\n\nEach gap narrows by 50 metres per year. That rate combines growth from both sides. It stays constant in the base scenario. A gap cannot shrink below zero. Once closed, it contributes no further closure. This cap is essential for honest averages. Without it, total closure would overstate progress. The largest gap needs 28 years to close. The smallest needs only ten years. Different gaps therefore finish at different dates.\n\nConnection is defined by neighbourhood distance. At distance d, patches connect across gaps up to d. The whole chain connects when the largest gap is at most d. Four thresholds are audited: 1,000, 500, 350 and 250 metres. Physical touching is the limiting case of zero. These thresholds echo percolation practice [3]. They are not presented as universal standards. A bus network, a pedestrian and a habitat need different distances. Declaring the distance makes the claim testable.\n\nFunctional integration uses a commuting criterion. Centre B has 40,000 resident workers throughout. Initially, 8 percent commute to Centre A. That share rises by 0.7 percentage points yearly. The denominator stays constant by declaration. This simplification isolates the threshold date. The 15 percent criterion follows EU-OECD practice [7]. It marks entry into a shared commuting zone. It does not claim that governance has merged.\n\nFour scenarios then disturb the base case. A leapfrog scenario adds one 200 metre patch. It splits the largest gap into two 600 metre gaps. A green-wedge scenario freezes the largest gap. Its width stays at 1,400 metres forever. An infill-first scenario doubles closure on that gap. It narrows by 100 metres yearly instead. Sensitivity scenarios vary every closure rate. Slow closure uses 35 metres per year. Fast closure uses 65 metres per year. Each scenario changes one assumption at a time.\n\nThe land budget uses two density assumptions. Combined population growth is 60,000 over twenty years. Low-density growth houses 25 persons per hectare. Compact growth houses 60 persons per hectare. These values are declared teaching assumptions. They are not forecasts for any real town. The comparison shows how much land growth requires. It also shows what share the seam conversion supplies. Exclusion rules are simple. Roads, schools and floodplains are not deducted. That omission is stated rather than hidden. A real plan would need those deductions.\n\nAnalysis compares dates rather than only areas. The key outputs are threshold years. Supporting outputs are open length and converted hectares. Citations ground the concepts behind each output. Composite numbers never masquerade as measurements. Where literature reports real values, sources are cited. Where this article invents values, wording says so. That separation protects both evidence and arithmetic.\n\nReplication requires only the declared gap list. A reader writes the seven widths in order. The reader subtracts 50 metres for each simulated year. Negative values are replaced by zero. The maximum remaining value is recorded each year. That maximum is compared with each threshold. The first year satisfying the threshold is the date. A spreadsheet can perform the same steps. So can graph paper in a classroom. No proprietary software is required. This accessibility is deliberate. Threshold audits should not depend on specialist tools. Specialist tools can later add real geography.\n\nThree checks guard against arithmetic drift. First, initial gaps must sum to 6,000 metres. Second, open length can never increase in the base case. Third, the largest gap can never rise. Scenario checks add two further rules. Leapfrog open length starts at 5,800 metres. Protected open length ends at 1,400 metres. Any result violating those bounds signals an error. The tables were built under those checks. Equations expose the same values independently. Agreement between tables and equations is required. Disagreement would invalidate the reported dates.\n\nThe audit also records what it refuses to claim. It does not estimate real land prices. It does not forecast either centre's population. It does not judge whether merger is desirable. It does not replace ecological field survey. It does not settle municipal boundaries. Those questions need other evidence and other mandates. The narrow scope is a strength. It prevents a threshold calculation from becoming ideology. Decision makers still choose the future seam. The audit only dates the consequences clearly."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the base closure sequence. After eight years, the largest gap measures 1,000 metres. The chain therefore connects at that neighbourhood distance. A one-kilometre rule is generous, however. It treats a kilometre of fields as connection. After ten years, the smallest gap has closed. The seven gaps then measure 900 down to zero metres. Their open sum is 2,500 metres. The mean gap has fallen to about 357 metres. A casual report might announce near-merger. Yet one gap still measures 900 metres. The chain remains broken at 500 metres.\n\nThe average tells an even earlier story. Mean gap reaches 500 metres after about 7.1 years. At that date, open length totals 3,500 metres. The largest gap still measures about 1,043 metres. It is more than twice the reported mean. Anyone using the mean as a connection test errs. The error is not small or technical. It advances the merger date by almost eleven years. Chain connection at 500 metres occurs at year eighteen. The mean-based claim would arrive in year seven. That difference spans two municipal planning cycles.\n\nTable 1 traces the bottleneck through time. Open length halves after about 8.6 years. The largest gap then still measures about 971 metres. Half the open land can disappear without connection. By year fourteen, four gaps remain open. They measure 700, 400, 200 and 100 metres. Three gaps have already closed completely. By year eighteen, only two gaps remain. They measure 500 and 200 metres. The 500 metre threshold is finally satisfied. By year twenty-three, one 250 metre gap remains. Physical touching waits until year twenty-eight.\n\nThis sequence matches diffusion-coalescence theory. Early patches diffuse along the corridor [4]. Later growth fills spaces between them [5]. Patch count falls as gaps close one by one. The final merger is nevertheless abrupt. One link changes the whole cluster classification. Percolation language captures that abruptness [3]. Area statistics smooth it away. The audit therefore reports both families of measures. Area shows how much land changed. Critical distance shows when structure changed.\n\nThe leapfrog scenario shows how approvals move thresholds. One new patch occupies 200 metres inside the largest gap. It leaves two gaps of 600 metres each. The bottleneck becomes the second gap, at 1,100 metres. Connection at 500 metres advances to year twelve. Physical touching advances to year twenty-two. Both dates move six years earlier. Neither centre grew faster in this scenario. Only the position of one patch changed. Location, not volume, controlled the threshold. That finding matters for boundary approvals. A single estate or logistics park can decide coalescence. Its land area may look minor in municipal accounts. Its network effect is disproportionately large.\n\nThe green-wedge scenario produces the opposite result. The largest gap stays at 1,400 metres. Every other gap still closes on schedule. By year twenty-two, all other gaps have vanished. Open length then equals the protected gap alone. The chain never connects at 500 metres. It never physically touches along this transect. Growth elsewhere cannot compensate for the protected link. The wedge retains 140 hectares within the seam strip. Without protection, only 30 hectares would remain open then. The difference is 110 hectares of corridor land. That land can carry habitat, farming or flood storage. Fragmentation research explains why such corridors matter [12].\n\nInfill-first policy reaches the leapfrog dates differently. Doubling closure on the largest gap helps quickly. That gap reaches 500 metres after nine years. It closes completely after fourteen years. The bottleneck then shifts to the 1,100 metre gap. Connection at 500 metres still waits until year twelve. Touching still waits until year twenty-two. Targeting only the widest gap is not enough. The second gap becomes the new constraint. Effective policy must sequence gaps, not chase one. A rolling bottleneck audit would reveal that shift. Each intervention should trigger a fresh ranking.\n\nSensitivity analysis bounds the base dates. At 35 metres yearly, connection needs about 25.7 years. Touching needs forty years. At 65 metres yearly, connection needs about 13.8 years. Touching needs about 21.5 years. The plausible window is therefore wide. It spans roughly twelve years for connection. It spans more than eighteen years for touching. A single merger year would be false precision. Audits should publish the rate behind every date. They should also publish slow and fast bounds. Decision makers can then see what growth speed implies.\n\nFunctional integration strikes much earlier. Commuting from B to A starts at 8 percent. That equals 3,200 of 40,000 workers. The share reaches 15 percent after ten years. It then equals 6,000 commuters. By the EU-OECD criterion, B joins the commuting zone [7]. Yet the largest built gap still measures 900 metres. Functional merger precedes 500 metre percolation by eight years. It precedes physical touching by eighteen years. Transport demand therefore changes before morphology does. Buses, fares and road capacity feel the merger first. Land-use maps still show separate patches.\n\nTwin-city research predicts exactly such asynchrony. Functional, cultural and institutional integration advance unevenly [6]. A shared labour market can coexist with separate councils. It can also coexist with open fields. Governance reform based only on rooftops would lag. Governance reform based only on commuting might overreach. The three clocks give each decision its evidence. Transport integration can follow the commuting clock. Green-corridor protection can follow the bottleneck clock. Service consolidation needs its own fiscal evidence.\n\nThe land budget shows why density changes the seam. Sixty thousand new residents need land somewhere. At 25 persons per hectare, they require 2,400 hectares. At 60 persons per hectare, they require 1,000 hectares. The difference is 1,400 hectares, or 14 square kilometres. Seam conversion supplies only part of either total. By year twenty, 550 hectares of the strip have converted. That is 22.9 percent of low-density land need. It is 55 percent of compact land need. Compact growth can therefore fit more people in the seam. It can also spare land beyond the corridor. Land-consumption indicators should state which density is assumed [8].\n\nConversion speed is equally revealing. Open strip area falls from 600 to 250 hectares in ten years. That conversion equals 350 hectares, or 35 yearly. At 40 persons per hectare, it could house 14,000 people. At 80 persons per hectare, it could house 28,000. The same hectares thus carry very different populations. Sprawl is not defined by conversion alone. It depends on how many people the converted land serves. Brazilian conurbation evidence reinforces that warning [9]. Housing location raised land consumption per capita there. Jacarei likewise shows highways steering urban expansion [10]. Form and location mediate every hectare.\n\nJurisdictional incentives can push growth into the bottleneck. Each municipality may welcome tax base near its edge. Neither may count the regional threshold effect. Finnish evidence shows borders influence building location [11]. Mergers shifted new buildings toward the administrative centre. Separate jurisdictions can produce the reverse pattern. Leapfrog approvals near the seam become attractive. A joint seam plan would internalise that externality. It could designate where connection is wanted. It could also designate where separation is wanted. Either choice is legitimate if declared openly. Accidental coalescence is the planning failure.\n\nThe audit rule follows from these results. First, map the gap chain along each corridor. Second, rank gaps from largest to smallest. Third, declare the neighbourhood distance for connection. Fourth, date the largest gap, not the mean. Fifth, test leapfrog, protection and infill scenarios. Sixth, report functional integration separately. This protocol is cheap enough for teaching. It needs only a transect, a ruler and stated rates. Satellite classification can refine it later. The arithmetic already prevents the main error. That error is confusing average closure with connection.\n\nLimits remain important. The transect is one-dimensional by design. Real coalescence can route around a protected gap. A side road may create an alternative chain. The audit should therefore repeat across several transects. Closure rates also vary with land prices and infrastructure. A new interchange can accelerate one gap suddenly. Floodplains may block another gap permanently. Population denominators rarely stay constant. Commuting shares respond to jobs and transport fares. These limits do not invalidate the bottleneck logic. They define where field evidence must replace assumptions.\n\nThe strongest claim is deliberately modest. In any chain, the largest gap controls connection. That statement is arithmetic, not ideology. Whether connection should happen is a political choice. Whether it has happened is a measurement choice. Geography contributes by separating those choices. It also shows which single approval can flip the answer. The last gap is where that approval lands.\n\nA worked monitoring example shows the protocol in action. Suppose inspectors measure the seam every two years. At year six, the largest gap measures 1,100 metres. The remaining time to 500 metres is twelve years. At year ten, it measures 900 metres. Remaining time has fallen to eight years. At year fourteen, it measures 700 metres. Remaining time is then four years. Each inspection updates one simple subtraction. Councils can see the threshold approaching gradually. They need not wait for a dramatic map change. The warning arrives while alternatives still exist. Land can be purchased, zoned or released deliberately.\n\nAlternative transects could overturn a single-corridor verdict. A northern road might close its gaps faster. A southern floodplain might preserve separation longer. The regional claim should report every transect. It should name the first connecting corridor. It should also name the last separated corridor. Those are different geographical facts. First connection changes transport and development pressure. Last separation preserves ecological and agricultural options. Reporting only one date hides the other fact. A seam atlas would map both extremes. It would also map the bottleneck on each route.\n\nEquity belongs in that atlas as well. Seam housing may be cheap because services are distant. Residents may commute far before facilities arrive. Landowners near the bottleneck may gain speculative value. Farmers inside the wedge may face development pressure. Habitat protection can raise nearby housing prices. None of those effects appears in gap arithmetic. All of them follow from threshold decisions. A complete plan should pair dates with distributional evidence. It should ask who gains connection and who pays. It should also ask whose land becomes the corridor. Threshold clarity makes those questions timely. It does not answer them by itself.\n\nA final comparison clarifies the value of the audit. Total built conversion sounds large after ten years. The seam strip has converted 350 hectares by then. That figure could dominate a press release. It suggests unstoppable and nearly complete merger. The bottleneck figure tells a calmer story. A 900 metre gap still separates the chain. Eight more years must pass before 500 metre connection. Both figures are correct under the declared assumptions. They answer different questions, however. Conversion measures how much land changed. Critical distance measures whether structure changed. Confusing those answers produces premature certainty. Keeping them apart produces usable geographical knowledge. That separation is the practical contribution here. It costs little and prevents a consequential error."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit when two centres merge. The method used a declared composite corridor. Seven gaps divided 6,000 metres of open transect. Each gap narrowed by 50 metres yearly. Results show three different merger clocks. Commuting integration crosses 15 percent after ten years. Settlement percolation at 500 metres occurs after eighteen years [3]. Physical touching requires twenty-eight years. The mean gap reaches 500 metres after only 7.1 years. That average would misdate connection by almost eleven years.\n\nThe bottleneck explains the discrepancy. The largest gap begins at 1,400 metres. It controls every threshold date. One leapfrog patch advances connection by six years. Protecting the same gap prevents transect connection. Infill on that gap shifts control to the second gap. Sensitivity bounds remain wide under different closure rates. Land conversion also depends on assumed density. Sixty thousand residents need 2,400 or 1,000 hectares. The seam supplies 550 converted hectares by year twenty.\n\nThe conclusion is an audit rule. Report the largest gap and its closure date. Declare the critical distance behind any merger claim. Separate commuting, percolation and touching clocks. Test the single approval that could flip the bottleneck. Protect the last gap when separation serves ecology. Fill it deliberately when connection serves the region. Either way, decide with the threshold visible. The last gap decides coalescence, and averages should not decide policy.\n\nStudents can reproduce the whole audit from the gap list. They subtract the yearly closure from every gap. They replace negative values with zero. They compare the maximum with a declared threshold. That simple procedure reveals the bottleneck immediately. It also exposes the weakness of mean-based claims. The mean reached 500 metres in about seven years. Connection at that distance required eighteen years. Few classroom exercises show indicator choice so clearly. The numbers are invented, but the logic is general. Any real seam can be measured the same way. Field measurement would replace the declared widths. Planning documents would replace the assumed rates. The audit structure would remain unchanged.\n\nPlanners should therefore publish gap rankings routinely. Each corridor needs its largest remaining gap. Each threshold needs its expected connection year. Each scenario needs its effect on that year. Leapfrog approvals deserve special scrutiny. One patch advanced both key dates by six years. Green-wedge protection deserves equal clarity. It preserved separation and 140 hectares of corridor. Infill policy must look beyond the widest gap. The second gap became the next bottleneck. Sequencing matters as much as spending.\n\nFunctional integration should not be confused with morphology. Commuters merged the labour market after ten years. Built patches still remained separated then. Transport policy could respond to that earlier clock. Land protection could still defend the open seam. Governance could remain separate or cooperate by agreement. None of those choices follows automatically from rooftops. Each needs evidence matched to its own network. The three clocks prevent category errors. They also prevent premature declarations of one city. They likewise prevent denial of real functional unity.\n\nFuture work can replace the composite transect with mapped patches. Satellite classification can measure every gap yearly. Several transects can test alternative connecting routes. Land prices and approvals can explain closure rates. Ecological survey can value the protected wedge properly. Commuting data can update the functional clock. Those extensions would strengthen, not replace, the audit. The central rule would still govern interpretation. Connection depends on the maximum remaining gap. Averages describe progress, but thresholds decide structure. The last gap therefore deserves first attention. Monitoring that gap annually is inexpensive. It gives both centres time to negotiate. It gives residents time to understand change. It gives ecosystems a defender before conversion. It also gives developers a predictable rule. Predictability benefits every side of the seam. Surprise benefits only speculation. A published bottleneck date reduces that surprise. It turns coalescence from rumour into schedule. Schedules can be debated, funded and revised. That is the proper work of geographical planning."
+    }
+  ],
+  "slug": "settlement-percolation-critical-distance-two-centre-coalescence-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite gap chain: open gaps, largest gap and connection status through time.",
+      "rows": [
+        [
+          "Year",
+          "Open gap sum m",
+          "Mean gap m",
+          "Largest gap m",
+          "Connected at 500 m"
+        ],
+        [
+          "0",
+          "6000",
+          "857",
+          "1400",
+          "No"
+        ],
+        [
+          "8",
+          "3200",
+          "457",
+          "1000",
+          "No"
+        ],
+        [
+          "10",
+          "2500",
+          "357",
+          "900",
+          "No"
+        ],
+        [
+          "14",
+          "1400",
+          "200",
+          "700",
+          "No"
+        ],
+        [
+          "18",
+          "700",
+          "100",
+          "500",
+          "Yes"
+        ],
+        [
+          "23",
+          "250",
+          "36",
+          "250",
+          "Yes"
+        ],
+        [
+          "28",
+          "0",
+          "0",
+          "0",
+          "Yes, touching"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; centres, patches, gaps and closure rate are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite scenarios for the bottleneck gap and merger clocks.",
+      "rows": [
+        [
+          "Scenario",
+          "Largest gap start m",
+          "500 m connection year",
+          "Touching year",
+          "Main implication"
+        ],
+        [
+          "Base closure 50 m per year",
+          "1400",
+          "18",
+          "28",
+          "Bottleneck controls date"
+        ],
+        [
+          "Leapfrog patch in largest gap",
+          "1100",
+          "12",
+          "22",
+          "One approval advances merger"
+        ],
+        [
+          "Protected green wedge",
+          "1400 frozen",
+          "Never on transect",
+          "Never on transect",
+          "Separation preserved"
+        ],
+        [
+          "Infill first on largest gap",
+          "1400",
+          "12",
+          "22",
+          "Second gap becomes bottleneck"
+        ],
+        [
+          "Slow closure 35 m per year",
+          "1400",
+          "25.7",
+          "40",
+          "Wide uncertainty window"
+        ],
+        [
+          "Fast closure 65 m per year",
+          "1400",
+          "13.8",
+          "21.5",
+          "Growth speed moves date"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; patch, wedge, infill and rate values are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "The Last Gap Decides: Settlement Percolation and Critical Distance in Two-Centre Urban Coalescence"
+}
