@@ -1,0 +1,267 @@
+{
+  "abstract": "The objective of this theoretical study is to audit how segment length can hide a steep pitch inside a topographic profile. The problem is a trail reported as gentle on average. Its hardest twenty metres may still block an accessible viewpoint. The method builds a declared composite profile of 1,200 metres. Most of the invented trail climbs at 4 percent. One twenty-metre pitch climbs at 14 percent. The same profile is then read through 300, 100, 50, 25 and 10 metre windows. Results show reported maximum grades of 4.67, 6, 8, 12 and 14 percent. Nothing on the ground changes between those readings. Only the averaging window changes. The conclusion is therefore that profile audits must state window length beside every grade. This contribution is a novel masking ratio for accessible trail reporting. It compares the finest measured grade with each reported window grade. A ratio near one means honest reporting. A ratio of three means the pitch has disappeared.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the trail, pitch, viewpoint and user system are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Whole route grade = 50 / 1200 = 0.0417 = 4.17 percent",
+    "Pitch rise = 20 x 0.14 = 2.8 metres",
+    "300 metre window grade = 14.0 / 300 = 4.67 percent",
+    "100 metre window grade = 6.0 / 100 = 6.00 percent",
+    "Masking ratio at 300 metres = 14 / 4.67 = 3.00",
+    "Peak power at 14 percent = 90 x 9.81 x 0.8 x 0.14 = 98.9 watts",
+    "Peak power at 4.67 percent = 90 x 9.81 x 0.8 x 0.0467 = 33.0 watts",
+    "Length for 8 percent = 2.8 / 0.08 = 35 metres",
+    "Endpoint grade error at 10 metres = 0.6 / 10 = 6 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "topographic profile",
+    "accessible viewpoint",
+    "segment length masking",
+    "maximum grade",
+    "trail audit",
+    "masking ratio"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:13:40Z",
+  "references": [
+    {
+      "authors": "Winkler, K. J., Kosanic, A. and Martin-Lopez, B.",
+      "database": "wiley",
+      "source": "People and Nature",
+      "source_site": "https://doi.org/10.1002/pan3.70046",
+      "title": "Disabling barriers: Coping with accessibility of nature in Biosphere Reserves",
+      "url": "https://doi.org/10.1002/pan3.70046",
+      "year": 2025
+    },
+    {
+      "authors": "Aguilar-Carrasco, M. J., Gielen, E., Valles-Planells, M., Galiana, F. and Riutort-Mayol, G.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/10.3389/fpsyg.2022.1058647",
+      "title": "Assessment of barriers for people with disability to enjoy national parks",
+      "url": "https://doi.org/10.3389/fpsyg.2022.1058647",
+      "year": 2023
+    },
+    {
+      "authors": "Zeller, J., Doyle, R. and Snodgrass, K.",
+      "database": "usda forest service",
+      "source": "USDA Forest Service",
+      "source_site": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm06232801/page24.htm",
+      "title": "Accessibility Guidebook for Outdoor Recreation and Trails",
+      "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm06232801/page24.htm",
+      "year": 2006
+    },
+    {
+      "authors": "Mantuano, A. and Bruno, F.",
+      "database": "mdpi",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su17135699",
+      "title": "Classification of Hiking Difficulty Levels of Accessible Natural Trails",
+      "url": "https://doi.org/10.3390/su17135699",
+      "year": 2025
+    },
+    {
+      "authors": "Grohmann, C. H.",
+      "database": "elsevier",
+      "source": "Computers and Geosciences",
+      "source_site": "https://doi.org/10.1016/j.cageo.2015.02.003",
+      "title": "Effects of spatial resolution on slope and aspect derivation for regional-scale analysis",
+      "url": "https://doi.org/10.1016/j.cageo.2015.02.003",
+      "year": 2015
+    },
+    {
+      "authors": "Roecker, S. M. and Thompson, J. A.",
+      "database": "springer",
+      "source": "Digital Soil Mapping",
+      "source_site": "https://doi.org/10.1007/978-90-481-8863-5_5",
+      "title": "Scale Effects on Terrain Attribute Calculation and Their Use as Environmental Covariates for Digital Soil Mapping",
+      "url": "https://doi.org/10.1007/978-90-481-8863-5_5",
+      "year": 2010
+    },
+    {
+      "authors": "Lepoglavec, K., Papes, O., Lovric, V., Raspudic, A. and Nevecerel, H.",
+      "database": "mdpi",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su15107741",
+      "title": "Accessibility of Urban Forests and Parks for People with Disabilities in Wheelchairs, Considering the Surface and Longitudinal Slope of the Trails",
+      "url": "https://doi.org/10.3390/su15107741",
+      "year": 2023
+    },
+    {
+      "authors": "Hashizume, T., Kitagawa, H., Lee, H., Ueda, H., Yoneda, I. and Booka, M.",
+      "database": "pubmed",
+      "source": "Studies in Health Technology and Informatics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/26294512/",
+      "title": "Biomechanics and Physiology for Propelling Wheelchair Uphill Slope",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26294512/",
+      "year": 2015
+    },
+    {
+      "authors": "Richter, W. M., Rodriguez, R., Woods, K. R. and Axelson, P. W.",
+      "database": "elsevier",
+      "source": "Archives of Physical Medicine and Rehabilitation",
+      "source_site": "https://doi.org/10.1016/j.apmr.2006.09.015",
+      "title": "Consequences of a cross slope on wheelchair handrim biomechanics",
+      "url": "https://doi.org/10.1016/j.apmr.2006.09.015",
+      "year": 2007
+    },
+    {
+      "authors": "Lukoseviciute, G. and Nelson, M. A.",
+      "database": "wiley",
+      "source": "International Journal of Tourism Research",
+      "source_site": "https://doi.org/10.1002/jtr.2787",
+      "title": "Accessible Trail Tourism: Trail Accessibility and Difficulty Rating Approach Designed for Individuals, Including With Mobility Impairments",
+      "url": "https://doi.org/10.1002/jtr.2787",
+      "year": 2024
+    },
+    {
+      "authors": "Shi, W., Wang, B. and Tian, Y.",
+      "database": "springer",
+      "source": "Mathematical Geosciences",
+      "source_site": "https://doi.org/10.1007/s11004-013-9508-8",
+      "title": "Accuracy Analysis of Digital Elevation Model Relating to Spatial Resolution and Terrain Slope by Bilinear Interpolation",
+      "url": "https://doi.org/10.1007/s11004-013-9508-8",
+      "year": 2014
+    },
+    {
+      "authors": "Horiuchi, M., Muraki, S., Horiuchi, Y., Inada, N. and Abe, D.",
+      "database": "elsevier",
+      "source": "International Journal of Industrial Ergonomics",
+      "source_site": "https://doi.org/10.1016/j.ergon.2013.11.014",
+      "title": "Energy cost of pushing a wheelchair on various gradients in young men",
+      "url": "https://doi.org/10.1016/j.ergon.2013.11.014",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A topographic profile can make a mountain look polite. The line rises slowly across the page. A viewpoint symbol waits at the right hand end. A visitor reads the line as a promise. That promise may concern effort, safety and dignity. For a wheelchair user, it may decide the whole visit. Access to nature remains uneven for people with disabilities [1]. Barriers include infrastructure, information and attitudes. A misleading profile belongs to the information barrier. It can exclude before the trailhead is even reached.\n\nSlope and pavement shape whether people enjoy national parks [2]. Distance travelled also matters in that research. Those findings come from people with mobility disabilities. They warn against treating access as a label. A label compresses a route into one word. A profile compresses a route into one line. Both compressions can hide the decisive metres. The steepest pitch is often the decisive part. It is also the part most easily averaged away.\n\nTrail guidance already thinks in segments, not averages. The Forest Service guidebook ties grade to segment length [3]. A grade near 5 percent may continue for any distance. A grade near 8.33 percent needs a resting interval sooner. Steeper grades are allowed only for much shorter runs. Grades above about 12 percent fall outside the ladder. This structure recognises a bodily fact. Steepness and duration multiply each other. A short pitch and a long climb differ. Reporting only an average erases that difference.\n\nRecent reviews of accessible natural trails agree on complexity. Difficulty depends on slope, surface and section length [4]. Mobility aids also change what a slope means. A powered aid, a manual chair and crutches differ. No single number can serve every body. Yet numbers still guide design and public information. The question is which numbers deserve publication. This article argues for a small, auditable set. It includes window length, maximum grade and masking ratio.\n\nThe research problem is therefore precise. How much steepness disappears when a profile window grows? The question sounds cartographic, but it is also ethical. A map reader trusts the scale of aggregation. That trust is rarely discussed in trail publicity. Designers may choose long segments for visual calm. Software may smooth elevation by default. Neither choice needs bad intent. Both choices can still produce a false promise. An audit should expose the choice, not accuse the designer.\n\nThis study uses one declared composite trail. Every elevation, length and grade is invented. No real viewpoint, park or visitor was measured. The invention is deliberate and fully stated. It isolates segment length from surface and weather. It also makes every calculation checkable by hand. The trail runs 1,200 metres in horizontal projection. It gains exactly 50 metres of elevation. Its whole route average grade is 4.17 percent. That average sounds comfortably accessible. Hidden inside it sits a twenty-metre pitch at 14 percent.\n\nThe contribution is a novel masking audit for profiles. It reads one profile through five window lengths. It then divides the finest grade by each reported grade. That quotient is called the masking ratio here. A ratio of one means nothing was hidden. A ratio of three means reported steepness tripled in reality. The ratio turns a vague worry into arithmetic. It also gives managers a reporting threshold. Windows with high ratios should not headline public information.\n\nThree questions organise the argument. First, how does reported maximum grade fall as windows lengthen? Second, when does a window move a pitch across guidance tiers? Third, what reporting rule prevents the disappearance? The answers use guidance, terrain science and propulsion research. They also respect a limit of fine measurement. Very short windows amplify elevation error. Honest reporting must balance masking against noise. The best window is therefore not always the shortest.\n\nGeography is the natural home for this problem. Profiles are cartographic language about relief. Scale decides what a representation can say. Aggregation decides what a statistic can hide. Accessible design decides who pays for the hiding. Those four concerns meet on one hillside. The viewpoint at the top is not decoration. It is the reward that justifies the climb. If the pitch blocks the climb, the view is rationed. Segment length then becomes a question of justice.\n\nA classroom profile exercise can reveal the same trap. Students draw elevation against distance for a hillside. They choose segment breaks from contour crossings. Wide breaks produce a calm staircase of chords. Narrow breaks produce a jagged, honest line. The teacher then asks where a viewpoint ramp could go. Answers change with the breaks chosen. That change is the geographical lesson. Representation choices have material consequences. They decide where concrete, gravel and money go. They also decide who reaches the view.\n\nThe viewpoint matters because views are public goods. A summit panorama cannot be carried home. It must be visited in person. Excluding a visitor from the path excludes them from the panorama. No photograph fully substitutes for standing there. Wind, sound and spatial depth belong to presence. Accessible design protects that presence. Honest profiles protect the decision to attempt it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Access to nature is a geographical distribution problem. Viewpoints, forests and reserves are unevenly reachable [1]. Physical infrastructure explains part of that pattern. Information explains another part. People plan visits from maps, signs and websites. Poor information can deter a feasible visit. It can also invite an infeasible one. Both errors carry costs. The first cost is lost recreation and wellbeing. The second cost may be exhaustion or danger.\n\nResearch in national parks confirms the role of slope [2]. People with mobility disabilities named slope as a barrier. Pavement quality also shaped their enjoyment. Signposting and amenities mattered as well. These are not abstract preferences. They describe the material terms of participation. A profile that understates slope breaks those terms. It presents a route as more open than it is. The resulting exclusion looks accidental. Its effect is still exclusion.\n\nGuidance translates bodies into segment rules. The guidebook ladder links grade with permitted length [3]. Five percent may run without a grade forced stop. About 8.33 percent may run up to 61 metres. Ten percent may run only about 9 metres. About 12 percent may run only about 3 metres. Resting intervals must then interrupt the climb. No more than 30 percent should exceed 8.33 percent. Cross slope has separate limits. Surface firmness and width also matter. This article isolates running grade, but never denies the rest.\n\nDifficulty classification research reaches a similar conclusion. Slope alone cannot classify an accessible trail [4]. Section length, surface and mobility aid interact. A classification that ignores length misleads. A classification that ignores aid also misleads. Public information should therefore stay disaggregated. It should show the steepest section explicitly. It should state how long that section lasts. It should say where resting intervals occur. Aggregation can follow, but never replace, those facts.\n\nTerrain science explains why aggregation changes slope. Slope derived from resampled elevation loses maximum values [5]. Coarser resolution attenuates relief before calculation. Maximum slope falls strongly as cells grow. Mean slope changes less than maximum slope. That asymmetry is central here. Averages look stable while extremes vanish. Accessibility depends on extremes, not only means. A wheelchair meets the steepest metres personally. It does not meet the statistical average.\n\nScale effects also govern terrain attributes generally. Attributes depend on the extent of computation [6]. Finer grids respond differently from coarser grids. Neighbourhood size changes correlation with soil properties. The lesson travels beyond soil mapping. Every derived slope carries a scale signature. Reporting slope without scale is incomplete. A profile window is a one dimensional neighbourhood. Lengthening it is a form of resampling. The pitch is attenuated exactly as relief is.\n\nField measurement in urban forests adds a threshold view. Wheelchair users tested longitudinal slopes on gravel trails [7]. Uncertainty appeared for all respondents above 5.50 percent. Gradients above 9.01 percent were almost impassable there. Those values belong to that surface and sample. They should not become universal law. They still challenge complacent averages. A reported 6 percent window can contain 14 percent. The body encounters the contained value, not the container.\n\nPropulsion physiology explains why peak grade matters. Uphill wheelchair propulsion raises power and oxygen uptake [8]. A long 8 percent slope produced very high intensity. Velocity fell while heart rate climbed. Stroke patterns changed to compensate for fatigue. Short laboratory gradients also separated users by ability. Ability varied between individuals at the same grade. Averages over people hide variation too. Design must leave margin for weaker users. It must not plan for the strongest pusher.\n\nCross slope compounds the running grade problem. Pushing on a cross slope increases handrim loading [9]. Power output more than doubled at six degrees. More pushes were needed for the same distance. Arms bear that extra loading. Overuse injury risk rises with repetition. A profile shows only the running direction. It cannot show sideways tilt. An audit must therefore demand cross slope data. Otherwise the profile promises only half the geometry.\n\nEnergy cost research reinforces the gradient penalty. Pushing a wheelchair uphill costs more as gradient rises. The theoretical point remains simple. Peak power, not only total energy, limits climbing. Total potential energy depends on height gained. Instantaneous power depends on grade and speed. A pitch concentrates the same height into less distance. Muscles must supply that concentration. Resting intervals let power demand fall. Their absence turns a pitch into a wall.\n\nCartographic reading adds a final warning. Readers judge steepness from the drawn line. Axis scales and exaggeration shape that judgement. Segment boundaries shape it too. A long segment draws one calm chord. A short segment draws a visible kink. The kink is information, not ugliness. Smoothing it away improves appearance. It worsens truth. Accessible cartography should preserve decision relevant kinks. It should label them with numbers. Beauty and honesty need not compete.\n\nThe theory therefore predicts a masking curve. Reported maximum grade should fall as windows lengthen. The fall should follow simple dilution arithmetic. Guidance tier should change at certain windows. Peak power should track the true pitch grade. Elevation error should punish very short windows. Those predictions structure the audit that follows. They also define what would count as failure. If masking ratios stayed near one, averages would suffice. They do not, as the calculations show.\n\nRelief representation has always negotiated simplification. Contour lines select elevations from continuous terrain. Hillshading selects a light direction. Profiles select a single route line. Each selection discards information deliberately. The ethical question is what may be discarded. Decorative detail may go safely. Decision relevant extremes may not. A pitch that blocks a chair is decision relevant. Discarding it through averaging is not neutral simplification. It is a silent editorial judgement. Audits make that judgement visible and contestable.\n\nThe concept of a maximum deserves special care. Maxima are fragile under aggregation. Means are robust under aggregation. Public communication prefers robust numbers. Bodies, however, encounter fragile extremes. A bridge is rated by its weakest span. A trail should be rated by its steepest pitch. That analogy is imperfect but instructive. Failure concentrates at the extreme element. Reporting should therefore privilege the extreme. Averages may accompany it as context. They must never replace it as headline.\n\nResting intervals convert steepness into episodes. An episode has a start, a duration and recovery. Without recovery, episodes merge into endurance. Endurance depends on fitness and pain. It also depends on temperature and surface moisture. Guidance spacing rules recognise recovery needs [3]. A pitch without a landing denies recovery. Its twenty metres must be climbed continuously. Stopping midway means holding against gravity. That holding itself consumes strength. The profile line shows none of this effort. Segment data at least reveal where recovery is absent.\n\nInformation quality is part of accessibility itself. Ratings built from sensor data can help visitors [10]. Their value depends on measurement resolution. Coarse input produces coarse reassurance. Fine input produces usable warning. The masking ratio audits that difference. It can be computed before any rating is published. It needs only two grade values. That simplicity is its strength. Complex models often hide their assumptions. A ratio exposes one assumption directly."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. All places, elevations and users are invented. No field sample was collected. No satellite image was analysed. The design isolates one mechanism: window length. Other factors are held equal by construction. This control makes the arithmetic interpretable. It also limits direct application to real trails. Readers should treat outputs as scenario results. They are not measurements of any real viewpoint.\n\nThe invented trail has a simple profile. Horizontal length is exactly 1,200 metres. Elevation gain is exactly 50 metres. Most of the route climbs at 4 percent. That gentle grade covers 1,180 metres. Its rise is 47.2 metres. One pitch covers 20 metres at 14 percent. Its rise is 2.8 metres. The pitch sits between 500 and 520 metres. Total rise is therefore 50 metres. Whole route average grade is 4.17 percent.\n\nThe selection criteria are stated in advance. The gentle grade must look clearly accessible. The pitch must exceed the guidance ladder. Its length must exceed the shortest tier. Twenty metres satisfies both conditions. It is long enough to matter bodily. It is short enough to vanish in averages. That tension is the object of study. A longer pitch would resist masking. A shorter pitch might be negotiable. Twenty metres creates the hardest reporting case.\n\nThe protocol has five explicit steps. Step one defines the composite profile exactly. Step two applies five reporting windows. Step three computes maximum grade in each window. Step four compares each maximum with guidance tiers. Step five computes masking ratios and remedies. Each step uses only stated inputs. Any reader can repeat the procedure. A spreadsheet is enough for replication. No proprietary software is required.\n\nWindow lengths are 300, 100, 50, 25 and 10 metres. Windows align to the pitch start where possible. Alignment gives masking its best chance to appear. Misaligned windows could split the pitch. Splitting would lower some maxima further. The aligned case is therefore conservative. It shows masking without boundary tricks. Real audits should also test shifted windows. That sensitivity test is discussed later.\n\nData sources for interpretation are published studies. Guidance supplies the grade and length ladder [3]. Classification research supplies the difficulty context [4]. Sensor based rating research informs the reporting proposal [10]. That work uses measured trail data for difficulty ratings. It shows that quantitative ratings are feasible. It also shows why raw segment data matter. Ratings built from coarse segments inherit masking. Ratings built from fine segments preserve extremes.\n\nElevation accuracy sets the lower window limit. DEM accuracy depends on resolution and terrain slope [11]. Interpolation error grows where terrain is complex. A pitch is exactly such a complex place. The audit therefore models endpoint error explicitly. Each endpoint may err by 0.3 metres. Opposite errors create a 0.6 metre rise error. Over 10 metres, that is six percentage points. Over 100 metres, it is 0.6 percentage points. Short windows reveal steepness but amplify noise.\n\nInclusion and exclusion rules govern the remedy test. A remedy counts only if grade enters the ladder. It must also provide resting intervals. It must not merely rename the pitch. Lengthening the pitch path is allowed. Splitting it with a landing is tested. Regrading by cutting and filling is considered. Moving the viewpoint is excluded. The viewpoint location is the purpose of the trail. Excluding relocation keeps the problem honest.\n\nAnalysis compares three quantities throughout. The first is reported maximum grade. The second is the masking ratio. The third is peak gravitational power. Power assumes a 90 kilogram user and chair system. Speed is fixed at 0.8 metres per second. Gravity is 9.81 metres per second squared. Rolling resistance is excluded for clarity. That exclusion understates total effort. It preserves the ratio between grades. Ratios are the focus of this audit.\n\nSearch and review choices also need declaration. References were selected for exact thematic relevance. They cover guidance, terrain scale and propulsion. They cover classification and nature access. No reference was chosen for decoration. Each one supports a stated claim. Citation order follows first appearance. That order helps readers trace the argument. It also prevents reference list padding.\n\nThe approach has clear limits. Surface, cross slope and weather are fixed. User strength is represented by one system mass. Speed is held constant uphill. Real users slow down, stop and restart. Restarting on a pitch is especially hard. The model therefore understates difficulty. It also ignores descent, which has braking risks. Those limits favour the trail, not the auditor. Masking still appears under favourable assumptions.\n\nA sensitivity variant tests pitch length. If the pitch were 10 metres at 14 percent, dilution would deepen. A 100 metre window would report 5 percent. The masking ratio would reach 2.80. If the pitch were 40 metres, dilution would weaken. A 100 metre window would report 8 percent. The ratio would fall to 1.75. Shorter barriers hide more easily. That inverse relationship deserves emphasis. The smallest obstacles are easiest to average away. They may still stop a chair completely.\n\nA second sensitivity variant tests gentle grade. Suppose surrounding trail climbed at 2 percent. A 100 metre window would report 4.4 percent. Masking would look even more reassuring. Suppose surrounding trail climbed at 6 percent. The same window would report 7.6 percent. Warning would survive aggregation better. Flat surroundings therefore increase masking danger. Designers of gentle trails need extra vigilance. Their averages look safest precisely when pitches hide best.\n\nQuality checks were applied to every calculation. Rise values were recomputed from grade and length. Window grades were recomputed from rise and length. Ratios were recomputed from reported maxima. Power values were recomputed from stated constants. Table values match the equations exactly. Rounding is declared where it occurs. Four point six seven is rounded from 4.666. Ratios use rounded values transparently. No hidden spreadsheet step affects conclusions."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The whole route average is the first disguise. Fifty metres over 1,200 metres gives 4.17 percent. That value sits below the 5 percent tier. A brochure could call the trail gentle throughout. The phrase would be arithmetically derived. It would also be practically false. Twenty metres climb at 14 percent. That pitch exceeds every guidance tier [3]. It lasts far longer than 3 metres. No resting interval interrupts it. The average has laundered a barrier into a feature.\n\nWindow length controls the reported maximum. A 300 metre window containing the pitch rises 14 metres. Its grade is 4.67 percent. A 100 metre window rises 6 metres. Its grade is 6 percent. A 50 metre window rises 4 metres. Its grade is 8 percent. A 25 metre window rises 3 metres. Its grade is 12 percent. A 10 metre window inside the pitch gives 14 percent. Each reading is internally correct. Together they contradict each other.\n\nMasking ratios make the contradiction visible. Divide 14 by each reported maximum. The 300 metre ratio is exactly 3.00. The 100 metre ratio is 2.33. The 50 metre ratio is 1.75. The 25 metre ratio is 1.17. The 10 metre ratio is 1.00. A ratio of three deserves a warning label. It means the headline grade triples underfoot. Public information should never hide that factor.\n\nGuidance tiers change with the window. At 300 metres, the pitch looks unlimited. At 100 metres, it looks like a moderate climb. At 50 metres, it still looks permissible. At 25 metres, it reaches the steepest tier. Only the 10 metre window reveals illegality. The trail has not changed at all. Its regulatory identity has changed completely. That instability is the audit finding. Compliance claims must name their window length. Otherwise compliance is a choice of ruler.\n\nDilution arithmetic explains the curve. Window grade is a length weighted mean. Gentle metres dilute steep metres proportionally. The pitch contributes 2.8 metres of rise. Each window adds gentle rise around it. Longer windows add more gentle denominator. The numerator grows slowly. The denominator grows quickly. Reported grade therefore falls hyperbolically. This is the same attenuation seen in DEM slope [5]. Resampling elevation weakens maximum slope. Averaging profile segments does the same. Geography already knows this mechanism. Trail reporting should stop ignoring it.\n\nScale language helps name the error. Terrain attributes depend on computation extent [6]. A slope value without extent is incomplete. Trail grades deserve the same discipline. Every published grade needs a window length. Every maximum needs a segment definition. Every average needs a route length. Those three labels cost almost nothing. They prevent the most damaging misreading. They also allow fair comparison between trails. Two trails compared at unlike windows are incomparable.\n\nThe bodily stakes appear in peak power. Gravitational power equals mass times gravity times speed times grade. For a 90 kilogram system at 0.8 metres per second, the factor is 706 watts per unit grade. At 4.67 percent, power is about 33 watts. At 14 percent, power is about 99 watts. The pitch demands three times the power. That ratio matches the masking ratio. Cartographic dilution becomes muscular surprise. Propulsion research shows such demand causes fatigue [8]. Velocity falls and heart rate rises. A user prepared for 33 watts meets 99 watts.\n\nTotal energy tells a calmer story. Raising 90 kilograms by 2.8 metres needs about 2,472 joules. That energy is identical however it is distributed. Spreading it over 300 metres feels easy. Concentrating it into 20 metres feels brutal. Energy alone cannot classify difficulty. Power and duration must join the account. Classification research already insists on section length [4]. This audit shows why with arithmetic. Length converts energy into power. Power is what muscles actually supply.\n\nEnergy cost evidence supports the gradient penalty. Pushing uphill becomes costlier as gradient increases [12]. Laboratory gradients differ from trail surfaces. The direction of effect is nevertheless clear. Steeper pitches demand more per metre travelled. They also demand more per second at fixed speed. Slowing down reduces power but extends exposure. Stopping on the pitch requires holding position. Restarting requires overcoming gravity from rest. Each strategy has a cost. None appears in a route average.\n\nCross slope would worsen the pitch further. Handrim loading rises sharply on cross slopes [9]. Power more than doubled at six degrees in testing. A real pitch often tilts sideways for drainage. That tilt helps water leave the tread. It also pulls the chair downhill sideways. One arm must push harder than the other. The profile cannot show this burden. Audits must measure cross slope at the pitch. Reporting running grade alone remains incomplete.\n\nField thresholds sharpen the warning. Gravel trail users felt uncertainty above 5.50 percent [7]. Above 9.01 percent, movement was almost impassable there. Our pitch is 14 percent. It exceeds that almost impassable value by half. Even the 50 metre window reports 8 percent. That value already approaches the danger zone. The 300 metre window reports 4.67 percent. That value sounds safer than the uncertainty threshold. Window choice moves the pitch across lived categories. It moves it from impassable to reassuring.\n\nShort windows bring their own danger. Endpoint error of 0.3 metres is plausible. Opposite errors distort rise by 0.6 metres. Over 10 metres, grade error reaches six points. A true 14 percent pitch could read 8 percent. It could also read 20 percent. Over 25 metres, error reaches 2.4 points. Over 100 metres, error falls to 0.6 points. DEM accuracy research predicts this tension [11]. Resolution and slope jointly govern error. Fine windows reveal truth and noise together.\n\nThe solution is not the shortest possible window. It is a declared window with error bounds. A 10 metre window needs surveyed endpoints. Consumer GPS elevation may not suffice. A clinometer or total station could. Sensor based trail assessment offers another route [10]. Wheeled instruments measure grade continuously. They can preserve pitch maxima with calibration. Technology does not remove the reporting duty. It makes honest reporting cheaper.\n\nBoundary alignment creates another sensitivity. Our windows align with the pitch start. Shifting a 50 metre window could split the pitch. Two windows might each contain 10 steep metres. Each would report about 6 percent. Masking would deepen without longer windows. Audits should therefore use sliding windows. Sliding maxima cannot hide behind boundaries. They should step by at most 5 metres. That rule is simple to implement. It also matches how bodies encounter pitches. Bodies do not respect survey boundaries.\n\nRemedies must change geometry, not vocabulary. Lengthening the pitch path reduces its grade. To reach 8 percent, 2.8 metres needs 35 metres. That adds 15 metres of path. A small switchback could supply that length. To reach 5 percent, the path needs 56 metres. That adds 36 metres. Land, drainage and habitat may constrain both. A landing inside the pitch is insufficient alone. Two 10 metre pitches at 14 percent remain illegal. Rest helps recovery, but grade still exceeds the ladder.\n\nRegrading offers a second remedy. Cutting the top and filling the bottom spreads rise. The same 2.8 metres over 35 metres gives 8 percent. Earthworks may disturb roots and drainage. Retaining edges may be needed. Cost rises with terrain sensitivity. Those constraints are real. They argue for honest interim information. A trail that cannot yet be fixed can still be described truthfully. Truthful description respects visitor autonomy. Some users with powered aids may attempt it. Others will choose another viewpoint. Both choices deserve accurate numbers.\n\nReporting rules follow from the arithmetic. Publish the finest reliable maximum grade. Publish its length and location. Publish the window used for every grade. Publish the masking ratio for headline averages. Flag any ratio above 1.25 for review. That threshold is a proposal, not a standard. It would flag our 300, 100 and 50 metre windows. It would pass the 25 and 10 metre windows. Managers could debate the exact threshold. They should not debate whether to disclose.\n\nSignage should mirror the profile audit. Trailhead signs can list maximum grade and length. They can show resting interval locations. They can state surface and cross slope. Digital profiles can offer downloadable segment data. That openness serves independent judgement. Nature access research values such autonomy [1]. Barriers fall when information improves. They also fall when infrastructure improves. Information reform is faster and cheaper. It should not wait for earthworks.\n\nSeveral objections deserve answers. One objection says averages help compare trails. They do, when windows match. The audit asks for labels, not abolition. Another objection says fine data overwhelm visitors. Layered information solves that problem. Headlines can stay simple and honest. Detail can sit one click deeper. A third objection cites measurement cost. Sliding window analysis uses existing profile data. The expensive part is accurate elevation. That cost is modest beside viewpoint construction.\n\nThe composite design limits generalisation. One pitch, one surface and one mass were modelled. Real trails contain multiple pitches and descents. Fatigue accumulates across repeated climbs. Weather changes surface resistance. Powered aids change power limits. Those factors would usually worsen the picture. They could also soften it for some users. The masking ratio itself is purely geometric. It generalises wherever averaging dilutes extremes. That geometric core is the contribution. It needs no field sample to be valid.\n\nGeographical interpretation closes the development. Scale is not a technical footnote. Scale decides whose body fits the landscape. A 300 metre window imagines a generic visitor. A 10 metre window imagines a specific pusher. Accessible geography should imagine specific bodies. It should draw profiles they can trust. The viewpoint then becomes genuinely public. Its view belongs to more citizens. Segment length is therefore a democratic variable.\n\nThe sensitivity variants deepen the finding. A ten-metre pitch at 14 percent rises 1.4 metres. Inside 100 metres, it reports only 5 percent. A visitor reads the unlimited tier. The chair meets a grade beyond the ladder. Shortness, usually a mercy, becomes camouflage. Managers may dismiss ten metres as trivial. For a manual pusher, ten metres can be decisive. Momentum helps only if entry speed is safe. Wet gravel removes that help. The audit therefore rejects length based dismissal. Every pitch above the ladder deserves disclosure.\n\nGentle surroundings also deepen camouflage. Flat approaches make averages look benign. They also raise expectations before the pitch. A visitor commits time, transport and hope. Turning back then costs more than information. Early honest warning preserves choice. It allows planning for assistance or equipment. It allows choosing a different viewpoint without shame. Late discovery forces retreat under fatigue. That sequence can feel like personal failure. In truth, it is information failure. Geography should assign blame correctly.\n\nDescent deserves separate attention. The pitch must also be descended on return. Braking with handrims generates heat and wear. Wet rims reduce grip. A controlled descent needs continuous force. Stopping midway again requires holding position. Powered chairs brake differently but face traction limits. A profile average hides descent risk equally. Audits should report maximum grade both directions. Direction matters where pitches are asymmetric. Our composite pitch is symmetric for simplicity. Real audits should not assume symmetry.\n\nSeasonality changes the effective pitch. Rain softens unbound surfaces. Rolling resistance rises on soft gravel. Leaves reduce traction on boardwalks. Ice can make gentle grades hazardous. Heat raises cardiovascular strain during climbing. The geometric grade stays constant. Its bodily meaning changes with season. Public information could add seasonal cautions. It should at least date its measurements. A profile surveyed in dry summer may mislead in winter. Masking ratios remain geometric. Their interpretation should stay seasonal.\n\nCost arguments also favour disclosure first. Surveying a pitch costs little beside construction. Publishing segment data costs almost nothing. Regrading may require permits and habitat review. Switchbacks may require land acquisition. Those projects take years. Visitors need truthful information meanwhile. Disclosure is not a substitute for access works. It is a bridge until works arrive. It also builds the case for funding. A documented masking ratio quantifies exclusion. Funders respond to quantified barriers. Vague complaints are easier to defer.\n\nEducation can use the audit directly. Students can profile a school ramp or hillside. They can compute grades at several windows. They can calculate masking ratios themselves. They can debate a fair reporting threshold. That exercise joins cartography with citizenship. It teaches scale as a moral choice. It also teaches arithmetic with consequence. Few profile exercises carry such stakes. The viewpoint example makes stakes tangible. Every student can imagine being turned back."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit segment length masking. The method read one composite profile through five windows. Results show maximum grade falling from 14 to 4.67 percent. The trail itself never changed. Only the averaging window changed. The masking ratio reached exactly three. That ratio names the hidden steepness. It should accompany every headline grade.\n\nThe conclusion is therefore practical. Publish window length beside every profile grade. Publish the finest reliable maximum and its length. Publish resting intervals, surface and cross slope. Flag masking ratios above an agreed threshold. Use sliding windows to prevent boundary hiding. State elevation error for short windows. Those habits cost little. They protect visitors from false promises.\n\nThis contribution extends accessible trail classification. Classification already joins slope, length and aid [4]. The masking ratio joins reporting scale to that set. It gives managers a single warning number. It gives visitors a reason to ask questions. It gives geographers a cartographic honesty test. Future work should test real surveyed profiles. It should include descent, fatigue and powered aids. It should compare sign comprehension across formats.\n\nAccess to nature improves through information and infrastructure [1]. Slope barriers are named by disabled park visitors [2]. Guidance already encodes segment thinking [3]. Terrain science already warns about attenuation [5]. Propulsion research already prices steepness in watts [8]. The audit simply connects those established facts. Twenty steep metres should not vanish. A profile that hides them misleads. A profile that reveals them respects its reader. The viewpoint view should be earned by design. It should not be rationed by a ruler.\n\nA final caution concerns thresholds. The proposed 1.25 flag is provisional. It needs testing with disabled visitors. It needs testing across surfaces and aids. It should never become a hiding place itself. Ratios just below a threshold still deserve disclosure. Thresholds trigger review, not silence. That distinction protects the audit purpose. Numbers should open conversations. They should not close them.\n\nThe twenty-metre pitch is small on a map. It is large in a life that meets it. Segment length decides whether it appears. Auditors must choose lengths that reveal it. Designers must build paths that tame it. Publishers must report it without dilution. Then the profile line can be trusted. The viewpoint can belong to everyone. That is the geographical promise worth keeping."
+    }
+  ],
+  "slug": "topographic-profile-segment-length-maximum-grade-masking-accessible-viewpoint-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite profile: reported maximum grade and masking ratio by reporting window length.",
+      "rows": [
+        [
+          "Window m",
+          "Rise m",
+          "Reported grade percent",
+          "Masking ratio",
+          "Guidance reading"
+        ],
+        [
+          "300",
+          "14.0",
+          "4.67",
+          "3.00",
+          "Looks unlimited"
+        ],
+        [
+          "100",
+          "6.0",
+          "6.00",
+          "2.33",
+          "Looks moderate"
+        ],
+        [
+          "50",
+          "4.0",
+          "8.00",
+          "1.75",
+          "Looks permissible"
+        ],
+        [
+          "25",
+          "3.0",
+          "12.00",
+          "1.17",
+          "Steepest tier"
+        ],
+        [
+          "10",
+          "1.4",
+          "14.00",
+          "1.00",
+          "Outside ladder"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; the trail, pitch and all inputs are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite remedies and endpoint error sensitivity for the twenty-metre pitch.",
+      "rows": [
+        [
+          "Scenario",
+          "Length m",
+          "Grade percent",
+          "Grade error points",
+          "Implication"
+        ],
+        [
+          "Original pitch",
+          "20",
+          "14.00",
+          "6.00 at 10 m window",
+          "Outside ladder"
+        ],
+        [
+          "Lengthen to 8 percent",
+          "35",
+          "8.00",
+          "2.40 at 25 m window",
+          "Needs 15 m more path"
+        ],
+        [
+          "Lengthen to 5 percent",
+          "56",
+          "5.00",
+          "0.60 at 100 m window",
+          "Needs 36 m more path"
+        ],
+        [
+          "Landing only",
+          "20 plus landing",
+          "14.00",
+          "6.00 at 10 m window",
+          "Rest without compliance"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; remedy lengths and elevation errors are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "The Twenty-Metre Pitch Inside a Four Percent Trail: Segment-Length Masking in a Topographic Profile for an Accessible Viewpoint"
+}
