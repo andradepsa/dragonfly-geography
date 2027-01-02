@@ -1,0 +1,279 @@
+{
+  "abstract": "A collaborative flood map can rank the least flooded block as the most affected. The objective of this theoretical study is to audit repeat reporters and household denominators in such a map. The method builds a declared composite storm across three invented blocks of four hundred households each. True flooded households rise from eighty to one hundred sixty and then to two hundred forty. Resident pins move in the opposite direction, falling from one hundred ninety-two to forty-eight. The results show a complete ranking reversal when pins alone guide attention or aid. Counting unique reporting households softens the distortion but still hides the worst block. Dividing unique reporters by an audited reporting propensity recovers the true flooded households. That correction, however, becomes fragile where propensity is low and poorly estimated. Household, population, and connected-household denominators each answer a different geographic question. The conclusion is that flood maps should publish pins, unique households, denominators, and propensity audits together. Without those companions, a bright cluster may measure voice and connectivity more than water.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting and checking under the author's direction; the author remains responsible for the content.",
+    "author_contributions": "The author conceived the audit, built the declared composite model, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the article so the audit can be reproduced from the text, tables and equations.",
+    "ethics": "No human participants or personal data were involved; the three blocks, households, storm and reporting behaviour are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Unique reporters A = 80 x 0.80 = 64 households",
+    "Pins A = 64 x 3 = 192 pins",
+    "Pins C = 48 x 1 = 48 pins",
+    "Pin share A = 192 / 400 x 100 = 48 percent",
+    "Flooded share C = 240 / 480 x 100 = 50 percent",
+    "Corrected flooded C = 48 / 0.20 = 240 households",
+    "Sensitivity C high propensity = 48 / 0.25 = 192 households",
+    "Sensitivity C low propensity = 48 / 0.15 = 320 households"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "collaborative flood map",
+    "repeat reporters",
+    "household denominator",
+    "reporting propensity",
+    "volunteered geographic information",
+    "flood ranking audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:11:23Z",
+  "references": [
+    {
+      "authors": "Goodchild, M. F.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-007-9111-y",
+      "title": "Citizens as sensors: the world of volunteered geography",
+      "url": "https://doi.org/10.1007/s10708-007-9111-y",
+      "year": 2007
+    },
+    {
+      "authors": "Dixon, B., Johns, R. and Fernandez, A.",
+      "database": "elsevier",
+      "source": "Applied Geography",
+      "source_site": "https://doi.org/10.1016/j.apgeog.2021.102393",
+      "title": "The role of crowdsourced data, participatory decision-making and mapping of flood related events",
+      "url": "https://doi.org/10.1016/j.apgeog.2021.102393",
+      "year": 2021
+    },
+    {
+      "authors": "Esparza, M., Farahmand, H., Brody, S. and Mostafavi, A.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://doi.org/10.48550/arXiv.2207.05797",
+      "title": "Examining data imbalance in crowdsourced reports for improving flash flood situational awareness",
+      "url": "https://doi.org/10.48550/arXiv.2207.05797",
+      "year": 2022
+    },
+    {
+      "authors": "Sieber, R. E.",
+      "database": "wiley",
+      "source": "Annals of the Association of American Geographers",
+      "source_site": "https://doi.org/10.1111/j.1467-8306.2006.00702.x",
+      "title": "Public participation geographic information systems: a literature review and framework",
+      "url": "https://doi.org/10.1111/j.1467-8306.2006.00702.x",
+      "year": 2006
+    },
+    {
+      "authors": "Flanagin, A. J. and Metzger, M. J.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-008-9188-y",
+      "title": "The credibility of volunteered geographic information",
+      "url": "https://doi.org/10.1007/s10708-008-9188-y",
+      "year": 2008
+    },
+    {
+      "authors": "Haklay, M.",
+      "database": "sage journals",
+      "source": "Environment and Planning B: Planning and Design",
+      "source_site": "https://doi.org/10.1068/b35097",
+      "title": "How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets",
+      "url": "https://doi.org/10.1068/b35097",
+      "year": 2010
+    },
+    {
+      "authors": "Elwood, S.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-008-9186-0",
+      "title": "Volunteered geographic information: future research directions motivated by critical, participatory, and feminist GIS",
+      "url": "https://doi.org/10.1007/s10708-008-9186-0",
+      "year": 2008
+    },
+    {
+      "authors": "Cinnamon, J. and Schuurman, N.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-012-9458-6",
+      "title": "Confronting the data-divide in a time of spatial turns and volunteered geographic information",
+      "url": "https://doi.org/10.1007/s10708-012-9458-6",
+      "year": 2013
+    },
+    {
+      "authors": "Poser, K. and Dransch, D.",
+      "database": "",
+      "source": "Geomatica",
+      "source_site": "https://doi.org/10.5623/geomat-2010-0008",
+      "title": "Volunteered geographic information for disaster management with application to rapid flood damage estimation",
+      "url": "https://doi.org/10.5623/geomat-2010-0008",
+      "year": 2010
+    },
+    {
+      "authors": "Schnebele, E. and Cervone, G.",
+      "database": "copernicus publications",
+      "source": "Natural Hazards and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/nhess-13-669-2013",
+      "title": "Improving remote sensing flood assessment using volunteered geographical data",
+      "url": "https://doi.org/10.5194/nhess-13-669-2013",
+      "year": 2013
+    },
+    {
+      "authors": "Comite Gestor da Internet no Brasil",
+      "database": "",
+      "source": "Cetic.br",
+      "source_site": "https://cetic.br/media/docs/publicacoes/2/20250512115624/tic_domicilios_2024_resumo_executivo.pdf",
+      "title": "TIC Domicilios 2024: resumo executivo",
+      "url": "https://cetic.br/media/docs/publicacoes/2/20250512115624/tic_domicilios_2024_resumo_executivo.pdf",
+      "year": 2025
+    },
+    {
+      "authors": "Porto de Albuquerque, J., Anderson, L., Calvillo, N., Cattino, M., Clarke, A., Cunha, M. A., Garde-Hansen, J., Klonner, C., Lima-Silva, F., Marchezini, V., Martins, M. H. da M., Pajarito Grajales, D., Pitidis, V., Rizwan, M., Tkacz, N. and Trajber, R.",
+      "database": "elsevier",
+      "source": "Global Environmental Change",
+      "source_site": "https://doi.org/10.1016/j.gloenvcha.2023.102730",
+      "title": "Dialogic data innovations for sustainability transformations and flood resilience: the case for waterproofing data",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2023.102730",
+      "year": 2023
+    },
+    {
+      "authors": "Comerio de Paulo, M., Pajarito Grajales, D. and Porto de Albuquerque, J.",
+      "database": "copernicus publications",
+      "source": "AGILE: GIScience Series",
+      "source_site": "https://doi.org/10.5194/agile-giss-6-20-2025",
+      "title": "Citizen-generated data, a climate adaptation complement: a case study in Brazil",
+      "url": "https://doi.org/10.5194/agile-giss-6-20-2025",
+      "year": 2025
+    },
+    {
+      "authors": "Gantus-Oliveira, T. and Oliveira, H. C. de",
+      "database": "scielo",
+      "source": "Cadernos Metropolis",
+      "source_site": "https://doi.org/10.1590/2236-9996.2026-6773533-en",
+      "title": "Participatory mapping as a form of collective mobilization for hydrological disaster emergencies",
+      "url": "https://doi.org/10.1590/2236-9996.2026-6773533-en",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "During a heavy storm, a resident opens a collaborative map and drops a pin. The pin says that water has entered the street, the yard, or the house. Neighbours add their own pins as the rain continues and the water rises. By midnight, the map glows where reports are dense and stays pale elsewhere. A health agent, a civil defence team, or a neighbourhood association may read that glow as need. This article asks whether that reading is geographically safe. The problem is not that residents lie about water. The problem is that a pin count mixes flooding with the capacity and habit of reporting. Goodchild framed citizens as sensors in volunteered geography [1]. Sensors, however, do not all switch on with the same probability. Some households report once, some report repeatedly, and some never appear at all.\n\nThe catalogue theme behind this study is simple and concrete. Residents feed a collaborative map of flooding points during a storm. That practice belongs to cartographic and digital language in geography education. It also raises a measurement question that students can test with arithmetic. What exactly does one more pin mean? It may mean one more flooded household. It may mean the same household reporting a second time. It may mean a dry neighbour forwarding a photograph from another street. It may also mean that a connected block has more phones, data, confidence, and free time. A map that hides those distinctions invites a confident but wrong ranking of places.\n\nEarlier audits of flood maps often ask where pins fall. They ask whether a pin is displaced, stale, duplicated by software, or grouped by a wide cluster radius. Those questions matter, and this article does not replace them. Its narrower question concerns who produces the pins and against which denominator they are counted. A block with many repeat reporters can look worse than a block with more flooded homes. A block where few households can report can look calm while water stands inside most houses. Dixon and colleagues showed that crowdsourced flood reports carry socio-spatial patterns [2]. Esparza and colleagues likewise found imbalance in crowdsourced flood reports [3]. The present audit isolates one mechanism inside that wider imbalance.\n\nThe mechanism has two moving parts. The first part is repetition by the same household during one event. Repetition is not fraud, and it may carry useful updates about depth or duration. Yet repetition changes the weight of one household in a pin total. The second part is the denominator chosen after the pins arrive. Pins per household, pins per resident, and pins per connected household tell different stories. None of those ratios directly counts flooded households. Each ratio silently defines the population that could have spoken. Geography begins when that silent definition is made visible and questioned.\n\nThis article therefore builds a declared composite storm with invented blocks. No real street, family, agency, or municipality is studied. The three blocks have the same number of households, which removes one common excuse. Their true flooded households nevertheless differ by a factor of three. Their reporting behaviour differs even more strongly in the opposite direction. The arithmetic is deliberately plain so that every step can be checked. A reader with paper and pencil should reach the same rankings. That transparency is the contribution of the model, not a claim about any real city.\n\nThe objective is to audit the repeat-reporter and household-denominator problem. The guiding question is direct: when does a collaborative flood map rank voice above water? A second question follows from the first one. Which companion numbers must travel with the map so that readers can correct the ranking? The article answers with a small framework rather than a new platform. It separates pins, unique reporting households, flooded households, and reporting propensity. It then tests how sensitive the correction becomes when propensity is estimated badly. The aim is practical cartographic honesty during emergencies and in classroom map reading.\n\nThe argument proceeds in four steps. The theoretical background reviews volunteered geographic information, credibility, completeness, and the data divide. The approach defines the composite blocks, the invented storm, and every formula used later. The development computes the ranking reversal and compares several denominators. It also examines correction by unique households and by audited propensity. The conclusion proposes a reporting standard for collaborative flood maps. That standard keeps resident knowledge central while refusing to mistake report volume for flood extent. A map can honour every pin and still warn readers about unequal chances to pin.\n\nThe novel element here is a new framework for reading one familiar map. It treats every pin as the product of three distinct quantities. Flooded households supply the underlying need that relief should follow. Reporting propensity decides how much of that need becomes visible. The repeat factor decides how loudly each visible household speaks. Multiplying those quantities produces the pin total that readers actually see. Any ranking based only on that product confuses need with audibility. Separating the factors turns a colourful map into an auditable claim. Students can then ask which factor changed between two blocks. That question is sharper than asking which block looks reddest. It also protects residents from blame when their block looks quiet. Quiet may mean exclusion from the channel, not absence of water."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Volunteered geographic information changed who can produce geographic evidence. Goodchild described citizens as sensors whose local observations enter shared maps [1]. The metaphor is powerful because residents often see water before official instruments do. A flooded alley may never host a rain gauge or a river sensor. A resident, by contrast, knows which doorstep the water crossed first. Local knowledge also carries memory of earlier storms and blocked drains. Collaborative flood mapping grows from that strength. It treats lived observation as geographic data rather than anecdote. The audit in this article protects that idea by testing its counting rules.\n\nPublic participation geographic information systems offer an older and broader frame. Sieber reviewed how geographic systems can widen public involvement in decisions [4]. Participation there is not only data extraction from residents. It also concerns who frames the problem and who can challenge the result. A flood map designed without residents may ask the wrong categories. A map designed with residents may still count their answers unfairly. Both failures are geographic, but they need different remedies. Co-design improves relevance, while denominator audits improve comparison between places. This article works on the second failure without denying the first.\n\nCredibility is another classic concern in volunteered information. Flanagin and Metzger examined how readers judge the credibility of volunteered geographic information [5]. A pin may be doubted because its author is unknown. It may be trusted because many similar pins surround it. That social proof can mislead when repetition comes from few households. Ten pins from ten homes and ten pins from one home look similar at small scale. Their evidential meaning is not identical, though both may describe real water. Credibility assessment therefore needs a household count beside the pin count. Otherwise, repetition manufactures agreement where only persistence exists.\n\nQuality research adds a warning about completeness. Haklay compared volunteered mapping with an authoritative dataset and found uneven coverage [6]. Accuracy where data exist does not guarantee coverage where data are absent. A flood map can place every received pin correctly and still miss a whole block. The missing block may lack connectivity, trust, language access, or time during evacuation. Completeness is thus a social pattern, not only a technical gap. Counting pins without a denominator treats absence as dryness. That inference is especially dangerous during a storm, when silence may mean danger. The pale area on the map deserves a question before it receives a verdict.\n\nCritical and feminist geographic information research deepens that warning. Elwood argued that volunteered information must be read through power and representation [7]. Who appears on the map shapes whose needs become administratively visible. A household that reports repeatedly may be skilled, connected, and legitimately frightened. A household that never reports may be equally frightened but less equipped. The map should not punish persistence or romanticise silence. It should show the conditions under which each voice entered the record. Representation becomes measurable when unique households and denominators are published. Without those numbers, inequality hides inside an apparently neutral colour scale.\n\nThe data divide names the structural side of the same problem. Cinnamon and Schuurman confronted unequal data availability in volunteered geographic information [8]. Their concern reaches beyond individual phones to institutions and territories. Some places have dense official data and dense volunteer data at once. Other places have neither, so each new dataset repeats an old absence. A collaborative flood map can narrow that divide or widen it. It narrows the divide when silent areas trigger outreach and field checking. It widens the divide when report volume directs all attention to already visible areas. The denominator is one place where that political choice becomes arithmetic.\n\nFlood-specific research shows why resident observations remain valuable. Poser and Dransch assessed volunteered information for rapid flood damage estimation [9]. Observations from affected people can support useful estimates after an event. Schnebele and Cervone fused volunteered ground data with remote sensing for flood assessment [10]. Their work shows that a small amount of ground evidence can improve a map. Neither finding implies that raw pin totals rank neighbourhoods fairly. Usefulness for locating water differs from fairness in comparing need. A pin can be accurate as an observation and still distort an aggregate. The audit therefore separates observation quality from aggregation quality.\n\nThree concepts organise the framework used here. The first concept is the pin, meaning one submitted report at one moment. The second concept is the unique reporting household, meaning one household counted once per event. The third concept is reporting propensity, meaning the share of flooded households that report at least once. A fourth quantity, the repeat factor, divides pins by unique reporting households. These concepts are simple enough for a school map exercise. They are also precise enough to expose a ranking reversal. Each concept answers a different question about the storm. Confusing them is the error under audit.\n\nThe denominator completes the framework. Households measure exposure of dwellings, while residents measure exposure of people. Connected households measure the population able to use a digital channel easily. Flooded households measure the outcome that relief teams usually seek. A ratio is honest only when its denominator matches its claim. Pins per connected household may describe platform activity well. That same ratio cannot describe flood severity without further correction. Geographic language must therefore name the denominator in every legend and headline. The sections that follow show how much damage an unnamed denominator can do.\n\nCartographic language itself carries part of the responsibility. Colour intensity usually signals magnitude, urgency, or danger to map readers. A heat layer built from pins therefore whispers a severity claim. The whisper persists even when a footnote calls the layer report density. Readers under time pressure rarely reconstruct the numerator and denominator. Emergency dashboards should assume hurried reading and design against it. Titles, legends, and rankings must state what was counted. A layer named reports received invites a different decision than flooded homes. Honest naming is not cosmetic politeness in geographic communication. It is the first denominator audit, performed in plain words. The framework below extends that honesty from labels to arithmetic."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite model, not a field study. Three invented blocks receive the same storm on the same night. Each block contains four hundred households, so block size cannot explain the result. Block A is comparatively connected and reports often. Block B sits in the middle on flooding and reporting. Block C floods most heavily but reports least. These labels describe invented teaching conditions, not real neighbourhood types. No household in the model corresponds to a real family. The values were chosen to make the mechanism visible and the arithmetic checkable. Small integer inputs also let students audit every ratio by hand.\n\nTrue flooded households are fixed before any reporting begins. In Block A, eighty of four hundred households flood, or twenty percent. In Block B, one hundred sixty households flood, or forty percent. In Block C, two hundred forty households flood, or sixty percent. The true ranking is therefore C first, B second, and A third. Total flooded households equal four hundred eighty across the three blocks. Block A holds about sixteen point seven percent of flooded households. Block B holds about thirty-three point three percent of that total. Block C holds exactly fifty percent of all flooded households. Any fair need ranking should preserve that order or explain why it departs.\n\nReporting behaviour is then layered over the flooded households. In Block A, sixty-four flooded households report at least once. That is eighty percent of its eighty flooded households. Each reporting household submits three pins during the event. Block A therefore produces one hundred ninety-two pins. In Block B, eighty flooded households report at least once. That is fifty percent of its one hundred sixty flooded households. Each reporting household submits two pins, producing one hundred sixty pins. In Block C, forty-eight flooded households report once each. That is twenty percent of its two hundred forty flooded households. Block C therefore produces only forty-eight pins.\n\nThe model deliberately excludes false pins and displaced pins. Every pin comes from a truly flooded household in the correct block. That exclusion is an analytical choice, not a claim about real platforms. It isolates repetition and propensity from other known map errors. If ranking still reverses under perfect pin accuracy, aggregation alone is guilty. Real maps would add location drift, stale reports, and mistaken categories. Those extra errors could deepen or occasionally mask the reversal. The clean model gives a lower bound on the interpretive problem. It shows that accuracy of each observation does not guarantee fairness of the total.\n\nHousehold size and connectivity also differ between blocks. Average household size is two point five people in Block A. It is three people in Block B and four people in Block C. Total residents therefore equal one thousand, twelve hundred, and sixteen hundred. Connected households equal three hundred sixty in Block A. They equal two hundred eighty in Block B and one hundred sixty in Block C. Those values correspond to ninety, seventy, and forty percent connectivity. The pattern is invented, but the direction is socially plausible. Brazilian household connectivity remains unequal by income and territory [11]. The model uses that inequality as a denominator test, not as a measured estimate.\n\nSeveral ratios are computed for every block. Pins per one hundred households divide pins by four hundred and multiply by one hundred. Unique reporters per flooded household estimate reporting propensity in the model. The repeat factor divides pins by unique reporting households. Pin share divides block pins by the four hundred pins in total. Flooded share divides block flooded households by four hundred eighty. Pins per thousand residents use the resident totals defined above. Pins per one hundred connected households use the connectivity totals. Each formula is stated before its result is interpreted. That order prevents a ratio from acquiring a meaning it cannot support.\n\nTwo corrections are then tested against the true flooded counts. The first correction counts each reporting household only once. It removes repetition but leaves unequal propensity untouched. The second correction divides unique reporters by audited reporting propensity. In the clean model, that division recovers the true flooded households exactly. The recovery is partly tautological because propensity was built into the inputs. Sensitivity tests therefore disturb the propensity estimate for Block C. Estimated propensity values of twenty-five and fifteen percent replace the true twenty percent. The resulting flooded estimates show how error grows where reporting is rare. A correction that needs perfect knowledge is a diagnostic, not a solution.\n\nThe approach also respects lessons from participatory flood research in Brazil. Porto de Albuquerque and colleagues treated data production as a dialogic practice [12]. Comerio and colleagues presented citizen-generated data as a complement to official data [13]. Complementarity matters because no single layer should rule the map. Resident pins, household denominators, connectivity data, and field checks correct one another. The model therefore evaluates companion numbers rather than a replacement technology. Its criteria are ranking preservation, error size, transparency, and burden on residents. A method that demands dangerous reporting during evacuation fails ethically. A method that hides uncertainty behind one colour fails cartographically.\n\nThree decision rules were fixed before interpreting any ratio. First, a ranking method passes only if it preserves the true flooded order. Second, an estimate passes only if its error stays visible beside the number. Third, a label passes only if a hurried reader cannot mistake reports for flooding. Those criteria reflect the emergency setting of the catalogue theme. A technically elegant ratio that misleads a tired coordinator still fails. A rough range that prevents a wrong visit order may succeed. The audit therefore values decision safety over numerical neatness. It also records every invented input beside the result it produces. Readers can replace any input and rerun the same comparisons. Reproducibility here means transparent arithmetic, not access to private data."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a complete ranking reversal. Block A produces one hundred ninety-two pins, the largest pin total. Block B produces one hundred sixty pins, the middle total. Block C produces forty-eight pins, by far the smallest total. A reader ranking need by pins would visit A first and C last. The true flooded ranking is exactly the opposite order. Block C has two hundred forty flooded households, triple Block A. Block B has one hundred sixty, double Block A. The map glow therefore points away from the deepest aggregate need. This result follows from aggregation alone, since every pin is accurate.\n\nPin shares make the distortion easier to see. Total pins equal four hundred across the three blocks. Block A supplies forty-eight percent of all pins. Block B supplies forty percent of all pins. Block C supplies only twelve percent of all pins. Flooded household shares tell the opposite story. The flooded share of Block A is only about sixteen point seven percent. Block B holds about thirty-three point three percent of flooded households. Block C holds fifty percent of flooded households. The brightest block on a pin map holds the smallest share of flooding. The palest block holds half of all flooded households.\n\nPins per one hundred households preserve the same false order. Block A records forty-eight pins per one hundred households. Block B records forty pins per one hundred households. Block C records twelve pins per one hundred households. Equal household denominators do not rescue the comparison. The numerator already contains unequal repetition and unequal propensity. A denominator can standardise block size without standardising voice. That distinction is central for students reading digital maps. Dividing by households answers how intense reporting was per dwelling. It does not answer how many dwellings flooded. Legends that blur those claims turn a reporting rate into a severity map.\n\nThe repeat factor explains part of the reversal. Block A averages three pins per unique reporting household. Block B averages two pins per unique reporting household. Block C averages one pin per unique reporting household. Repetition multiplies the voice of Block A households by three. It leaves Block C households with a single unit of voice. Repetition may still be valuable information about duration or worsening water. A second pin can report that water reached the bedroom. A third pin can report that an elderly resident needs rescue. The audit does not ask platforms to delete those updates. It asks readers not to count updates as additional flooded households.\n\nCounting unique reporting households improves the picture but does not fix it. Block A has sixty-four unique reporting households. Block B has eighty unique reporting households. Block C has forty-eight unique reporting households. The unique-household ranking becomes B first, A second, and C last. Repetition no longer crowns Block A as the apparent worst block. Yet Block C remains last despite having the most flooded households. The remaining distortion comes from reporting propensity. Only twenty percent of flooded households in Block C report at all. Unique counts remove duplicate voice, not missing voice. A fair map must therefore ask who never entered the dataset.\n\nReporting propensity differs sharply across the invented blocks. In Block A, sixty-four of eighty flooded households report, or eighty percent. In Block B, eighty of one hundred sixty report, or fifty percent. In Block C, forty-eight of two hundred forty report, or twenty percent. The propensity ratio between A and C is four to one. That ratio overwhelms the three-to-one ratio in true flooded households. Multiplication explains the reversal in one line. Observed unique reporters equal flooded households multiplied by propensity. When propensity varies more than flooding, the observed ranking follows propensity. This is the mathematical heart of the audit.\n\nDividing by audited propensity recovers the true counts in the clean model. Sixty-four divided by zero point eight equals eighty flooded households. Eighty divided by zero point five equals one hundred sixty flooded households. Forty-eight divided by zero point two equals two hundred forty flooded households. The correction works because the model supplies exact propensity values. Real teams must estimate propensity from surveys, field visits, or linked records. Those estimates arrive late and carry their own sampling error. The formula is therefore best used with uncertainty ranges. A single corrected number can look more certain than the audit behind it.\n\nSensitivity analysis shows why low propensity is fragile. Suppose Block C propensity is estimated at twenty-five percent instead of twenty. Forty-eight divided by zero point two five equals one hundred ninety-two. That estimate misses forty-eight flooded households, a twenty percent undercount. Suppose propensity is estimated at fifteen percent instead. Forty-eight divided by zero point one five equals three hundred twenty. That estimate overshoots by eighty households, about thirty-three percent too high. The same five-point error matters less where propensity is high. In Block A, seventy-five percent instead of eighty gives about eighty-five households. Small denominator errors explode when few flooded households report. Silence is thus both a social signal and a statistical hazard.\n\nPopulation denominators change the story without solving it. Block A has one thousand residents and one hundred ninety-two pins. That equals one hundred ninety-two pins per thousand residents. Block B has twelve hundred residents and one hundred sixty pins. That equals about one hundred thirty-three pins per thousand residents. Block C has sixteen hundred residents and forty-eight pins. That equals thirty pins per thousand residents. The false ranking becomes even steeper per resident. Larger households in Block C dilute its already scarce pins. Yet flooded residents are greatest in Block C under the model assumptions. Multiplying flooded households by household size gives two hundred, four hundred eighty, and nine hundred sixty flooded residents. A per-resident pin rate can therefore hide both dwellings and people.\n\nConnected-household denominators answer a narrower platform question. Block A has three hundred sixty connected households. Its rate is about fifty-three pins per one hundred connected households. Block B has two hundred eighty connected households. Its rate is about fifty-seven pins per one hundred connected households. Block C has one hundred sixty connected households. Its rate is thirty pins per one hundred connected households. Connectivity adjustment moves B slightly ahead of A. It still leaves C far behind despite the worst flooding. The adjustment measures reporting among those able to connect. It cannot recover households excluded by cost, coverage, disability, or fear. Brazilian connectivity data warn against treating access as universal [11].\n\nUnique reporters per connected household reveal another angle. Block A reports sixty-four unique households among three hundred sixty connected. That rate is about seventeen point eight percent. Block B reports eighty among two hundred eighty connected, about twenty-eight point six percent. Block C reports forty-eight among one hundred sixty connected, exactly thirty percent. By that measure, connected households in C participate most intensely. The finding does not mean Block C needs least help. It means scarcity of connection, not apathy, suppresses its pin total. This distinction matters for respectful interpretation of peripheral territories. Participatory mapping in Brazilian flood-prone areas starts from resident knowledge [14]. A denominator audit should support that respect with numbers.\n\nThe results align with wider evidence on crowdsourced imbalance. Dixon and colleagues found that report types and adoption vary by neighbourhood [2]. Esparza and colleagues found sample, spatial, and demographic imbalance in flood reports [3]. The composite model shows one exact mechanism behind such patterns. Repeat reporting inflates some places, while low propensity deflates others. Haklay's completeness warning also applies inside a single storm [6]. Elwood's representation warning becomes a ranking with material consequences [7]. Aid, pumps, shelter places, and inspection teams may follow the glow. A cartographic choice can therefore become a distributive choice. Geography education should teach students to interrogate that chain.\n\nA practical reporting standard follows from the arithmetic. Every collaborative flood map should publish four companion numbers per area. The first number is total pins received during the event window. The second number is unique reporting households, counted once per household. The third number is the household denominator for the same area. The fourth number is an audited propensity range or a clear unknown label. Repeat factor can be derived from the first two numbers. Flooded-household estimates should appear as ranges, not false points. Areas with no pins should be labelled unreported, never automatically dry. That label invites checking instead of quiet neglect.\n\nDesign choices can make the standard visible without burdening residents. A map can use colour for estimated flooded share and hatching for low propensity. It can show pins as points while ranking areas by corrected ranges. It can separate first reports from updates in the legend. It can ask one optional household code to deduplicate reports safely. Privacy protection must govern any household identifier or location history. Aggregation thresholds should prevent identification of a single reporting home. Community reviewers should test whether labels stigmatise a block. Sieber's participation frame reminds designers that process legitimacy matters [4]. Flanagin and Metzger remind them that trust cues shape reading [5].\n\nThe model has clear limits that bound its claims. It invents three blocks and one storm for teaching and audit purposes. It excludes false pins, displaced pins, and reports from dry households. It assumes one reporting propensity per block and one household size per block. Real storms unfold over time, and propensity changes as water, power, and fear change. Repeat pins may encode severity that a unique count discards. Propensity audits may arrive after urgent decisions must be made. Those limits weaken any direct policy transfer from the invented numbers. They do not weaken the logical warning about ranking by raw pins. A reversal under perfect pins proves that aggregation needs its own audit.\n\nA classroom exercise can reproduce the reversal in one lesson. Students first rank the blocks using only the pin totals. They then rank again using unique reporting households. Finally, they divide by propensity and compare with flooded households. Each step changes the apparent geography of the same storm. Discussion can ask which ranking should guide a pump, a shelter, or a survey team. Different decisions may legitimately need different companion numbers. Rescue needs current reports, while reconstruction needs flooded household estimates. The exercise teaches that one map layer cannot serve every decision. It also shows why metadata belongs beside colour, not buried below it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The central finding is a ranking reversal between pins and flooded households. That result summarises the objective, method, and main result of this audit. The objective was to test repeat reporters and household denominators. The method used a declared composite storm across three invented blocks. Each block held four hundred households, removing block size as an excuse. True flooded households rose from eighty to one hundred sixty to two hundred forty. Resident pins fell from one hundred ninety-two to forty-eight in the opposite direction. The results show a complete ranking reversal under raw pin counting. Voice and connectivity outweighed water in the brightest cluster.\n\nCounting unique reporting households softens the distortion but does not remove it. Unique reporters numbered sixty-four, eighty, and forty-eight across the blocks. Block C still ranked last despite holding half of all flooded households. Reporting propensity explains the remaining gap in the model. Eighty percent of flooded households reported in Block A. Only twenty percent reported in Block C, where flooding was worst. Dividing unique reporters by audited propensity recovered the true counts. That correction became fragile where propensity was low and estimated badly. A five-point propensity error produced large flooded-household errors in Block C.\n\nHousehold, population, and connected-household denominators each answer different questions. Pins per household describe reporting intensity per dwelling. Pins per resident describe reporting intensity per person. Pins per connected household describe activity among those able to connect. None of those ratios directly counts flooded households or flooded residents. A legend must name its denominator and limit its claim accordingly. Areas without pins should be labelled unreported rather than dry. Silence during a storm may signal danger, exclusion, or power loss. Goodchild's citizens as sensors still need a fair counting frame [1]. Cinnamon and Schuurman's data divide warning remains visible in the arithmetic [8].\n\nThe conclusion is that flood maps should publish companion numbers together. Pins, unique households, denominators, and propensity audits belong on the same page. Estimated flooded households should appear as ranges with stated assumptions. Repeat updates should remain visible as updates, not extra households. Community review should test privacy, stigma, and label clarity before release. Such a standard honours resident knowledge without worshipping report volume. It also gives students a concrete exercise in cartographic and digital language. They can recompute every ratio and challenge every denominator choice. That habit is geographic literacy for a stormy and connected century.\n\nThree habits would prevent most of the harm shown here. First, never rank flooded need by raw pins alone. Raw pins multiply flooded households by propensity and by repetition. Second, always publish unique households beside total pins. That pair exposes repeat voice without deleting useful updates. Third, label silent areas as unreported until someone checks them. Silence can reflect power loss, cost, fear, disability, or evacuation. Each cause demands outreach rather than a dry colour. These habits cost little compared with sending help to the wrong block. They also teach residents that the map respects their unequal conditions. A collaborative map earns trust when its counting rules are visible. Readers should see pins, households, denominators, and uncertainty in one glance. Then the brightest cluster can inform action without impersonating the deepest water. That is the standard this audit proposes for collaborative flood maps. It keeps resident knowledge central and makes its aggregation answerable.\n\nFuture work should test this standard with real platform exports and community reviewers. Such a test would need consent, privacy safeguards, and a clear event window. It should compare pin rankings with field-verified flooded households after the water recedes. It should also record how propensity changes across the hours of a storm. Early reports may come from connected streets, while later reports arrive through shelters. A single propensity value may therefore hide a moving social process. Time-stamped companion numbers could reveal that movement without exposing individual households. The invented model cannot settle those empirical questions. It can, however, tell researchers exactly which numbers to collect. Pins alone are not enough, and unique households alone are not enough. Denominators, propensity audits, and uncertainty ranges complete the geographic evidence. With those companions, a collaborative flood map becomes both participatory and accountable."
+    }
+  ],
+  "slug": "collaborative-flood-map-repeat-reporter-household-denominator-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite storm: flooded households, unique reporters, repeat factor, pins, and shares by invented block.",
+      "rows": [
+        [
+          "Block",
+          "Households",
+          "Flooded households",
+          "Unique reporters",
+          "Repeat factor",
+          "Pins",
+          "Pin share percent",
+          "Flooded share percent"
+        ],
+        [
+          "A connected",
+          "400",
+          "80",
+          "64",
+          "3",
+          "192",
+          "48",
+          "16.7"
+        ],
+        [
+          "B intermediate",
+          "400",
+          "160",
+          "80",
+          "2",
+          "160",
+          "40",
+          "33.3"
+        ],
+        [
+          "C least connected",
+          "400",
+          "240",
+          "48",
+          "1",
+          "48",
+          "12",
+          "50"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all blocks, households, storm values and reporting behaviour are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite denominator tests and propensity corrections for the same invented storm.",
+      "rows": [
+        [
+          "Block",
+          "Pins per 100 households",
+          "Pins per 1000 residents",
+          "Pins per 100 connected households",
+          "Unique per connected percent",
+          "Corrected flooded households"
+        ],
+        [
+          "A connected",
+          "48",
+          "192",
+          "53.3",
+          "17.8",
+          "80"
+        ],
+        [
+          "B intermediate",
+          "40",
+          "133.3",
+          "57.1",
+          "28.6",
+          "160"
+        ],
+        [
+          "C least connected",
+          "12",
+          "30",
+          "30",
+          "30",
+          "240"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; resident, connectivity and propensity values are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "When Pins Outweigh Water: Repeat Reporters and Household Denominators in Collaborative Flood Maps"
+}
