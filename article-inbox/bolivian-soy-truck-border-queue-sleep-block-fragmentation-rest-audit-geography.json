@@ -1,0 +1,260 @@
+{
+  "abstract": "The objective of this theoretical study is to audit sleep-block fragmentation among Bolivian soy truck drivers waiting at a border for Santos. The problem is that equal nominal rest can hide unequal recovery. The method builds a declared composite queue with 120 drivers, seventy-two waiting hours, and thirty nominal rest hours per driver. Three regimes divide rest into fifteen two-hour blocks, six five-hour blocks, or three ten-hour blocks. A half-hour settling cost is charged to every block. The results show effective sleep of 22.5, 27.0, and 28.5 hours respectively. The longest effective block rises from 1.5 to 4.5 to 9.5 hours. Across 120 drivers, fragmentation loses 720 effective sleep hours against protected rest. Scheduled call windows recover 540 of those hours without adding rest time. The conclusion is that border queues should report sleep blocks beside waiting hours. Consolidating rest is infrastructure, because fragmented waiting exports fatigue into the next driving leg.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS201",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the fleet, queue, drivers and regimes are declared composite teaching constructions, and no real place or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Effective sleep A = 15 x (2.0 - 0.5) = 22.5 hours",
+    "Effective sleep B = 6 x (5.0 - 0.5) = 27.0 hours",
+    "Effective sleep C = 3 x (10.0 - 0.5) = 28.5 hours",
+    "Fragmentation gap = 28.5 - 22.5 = 6.0 hours per driver",
+    "Scheduled-window gain = 27.0 - 22.5 = 4.5 hours per driver",
+    "Fleet loss A versus C = 120 x 6.0 = 720 effective sleep hours",
+    "Fleet gain B versus A = 120 x 4.5 = 540 effective sleep hours",
+    "Next driving leg = 900 / 60 = 15 driving hours"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "Bolivian soy trucks",
+    "border queue",
+    "sleep fragmentation",
+    "driver rest",
+    "Santos corridor",
+    "waiting geography"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:18:24Z",
+  "references": [
+    {
+      "authors": "McKay, B. M.",
+      "database": "elsevier",
+      "source": "World Development",
+      "source_site": "https://doi.org/10.1016/j.worlddev.2017.04.007",
+      "title": "Agrarian extractivism in Bolivia",
+      "url": "https://doi.org/10.1016/j.worlddev.2017.04.007",
+      "year": 2017
+    },
+    {
+      "authors": "Hilsdorf, W. de C. and Nogueira Neto, M. de S.",
+      "database": "scielo",
+      "source": "Gestao e Producao",
+      "source_site": "https://doi.org/10.1590/0104-530X1370-14",
+      "title": "Port of Santos: prospection on the causes of access difficulties",
+      "url": "https://doi.org/10.1590/0104-530X1370-14",
+      "year": 2016
+    },
+    {
+      "authors": "Phillips, R. O., Kecklund, G., Anund, A. and Sallinen, M.",
+      "database": "taylor francis",
+      "source": "Transport Reviews",
+      "source_site": "https://doi.org/10.1080/01441647.2017.1349844",
+      "title": "Fatigue in transport: a review of exposure, risks, checks and controls",
+      "url": "https://doi.org/10.1080/01441647.2017.1349844",
+      "year": 2017
+    },
+    {
+      "authors": "Girotto, E. et al.",
+      "database": "taylor francis",
+      "source": "Traffic Injury Prevention",
+      "source_site": "https://doi.org/10.1080/15389588.2019.1609670",
+      "title": "Working conditions and sleepiness while driving among truck drivers",
+      "url": "https://doi.org/10.1080/15389588.2019.1609670",
+      "year": 2019
+    },
+    {
+      "authors": "Benkirane, O., Delwiche, B., Mairesse, O. and Peigneux, P.",
+      "database": "mdpi",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph192315485",
+      "title": "Impact of sleep fragmentation on cognition and fatigue",
+      "url": "https://doi.org/10.3390/ijerph192315485",
+      "year": 2022
+    },
+    {
+      "authors": "Bonnet, M. H. and Arand, D. L.",
+      "database": "elsevier",
+      "source": "Sleep Medicine Reviews",
+      "source_site": "https://doi.org/10.1053/smrv.2001.0245",
+      "title": "Clinical effects of sleep fragmentation versus sleep deprivation",
+      "url": "https://doi.org/10.1053/smrv.2001.0245",
+      "year": 2003
+    },
+    {
+      "authors": "Chen, C. and Xie, Y.",
+      "database": "elsevier",
+      "source": "Journal of Safety Research",
+      "source_site": "https://doi.org/10.1016/j.jsr.2013.12.003",
+      "title": "The impacts of multiple rest-break periods on commercial truck driver's crash risk",
+      "url": "https://doi.org/10.1016/j.jsr.2013.12.003",
+      "year": 2014
+    },
+    {
+      "authors": "National Transport Commission Heavy Vehicle Driver Project Team, Cori, J. M. et al.",
+      "database": "elsevier",
+      "source": "Accident Analysis and Prevention",
+      "source_site": "https://doi.org/10.1016/j.aap.2021.106224",
+      "title": "The impact of 7-hour and 11-hour rest breaks between shifts on heavy vehicle truck drivers' sleep, alertness and naturalistic driving performance",
+      "url": "https://doi.org/10.1016/j.aap.2021.106224",
+      "year": 2021
+    },
+    {
+      "authors": "Rocha, F. P. et al.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Medicina do Trabalho",
+      "source_site": "https://doi.org/10.5935/1984-0063.20210028",
+      "title": "Evaluation of truck driver rest locations and sleep quality",
+      "url": "https://doi.org/10.5935/1984-0063.20210028",
+      "year": 2022
+    },
+    {
+      "authors": "Ilcan, S.",
+      "database": "sage journals",
+      "source": "Environment and Planning C: Politics and Space",
+      "source_site": "https://doi.org/10.1177/2399654420943593",
+      "title": "The borderization of waiting: negotiating borders and migration in the 2011 Syrian civil conflict",
+      "url": "https://doi.org/10.1177/2399654420943593",
+      "year": 2022
+    },
+    {
+      "authors": "Guan, C. and Liu, R.",
+      "database": "springer",
+      "source": "Maritime Economics and Logistics",
+      "source_site": "https://doi.org/10.1057/mel.2009.13",
+      "title": "Container terminal gate appointment system optimization",
+      "url": "https://doi.org/10.1057/mel.2009.13",
+      "year": 2009
+    },
+    {
+      "authors": "Caldeira dos Santos, M. and Hilsdorf, W. de C.",
+      "database": "elsevier",
+      "source": "Transportation Research Part D: Transport and Environment",
+      "source_site": "https://doi.org/10.1016/j.trd.2019.08.030",
+      "title": "Planning and organization of road port access: the case of the Port of Santos",
+      "url": "https://doi.org/10.1016/j.trd.2019.08.030",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A line of trucks at a border looks stationary. The cargo is not moving. The drivers, however, are not simply resting. Each driver guards a load, watches for a call, and stays ready to move. Sleep in such a queue is therefore a geographical problem. It depends on where the truck waits, how the queue advances, and who controls the timing of each movement.\n\nThe catalogue scene is specific. Bolivian truck drivers wait for days at the border. Their soy loads are bound for the port of Santos. That single scene joins a farm frontier, a landlocked country, a border crossing, a long road corridor, and a distant Atlantic port. The queue is the point where all those scales meet one tired body.\n\nBolivia's soy complex expanded in the eastern lowlands of Santa Cruz. McKay describes that expansion as agrarian extractivism, with value concentrated downstream and labour conditions deteriorating [1]. The driver at the border sits inside that downstream chain. The load has left the farm, but its value is not yet realised. Waiting time is part of how the chain holds together.\n\nSantos, at the other end, is Brazil's great port gateway. Hilsdorf and Nogueira Neto show that access difficulties there combine port flow, railway limits, terminal capacity, and congested approaches [2]. A queue far inland can therefore be connected to decisions at the coast. Ship schedules, terminal appointments, and storage capacity can send waiting backwards along the corridor.\n\nThis article asks a narrower question than the general problem of delay. It asks how the same nominal rest time changes when a queue fragments it. Thirty hours assigned to rest can arrive as fifteen short blocks. The same thirty hours can also arrive as three long blocks. The total on paper is identical. The sleep a driver can actually obtain is not.\n\nThat distinction matters because fatigue is not controlled by totals alone. Phillips and co-authors review fatigue in transport as a problem of exposure, scheduling, breaks, naps, and monitoring [3]. A rest period that is repeatedly interrupted is a different exposure from a protected rest period. Counting only hours off duty hides that difference.\n\nThe objective of this theoretical study is to audit sleep-block fragmentation in a declared composite border queue. The audit compares three queue regimes over seventy-two hours. Each regime gives the driver exactly thirty nominal rest hours. Only the fragmentation of those hours changes. That controlled comparison isolates the effect of queue design itself.\n\nThe first regime is unpredictable. The driver is called to move up every two hours during rest. The second regime uses scheduled call windows. Rest arrives in five-hour blocks, and the driver knows when the next call may come. The third regime uses a protected rest yard. Rest arrives in ten-hour blocks, with no move-up call inside the block.\n\nEach block carries a declared settling loss of half an hour. That loss covers parking, securing the cab, washing, eating quickly, and falling asleep. It is an invented audit assumption, not a measurement. Applying the same loss to every block makes fragmentation visible in arithmetic. More blocks mean more repeated settling losses.\n\nThe results are stark even with simple numbers. Effective sleep falls to 22.5 hours in the fragmented regime. It reaches 27.0 hours with scheduled windows. It reaches 28.5 hours in the protected yard. The fragmented driver loses six effective hours against the protected driver. That loss equals a full short night of sleep.\n\nThe longest continuous effective block tells the same story. It is only 1.5 hours when calls come every two hours. It rises to 4.5 hours under scheduled windows. It reaches 9.5 hours in the protected yard. No block in the fragmented regime reaches the declared four-hour audit threshold. Every block in the other regimes passes it.\n\nThe contribution is a way of counting. Border and port managers already count trucks, tonnes, and waiting hours. This article argues that they should also count sleep blocks. The number of blocks, the longest block, and the effective sleep total reveal a cost that waiting time alone conceals. A queue can look equal in hours and remain deeply unequal in rest.\n\nA queue also has a clock that outsiders rarely see. Officials may open a lane, close for lunch, or call a document batch. Traders may release one load and hold another. Each event reaches the driver as an interruption. The driver's night is therefore written by other people's schedules. Fragmentation is the trace those schedules leave on sleep.\n\nThat trace is easy to miss in commodity statistics. Tonnes exported do not record awakenings. Average clearance time does not record the longest sleep block. Even a humane waiting limit can coexist with broken rest. A driver may wait fewer hours than another and still sleep worse. Distribution inside the wait decides much of the bodily cost.\n\nThe audit therefore treats the queue as infrastructure for recovery or exhaustion. Lanes, yards, call boards, toilets, shade, and lighting all shape rest. So do silence, predictability, and trust that a promised window will hold. A driver who trusts the window can actually fall asleep. A driver who expects a surprise call sleeps lightly, if at all.\n\nThis framing also changes responsibility. Tiredness is often narrated as a private failure of discipline. The queue shows how institutions manufacture tiredness before driving begins. If calls fragment every rest block, advice to sleep well is empty. The system must first give sleep a continuous place to happen."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Geography has long treated movement as more than distance. A corridor is a sequence of permissions, surfaces, schedules, and stopping places. The border queue is one stopping place, but it is not a neutral pause. It allocates time, risk, income, and bodily wear among drivers, traders, officials, and border towns. Who waits, and in what condition, is a spatial outcome.\n\nPopulation dynamics and flows, the BNCC object behind this article, include more than migration counts. Trucks carry commodities, but drivers carry the corridor in their bodies. Their circulation is a flow of labour, fatigue, family absence, and care. When that flow stops at a border, the stop itself has a geography. It has a location, a duration, and a daily rhythm.\n\nWorking conditions shape sleepiness among grain truck drivers in Brazil. Girotto and co-authors studied drivers transporting grains to Paranaguá Port. They found sleepiness while driving associated with long distance and productivity-based pay [4]. That finding matters here because the border driver faces both pressures. The route is long, and waiting usually earns nothing.\n\nSleep fragmentation is not the same as simple sleep shortage. Benkirane and co-authors experimentally fragmented sleep while keeping total sleep time similar. Subjective fatigue still increased, and sleep architecture changed [5]. Their result supports the central audit distinction. Equal totals can hide unequal restoration when continuity is broken.\n\nOlder clinical synthesis reaches a compatible conclusion. Bonnet and Arand compare sleep fragmentation with sleep deprivation. Both produce sleepiness, weaker vigilance, slower reaction, and worse mood [6]. Fragmentation is therefore not a minor inconvenience around real rest. Repeated interruption can itself become the mechanism of impairment.\n\nRest breaks during driving also matter for crash risk. Chen and Xie modelled commercial truck drivers and multiple rest-break periods. More total rest-break duration and more breaks reduced fatigue-related crash risk [7]. Their setting was the trip, not the border queue. Still, the principle transfers with care. Recovery depends on how rest is distributed, not only on whether a trip contains pauses.\n\nThe length of the major rest break changes sleep obtained. A heavy-vehicle study compared seven-hour and eleven-hour rest breaks between shifts. Drivers slept substantially longer in the eleven-hour condition [8]. That evidence warns against treating short fragments as equivalent to a major break. Opportunity length sets a ceiling on sleep, and fragmentation lowers the usable part of that ceiling.\n\nWhere a driver sleeps also shapes the experience of rest. Rocha and co-authors evaluated truck driver rest locations and sleep quality in Brazil. Many drivers slept in sleeper berths, and poor sleep was common [9]. A cab beside a queue adds noise, light, heat, vibration, and vigilance. The same block length can therefore mean different rest in different places.\n\nThese studies do not measure the composite queue in this article. They establish why its variables deserve attention. Distance and pay pressure raise sleepiness [4]. Fragmentation raises fatigue even at similar totals [5]. Break distribution changes crash risk [7]. Major-break length changes sleep obtained [8]. Rest location shapes quality [9]. The audit combines those mechanisms into one comparable accounting frame.\n\nWaiting itself has a politics. A queue can be presented as a technical backlog, as if nobody designed it. In reality, inspection staffing, document rules, lane capacity, and call procedures design the wait. Each design choice decides how often a driver must wake, move, and settle again. Fragmentation is thus produced by institutions, not only by tired individuals.\n\nThe commodity chain also distributes the cost of waiting unevenly. The soy load keeps its value while it waits, apart from financing and storage costs. The driver loses sleep, family time, and earning days during the same interval. Border towns receive noise, parked trucks, and demand for food and water. Distant buyers receive a steadier supply because the queue absorbs irregularity upstream.\n\nA geographical audit should therefore follow three ledgers at once. The first ledger is cargo time, measured in hours and tonnes. The second ledger is institutional time, measured in inspections and lane throughput. The third ledger is bodily time, measured in sleep blocks and recovery. Conventional delay statistics usually report only the first two ledgers. This article builds the third ledger explicitly.\n\nThree concepts organise that third ledger. Nominal rest is the time assigned to rest before interruptions. Effective sleep is nominal rest minus repeated settling losses. The longest block is the largest continuous effective sleep opportunity. Together, those concepts separate assigned time from usable recovery. They also give managers variables that queue design can directly change.\n\nTime geography helps name the constraint. Every person has a daily path through places, with coupling constraints that require being somewhere at a set time. The queued driver is coupled to the truck, the load, and the call. That coupling forbids leaving for a quiet room or a family home. Rest must happen inside the constraint, so queue design becomes sleep design.\n\nMobility studies add a related warning. Movement for goods often depends on immobility imposed on people. The soy load is mobile in the chain because the driver waits with it. Warehouses, ships, and buyers gain flexibility from that held position. The driver's stillness is not outside the flow. It is one of the flow's working parts.\n\nBorder studies show that waiting can govern without a wall. Delay, metering, and uncertain calls sort people by endurance and resources [10]. Drivers with money may buy food, a shower, or a safer parking place. Drivers without money remain beside the road. Fragmentation can thus interact with income, even inside the same queue.\n\nOccupational health adds the dose question. One broken night differs from three broken days in a row. The composite wait lasts seventy-two hours, so fragments accumulate. Recovery debt can grow while nominal rest looks adequate each day. That accumulation is why the audit sums effective sleep across the whole wait, not one night.\n\nCircadian timing also matters, even though the model simplifies it. A block at midday in a hot cab differs from a block at night. Calls that rotate through the night attack the most valuable sleep window. Scheduled windows can protect night blocks deliberately. Predictability and timing together beat predictability alone.\n\nHeat, noise, and light deepen the same mechanism. A driver may spend the settling half hour cooling the cab or finding water. Another may lie awake listening for a horn or a name call. Those minutes are counted here as settling loss. In real queues they vary by place, season, and personal resources [9].\n\nThe concept of effective sleep is deliberately modest. It does not claim to measure sleep stages or clinical recovery. It measures opportunity after repeated start-up costs. That modesty makes it auditable with call logs and driver diaries. A manager can compute it without medical equipment or intrusive monitoring.\n\nLongest block complements the total. Two drivers can reach the same effective total through different structures. One may obtain a major block plus naps. Another may collect only fragments. The longest block separates those cases. Together, total and longest block prevent a single average from hiding structure."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit, not field research. No real driver, border post, company, or queue was studied. Every input is invented, stated in advance, and chosen for transparent arithmetic. The purpose is to test a counting method. The numbers show what the method reveals, not what any real crossing currently does.\n\nWaiting is treated as a governed condition rather than empty time. Ilcan's work on the borderization of waiting shows how control can operate through deceleration and holding [10]. That lens fits the queue even though the setting differs. A driver held ready to move is governed through timing. The call schedule becomes a form of spatial control.\n\nThe sample is a composite fleet of 120 trucks. Each driver waits exactly seventy-two hours at the border. Each driver receives exactly thirty nominal rest hours inside that wait. The remaining forty-two hours cover documents, inspections, meals, vehicle care, and awake waiting. Holding those totals constant isolates fragmentation as the only difference between regimes.\n\nSelection of the three regimes follows a simple criteria ladder. Regime A represents unpredictable move-up calls every two hours. Regime B represents scheduled call windows every five hours. Regime C represents a protected rest yard with ten-hour blocks. The ladder moves from fragmented vigilance to protected recovery. It also mirrors remedies that managers could actually sequence.\n\nThe data are the declared inputs in the tables and equations. Regime A divides thirty hours into fifteen blocks of two hours. Regime B divides thirty hours into six blocks of five hours. Regime C divides thirty hours into three blocks of ten hours. Each block loses half an hour to settling. Effective sleep is the remainder after that loss.\n\nThe analysis protocol has five steps. First, compute nominal rest for each regime. Second, subtract settling losses block by block. Third, record the longest effective block. Fourth, count blocks reaching the declared four-hour threshold. Fifth, scale the result to the 120-driver composite fleet. Each step uses only stated inputs and can be checked by hand.\n\nAppointment logic informs the scheduled-window regime. Guan and Liu modelled container terminal gate congestion and truck waiting cost. They found appointment systems a viable way to reduce gate congestion [11]. A border queue is not a container gate, so the transfer is limited. Still, predictable windows can protect rest even before total waiting falls.\n\nPort access organisation offers a second remedy reference. Caldeira dos Santos and Hilsdorf evaluated road access organisation at Santos, including a regulating yard [12]. Their case shows that holding trucks in an organised yard differs from scattering them along approaches. The protected rest yard in Regime C adapts that principle. It separates holding space from the moving queue.\n\nInclusion and exclusion rules keep the audit honest. Included are nominal rest, settling loss, block count, longest block, and fleet scaling. Excluded are caffeine, illness, sleep disorders, cab temperature, and family stress. Those excluded factors matter in real life. Excluding them prevents the composite model from pretending to predict individual health or crash probability.\n\nThe four-hour threshold is an audit rule, not a medical standard. It asks whether a driver obtains at least one substantial continuous block. A block below that length may still contain useful sleep. The threshold simply marks consolidation. Sensitivity tests later vary the settling loss to check whether conclusions depend on one fragile assumption.\n\nComparison is therefore deliberately narrow and strong. If nominal rest, waiting time, fleet size, and settling loss are equal, fragmentation alone creates the gap. That narrowness is the method's virtue. It prevents a common evasion in queue debates. Managers cannot claim that equal waiting hours already prove equal treatment of drivers.\n\nThe seventy-two-hour wait is long enough to show accumulation. It contains three daily cycles and repeated nights. A shorter wait might hide fragmentation inside one unusual night. A much longer wait would raise other issues, such as food money and family contact. Three days keeps the audit focused on sleep structure.\n\nThirty nominal rest hours equal ten hours per day. That allowance looks generous in a policy document. The audit asks whether generosity survives contact with call frequency. If ten daily hours arrive as five fragments, the allowance changes meaning. The comparison therefore tests a plausible managerial claim, not a straw man.\n\nBlock lengths were chosen to be legible. Two, five, and ten hours divide thirty exactly. Readers can verify every total without a spreadsheet. Legibility matters for a governance indicator. Border staff, drivers, and companies should be able to recompute the ledger and dispute its inputs openly.\n\nThe fleet of 120 drivers is also a scaling device. It turns a private loss into an institutional quantity. Six hours for one driver can sound small in a meeting. Seven hundred and twenty hours across a fleet sounds like a system cost. Scaling does not change the mechanism. It changes whether decision-makers notice it.\n\nUncertainty is handled by sensitivity ranges rather than false precision. Settling loss varies from a quarter to three quarters of an hour. The ranking of regimes survives that range. That robustness is the relevant result. Exact effective sleep for a real driver would require observation, not assumption."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that nominal equality hides effective inequality. All three regimes assign thirty rest hours over seventy-two waiting hours. Effective sleep nevertheless ranges from 22.5 to 28.5 hours. The six-hour gap is produced only by block structure. Nothing else changes between the regimes. Queue design alone creates or removes that sleep.\n\nRegime A turns rest into fifteen fragments. Each two-hour block loses half an hour to settling. Only 1.5 hours remain as effective sleep opportunity. Repeated fifteen times, the settling loss consumes 7.5 hours. One quarter of nominal rest disappears before sleep can consolidate. The driver is off duty on paper and vigilant in practice.\n\nRegime B shows that predictability already helps. Six five-hour blocks lose three hours to settling in total. Effective sleep rises to 27.0 hours. The gain over Regime A is 4.5 hours per driver. No extra rest hours were granted. The same thirty hours were simply consolidated into fewer, scheduled blocks.\n\nRegime C adds a smaller further gain. Three ten-hour blocks lose only 1.5 hours to settling. Effective sleep reaches 28.5 hours. The gain over Regime B is 1.5 hours per driver. The largest improvement therefore comes from escaping extreme fragmentation. Moving from two-hour to five-hour blocks matters more than moving from five to ten.\n\nThat ordering has practical importance. A border post may not immediately build a protected rest yard. It can still publish call windows and stop waking drivers every two hours. Scheduled windows capture most of the modelled sleep gain. They require coordination and communication more than concrete. The cheapest remedy is also the most effective first step.\n\nThe longest block sharpens the contrast. Regime A never allows more than 1.5 effective hours continuously. Regime B allows 4.5 hours. Regime C allows 9.5 hours. A driver in Regime A must assemble recovery from fragments across three days. A driver in Regime C can obtain one major sleep period each day.\n\nThe threshold count makes the same point for managers. Regime A produces zero blocks of at least four effective hours. Regime B produces six such blocks. Regime C produces three, each much longer. Counting threshold blocks is simple enough for a daily queue dashboard. It would sit beside truck counts and average waiting time.\n\nFleet scaling shows the aggregate bodily cost. For 120 drivers, effective sleep totals 2,700 hours in Regime A. It totals 3,240 hours in Regime B. It totals 3,420 hours in Regime C. The fragmented regime loses 720 effective hours against the protected yard. That loss equals thirty full driver-days of sleep opportunity.\n\nScheduled windows recover most of that aggregate loss. Regime B gains 540 fleet hours over Regime A. That is three quarters of the total gap to Regime C. A manager who cannot shorten the queue can still recover substantial rest. The remedy is temporal design, not only infrastructure expansion.\n\nSensitivity analysis tests the settling assumption. If settling loss falls to a quarter hour per block, Regime A yields 26.25 effective hours. Regime C yields 29.25 hours under the same assumption. The gap narrows to three hours but does not disappear. Even very efficient settling cannot fully repair fifteen fragments.\n\nIf settling loss rises to three quarters of an hour, fragmentation punishes harder. Regime A falls to 18.75 effective hours. Regime C still yields 27.75 hours. The gap widens to nine hours. Drivers who need more time to eat, wash, cool the cab, or calm down lose most. Fragmentation therefore hits the most burdened drivers hardest.\n\nThe model also exposes a measurement trap. Average waiting time is identical in all regimes at seventy-two hours. Average nominal rest is also identical at thirty hours. A dashboard reporting only those averages would call the regimes equal. The sleep-block ledger shows that they are not equal. Bad indicators can certify an unfair queue as efficient.\n\nThat trap connects back to fatigue research. Fragmented sleep can raise fatigue without reducing total sleep time [5]. Break distribution can change crash risk during trips [7]. Major-break length can change sleep obtained between shifts [8]. The audit translates those findings into queue variables. It does not claim a crash rate for the composite border.\n\nThe next driving leg makes the stakes concrete without inventing a risk coefficient. Suppose the released driver then faces a declared 900-kilometre leg. At an average 60 kilometres per hour, that leg requires fifteen driving hours. The driver begins it after either fragmented or consolidated rest. The road exposure is the same, but the recovery behind it differs by six hours.\n\nPay structure can intensify the problem. Grain drivers paid by productivity showed higher sleepiness in the Brazilian study [4]. A waiting driver who earns only when moving has reason to accept fragmented rest. The queue then converts unpaid waiting into pressure to drive tired later. Rest protection must therefore include payment or scheduling rules, not advice alone.\n\nRest location adds another layer. Cab sleep beside a queue differs from sleep in a quiet yard [9]. Regime C improves both block length and place. Regime B improves timing while the driver may still sleep in the cab. That distinction suggests a sequence. First schedule the calls, then improve the place where consolidated rest happens.\n\nBorder towns also gain from consolidation. Fifteen move-up calls mean repeated engine starts, manoeuvres, and night noise. Fewer, predictable movements concentrate disturbance into known windows. A protected yard can provide water, toilets, lighting, and safe parking. The queue becomes a governed workplace rather than a line spilled across streets.\n\nCommodity governance should share responsibility for that workplace. Traders and exporters benefit when trucks absorb irregularity before the port. Port access organisation at Santos shows that holding systems can be designed [12]. Appointment systems show that arrival timing can be coordinated [11]. The same design intelligence should reach inland borders, where drivers currently absorb the irregularity bodily.\n\nSeveral limits must stay explicit. The composite queue does not estimate real Bolivian waiting times. It does not measure sleep with actigraphy or clinical instruments. It does not prove that any named crossing uses two-hour calls. Its claim is conditional and methodological. If rest is fragmented this way, equal nominal hours produce unequal effective sleep.\n\nField research could test the ledger directly. Researchers could record call times, block lengths, cab conditions, and sleep diaries. Border agencies could publish call-window adherence each day. Companies could report longest rest block before dispatch. Those data would replace declared assumptions with observed distributions. The audit variables are ready for that empirical use.\n\nPolicy design follows from the variables. Publish the next call window and honour it. Batch move-up calls instead of waking the whole line. Protect one long block in every twenty-four hours. Provide a yard where that block can happen safely. Report fragmentation beside waiting time, so improvement cannot hide behind averages.\n\nConsider one driver through the fragmented regime. Rest begins, the cab is secured, food is eaten, and sleep finally starts. Two hours after the block began, the call comes. The truck moves a short distance and stops again. The driver must settle again, now with less trust that sleep will last. Fifteen repetitions teach vigilance instead of recovery.\n\nThe scheduled regime changes that lived sequence. The driver knows the next five hours are protected. Food, washing, messages home, and sleep can be ordered inside the block. Even if the cab remains noisy, uncertainty falls. Trust in the window becomes part of the rest infrastructure. Breaking promised windows would destroy that gain quickly.\n\nThe protected yard changes place as well as time. Trucks leave the moving line and park in a designated area. Toilets, water, lighting, and shade can be provided once for many drivers. Night manoeuvres no longer pass beside sleeping cabs. The yard also separates resting drivers from inspection traffic, reducing conflict and danger.\n\nCosts should be compared honestly. Scheduled windows need staff coordination, a call board, and disciplined lane management. A yard needs land, surfacing, drainage, lighting, and sanitation. Neither is free. But fragmented rest also has costs, paid later in fatigue, turnover, conflict, and road risk. The audit makes the hidden side of that comparison countable.\n\nAppointment research warns that scheduling can shift burdens if designed badly [11]. Windows must not simply move the queue to an unprotected roadside. Drivers need a safe place to wait for their window. Digital systems must not exclude drivers with weak connectivity. A paper call board and a loudspeaker may matter as much as an application.\n\nPort yard experience carries a similar warning [12]. A regulating yard works when entry rules are transparent and capacity matches demand. If the yard is too small, a second queue forms outside it. If fees are charged to drivers, rest protection becomes another extraction. Governance decides whether consolidation helps drivers or only smooths cargo flow.\n\nEquity between drivers deserves explicit attention. First-come order can be fair for cargo and still fragment everyone equally. Equal fragmentation is not good rest. Priority rules could protect drivers who have waited longest or face the longest next leg. Such rules need public criteria, or they will look like favouritism and invite conflict.\n\nCompanies also hold part of the remedy. Dispatchers should not release a driver straight from fragmented waiting into a long leg. A protected block before dispatch can be written into contracts. Payment for waiting would reduce pressure to recover lost income by driving tired. The queue ledger gives companies a number to contract around.\n\nInsurers and road authorities have a parallel interest. Fatigue controls usually focus on driving hours after dispatch [3]. The border queue sits before that regulated period, yet shapes its risk. Extending the safety ledger backwards into waiting time closes a blind spot. The relevant journey begins before the wheels turn.\n\nData collection can start small. A pilot crossing could log call times for one month. Drivers could record sleep blocks in a simple diary. Managers could publish median longest block and effective sleep estimates. Those indicators would reveal whether windows are honoured in practice. They would also show which hours of the day fragment rest most.\n\nComparison across crossings would then become possible. One border may clear trucks slowly but protect night rest. Another may clear faster while waking drivers all night. Speed alone would rank the second crossing higher. The sleep ledger complicates that ranking in a necessary way. Fast clearance bought with broken sleep may export cost to the highway.\n\nSeasonality would matter in such comparisons. Harvest peaks bring more trucks and longer queues. Heat raises the settling cost of cab sleep. Rain can turn an unpaved yard into mud and noise. The composite model holds those factors constant to isolate fragmentation. Real governance must expect fragmentation and place quality to worsen together at peak times.\n\nThe soy chain gives the audit a wider meaning. Agrarian extractivism already concentrates value and degrades labour conditions upstream [1]. Fragmented border rest is another point where value moves and bodies pay. Naming that point does not solve the chain's inequality. It does prevent the queue from being treated as a neutral technical pause."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The border queue is usually counted in trucks and hours. This audit shows why that count is insufficient. Thirty nominal rest hours produced 22.5, 27.0, or 28.5 effective hours. Only fragmentation changed. Equal waiting therefore did not mean equal rest.\n\nThe mechanism is simple enough to govern. Repeated settling losses consume fragmented rest. Short blocks prevent consolidation. Scheduled windows recover most of the loss without adding rest hours. A protected yard adds place quality and the longest blocks. Temporal design is a real remedy, not a cosmetic one.\n\nThe evidence base supports taking fragmentation seriously. Soy expansion concentrates value downstream while labour bears costs [1]. Santos access problems show how queues connect across a corridor [2]. Fatigue research links scheduling, breaks, and recovery [3]. Fragmented sleep raises fatigue even when totals look similar [5].\n\nFor geography, the lesson is that flows stop in bodies. A commodity chain can appear smooth because a driver absorbs its irregularity. Counting sleep blocks makes that absorption visible. It also gives border towns, agencies, and companies a shared indicator. The longest block before dispatch may matter as much as the average wait.\n\nThe conclusion is practical. Do not ask only how long drivers waited. Ask how their rest was divided, who controlled the calls, and whether one protected block survived. A queue that preserves sleep is better infrastructure. A queue that fragments sleep is exporting its cost into the next driving leg.\n\nThree indicators would carry the argument into practice. Report nominal rest hours, effective sleep hours, and longest continuous block. Add the number of move-up calls during rest. Publish them by day and by crossing. Those five numbers would show whether waiting policy protects recovery or merely stores trucks.\n\nThe deepest lesson is about what counts as infrastructure. Concrete lanes and inspection booths are visible infrastructure. A honoured call window is temporal infrastructure. A quiet yard is bodily infrastructure. Border modernisation that ignores sleep will keep moving cargo by exhausting the people who carry it.\n\nFuture work should replace declared blocks with observed call logs. It should also record where each block was spent and whether windows were honoured. Comparing crossings, seasons, and harvest peaks would show where fragmentation concentrates. Interviews could explain how drivers protect sleep inside constraints that statistics miss. The composite audit supplies the variables; fieldwork must supply the distributions.\n\nUntil then, the conditional result stands on transparent arithmetic. Fifteen fragments cannot equal three protected blocks when each start carries a cost. Managers who control call timing therefore control part of driver recovery. Recognising that control is the first step toward sharing its benefits fairly. The soy will still move toward Santos, but it need not move on broken sleep.\n\nDrivers themselves should help define the indicator thresholds. They know which calls destroy sleep and which windows can be trusted. They also know where water, shade, toilets, and safety actually exist. A ledger designed without them may count blocks while missing fear, heat, or hunger. Participation would make the audit both more accurate and more legitimate.\n\nThat participation fits the geography of the corridor. The border is not only a line between Bolivia and Brazil. It is a workplace where commodity time and bodily time collide. Governing that workplace well means protecting continuity of rest as deliberately as continuity of cargo flow. Equal hours are not enough; sleep needs unbroken time, a safe place, and a schedule worthy of trust.\n\nReporting the ledger publicly would also discipline promises. A crossing that claims humane waiting should show its longest blocks, not only its clearance average. Drivers could compare crossings before accepting a load. Companies could price waiting that protects sleep differently from waiting that destroys it. Transparency turns rest from a private struggle into a governable standard."
+    }
+  ],
+  "slug": "bolivian-soy-truck-border-queue-sleep-block-fragmentation-rest-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite border queue: nominal rest, fragmentation and effective sleep over seventy-two waiting hours.",
+      "rows": [
+        [
+          "Regime",
+          "Blocks",
+          "Block hours",
+          "Nominal rest h",
+          "Settling loss h",
+          "Effective sleep h",
+          "Longest block h"
+        ],
+        [
+          "A unpredictable calls",
+          "15",
+          "2",
+          "30",
+          "7.5",
+          "22.5",
+          "1.5"
+        ],
+        [
+          "B scheduled windows",
+          "6",
+          "5",
+          "30",
+          "3.0",
+          "27.0",
+          "4.5"
+        ],
+        [
+          "C protected rest yard",
+          "3",
+          "10",
+          "30",
+          "1.5",
+          "28.5",
+          "9.5"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; fleet, waiting time, block structure and settling loss are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite sensitivity and fleet scaling for 120 drivers.",
+      "rows": [
+        [
+          "Scenario",
+          "Regime A effective h",
+          "Regime B effective h",
+          "Regime C effective h",
+          "Gap C minus A h"
+        ],
+        [
+          "Settling 0.25 h per block",
+          "26.25",
+          "28.5",
+          "29.25",
+          "3.0"
+        ],
+        [
+          "Settling 0.50 h per block",
+          "22.5",
+          "27.0",
+          "28.5",
+          "6.0"
+        ],
+        [
+          "Settling 0.75 h per block",
+          "18.75",
+          "25.5",
+          "27.75",
+          "9.0"
+        ],
+        [
+          "Fleet total, base case",
+          "2700",
+          "3240",
+          "3420",
+          "720"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article; settling losses and fleet size are stated assumptions for audit comparison."
+    }
+  ],
+  "title": "Equal Hours, Broken Sleep: Sleep-Block Fragmentation in a Bolivian Soy Truck Border Queue"
+}
