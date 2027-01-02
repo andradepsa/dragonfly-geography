@@ -1,0 +1,264 @@
+{
+  "abstract": "The objective of this theoretical study is to audit canal blocking in an Indonesian palm oil peatland without assuming that wetter always means better. The method builds a declared composite block of 1,000 hectares and compares three water table regimes. Deep drainage holds the water table at minus 80 centimetres, partial blocking at minus 50, and strong rewetting at minus 30. Fresh fruit bunch yield, crude palm oil output, peat carbon dioxide, other greenhouse gases, subsidence, and a cosmetic jar allocation are calculated from stated assumptions. Results show net emissions of 74, 50, and 36 tonnes of carbon dioxide equivalent per hectare each year. Yield falls from 25 to 23 and then 18 tonnes of fruit per hectare. Carbon intensity therefore drops from 14.8 to 10.9 and 10.0 tonnes per tonne of palm oil. A cosmetic jar carrying five grams of palm oil equivalent bears 74, 54, and 50 grams. Partial blocking becomes financially preferable once carbon passes about 17 dollars per tonne. Strong rewetting needs about 71 dollars against partial blocking. The novel contribution is a break-even audit joining water table, yield, subsidence, and jar level carbon. The conclusion is therefore conditional: block canals first, measure distance effects, and reserve full rewetting for retirement or very high carbon values.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS302",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the Indonesian peatland block, regimes, prices and cosmetic jar are declared composite teaching constructions, and no real place, company or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Peat CO2 deep drainage = 80 x 0.9 = 72 tonnes per hectare per year",
+    "Net emissions partial blocking = 45 + 5 = 50 tonnes per hectare per year",
+    "Crude palm oil partial blocking = 23 x 0.20 = 4.6 tonnes per hectare",
+    "Carbon intensity deep drainage = 74 / 5.0 = 14.8 tonnes per tonne",
+    "Jar allocation partial blocking = 10.9 x 5 grams = about 54 grams",
+    "Added water storage partial blocking = 0.30 x 10000000 x 0.20 = 600000 cubic metres",
+    "Break-even partial against deep = 400 / 24 = about 16.7 dollars per tonne",
+    "Break-even strong against partial = 1000 / 14 = about 71.4 dollars per tonne"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "palm oil peatland",
+    "canal blocking",
+    "water table depth",
+    "rewetting yield tradeoff",
+    "cosmetic jar carbon",
+    "Indonesia peat subsidence"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:50:26Z",
+  "references": [
+    {
+      "authors": "Martinez, S., Bessou, C., Hure, L., Guilbot, J. and Helias, A.",
+      "database": "elsevier",
+      "source": "Journal of Cleaner Production",
+      "source_site": "https://doi.org/10.1016/j.jclepro.2017.01.042",
+      "title": "The impact of palm oil feedstock within the LCA of a bio-sourced cosmetic cream",
+      "url": "https://doi.org/10.1016/j.jclepro.2017.01.042",
+      "year": 2017
+    },
+    {
+      "authors": "Page, S. E., Rieley, J. O. and Banks, C. J.",
+      "database": "wiley",
+      "source": "Global Change Biology",
+      "source_site": "https://doi.org/10.1111/j.1365-2486.2010.02279.x",
+      "title": "Global and regional importance of the tropical peatland carbon pool",
+      "url": "https://doi.org/10.1111/j.1365-2486.2010.02279.x",
+      "year": 2011
+    },
+    {
+      "authors": "Carlson, K. M., Curran, L. M., Asner, G. P., Pittman, A. M. D., Trigg, S. N. and Adeney, J. M.",
+      "database": "nature",
+      "source": "Nature Climate Change",
+      "source_site": "https://doi.org/10.1038/nclimate1702",
+      "title": "Carbon emissions from forest conversion by Kalimantan oil palm plantations",
+      "url": "https://doi.org/10.1038/nclimate1702",
+      "year": 2013
+    },
+    {
+      "authors": "Hooijer, A., Page, S., Jauhiainen, J., Lee, W. A., Lu, X. X., Idris, A. and Anshari, G.",
+      "database": "copernicus publications",
+      "source": "Biogeosciences",
+      "source_site": "https://doi.org/10.5194/bg-9-1053-2012",
+      "title": "Subsidence and carbon loss in drained tropical peatlands",
+      "url": "https://doi.org/10.5194/bg-9-1053-2012",
+      "year": 2012
+    },
+    {
+      "authors": "Couwenberg, J. and Hooijer, A.",
+      "database": "mires and peat",
+      "source": "Mires and Peat",
+      "source_site": "https://www.mires-and-peat.net/article/128487-towards-robust-subsidence-based-soil-carbon-emission-factors-for-peat-soils-in-south-east-asia-with-special-reference-to-oil-palm-plantations/attachment/262240.pdf",
+      "title": "Towards robust subsidence-based soil carbon emission factors for peat soils in south-east Asia, with special reference to oil palm plantations",
+      "url": "https://www.mires-and-peat.net/article/128487-towards-robust-subsidence-based-soil-carbon-emission-factors-for-peat-soils-in-south-east-asia-with-special-reference-to-oil-palm-plantations/attachment/262240.pdf",
+      "year": 2013
+    },
+    {
+      "authors": "Dohong, A., Aziz, A. A. and Dargusch, P.",
+      "database": "springer",
+      "source": "Wetlands",
+      "source_site": "https://doi.org/10.1007/s13157-018-1017-6",
+      "title": "A review of techniques for effective tropical peatland restoration",
+      "url": "https://doi.org/10.1007/s13157-018-1017-6",
+      "year": 2018
+    },
+    {
+      "authors": "Ritzema, H., Limin, S., Kusin, K., Jauhiainen, J. and Wosten, H.",
+      "database": "elsevier",
+      "source": "Catena",
+      "source_site": "https://doi.org/10.1016/j.catena.2013.10.009",
+      "title": "Canal blocking strategies for hydrological restoration of degraded tropical peatlands in Central Kalimantan, Indonesia",
+      "url": "https://doi.org/10.1016/j.catena.2013.10.009",
+      "year": 2014
+    },
+    {
+      "authors": "Urzainki, I., Palviainen, M., Hokka, H., Persch, S., Chatellier, J., Wang, O., Mahardhitama, P., Yudhista, R. and Lauren, A.",
+      "database": "copernicus publications",
+      "source": "Biogeosciences",
+      "source_site": "https://doi.org/10.5194/bg-20-2099-2023",
+      "title": "A process-based model for quantifying the effects of canal blocking on water table and CO2 emissions in tropical peatlands",
+      "url": "https://doi.org/10.5194/bg-20-2099-2023",
+      "year": 2023
+    },
+    {
+      "authors": "Lestari, I., Murdiyarso, D. and Taufik, M.",
+      "database": "mdpi",
+      "source": "Forests",
+      "source_site": "https://doi.org/10.3390/f13040505",
+      "title": "Rewetting tropical peatlands reduced net greenhouse gas emissions in Riau Province, Indonesia",
+      "url": "https://doi.org/10.3390/f13040505",
+      "year": 2022
+    },
+    {
+      "authors": "Fawzi, N. I., Sumawinata, B., Suwardi, Rahmasary, A. N., Qurani, I. Z., Naufaldary, R. G., Nabillah, R., Palunggono, H. B. and Mulyanto, B.",
+      "database": "elsevier",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/10.1016/j.heliyon.2024.e26661",
+      "title": "Integrated water management practice in tropical peatland agriculture has low carbon emissions and subsidence rates",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e26661",
+      "year": 2024
+    },
+    {
+      "authors": "Hooijer, A., Vernimmen, R., Mulyadi, D., Triantomo, V., Hamdani, Lampela, M., Agusti, R., Page, S. E., Doloksaribu, J., Setiawan, I., Suratmanto, B. and Swarup, S.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-024-60462-3",
+      "title": "Benefits of tropical peatland rewetting for subsidence reduction and forest regrowth: results from a large-scale restoration trial",
+      "url": "https://doi.org/10.1038/s41598-024-60462-3",
+      "year": 2024
+    },
+    {
+      "authors": "Safitri, R., Saharjo, B. H. and Basuki, I.",
+      "database": "iop publishing",
+      "source": "IOP Conference Series: Earth and Environmental Science",
+      "source_site": "https://doi.org/10.1088/1755-1315/1315/1/012058",
+      "title": "The impact of canal blocking to reduce fire risks and carbon emissions on tropical peatland, Siak District, Riau Province",
+      "url": "https://doi.org/10.1088/1755-1315/1315/1/012058",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cosmetic jar on a Brazilian shelf looks geographically innocent. Its cream may contain palm derived ingredients from Southeast Asia. That small ingredient can connect a bathroom cabinet to a drained peat dome. Life cycle research on a bio-sourced cosmetic cream found exactly this asymmetry. Palm feedstock was minor by mass and value in the baseline case. Peat drainage and deforestation nevertheless changed its climate and land use profile sharply [1]. The jar is therefore a useful audit endpoint, not a decorative example.\n\nTropical peatlands store carbon because waterlogging slows decomposition for centuries. Page, Rieley, and Banks estimated 88.6 gigatonnes of carbon in tropical peat. Southeast Asia held about 77 percent of that pool [2]. Indonesia held the largest national share in their assessment. Draining such peat for oil palm reverses the storage mechanism. Air enters pores that water once protected from oxygen. Microbes then oxidise old plant material and release carbon dioxide.\n\nOil palm expansion has also converted carbon rich forests in Kalimantan. Carlson and coauthors linked plantation expansion to large committed carbon emissions [3]. Their work concerned forest conversion across a changing plantation frontier. The present audit asks a narrower management question after planting. Once palms already stand on peat, how much canal blocking helps? Can water be raised without losing so much yield that production shifts elsewhere? Which regime gives the lowest carbon burden per jar?\n\nThose questions expose a problem with simple labels. A product may claim peatland rewetting while reporting only hectares blocked. Another may report yield without reporting the water table beneath the palms. A third may count avoided peat oxidation but ignore methane after rewetting. Each partial account can make a different regime look best. The gap is not a lack of concern about peat. The gap is a lack of joined arithmetic across water, crop, gas, and product.\n\nThis article fills that gap with a declared composite audit. The contribution is novel because it prices the transition between regimes. It does not ask whether drainage is harmless; evidence already rejects that claim. It asks where the next centimetre of water table rise stops paying. Partial canal blocking and strong rewetting are treated as different interventions. Their yield penalties, gas balances, subsidence rates, and jar allocations are compared directly.\n\nThree findings organise the argument. First, partial blocking captures most carbon intensity improvement with modest yield loss. Second, strong rewetting lowers emissions per hectare much further. Its larger yield penalty nevertheless leaves only a small intensity gain. Third, carbon price changes the preferred regime in a calculable sequence. Deep drainage wins only when carbon is priced near zero. Partial blocking wins across a broad middle range. Strong rewetting wins financially only at high carbon values, unless fire, subsidence, biodiversity, or land retirement enter the decision.\n\nGeography matters because none of these quantities is spatially uniform. Canal blocks raise water unevenly with distance from canals. Peat depth, hydraulic conductivity, rainfall, and neighbouring drainage also vary. A mean water table can hide a dry far strip and a flooded near strip. The audit therefore combines block level arithmetic with a spatial warning. Numbers identify the trade-off, while maps and transects must verify where it occurs.\n\nDistance can make responsibility feel abstract in a supply chain. Palm oil moves from peatland canals to mills, refineries, oleochemical plants, and formulators. Each transfer mixes material from many estates and smallholders. A Brazilian consumer cannot identify a canal from an ingredient list. A regulator nevertheless can require water table evidence from sourcing regions. A brand can ask whether peat was drained deeply or blocked partially. Those questions turn geography into procurement practice.\n\nThe audit also separates blame from leverage. A cosmetic jar contains only a small palm derived share. Food, fuel, soap, and industrial uses absorb much larger volumes. Yet every buyer drawing from the same peatland system shares its water regime. Small allocations become significant when repeated across product lines. Leverage lies in contracts that reward measured rewetting without demanding impossible yield. The novel contribution therefore speaks to buyers as well as plantation managers.\n\nReaders should keep three denominators distinct throughout the article. Emissions per hectare describe land stewardship. Emissions per tonne describe production efficiency. Grams per cosmetic jar describe allocated consumer product burden. Confusing those denominators creates most misleading peat claims. The same canal blocking regime can rank differently under each denominator. Clear denominators are a geographical and accounting discipline.\n\nThe stakes are visible in ordinary purchasing decisions. A formulator choosing palm derivatives may never see a peat canal. A plantation manager choosing canal depth may never see the finished jar. This article connects those separated decisions through one water table. It gives each actor a number that can be questioned and improved."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Peat is accumulated plant matter preserved by persistent waterlogging. In an intact tropical peat swamp forest, production exceeds complete decomposition. Fallen leaves, roots, and wood build a carbon rich soil body. Drainage canals lower the water table so machinery and palms can operate. Oxygen then penetrates a thicker peat layer. Oxidation converts part of that ancient store into carbon dioxide [2].\n\nSubsidence is the visible surface expression of peat loss. Hooijer and coauthors monitored drained Acacia and oil palm plantations in Southeast Asia. After the first five years, subsidence continued at about five centimetres yearly. Average water table depth in those plantations was near 0.7 metres [4]. Oxidation explained most cumulative subsidence over longer periods. A sinking surface is therefore not merely an engineering inconvenience. It records carbon leaving the soil and future flood exposure increasing.\n\nThe relationship is strong but not mechanically identical everywhere. Peat bulk density, ash content, fertiliser, roots, and temperature modify emissions. Compaction also contributes, especially soon after drainage. Couwenberg and Hooijer proposed subsidence based emission factors for steady state plantations. Their typical estimate was about 66 tonnes of carbon dioxide equivalent per hectare yearly [5]. That figure helps calibrate an audit without pretending to measure a real estate.\n\nRestoration techniques usually begin by reversing drainage. Dohong, Aziz, and Dargusch reviewed tropical peatland restoration techniques and barriers. Canal blocking, revegetation, and assisted seed dispersal were central measures [6]. Many projects remained small trials rather than landscape scale transformations. Governance, land tenure, fire, and livelihoods shaped whether technical measures endured. Rewetting is thus hydrological and institutional at the same time.\n\nCanal blocking itself needs design rather than symbolic dams. Ritzema and coauthors studied blocking strategies in Central Kalimantan peatlands. Block placement had to respect canal hierarchy, peat dome contours, and water flow [7]. A block in the wrong canal can flood one area. It can also leave another compartment draining through an untreated outlet. Counting blocks without mapping compartments is weak evidence.\n\nProcess modelling adds a further caution about spatial reach. Urzainki and coauthors modelled 168 canal blocks across 22,000 hectares in Sumatra. Blocks raised mean annual water table depth by only 1.5 centimetres in simulations. Effects were concentrated within roughly 600 metres of canals [8]. Hydraulic conductivity strongly changed the response. Their result does not make blocking useless. It shows that existing block density and placement may deliver less than project language promises.\n\nYield creates the opposing constraint in an operating oil palm block. Palms need aerated roots, access for harvesting, and nutrient uptake. Very shallow water can stress roots and complicate field operations. Very deep drainage can also increase drought stress and fire exposure. The agronomic optimum is therefore a band, not the deepest possible ditch. Exact bounds depend on palm age, peat properties, rainfall, and management.\n\nGreenhouse gas accounting must include more than peat carbon dioxide. Rewetting can increase methane from saturated, carbon rich soil. Fertiliser and drainage conditions influence nitrous oxide as well. A regime that cuts carbon dioxide may partly offset gains through methane. The offset rarely justifies deep drainage by itself. It does mean that net warming, not one gas, belongs in the audit.\n\nFire links hydrology to episodic emissions and public health. Dry peat can smoulder below the surface after ignition. Such fires are difficult to extinguish and can burn for long periods. Raising water tables reduces the thickness of readily combustible peat. Benefits appear as avoided rare losses rather than smooth annual savings. Annual averages can consequently undervalue rewetting in fire prone landscapes.\n\nProduct allocation completes the theoretical chain. A hectare emits, a mill produces oil, and a manufacturer formulates a jar. Dividing hectare emissions by oil output gives carbon intensity. Multiplying by palm content gives a jar level allocation. That allocation is an accounting share, not a molecule tracing exercise. It should never imply that one jar physically caused the whole hectare. Used carefully, it reveals how field water management reaches consumer products [1].\n\nThe theory therefore predicts a curved trade-off. Initial water table rise should cut oxidation and subsidence substantially. Yield may fall only slightly if roots remain aerated. Further rise continues cutting peat emissions per hectare. Yield loss can then accelerate, while methane allowance grows. Carbon per tonne may flatten even as carbon per hectare falls. Break-even carbon prices make that curvature decision relevant.\n\nPeat domes add a landscape dimension to canal decisions. Rain fed domes often rise gently above surrounding rivers. Water flows outward from the dome centre toward its margins. A canal cut through that gradient can drain a large compartment. Blocking one outlet may redirect water toward another outlet. Neighbouring estates can therefore undermine or reinforce each other hydrologically. Estate boundaries rarely match peat hydrological units.\n\nPalm roots respond to both waterlogging and drought. Shallow water restricts oxygen diffusion around roots. Deep drainage can leave roots vulnerable during dry seasons. Harvest paths, fertiliser placement, and fruit collection also need firm ground. Water management is thus an agronomic compromise repeated every week. A target depth without seasonal range is incomplete. Dry season minima may matter more for fire than annual means.\n\nCarbon accounting scopes can hide peat emissions outside product claims. A manufacturer may count factory energy and transport carefully. Upstream land emissions may sit in a separate supplier category. Peat oxidation then disappears from the jar label despite physical connection. Allocation by palm content brings that upstream burden back into view. It does not replace full life cycle assessment. It prevents the largest field term from being treated as zero [1].\n\nTenure and livelihoods shape whether rewetting survives. Smallholders may depend on canals for transport as well as drainage. Blocking can change boat access, fish movement, and flood timing. Estate workers may face altered harvesting conditions. Restoration reviews stress barriers beyond engineering technique [6]. Compensation, alternative crops, and community consent can decide durability. A carbon audit that ignores people may predict water levels that never persist.\n\nTime also separates peat formation from peat loss. Carbon accumulated over centuries can oxidise within one planting cycle. Rewetting slows further loss but does not quickly rebuild the original peat body. Prevention therefore carries greater value than later restoration promises. Every year of deep drainage spends elevation that future managers cannot easily replace."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field measurement. Every place, block, price, and management regime is invented for analysis. No real plantation, mill, cosmetic brand, or Brazilian retailer was studied. The design isolates water table depth as the main changing variable. Peat depth, palm age, area, extraction rate, and prices are stated in advance. This control makes each calculation reproducible from the text.\n\nThe sample is one composite block of 1,000 hectares in Indonesia. Peat depth is fixed at four metres across the block. Palms are mature and already planted before the audit begins. Canals divide the block into managed compartments. Three regimes are compared over one representative year. A twenty-five year horizon is used only for cumulative subsidence.\n\nSelection criteria were transparency, arithmetic simplicity, and literature plausibility. Deep drainage represents a water table at minus 80 centimetres. Partial canal blocking represents minus 50 centimetres. Strong rewetting represents minus 30 centimetres. These are annual mean depths below the peat surface. Seasonal fluctuation is examined later as a limitation and spatial issue.\n\nThe first procedure step assigns fresh fruit bunch yield. Deep drainage yields 25 tonnes per hectare yearly. Partial blocking yields 23 tonnes, an eight percent penalty. Strong rewetting yields 18 tonnes, a twenty-eight percent penalty. These values are assumptions, not universal agronomic constants. Sensitivity analysis later changes them to test the conclusion.\n\nThe second step converts fruit to crude palm oil. Oil extraction is fixed at twenty percent of fruit mass. Output is therefore 5.0, 4.6, and 3.6 tonnes per hectare. Mill energy, transport, refining, packaging, and retail emissions are excluded. Exclusion is deliberate because the audit compares field water regimes. A full product footprint would add those stages to every jar.\n\nThe third step estimates peat carbon dioxide from water table depth. The declared factor is 0.9 tonnes per hectare yearly for each centimetre of depth. It gives 72 tonnes at 80 centimetres. It gives 45 tonnes at 50 centimetres and 27 at 30. The deep drainage value sits near published plantation estimates [4][5]. Linearity is a modelling choice, not a claim about every peat profile.\n\nThe fourth step adds an allowance for methane and nitrous oxide. Deep drainage receives two tonnes of carbon dioxide equivalent per hectare. Partial blocking receives five tonnes, and strong rewetting receives nine. The rising allowance reflects wetter soil and possible methane production. Lestari, Murdiyarso, and Taufik found rewetting reduced net emissions in Riau despite methane increases [9]. Their oil palm site still benefited overall after rewetting.\n\nNet emissions are consequently 74, 50, and 36 tonnes per hectare. Dividing by crude palm oil output gives carbon intensity. The results are 14.8, about 10.9, and 10.0 tonnes per tonne. A cosmetic jar is assumed to contain five grams of palm oil equivalent. Multiplying intensity by that mass gives grams per jar. The jar values are 74, about 54, and 50 grams.\n\nSubsidence is modelled at 0.0625 centimetres yearly per centimetre of water depth. Rates are 5.0, 3.1, and 1.9 centimetres per year after rounding. Twenty-five years produce about 125, 78, and 48 centimetres of surface loss. This is a simple proportional scenario. It excludes initial consolidation and changes in drainage infrastructure.\n\nEconomic comparison uses a crude palm oil price of 1,000 dollars per tonne. Gross oil revenue is 5,000, 4,600, and 3,600 dollars per hectare. Carbon charges are tested at zero, ten, thirty, and eighty dollars per tonne. Revenue after carbon charge is a margin proxy, not profit. Labour, fertiliser, harvesting, milling, taxes, and block construction are excluded.\n\nBreak-even prices are calculated from revenue and emission differences. Partial blocking sacrifices 400 dollars of revenue against deep drainage. It avoids 24 tonnes of net emissions per hectare. The quotient is about 16.7 dollars per tonne. Strong rewetting sacrifices another 1,000 dollars against partial blocking. It avoids 14 more tonnes, giving about 71.4 dollars per tonne.\n\nSource selection favoured exact theme studies over generic sustainability claims. Inclusion required peat, palm oil, canal blocking, rewetting, or cosmetic allocation evidence. Exclusion removed studies without a traceable mechanism or product link. Fawzi and coauthors provide an important contrary data point [10]. Their integrated water management site maintained water near minus 45 to minus 51 centimetres. They reported low emissions and no simple water table predictor there. That finding warns against treating the linear factor as a law.\n\nAnalysis therefore proceeds in layers. Base results come first, then carbon price thresholds. Sensitivity tests vary yield, emission factor, and methane allowance. Spatial analysis divides the block by distance from canals. Fire exposure and water storage are reported separately from annual gas totals. The protocol asks which conclusions survive reasonable assumption changes.\n\nRounding is declared so readers can reproduce every result. Intensities are shown to one decimal place in tables. Jar grams are rounded to the nearest gram. Break-even prices are rounded to one decimal dollar. Subsidence rates are rounded after applying the proportional factor. Small rounding differences do not change regime ordering. The audit trail uses stated inputs rather than hidden spreadsheet values."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results show a large first gain from partial canal blocking. Raising the water table from minus 80 to minus 50 centimetres cuts net emissions by 24 tonnes per hectare. That is a reduction of about thirty-two percent. Fruit yield falls by two tonnes, or eight percent. Crude palm oil falls from 5.0 to 4.6 tonnes. Carbon intensity improves from 14.8 to about 10.9 tonnes per tonne. The jar allocation falls from 74 to about 54 grams.\n\nStrong rewetting produces a different pattern. Raising water another twenty centimetres cuts net emissions by fourteen tonnes. Emissions per hectare fall twenty-eight percent from the partial regime. Fruit yield nevertheless falls five more tonnes. That is almost twenty-two percent below partial blocking. Carbon intensity improves only from about 10.9 to 10.0. The jar allocation falls by only about four grams.\n\nThe contrast between hectare and product accounting is central. A land manager reporting hectares can truthfully praise strong rewetting. A buyer reporting product intensity sees a much smaller additional gain. Neither metric is inherently dishonest. They answer different questions about land and supply. Trouble begins when one metric is substituted for the other. Cosmetic claims need product intensity, while peat policy needs hectare totals.\n\nTotal block emissions clarify the land scale. Across 1,000 hectares, annual net emissions are 74,000 tonnes under deep drainage. Partial blocking emits 50,000 tonnes, avoiding 24,000 tonnes yearly. Strong rewetting emits 36,000 tonnes, avoiding another 14,000. Total crude palm oil output is 5,000, 4,600, and 3,600 tonnes. Supplying the original 5,000 tonnes from strong rewetting would require more land. At 3.6 tonnes per hectare, it would need about 1,389 hectares.\n\nThat land requirement creates a leakage warning. If demand remains fixed and new land is drained elsewhere, gains can move. The audit does not assume such leakage automatically occurs. Yield protection is one reason partial blocking is attractive. It retains ninety-two percent of fruit output in the base case. Strong rewetting retains seventy-two percent. Restoration may still be right where palms are retired. It is less obviously right as a production regime.\n\nSubsidence strengthens the case for at least partial blocking. Deep drainage loses about five centimetres of surface yearly. Partial blocking slows loss to about 3.1 centimetres. Strong rewetting slows it to about 1.9 centimetres. Over twenty-five years, the difference between deep and partial regimes is about 47 centimetres. That preserved elevation can matter for flooding, canal gradients, and root exposure. Hooijer and coauthors found subsidence halved where rewetting raised water tables substantially [11].\n\nTheir large Sumatra restoration trial also shows feasibility at scale. Water levels rose over 4,800 hectares using 257 compacted peat dams. Subsidence fell where water tables moved from about minus 0.6 to minus 0.3 metres [11]. That trial concerned restoration and forest regrowth, not continuing palm production. It supports hydrological effectiveness without settling the yield trade-off. The distinction matters for honest transfer of evidence.\n\nFire exposure adds a benefit not priced in the base carbon charge. The composite assumes 120 dry exposure days under deep drainage. Exposure means days with water below minus 60 centimetres. Partial blocking reduces the count to forty-five days. Strong rewetting reduces it to zero in the scenario. Safitri, Saharjo, and Basuki found canal blocking raised groundwater near canals in Riau [12]. Their blocked locations also had much lower equivalent carbon emissions. Fire benefit depends on ignition, weather, and neighbouring land, so it is not monetised here.\n\nWater storage is another physical result. Raising water by thirty centimetres across 1,000 hectares stores substantial water. With specific yield of 0.20, added storage is about 600,000 cubic metres. Raising by fifty centimetres stores about 1,000,000 cubic metres. This water can buffer dry spells and keep peat moist. It can also flood low compartments if blocks are poorly placed. Storage is therefore both a service and a design risk.\n\nCarbon price results reveal three financial zones. At zero dollars, deep drainage retains 5,000 dollars of revenue per hectare. Partial blocking retains 4,600 and strong rewetting 3,600. At ten dollars per tonne, values are 4,260, 4,100, and 3,240. Deep drainage still leads, although narrowly. At thirty dollars, values become 2,780, 3,100, and 2,520. Partial blocking then leads clearly. At eighty dollars, values are minus 920, 600, and 720. Strong rewetting finally leads, but all margins are thin.\n\nThe break-even sequence is more informative than any single price. Partial blocking beats deep drainage above about 16.7 dollars per tonne. Strong rewetting beats partial blocking above about 71.4 dollars. The wide middle zone is the audit's main economic finding. It suggests sequencing rather than an all or nothing choice. Block canals to a production compatible level first. Monitor yield, methane, subsidence, and fire. Deepen rewetting where carbon value, retirement finance, or risk justifies it.\n\nSensitivity analysis tests whether that sequence is fragile. If strong rewetting yields twenty rather than eighteen tonnes of fruit, output becomes 4.0 tonnes of oil. Revenue rises to 4,000 dollars per hectare. Its break-even against partial blocking falls to about 42.9 dollars. Better wet tolerant planting material could therefore change the decision. Breeding and harvest access are climate variables, not side issues.\n\nIf partial blocking yields only twenty-one tonnes of fruit, its advantage weakens. Oil output becomes 4.2 tonnes and revenue 4,200 dollars. The break-even against deep drainage rises to about 33.3 dollars. Poor block placement could create exactly such a penalty. Flooding near canals while far strips remain dry would be especially damaging. Mean water table success could coexist with operational failure.\n\nEmission factor sensitivity also matters. With a lower factor of 0.6 tonnes per centimetre, net emissions become 50, 35, and 27. Partial blocking then needs about 26.7 dollars to beat deep drainage. Strong rewetting needs about 125 dollars against partial blocking. With a higher factor of 1.2, net emissions become 98, 65, and 45. Break-even prices fall to about 12.1 and 50 dollars. The ordering survives, but thresholds move materially.\n\nMethane sensitivity can reverse the product intensity ranking. Doubling the other gas allowance gives net emissions of 76, 55, and 45. Intensities become 15.2, about 12.0, and 12.5 tonnes per tonne. Strong rewetting then looks worse per tonne than partial blocking. It still emits less per hectare. This is why methane measurement belongs in rewetting contracts. Carbon dioxide alone cannot certify the climate result.\n\nSpatial distribution may be the largest hidden weakness. Suppose partial blocking produces minus 35 centimetres near canals. Mid distance areas sit at minus 50, and far areas at minus 65. With shares of thirty, forty, and thirty percent, the mean is minus 50. Linear emissions average to the same base result. Yield and fire responses need not average so neatly. Near areas may flood, while far areas remain fire prone.\n\nStrong rewetting has a similar spatial pattern. Near, middle, and far depths might be minus 15, minus 30, and minus 45. Their weighted mean is minus 30 centimetres. Palms near canals could suffer most yield loss. Far peat could still oxidise faster than the mean suggests. Urzainki and coauthors warned that block effects decay with distance [8]. Safitri and coauthors found significant groundwater effects within 100 metres [12]. Transect monitoring is therefore not bureaucratic decoration.\n\nA credible audit protocol would install water loggers along canal distance transects. Subsidence poles would track surface loss in each compartment. Yield records would be separated by distance band and palm age. Methane chambers or towers would test the other gas allowance. Fire incidents and dry season minima would be reported beside annual means. Jar claims would state palm content and allocation method.\n\nPolicy should also separate production peat from restoration peat. Partial blocking fits continuing production where yield remains viable. Strong rewetting fits retired blocks, deep peat, fire corridors, and buffer zones. Mixing both goals in one average can satisfy neither. A landscape mosaic may outperform a uniform target. Wet restoration strips can protect neighbouring production compartments from fire.\n\nThe cosmetic jar remains a communication device with limits. Fifty grams of allocated emissions sounds small beside a jar. Multiplied by millions of jars, allocation becomes material. Conversely, blaming a jar for an entire peat dome is false. The honest claim is comparative and conditional. Partial blocking cuts the modelled jar allocation by about twenty grams. Strong rewetting cuts about four more grams while reducing supply much more.\n\nEvidence from integrated water management complicates any universal prescription. Fawzi and coauthors reported low emissions at water depths near the partial regime [10]. Their coconut system, peat properties, and management history differed from this composite. The result supports careful water control rather than drainage abandonment. It also warns that site calibration can beat generic factors. Auditors should reward measured outcomes over promised water levels.\n\nThe development evidence therefore indicates a staged optimum. Deep drainage externalises carbon, subsidence, and fire risk. Partial blocking internalises much of that damage with modest supply loss. Strong rewetting is a land restoration strategy more than a production strategy. Its value rises when carbon, fire avoidance, biodiversity, or retirement payments are counted. Without those values, forcing it across producing blocks may shift supply elsewhere.\n\nSmallholder equity changes how thresholds should be used. A carbon price that rewards an estate may burden independent growers. They may lack capital for canal blocks, loggers, and yield monitoring. Buyers demanding rewetting should finance measurement and transition costs. Otherwise, supply may shift toward large estates while smallholders lose market access. Peat carbon would fall on paper through exclusion rather than improvement. Fair contracts are part of emission integrity.\n\nBlock maintenance is another recurring cost. Peat dams can leak, settle, or be cut for access. Water gates need inspection after storms and dry periods. The base revenue comparison excludes those costs for transparency. If forty blocks cost 2,000 dollars each and last ten years, annualised cost is eight dollars per hectare. Eighty blocks would cost sixteen dollars per hectare yearly. Those sums are small beside revenue differences of hundreds of dollars. Neglected maintenance can nevertheless erase the hydrological benefit.\n\nCertification should therefore audit outcomes in sequence. First, map canals, compartments, peat depth, and neighbouring drainage. Second, record water table transects through wet and dry seasons. Third, report yield and methane beside peat carbon dioxide. Fourth, state whether strong rewetting land remains in production or retirement. Finally, allocate jar carbon using disclosed palm content. Each step prevents a later claim from outrunning field evidence."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit canal blocking in an Indonesian palm oil peatland. The method compared deep drainage, partial blocking, and strong rewetting on 1,000 hectares. Water table depths were minus 80, minus 50, and minus 30 centimetres. Results show net emissions of 74, 50, and 36 tonnes per hectare. Yield fell from 25 to 23 and 18 tonnes of fruit. Carbon intensity fell from 14.8 to about 10.9 and 10.0 tonnes per tonne. The cosmetic jar allocation fell from 74 to 54 and 50 grams.\n\nThe novel contribution is the break-even sequence joining water, yield, subsidence, and jar carbon. Partial blocking beats deep drainage above about 17 dollars per tonne. Strong rewetting beats partial blocking only above about 71 dollars. That wide middle range makes partial canal blocking the practical first move. It captures most product intensity improvement while retaining most palm oil supply. It also slows subsidence and reduces dry fire exposure.\n\nStrong rewetting should not be dismissed because its jar gain is small. Per hectare, it gives the lowest emissions and slowest surface loss. It is especially compelling on retired, deep, fire prone, or buffer peat. Restoration evidence shows canal dams can raise water and halve subsidence [11]. Fire research likewise links blocked canals with higher groundwater [12]. The conclusion is therefore about matching regime to land purpose.\n\nMeasurement must follow the water across distance from canals. Mean depth can hide flooded near strips and dry far strips. Yield, methane, subsidence, and fire days need compartment records. Site evidence may overturn the linear emission factor used here [10]. Contracts should pay for verified net outcomes, not block counts alone.\n\nFor a cosmetic jar sold far from Indonesia, honesty is comparative. State the palm content, water table regime, yield basis, and allocation method. Do not call the jar peat free when peat emissions remain allocated to it. Do not hide strong rewetting supply loss behind hectare savings. The defensible claim is narrower and stronger: partial blocking first, deeper rewetting where land purpose and carbon value justify it.\n\nPartial blocking also protects the production base that buyers still need. It retains 4.6 tonnes of palm oil per hectare in the composite. Strong rewetting retains 3.6 tonnes and may require additional land elsewhere. That supply difference explains the small jar improvement after partial blocking. Land policy and product policy must consequently be read together. A hectare saved from deep drainage is not automatically a tonne supplied sustainably.\n\nThe contribution extends beyond one Indonesian composite block. Any peatland crop can be audited through water table, yield, gas, subsidence, and product allocation. Break-even carbon prices reveal when management should change. Sensitivity tests show which measurements deserve priority. Spatial transects reveal whether mean water depth is real across compartments. This new framework turns rewetting from a slogan into a sequence of verifiable decisions.\n\nTherefore, block the canal, but do not stop at the dam. Measure the water table, protect yield where production continues, and retire peat where rewetting value is highest. Report carbon per hectare, per tonne, and per cosmetic jar without mixing denominators. That conditional conclusion is the audit's practical message for Indonesian peatland palm oil.\n\nFuture audits should replace composite assumptions with measured compartment data. Water loggers, subsidence poles, yield records, and methane measurements would narrow every threshold. Palm breeding for wetter roots could lower the strong rewetting break-even price. Better canal placement could protect yield while raising far strip water tables. Carbon contracts could reward those verified gains directly.\n\nUntil such evidence arrives, sequencing remains the prudent contribution. Partial canal blocking offers the largest jar carbon reduction per unit of yield sacrificed. Strong rewetting offers the deepest land protection where production can retire. Deep drainage offers short term yield by spending peat carbon, elevation, and fire safety. The water table makes that exchange visible, and visible exchanges can be governed."
+    }
+  ],
+  "slug": "palm-oil-peat-canal-blocking-rewetting-water-table-yield-tradeoff-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite regimes: water table, yield, net emissions, carbon intensity, jar allocation and subsidence.",
+      "rows": [
+        [
+          "Regime",
+          "Water table cm",
+          "Fruit t per ha",
+          "Palm oil t per ha",
+          "Net emissions t per ha",
+          "Intensity t per t",
+          "Jar grams",
+          "Subsidence cm per year"
+        ],
+        [
+          "Deep drainage",
+          "-80",
+          "25",
+          "5.0",
+          "74",
+          "14.8",
+          "74",
+          "5.0"
+        ],
+        [
+          "Partial canal blocking",
+          "-50",
+          "23",
+          "4.6",
+          "50",
+          "10.9",
+          "54",
+          "3.1"
+        ],
+        [
+          "Strong rewetting",
+          "-30",
+          "18",
+          "3.6",
+          "36",
+          "10.0",
+          "50",
+          "1.9"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all block values, yields, prices and emission assumptions are invented for audit comparison, not measurements."
+    },
+    {
+      "caption": "Declared composite revenue after carbon charge per hectare at four carbon prices.",
+      "rows": [
+        [
+          "Carbon price dollars per t",
+          "Deep drainage dollars",
+          "Partial blocking dollars",
+          "Strong rewetting dollars",
+          "Preferred regime"
+        ],
+        [
+          "0",
+          "5000",
+          "4600",
+          "3600",
+          "Deep drainage"
+        ],
+        [
+          "10",
+          "4260",
+          "4100",
+          "3240",
+          "Deep drainage"
+        ],
+        [
+          "30",
+          "2780",
+          "3100",
+          "2520",
+          "Partial blocking"
+        ],
+        [
+          "80",
+          "-920",
+          "600",
+          "720",
+          "Strong rewetting"
+        ]
+      ],
+      "source": "Declared composite scenarios computed in this article from 1,000 dollars per tonne of crude palm oil and stated net emissions; values are margin proxies before production costs."
+    }
+  ],
+  "title": "Blocking the Canal, Keeping the Palm: Water Table, Yield and Carbon per Cosmetic Jar in Indonesian Peatland"
+}
