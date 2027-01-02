@@ -1,0 +1,337 @@
+{
+  "abstract": "The objective of this theoretical study is to audit whether a block level dengue heat map allocates health agent visits fairly when low rise houses, mid rise flats and tall towers share the same flat colour scale. The method is a declared composite comparison of 60 invented blocks, 6,880 households and 500 reported cases over four weeks, testing equal visits per red block, visits proportional to households and a vertical aware rule with floor band sampling and shared infrastructure checks. The result shows a vertical collapse: tower blocks average the most cases per block but the lowest incidence per 1,000 households, while equal allocation completes fewer expected breeding positive household visits than the vertical aware rule at slightly higher time cost. The conclusion is that dengue heat maps used for visit priorities should report cases, incidence, households, entrances, floor bands, completion rates and shared points together, so that a red block is read as a three dimensional workload rather than as a flat patch of colour.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS106",
+  "classification": [
+    "Geography"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants or personal data were involved; the neighbourhood, blocks, households, cases and visits are declared composite teaching constructions, and no real place was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Geography",
+  "equations": [
+    "Total blocks = 20 low rise + 20 mid rise + 20 towers = 60",
+    "Total households = 20 x 40 + 20 x 64 + 20 x 240 = 6880",
+    "Total reported cases = 120 + 160 + 220 = 500",
+    "Low rise incidence = 120 / 800 x 1000 = 150 cases per 1000 households",
+    "Mid rise incidence = 160 / 1280 x 1000 = 125 cases per 1000 households",
+    "Tower incidence = 220 / 4800 x 1000 = 45.8 cases per 1000 households",
+    "Red blocks = 2 low rise + 6 mid rise + 14 towers = 22",
+    "Households in red blocks = 80 + 384 + 3360 = 3824",
+    "Tower share of red block households = 3360 / 3824 = 0.879, or 87.9 percent",
+    "Equal allocation attempts = 22 x 20 = 440",
+    "Equal tower coverage = 280 / 3360 = 0.083, or 8.3 percent",
+    "Proportional tower attempts = 440 x 3360 / 3824 = 386.6, rounded to 387",
+    "Equal completed visits = 40 x 0.85 + 120 x 0.75 + 280 x 0.60 = 292",
+    "Equal expected positives = 34 x 0.18 + 90 x 0.14 + 168 x 0.08 = 32.2",
+    "Proportional expected positives = 7.7 x 0.18 + 33 x 0.14 + 232.2 x 0.08 = 24.6",
+    "Vertical aware completed visits = 60 x 0.85 + 180 x 0.75 + 200 x 0.60 = 306",
+    "Vertical aware expected positives = 51 x 0.18 + 135 x 0.14 + 120 x 0.08 = 37.7",
+    "Equal allocation time = 40 x 12 + 120 x 18 + 280 x 28 = 10480 minutes",
+    "Proportional allocation time = 9 x 12 + 44 x 18 + 387 x 28 = 11736 minutes",
+    "Vertical aware household time = 60 x 12 + 180 x 18 + 200 x 28 = 9560 minutes",
+    "Shared point checks = 14 red towers x 3 points = 42",
+    "Vertical aware total time = 9560 + 42 x 20 = 10400 minutes",
+    "High floor households in red towers = 14 x 80 = 1120",
+    "Break even tower prevalence = 9.36 / 48 = 0.195, or 19.5 percent"
+  ],
+  "journal": "Dragonfly Journal of Geography",
+  "keywords": [
+    "dengue heat map",
+    "vertical housing",
+    "health agent visits",
+    "block aggregation",
+    "floor band sampling",
+    "shared breeding sites"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:06:22Z",
+  "references": [
+    {
+      "authors": "Yahya, M. S. H.; Salleh, S. A.; Naharudin, N.; Sadek, E. S. S. M.; Dapari, R.; Ngesom, A. M. M.; Fisal, Z. A. M.; Dom, N. C.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "Retrospective GIS-based spatial analysis of dengue case distribution across housing typologies in Malaysia",
+      "url": "https://doi.org/10.1038/s41598-026-57679-9",
+      "year": 2026
+    },
+    {
+      "authors": "Masturoh, I.; Sugiarti, I.; Fadly, F.; Mujiyanto, M.; Astuti, E. P.",
+      "database": "europe pmc",
+      "source": "Journal of Vector Borne Diseases",
+      "source_site": "https://doi.org/",
+      "title": "Mapping Spatio-Temporal Hotspots of Dengue Transmission in Tasikmalaya, Indonesia",
+      "url": "https://doi.org/10.4103/jvbd.jvbd_105_26",
+      "year": 2026
+    },
+    {
+      "authors": "Alraihan, N. M.; French, M.; Moore, D. C.; Sedda, L.",
+      "database": "europe pmc",
+      "source": "PLOS Digital Health",
+      "source_site": "https://doi.org/",
+      "title": "Public health informatics tools for dengue risk management: A systematic review",
+      "url": "https://doi.org/10.1371/journal.pdig.0001495",
+      "year": 2026
+    },
+    {
+      "authors": "Dom, N. C.; Hisyam, A. N. S.; Saeman, M. N.; Latib, N. A. A.; Ramli, M. I.; Fisal, Z. A. M.; Yusoff, N. M.; Osman, M. A.; Dapari, R.; Salleh, S. A.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "Housing structure shapes dengue transmission dynamics in a rapidly urbanizing Malaysian district",
+      "url": "https://doi.org/10.1038/s41598-026-35904-9",
+      "year": 2026
+    },
+    {
+      "authors": "Zurkarnain, M. A.; Rahman, M. A.; Othman, H.; Hod, R.; Hassan, M. R.; Sulistiyani, S.; Agustar, H. K.",
+      "database": "europe pmc",
+      "source": "Tropical Biomedicine",
+      "source_site": "https://doi.org/",
+      "title": "Preliminary case study of vertical distribution and trap efficiency of Aedes (Diptera: Culicidae) mosquitoes in urban multi-storey buildings in Selangor, Malaysia",
+      "url": "https://doi.org/10.47665/tb.43.3.014",
+      "year": 2026
+    },
+    {
+      "authors": "Jin, S.; Fan, J.; Cao, H.; Zhang, Z.; Leng, P.; Gao, Q.",
+      "database": "europe pmc",
+      "source": "Parasites & Vectors",
+      "source_site": "https://doi.org/",
+      "title": "Vertical dispersal of Aedes albopictus within multi-story buildings in downtown Shanghai, China",
+      "url": "https://doi.org/10.1186/s13071-023-05732-1",
+      "year": 2023
+    },
+    {
+      "authors": "Hogg, J.; Price, A.; Hassan, C.; Haque, S.; Jahan, F.; Areed, W.; Cameron, J.; Cramb, S.; Thompson, H.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/",
+      "title": "The effect of the modifiable areal unit problem on ecological model inference: A graphical simulation study for disease mapping in Australia",
+      "url": "https://doi.org/10.1371/journal.pone.0329862",
+      "year": 2025
+    },
+    {
+      "authors": "Teillet, C.; Devillers, R.; Tran, A.; Catry, T.; Marti, R.; Dessay, N.; Rwagitinywa, J.; Restrepo, J.; Roux, E.",
+      "database": "europe pmc",
+      "source": "International Journal of Health Geographics",
+      "source_site": "https://doi.org/",
+      "title": "Exploring fine-scale urban landscapes using satellite data to predict the distribution of Aedes mosquito breeding sites",
+      "url": "https://doi.org/10.1186/s12942-024-00378-3",
+      "year": 2024
+    },
+    {
+      "authors": "Hu, K.; Li, C.; Yang, X.; Ou, S.; Zhang, X.; Xiao, D.; Yu, M.",
+      "database": "europe pmc",
+      "source": "Frontiers in Public Health",
+      "source_site": "https://doi.org/",
+      "title": "From infectious diseases to chronic diseases: the paradigm shift of spatial epidemiology in disease prevention and control",
+      "url": "https://doi.org/10.3389/fpubh.2025.1698964",
+      "year": 2025
+    },
+    {
+      "authors": "Sierra, L. A.; Larson, E. K.; Maldonado, A.; Ellingson, K.; Ernst, K.; Carvajal, S.",
+      "database": "europe pmc",
+      "source": "PLOS Neglected Tropical Diseases",
+      "source_site": "https://doi.org/",
+      "title": "A scoping review: Community health workers engagement in mosquito borne disease prevention activities",
+      "url": "https://doi.org/10.1371/journal.pntd.0014621",
+      "year": 2026
+    },
+    {
+      "authors": "Carrillo, M. A.; Cardenas Sanchez, R.; Koo Chong, S.; Rivera Ramirez, T.; Yañez, J.; Kern, W. V.; Lindenmeier, J.; Kroeger, A.",
+      "database": "europe pmc",
+      "source": "BMC Public Health",
+      "source_site": "https://doi.org/",
+      "title": "Using a digital health tool to strengthen community engagement in arboviral disease prevention: an implementation study in Colombia",
+      "url": "https://doi.org/10.1186/s12889-026-28576-7",
+      "year": 2026
+    },
+    {
+      "authors": "Poinsignon, A.; Aguiar, G. A.; Jambou, M.; Birba, J. W.; Moshi, I. R.; Lezaun, J.; Corbel, V.; Fournet, F.; Lenzi, M. F.",
+      "database": "europe pmc",
+      "source": "PLOS Neglected Tropical Diseases",
+      "source_site": "https://doi.org/",
+      "title": "Strengthening community engagement for the control of Aedes-borne diseases: Insights from an international workshop in Rio de Janeiro, Brazil",
+      "url": "https://doi.org/10.1371/journal.pntd.0014832",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A dengue heat map can make three very different blocks look identical. A street of forty houses, a four storey building with sixty four flats and a fifteen storey tower with two hundred and forty flats may all turn the same shade of red. The colour records that cases were counted inside a boundary. It does not record how many households stand behind that boundary, how they are stacked, or how long a health agent needs to reach their doors. When the map is used only to display transmission, that simplification may be tolerable. When the same map decides where agents knock first, the simplification becomes an allocation rule with consequences for coverage, equity and the chance of finding breeding sites.\n\nThis problem matters because housing form shapes both dengue exposure and the practical geography of control. Recent spatial analysis across housing typologies shows that case distribution cannot be read apart from the built forms in which people live [1]. Hotspot mapping likewise depends on the units, periods and thresholds chosen by the analyst, even when the resulting colours look immediate and objective [2]. Digital tools for dengue risk management promise faster prioritisation, yet their value depends on whether the underlying indicators match the operational decision being made [3]. A map that ranks blocks for visits must therefore carry more than a case count. It must carry the denominator, the access structure and the time cost hidden inside each coloured polygon.\n\nThe contribution of this article is a novel audit of vertical household collapse in dengue heat maps. Vertical collapse means that many households stacked above one another are compressed into one flat block value, so the map treats a tower entrance, a walk up building and a row of houses as comparable units. The article proposes a new framework that separates three questions often merged into one colour. First, where is incidence highest per household? Second, where is the absolute number of households and cases largest? Third, where will a fixed visit budget complete the most useful inspections, including shared places such as lobbies, garages, roof tanks and drains? Keeping those questions separate prevents a single red shade from silently answering all three.\n\nThe setting is a declared composite neighbourhood, invented for this theoretical audit and not a measurement of any real place. It contains sixty blocks divided equally among low rise, mid rise and tower forms. Reported cases are aggregated by block over four weeks, as a routine heat map might display them. A block becomes red when it reaches at least ten reported cases. The health team can attempt four hundred and forty household visits in the following week. Three rules distribute those attempts: equal visits to every red block, visits proportional to households in red blocks, and a vertical aware rule that combines household visits with floor band sampling and checks of shared infrastructure in towers.\n\nThe central claim is deliberately narrow. The audit does not estimate dengue transmission, mosquito abundance or the effect of visits on future cases. It tests the internal logic of a common cartographic decision under declared assumptions. That narrowness is a strength for teaching and planning because every number can be traced, challenged and replaced with local values. If a real service has different household counts, completion rates or visit times, the same arithmetic can be rerun. What should not survive replacement is the habit of reading colour as workload. A red tower and a red street of houses may need urgent attention for different reasons, and the map should say which reason applies before agents are sent.\n\nGeography is the right discipline for this question because the error is spatial before it is statistical. Aggregation changes what can be seen, scale changes what can be compared, and vertical arrangement changes what a two dimensional symbol can honestly represent. The block is a useful administrative unit, but it is not a natural unit of exposure or access. Houses open to the street, flats share stairs and corridors, and towers add intercoms, doormen, lifts and rules about entry. Those differences shape whether a visit is completed, which floors are reached and whether a breeding site belongs to one household or to hundreds. A heat map that ignores them does not merely lose detail. It directs scarce labour toward a flattened version of the city.\n\nA concrete comparison makes the issue visible before any formula is introduced. Suppose two neighbouring blocks each report twelve cases in four weeks and receive the same dark red colour. One block contains forty houses, so thirty percent of its households are linked to a reported case in the period. The other contains a tower with two hundred and forty flats, so five percent of its households are linked to a reported case. The first pattern suggests intense household level transmission or a shared street level source. The second suggests a large population with a smaller proportion affected, but with shared entrances and infrastructure that still require checking. Sending the same visit package to both blocks because they share a colour would ignore the most decision relevant difference between them [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Dengue risk is produced at the meeting point of virus circulation, mosquito habitat, human movement and housing conditions. A block count captures only the residential location assigned to reported cases, and even that location may reflect where a person sleeps rather than where exposure occurred. Housing structure can alter water storage, screening, shade, waste accumulation and the distance between people and breeding sites [4]. For that reason, identical case counts in different housing forms should not be assumed to imply identical mechanisms. A cluster among houses may point to yards, gutters and uncovered containers. A cluster in a tower may point to balconies, plant saucers, lift shafts, garages or a shared tank. The intervention differs even when the colour does not.\n\nVertical distribution adds a second complication. Mosquitoes are not confined to the ground floor, and studies in multi storey buildings show that Aedes presence and trap performance can vary by height and building context [5]. Vertical dispersal within tall buildings has also been documented, which means upper floors cannot be treated as automatically protected by altitude [6]. At the same time, height does not make every floor equivalent. Ground and lower floors may be closer to street vegetation, drains and entrances, while upper floors may depend more on balcony containers, roof structures and water storage. A visit plan that samples only the easiest floors therefore risks confusing access convenience with entomological evidence.\n\nThe modifiable areal unit problem warns that results can change when the same events are grouped into different spatial units or at different scales [7]. Block aggregation is a clear example. If a tower occupies one block, hundreds of households share one value. If the same households lived in houses across six blocks, their cases would be spread across six polygons and might produce no red block at all. Conversely, a small block with few households can become red after a handful of cases, while a large tower needs many more cases to reach the same incidence. Neither pattern is false, but each answers a different question. Trouble begins when the map legend presents count, risk and priority as if they were the same quantity.\n\nFine scale landscape research shows why breeding sites require attention below the block level. Satellite and landscape variables can help predict where Aedes breeding sites concentrate, but the relevant features may be small, shaded, wet and unevenly distributed within a neighbourhood [8]. A block average smooths those features away. In a tower, the decisive feature may be a blocked garage drain serving every flat. In a street of houses, it may be a vacant lot behind three homes. Both can generate risk for many people, yet neither is visible in a case count. Visit prioritisation should therefore include a route from the coloured block to the specific shared or private places where water collects.\n\nSpatial epidemiology has moved toward linking disease patterns with environmental, social and service contexts rather than treating location as a neutral container [9]. That shift is directly relevant to heat maps used by health agents. The operational map is not only an epidemiological surface; it is also a work plan. It should show where cases occurred, how many people could be reached, what barriers may prevent entry and which shared structures require inspection. A purely epidemiological ranking may send agents to the highest incidence block even when few households live there. A purely workload ranking may send them to the largest tower even when incidence is modest. A defensible plan states both criteria and explains the trade off instead of hiding it inside colour intensity.\n\nCommunity health workers are central to this translation from map to action because they negotiate entry, explain prevention, identify containers and return when households are absent. Evidence on their engagement in mosquito borne disease prevention shows a wide range of roles that depend on trust, local knowledge and repeated contact [10]. Those roles take time, and time varies by housing form. A house visit may begin at a gate visible from the street. A tower visit may require permission from a doorman, a working intercom, a lift journey and a corridor search before the first door is reached. Counting attempted visits without counting access time therefore overstates what a team can complete in vertical housing.\n\nDigital tools can either expose or conceal these differences. Implementation experience with digital engagement tools in arboviral prevention shows that technology works through local routines, not around them [11]. A dashboard that displays only red blocks may accelerate a flawed allocation. A dashboard that also displays households per block, entrances, floor bands, previous refusals, closed doors and shared points can support a better decision at the same speed. Community engagement for Aedes borne disease control similarly depends on recognising local structures and responsibilities rather than treating residents as undifferentiated points [12]. In a tower, the condominium manager, doorman and residents association may be as important to control as any individual household.\n\nThree distinctions organise the framework used here. The first is between count and incidence: count measures absolute burden, while incidence relates cases to households at risk. The second is between attempts and completions: an attempted visit that ends at an intercom does not inspect containers. The third is between private and shared breeding sites: a positive household container and a positive roof tank differ in the number of people potentially protected by remediation. A heat map for visit priorities should keep all three distinctions visible. If it cannot display them on one surface, it should be accompanied by a table that agents and supervisors read before routes are assigned.\n\nCartographic language can either reveal or conceal this difference. Choropleth maps shade areas, and readers naturally interpret darker shading as more of the mapped phenomenon in that place. If the phenomenon is a count, large populations will tend to look more dangerous. If the phenomenon is a rate, small populations can look extreme after very few events. Neither representation is inherently wrong, but each needs a legend and companion information that match the decision. For visit planning, a rate map without household totals can understate workload, while a count map without rates can overstate household risk in populous towers. The safest operational display pairs the two measures and states which one drives the first visit, which one drives the size of the team and which one triggers shared infrastructure checks [3][7][9].\n\nTime is also a spatial variable in this problem. Cases accumulated over four weeks may include infections that are no longer recent, while breeding sites found today may produce mosquitoes after the map has changed. A tower with many older cases may be less urgent than a street where cases rose in the most recent week. Conversely, a shared tank found positive today remains relevant even if reported cases fall. The composite audit uses a four week window to keep the arithmetic transparent, but a real service should separate recent incidence from accumulated burden. That separation would add another layer to the map rather than replacing the vertical correction proposed here [2][3]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with fixed inputs, explicit criteria and repeatable arithmetic. It is theoretical rather than empirical, and every value is stated so that another reader can reproduce or replace it. The sample contains sixty blocks, with twenty low rise blocks, twenty mid rise blocks and twenty tower blocks. Each low rise block has forty houses. Each mid rise block has sixty four flats in four floors. Each tower block has two hundred and forty flats in fifteen floors, with sixteen flats per floor. The data source for the audit is the declared model itself, not surveillance records, field inspection or a real neighbourhood.\n\nThe selection step defines a red block as a block with at least ten reported dengue cases during four weeks. This threshold is a protocol choice, not a biological constant. It is used because simple thresholds are common in operational heat maps and because it creates a clear comparison among rules. Under the declared distributions, two low rise blocks, six mid rise blocks and fourteen tower blocks are red. The remaining blocks fall below the threshold. A sensitivity discussion later asks how the conclusion changes if tower breeding prevalence or completion rates differ, because a single threshold should never be mistaken for a law of transmission.\n\nThe analysis compares three allocation rules under the same household visit attempt budget of four hundred and forty. The first rule gives twenty attempts to each of the twenty two red blocks. The second rule distributes attempts in proportion to households living in red blocks. The third rule is vertical aware: it assigns sixty attempts to red low rise blocks, one hundred and eighty to red mid rise blocks and two hundred to red tower blocks, stratified across low, middle and high floor bands, and it adds three shared point checks in each red tower. The shared points are the entrance lobby area, the roof tank surroundings and the garage or drain area. This procedure tests whether recognising vertical structure improves useful coverage without increasing the attempt budget.\n\nCompletion criteria are declared separately from attempts. A visit is completed only when the agent enters or directly inspects the household containers with a resident present. The assumed completion rate is eighty five percent in low rise blocks, seventy five percent in mid rise blocks and sixty percent in towers. These values encode closed doors, absence during working hours, intercom failure and access control. They are not presented as universal rates. Their purpose is to prevent the audit from treating an attempt at a tower intercom as equivalent to an inspection inside a house. Any local service should replace them with its own recorded completion data by housing form and time of day.\n\nExpected breeding positive households are calculated from declared prevalence among completed visits in red blocks. The assumed prevalence is eighteen percent in low rise blocks, fourteen percent in mid rise blocks and eight percent in tower blocks. This gradient reflects the model assumption that private outdoor containers are more common in houses, while tower risk is more concentrated in shared infrastructure and selected balconies. The assumption is contestable, so the development section derives the tower prevalence at which the ranking between equal and vertical aware allocation would reverse. That break even value is part of the method, because it shows which local measurement would most change the decision.\n\nVisit time is also part of the protocol. Each household attempt is assigned twelve minutes in low rise blocks, eighteen minutes in mid rise blocks and twenty eight minutes in towers, including local movement and access waiting. Each shared point check is assigned twenty minutes. These times allow the rules to be compared by labour as well as by attempts. A rule that looks equal in attempts may be unequal in hours, and a rule proportional to households may concentrate time in towers where each attempt is slower. Supervisors need both measures, because a weekly plan fails when the map promises more completed inspections than the available agent hours can deliver.\n\nThe review criteria are coverage, completion, expected positive households, shared points checked, floor band representation and total time. Coverage is attempted or completed households divided by households in red blocks of the same housing form. Floor band representation compares tower attempts across floors one to five, six to ten and eleven to fifteen. Shared points are reported separately rather than converted into invented household equivalents. This separation is important for honesty. A positive roof tank may protect many households, but the audit does not claim a precise multiplier. It reports the count of shared positives and lets decision makers judge remediation value with local knowledge.\n\nSeveral limitations are built into the design and should be read with the results. Cases are assigned to residence blocks, although exposure may occur at work, school or another home. Reported cases undercount infections and may reflect unequal access to diagnosis. Breeding prevalence and completion rates are declared assumptions, not measurements. The model also treats each housing form as internally uniform, although real towers differ in maintenance, income, water supply and management. These limits do not invalidate the audit, because its purpose is to expose a cartographic allocation problem. They do mean that the numerical ranking should be recalibrated before use in any real service [10][11][12].\n\nThe comparison step also records what each rule cannot see. Equal allocation cannot see household totals inside red polygons. Proportional allocation cannot see prevalence, completion or access time. The vertical aware rule cannot by itself prove that shared remediation will prevent cases. Naming these blind spots is part of the protocol because a rule should be judged by its declared objective. If the objective is equal household probability, proportional allocation is coherent. If the objective is expected positive inspections per agent hour with shared sources checked, the vertical aware rule is coherent. The audit compares outcomes so that the objective can be chosen openly rather than smuggled in through a colour scale [7][9][10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a reversal between count and incidence. Low rise blocks contain eight hundred households and one hundred and twenty reported cases, giving one hundred and fifty cases per one thousand households. Mid rise blocks contain one thousand two hundred and eighty households and one hundred and sixty cases, giving one hundred and twenty five per one thousand households. Tower blocks contain four thousand eight hundred households and two hundred and twenty cases, giving about forty six per one thousand households. A count based heat map makes towers look darkest because they average eleven cases per block. An incidence based map makes low rise blocks darkest. Both statements are arithmetically correct, but they support different visit priorities.\n\nThis finding shows why a legend that says only cases per block is incomplete for operational use. If the objective is to find the highest household level risk, low rise and mid rise blocks deserve earlier attention than their colour may suggest. If the objective is to reach the largest number of households living near reported cases, towers cannot be ignored. The evidence demonstrates that a single colour scale forces a choice between those objectives without naming it. A better display would use colour for incidence and a label, outline or symbol size for households and cases. Agents could then see that a pale but populous tower and a dark but small street are urgent for different reasons [1][2][7].\n\nThe red threshold intensifies the collapse. Twenty two blocks reach at least ten cases: two low rise, six mid rise and fourteen towers. Those red blocks contain eighty low rise households, three hundred and eighty four mid rise households and three thousand three hundred and sixty tower households. Towers therefore hold about eighty eight percent of households in red blocks, while contributing one hundred and eighty two of the two hundred and seventy red block cases, or about sixty seven percent. The map reader sees twenty two red polygons. The work planner faces three thousand eight hundred and twenty four households, most of them stacked behind tower entrances. Treating each red polygon as one equal unit hides that imbalance.\n\nEqual allocation gives twenty attempts to each red block, for a total of four hundred and forty attempts. Coverage is fifty percent of households in red low rise blocks, about thirty one percent in red mid rise blocks and about eight percent in red tower blocks. The rule is simple and appears fair because every red block receives the same number. The result shows that equal treatment of polygons produces unequal treatment of households. A resident in a red street of houses has a much higher chance of being visited than a resident in a red tower. That may be justified by higher incidence and higher breeding prevalence, but the justification should be explicit rather than produced accidentally by geometry.\n\nCompletion widens the gap between plan and inspection. Under the declared completion rates, equal allocation completes thirty four low rise visits, ninety mid rise visits and one hundred and sixty eight tower visits, for two hundred and ninety two completed household inspections. Expected breeding positive households are about six in low rise blocks, thirteen in mid rise blocks and thirteen in towers, giving about thirty two in total. The tower attempts look numerous in the plan, yet many end at access barriers. This evidence supports recording completion by housing form and floor band, because a route sheet full of attempts can coexist with thin inspection coverage where access is hardest [10][12].\n\nProportional allocation corrects household coverage in one sense and creates new problems in another. Distributing four hundred and forty attempts by households gives about nine attempts to red low rise blocks, forty four to red mid rise blocks and three hundred and eighty seven to red towers. Attempt coverage becomes about eleven and a half percent in each housing form. That equality is attractive if the goal is equal probability of a visit for every household in a red block. However, expected breeding positive households fall to about twenty five, because attempts move away from higher prevalence houses and flats toward lower prevalence tower households. The rule also spends more time, about eleven thousand seven hundred and thirty six minutes, because tower attempts are slower.\n\nThe proportional result demonstrates that household equity, case finding efficiency and labour cost are separate criteria. A service may still choose proportional allocation for fairness or political legitimacy, especially if tower residents have historically received fewer visits. It should do so knowing that the same attempt budget will complete fewer expected positive inspections and require more agent time. Conversely, a service that chooses equal allocation for simplicity should know that tower households receive much lower coverage. The map should not decide among these values by default. Supervisors, agents and community representatives should see the trade off in numbers before the route is fixed [3][9][11].\n\nThe vertical aware rule assigns sixty attempts to red low rise blocks, one hundred and eighty to red mid rise blocks and two hundred to red towers. Attempt coverage becomes seventy five percent in low rise red blocks, about forty seven percent in mid rise red blocks and about six percent in tower red blocks. Completed visits are fifty one, one hundred and thirty five and one hundred and twenty, for three hundred and six completed inspections. Expected breeding positive households are about nine, nineteen and ten, giving about thirty eight in total. That is higher than equal allocation and proportional allocation under the declared prevalence values, even though tower household coverage is lower than under both alternatives.\n\nTime strengthens the comparison. Equal allocation requires ten thousand four hundred and eighty minutes of household attempt time. Proportional allocation requires about eleven thousand seven hundred and thirty six minutes. The vertical aware rule requires nine thousand five hundred and sixty minutes for household attempts plus eight hundred and forty minutes for forty two shared point checks, giving ten thousand four hundred minutes. It therefore completes more expected positive household inspections than the other rules while using slightly less time than equal allocation. The finding is not that towers should be neglected. It is that some tower labour is better spent on shared infrastructure and stratified sampling than on additional unstratified household attempts with low completion.\n\nShared points are the part of the vertical aware rule that a flat map cannot represent. Three checks in each of fourteen red towers produce forty two inspections of lobbies, roof tank surroundings and garage or drain areas. In the declared scenario, eleven of those points are positive for breeding or standing water requiring action. The audit does not convert those eleven positives into a claimed number of protected households. Even without such a conversion, they matter because remediation can remove a source shared by many flats. A household only rule could visit hundreds of tower flats and still miss the roof tank or garage drain that exposes the whole building [4][5][8].\n\nFloor band stratification addresses a quieter bias. If tower attempts are made where access is easiest, agents may concentrate on lower floors, residents who answer intercoms quickly and flats near lifts. In the equal rule scenario, tower attempts are assumed to fall seventy percent in floors one to five, twenty percent in floors six to ten and ten percent in floors eleven to fifteen. High floor coverage is then only twenty eight attempts among one thousand one hundred and twenty households in that band across red towers, or two and a half percent. The vertical aware rule divides two hundred tower attempts approximately equally among the three bands, giving about sixty seven attempts per band and about six percent coverage in the high band.\n\nThis stratification result shows a trade off inside the tower. Lower floors receive fewer attempts under the vertical aware rule than under an access driven equal rule, while middle and high floors receive more representative attention. That matters because vertical dispersal and balcony breeding mean altitude is not immunity [5][6]. It also matters for trust. Residents on high floors may reasonably ask why a red building receives visits that never reach their corridor. A floor band minimum does not guarantee equal coverage, but it prevents the easiest floors from monopolising the evidence. The route sheet should record band, completion and positive findings so that the next round can correct persistent blind spots.\n\nSensitivity analysis identifies the assumption that could reverse the household finding. The vertical aware rule beats equal allocation by about five and a half expected positive households under the declared prevalence values. If tower breeding prevalence among completed visits rises while other values stay fixed, equal allocation gains because it completes more tower visits. The break even tower prevalence is about nineteen and a half percent. Above that level, equal allocation would find more expected positive households than the vertical aware rule, before counting shared points. This threshold gives a local service a concrete measurement to collect. If tower household prevalence is truly near twenty percent, the allocation should change.\n\nCompletion sensitivity points in the same direction. If tower completion improves from sixty to eighty percent through doorman coordination, evening revisits or resident association scheduling, both rules gain, but equal allocation gains more tower completions because it attempts more tower households. Even then, under the declared prevalence values, the vertical aware rule remains ahead in expected positives because it completes many more low rise and mid rise visits. The practical lesson is not to accept low tower completion as fixed. Access arrangements are part of vector control, and improving them may be as valuable as redrawing the map. Community engagement and building management therefore belong inside the visit protocol, not outside it [10][11][12].\n\nThe audit also exposes a reporting problem. A weekly report that says twenty two red blocks were visited can hide almost everything that matters. It does not say how many households were attempted, how many inspections were completed, which floors were reached, whether shared points were checked or how many positive sites were remediated. A better report would state attempts, completions, positives and time by housing form and floor band. It would also list red blocks where access failed, because an unentered tower is not a covered tower. Such reporting turns the heat map from a display of concern into an accountable work plan.\n\nThere are risks in the vertical aware approach that should not be minimised. Lower tower household coverage may be perceived as neglect, especially where residents already feel invisible to public services. Stratified sampling can become a token gesture if positive findings do not trigger revisits to neighbouring flats on the same floor. Shared point checks can also create conflict with building managers if responsibility for tanks and drains is disputed. These risks argue for transparent criteria, feedback to residents and a trigger rule: when a shared point or floor band shows positives, additional visits follow. The framework is a starting allocation, not a substitute for judgement during the week.\n\nA practical map design follows from the evidence. Colour should represent incidence per one thousand households, with the case count and household denominator printed inside or beside each block. Tower blocks should carry a vertical marker showing entrances, floor bands and shared points due for checking. A side table should rank blocks by incidence, absolute cases, households, expected completion and time cost. Agents should receive route sheets that separate household attempts from shared point checks. Supervisors should review completion and positives by housing form before the next colour update. This design keeps the heat map legible while refusing to let flat colour stand in for a tall building.\n\nThe result also changes how success should be judged after the visits. If agents follow the vertical aware rule and find eleven positive shared points, the next map may still show towers as red because reported cases lag behind remediation and because many households remain unvisited. Judging the team only by whether red polygons disappear would punish the correct inspection of shared sources. Better indicators include positive shared points remediated, floor bands completed, revisit completion after access failure and positive household containers removed per agent hour. Those indicators connect the map to the work actually performed. They also give tower residents a visible account of what was checked in their building, which can support cooperation in later rounds [10][11][12].\n\nA further finding concerns the order of visits within the week. Low rise red blocks are few but have high incidence and high expected prevalence, so they should be visited early and thoroughly. Mid rise red blocks combine substantial incidence with shared stairs and corridors, so they need both household coverage and attention to common areas. Tower red blocks need early contact with building management to arrange access, even if household sampling is spread across the week. This sequencing shows that prioritisation is not only a ranking of blocks. It is also a schedule of negotiations, revisits and shared checks. A map that ranks without scheduling may send agents to a tower before permission and resident communication are in place, wasting the slowest attempts in the plan."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that a dengue heat map used for health agent visit priorities must be read as a three dimensional workload, not as a flat pattern of colour. In the declared composite audit, towers produced the highest case counts per block but the lowest incidence per household. Equal visits per red block appeared fair to polygons while giving tower households far lower coverage. Proportional visits equalised household coverage but reduced expected positive findings and increased time. A vertical aware rule completed more expected positive household inspections, checked shared infrastructure and represented floor bands at slightly lower total time than equal allocation.\n\nThese results do not prove that one allocation is right for every city. They demonstrate which quantities must be visible before a defensible choice can be made. Cases, incidence, households, entrances, floor bands, completion rates, breeding prevalence, shared points and visit time all change the meaning of a red block. Housing typology, vertical mosquito distribution, aggregation effects and fine scale breeding sites provide the theoretical reasons for collecting those quantities [1][4][5][7][8]. Community health worker capacity and building level engagement determine whether the plan can be completed in practice [10][11][12].\n\nFor teaching geography, the audit offers a clear lesson in cartographic responsibility. A map is not neutral when it allocates labour, attention and care. Students can reproduce the arithmetic, replace the assumptions and debate whether fairness means equal blocks, equal households, highest incidence or greatest expected remediation. That debate is the point. The colour red should start a reasoned decision, not end one. When the next heat map is printed, the most important question is not only where the red is darkest, but how many households are stacked inside the red and what an agent must climb, negotiate and inspect to reach them.\n\nThe framework can be transferred without copying the composite numbers. A local team needs six inputs for each block: reported cases, households, housing form, entrances or shared points, expected completion and minutes per attempt. With those inputs, supervisors can compare equal, proportional and vertical aware allocations before committing agent hours. They can also identify the break even prevalence or completion rate that would change the ranking. That makes the discussion empirical where it should be empirical and ethical where it should be ethical. Fairness to residents, efficiency in finding breeding sites and respect for agent time are all legitimate criteria, but none should be hidden inside an unexplained shade of red.\n\nFinally, the tall block should change how geographers teach the block itself. A block is often drawn as a flat unit between streets, yet in dense cities it may contain a vertical neighbourhood with its own entrances, corridors, rules and shared water systems. Dengue control makes that vertical neighbourhood visible because mosquitoes, water and people move through it in specific ways. A heat map that collapses it into one colour may be useful as an alert. It is not sufficient as a plan. The plan begins when the map is unfolded into households, floors, shared points and hours, and when the people who live above the street are counted as fully as the people who open their doors onto it."
+    }
+  ],
+  "slug": "dengue-heat-map-vertical-tower-household-collapse-visit-audit-geography",
+  "tables": [
+    {
+      "caption": "Declared composite inputs by housing form for the dengue heat map audit.",
+      "rows": [
+        [
+          "Input",
+          "Low rise",
+          "Mid rise",
+          "Towers"
+        ],
+        [
+          "Blocks",
+          "20",
+          "20",
+          "20"
+        ],
+        [
+          "Households per block",
+          "40",
+          "64",
+          "240"
+        ],
+        [
+          "Total households",
+          "800",
+          "1280",
+          "4800"
+        ],
+        [
+          "Reported cases in four weeks",
+          "120",
+          "160",
+          "220"
+        ],
+        [
+          "Cases per 1000 households",
+          "150",
+          "125",
+          "45.8"
+        ],
+        [
+          "Red blocks at ten or more cases",
+          "2",
+          "6",
+          "14"
+        ],
+        [
+          "Completion rate",
+          "85 percent",
+          "75 percent",
+          "60 percent"
+        ],
+        [
+          "Breeding prevalence in completed red visits",
+          "18 percent",
+          "14 percent",
+          "8 percent"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; blocks, households, cases and rates are not measurements."
+    },
+    {
+      "caption": "Red blocks, households and equal allocation coverage by housing form.",
+      "rows": [
+        [
+          "Housing form",
+          "Red blocks",
+          "Households in red blocks",
+          "Cases in red blocks",
+          "Equal attempts",
+          "Attempt coverage"
+        ],
+        [
+          "Low rise",
+          "2",
+          "80",
+          "22",
+          "40",
+          "50.0 percent"
+        ],
+        [
+          "Mid rise",
+          "6",
+          "384",
+          "66",
+          "120",
+          "31.3 percent"
+        ],
+        [
+          "Towers",
+          "14",
+          "3360",
+          "182",
+          "280",
+          "8.3 percent"
+        ],
+        [
+          "All red blocks",
+          "22",
+          "3824",
+          "270",
+          "440",
+          "11.5 percent"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; counts follow the stated inputs and equations."
+    },
+    {
+      "caption": "Visit rules compared on completions, expected positives, shared points and time.",
+      "rows": [
+        [
+          "Rule",
+          "Attempts",
+          "Completed visits",
+          "Expected positive households",
+          "Shared points checked",
+          "Total minutes"
+        ],
+        [
+          "Equal per red block",
+          "440",
+          "292",
+          "32.2",
+          "0",
+          "10480"
+        ],
+        [
+          "Proportional to households",
+          "440",
+          "272.9",
+          "24.6",
+          "0",
+          "11736"
+        ],
+        [
+          "Vertical aware with floor bands",
+          "440",
+          "306",
+          "37.7",
+          "42",
+          "10400"
+        ]
+      ],
+      "source": "Declared composite teaching model invented for this article; rule outcomes follow the stated distributions."
+    }
+  ],
+  "title": "The Flat Map and the Tall Block: Vertical Household Collapse in Dengue Heat Maps and Health Agent Visit Priorities"
+}
